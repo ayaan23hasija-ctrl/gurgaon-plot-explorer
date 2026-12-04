@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gurgaon plot explorer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+/* VOICE: a working survey office tool, calm and exact.
+   IDEA: a draftsman's plan table: drafts pinned on, red ink where unsure.
+   PICTURE: the map itself, full height, plots in ink, doubtful ones in red.
+   COLOUR/TYPE: stone ground, black ink, brick red for "not verified"; Schibsted Grotesk.
+   LAYOUT: left list of colonies (stacks above the map on phones), map fills the rest. */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#f6f4f1,#211e1b);--ink:light-dark(#141210,#ece8e2);--mut:light-dark(#5f5a53,#a8a29a);--red:#c8371e;--ok:light-dark(#1d4ed8,#7aa2ff);--line:light-dark(#cfcac2,#3a352f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+</head><body>
+<style>
+.app{display:grid;grid-template-columns:320px minmax(0,1fr);height:100vh}
+.side{background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+.head{padding:18px 18px 12px;border-bottom:1px solid var(--line)}
+h1{font-size:22px;line-height:1.1;margin:0 0 6px;font-weight:700}
+.sub{color:var(--mut);font-size:13px;margin:0}
+.tot{display:flex;gap:16px;margin-top:10px;font-size:13px}.tot b{display:block;font-size:20px}
+.tot .r b{color:var(--red)}
+.tools{padding:10px 18px;display:grid;gap:8px;border-bottom:1px solid var(--line)}
+input,button,select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-height:40px}
+button{cursor:pointer;font-weight:600}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ok);outline-offset:1px}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.list{overflow:auto;flex:1}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;padding:9px 18px;border-bottom:1px solid var(--line);cursor:pointer}
+.it:hover,.it.on{background:var(--bg)}.it.on{box-shadow:inset 3px 0 0 var(--ink)}
+.it .n{font-weight:600}.tag{font-size:11px;font-weight:700;padding:1px 6px;border-radius:9px;margin-left:6px;vertical-align:1px}.tag.ck{background:#1f7a3a;color:#fff}.tag.dr{background:var(--line);color:var(--ink)}.it .c{color:var(--mut);font-size:13px;text-align:right;white-space:nowrap}
+.bar{grid-column:1/-1;height:4px;background:var(--line);border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;background:var(--red)}
+.warn{color:var(--red);font-size:12px;grid-column:1/-1}
+#map{background:var(--bg);height:100vh}
+.legend{position:absolute;z-index:500;right:12px;bottom:18px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13px;max-width:260px}
+.legend span{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:middle;border:2px solid}
+.status{position:absolute;z-index:500;left:50%;top:12px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:6px 12px;border-radius:20px;font-size:13px;display:none}
+.leaflet-popup-content{font:14px/1.45 "Schibsted Grotesk",system-ui,sans-serif;min-width:200px}
+.pp h3{margin:0 0 4px;font-size:17px}.pp table{border-collapse:collapse;width:100%}.pp td{padding:2px 0;vertical-align:top}.pp td:last-child{text-align:right;white-space:nowrap}
+.pp .flag{color:var(--red);font-weight:600;margin:4px 0}.pp .note{color:#777;font-size:12px;margin-top:6px}
+@media(max-width:700px){body{overflow:auto}.app{grid-template-columns:1fr;grid-template-rows:auto 70vh;height:auto}.side{max-height:none}.list{max-height:40vh}#map{height:70vh}}
+</style>
+<div class="app">
+<aside class="side">
+  <div class="head">
+    <h1>Gurgaon plot explorer</h1>
+    <p class="sub">Plot maps built from the sanctioned brochures. <b>Checked</b> colonies were verified by a checker; <b>draft</b> colonies are not checked yet. Boundaries are approximate.</p>
+    <div class="tot"><div><b id="tc">–</b>colonies</div><div><b id="tp">–</b>plots</div><div class="r"><b id="tr">–</b>not verified (red)</div></div>
+  </div>
+  <div class="tools">
+    <input id="q" placeholder="Find a colony" aria-label="Find a colony">
+    <div class="row"><input id="pn" placeholder="Plot no. in selected colony" aria-label="Plot number"><button id="go">Find</button></div>
+    <div class="row"><select id="sort" aria-label="Sort"><option value="name">Sort: name</option><option value="plots">Sort: most plots</option><option value="red">Sort: least red first</option></select><select id="flt" aria-label="Show"><option value="all">All colonies</option><option value="checked">Checked only</option><option value="unchecked">Drafts only</option></select><button id="all">Show all</button></div>
+  </div>
+  <div class="tools" style="border-top:0">
+    <div class="row"><select id="ptype" aria-label="Plot type"><option value="">All plot types</option></select><select id="unit" aria-label="Unit"><option value="sqyd">sq yd</option><option value="sqft">sq ft</option><option value="m2">m²</option></select></div>
+    <div class="row"><input id="smin" inputmode="decimal" placeholder="Min size" aria-label="Minimum size"><input id="smax" inputmode="decimal" placeholder="Max size" aria-label="Maximum size"><button id="sreset">Reset</button></div>
+  </div>
+  <div class="list" id="list"></div>
+</aside>
+<main style="position:relative">
+  <div id="map" role="region" aria-label="Plot map"></div>
+  <div class="status" id="st"></div>
+  <div class="legend"><div><span style="border-color:#1f9a4a;background:rgba(31,154,74,.15)"></span>Checked by a checker</div><div><span style="border-color:var(--ok);background:transparent"></span>Draft, looks right</div><div><span style="border-color:#c8371e;background:rgba(200,55,30,.25)"></span>Not verified yet</div><div style="margin-top:6px;color:var(--mut)">Satellite: Esri World Imagery</div></div>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Number(n).toLocaleString('en-IN');
+const NOTES={sector_38:'Plot numbers in this draft are broken (all the same). Positions only.'};
+const map=L.map('map',{preferCanvas:true,zoomControl:true}).setView([28.44,77.05],12);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers'}).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,opacity:.8}).addTo(map);
+const rend=L.canvas({padding:.3});
+const layers={},data={};let IDX=[],sel=null,hi=null;
+const st=document.getElementById('st');
+const show=t=>{st.textContent=t;st.style.display=t?'block':'none'};
+const cs=getComputedStyle(document.documentElement);
+const style=f=>f.properties.ck&&!f.properties.r?{color:'#1f9a4a',weight:1,fillColor:'#1f9a4a',fillOpacity:.12,renderer:rend}:f.properties.r?{color:'#c8371e',weight:1.2,fillColor:'#c8371e',fillOpacity:.22,renderer:rend}:{color:cs.getPropertyValue('--ok').trim()||'#1d4ed8',weight:1,fillOpacity:.05,renderer:rend};
+function popup(p,name){
+  const rows=[['Colony',name],['Block',p.b],['Type',p.t],['Official area',p.a?fmt(p.a)+' m² · '+fmt(Math.round(p.a*1.19599))+' sq yd · '+fmt(Math.round(p.a*10.7639))+' sq ft':''],['Measured area',p.m?fmt(p.m)+' m²':''],['Size',p.fr&&p.dp?p.fr+' × '+p.dp+' m':''],['Corner plot',p.c?'Yes':''],['Park facing',p.pk?'Yes':''],['Front road',p.w?p.w+' m'+(p.rn?' · '+p.rn:''):''],['Facing',p.f],['Metro',p.mt?fmt(Math.round(p.mt))+' m'+(p.st?' · '+p.st:''):'']].filter(r=>r[1]);
+  return '<div class="pp"><h3>Plot '+esc(p.n||'(no number)')+'</h3>'+(p.r?'<div class="flag">Not verified: position may be off'+(p.why?' ('+esc(p.why)+')':'')+'</div>':'')+'<table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table>'+(p.ck?'<div class="note">Checked by a checker. Boundaries are approximate.</div>':'<div class="note">Draft, not checked. Boundaries are approximate.</div>')+'</div>';
+}
+const U={m2:1,sqyd:1.19599,sqft:10.7639};
+function passes(p){const t=document.getElementById('ptype').value;if(t&&p.t!==t)return false;
+  const u=U[document.getElementById('unit').value],mn=parseFloat(document.getElementById('smin').value),mx=parseFloat(document.getElementById('smax').value);
+  const ar=(p.a||p.m||0)*u;if(!isNaN(mn)&&ar<mn)return false;if(!isNaN(mx)&&ar>mx)return false;return true}
+const TYPES=new Set();
+function applyFilter(){for(const k in layers){layers[k].eachLayer(l=>{const ok=passes(l.feature.properties);l.setStyle(ok?style(l.feature):{opacity:0,fillOpacity:0});l.options.interactive=ok})}}
+function addTypes(g){let added=false;g.features.forEach(f=>{const t=f.properties.t;if(t&&!TYPES.has(t)){TYPES.add(t);added=true}});
+  if(added){const sel=document.getElementById('ptype'),cur=sel.value;sel.innerHTML='<option value="">All plot types</option>'+[...TYPES].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true})).map(t=>'<option>'+esc(t)+'</option>').join('');sel.value=cur}}
+['ptype','unit','smin','smax'].forEach(id=>document.getElementById(id).addEventListener(id.startsWith('s')?'input':'change',applyFilter));
+document.getElementById('sreset').addEventListener('click',()=>{document.getElementById('smin').value='';document.getElementById('smax').value='';document.getElementById('ptype').value='';applyFilter()});
+async function load(c){
+  if(layers[c.slug])return layers[c.slug];
+  show('Loading '+c.name+'…');
+  const r=await fetch(''+c.slug+'.json');const g=await r.json();data[c.slug]=g;if(c.status==='checked')g.features.forEach(f=>f.properties.ck=1);
+  const lyr=L.geoJSON(g,{style,onEachFeature:(f,l)=>l.bindPopup(()=>popup(f.properties,c.name))});
+  layers[c.slug]=lyr;addTypes(g);show('');setTimeout(applyFilter,0);return lyr;
+}
+async function pick(c,fit=true){
+  sel=c;document.querySelectorAll('.it').forEach(e=>e.classList.toggle('on',e.dataset.s===c.slug));
+  const l=await load(c);if(!map.hasLayer(l))l.addTo(map);
+  if(fit){const b=c.bbox;map.fitBounds([[b[1],b[0]],[b[3],b[2]]],{padding:[20,20]})}
+  try{location.hash=c.slug.replace(/_/g,'-')}catch(e){}
+}
+function render(){
+  const q=document.getElementById('q').value.trim().toLowerCase(),s=document.getElementById('sort').value;
+  const fl=document.getElementById('flt').value;let L2=IDX.filter(c=>c.name.toLowerCase().includes(q)&&(fl==='all'||c.status===fl));
+  L2.sort(s==='plots'?(a,b)=>b.plots-a.plots:s==='red'?(a,b)=>a.red/a.plots-b.red/b.plots:(a,b)=>(a.status===b.status?0:a.status==='checked'?-1:1)||a.name.localeCompare(b.name,undefined,{numeric:true}));
+  document.getElementById('list').innerHTML=L2.map(c=>{const pr=Math.round(100*c.red/Math.max(c.plots,1));return '<div class="it'+(sel&&sel.slug===c.slug?' on':'')+'" data-s="'+esc(c.slug)+'" tabindex="0" role="button"><span class="n">'+esc(c.name)+(c.status==='checked'?'<span class="tag ck">Checked</span>':'<span class="tag dr">Draft</span>')+'</span><span class="c">'+fmt(c.plots)+' plots · '+pr+'% red</span><div class="bar"><i style="width:'+pr+'%"></i></div>'+(NOTES[c.slug]?'<span class="warn">'+esc(NOTES[c.slug])+'</span>':'')+'</div>'}).join('')||'<p style="padding:18px;color:var(--mut)">No colony matches.</p>';
+}
+document.getElementById('list').addEventListener('click',e=>{const it=e.target.closest('.it');if(it)pick(IDX.find(c=>c.slug===it.dataset.s))});
+document.getElementById('list').addEventListener('keydown',e=>{if(e.key==='Enter'){const it=e.target.closest('.it');if(it)pick(IDX.find(c=>c.slug===it.dataset.s))}});
+document.getElementById('q').addEventListener('input',render);
+document.getElementById('sort').addEventListener('change',render);document.getElementById('flt').addEventListener('change',render);
+document.getElementById('all').addEventListener('click',async()=>{let i=0;for(const c of IDX){i++;show('Loading '+i+' of '+IDX.length+'…');const l=await load(c);if(!map.hasLayer(l))l.addTo(map)}show('');map.setView([28.44,77.05],12)});
+function findPlot(){
+  const v=document.getElementById('pn').value.trim().toLowerCase();if(!v)return;
+  if(!sel){show('Pick a colony first');setTimeout(()=>show(''),1800);return}
+  const lyr=layers[sel.slug];let hit=null;
+  lyr.eachLayer(l=>{const n=String(l.feature.properties.n||'').toLowerCase();if(!hit&&(n===v||n.replace(/[^a-z0-9]/g,'')===v.replace(/[^a-z0-9]/g,'')))hit=l});
+  if(!hit)lyr.eachLayer(l=>{if(!hit&&String(l.feature.properties.n||'').toLowerCase().includes(v))hit=l});
+  if(!hit){show('Plot '+v+' not found in '+sel.name);setTimeout(()=>show(''),2200);return}
+  if(hi)hi.setStyle(style(hi.feature));hi=hit;hit.setStyle({color:'#111',weight:3});
+  map.fitBounds(hit.getBounds(),{maxZoom:19});hit.openPopup();
+}
+document.getElementById('go').addEventListener('click',findPlot);
+document.getElementById('pn').addEventListener('keydown',e=>{if(e.key==='Enter')findPlot()});
+fetch('index.json').then(r=>r.json()).then(ix=>{
+  IDX=ix;document.getElementById('tc').textContent=ix.length;
+  document.getElementById('tp').textContent=fmt(ix.reduce((s,c)=>s+c.plots,0));
+  document.getElementById('tr').textContent=fmt(ix.reduce((s,c)=>s+c.red,0));
+  render();
+  const h=(location.hash||'').slice(1).replace(/-/g,'_');const c=ix.find(x=>x.slug===h);
+  if(c)pick(c);else{const b=ix.reduce((a,c)=>[Math.min(a[0],c.bbox[0]),Math.min(a[1],c.bbox[1]),Math.max(a[2],c.bbox[2]),Math.max(a[3],c.bbox[3])],[999,999,-999,-999]);map.fitBounds([[b[1],b[0]],[b[3],b[2]]]);
+    ix.forEach(c=>L.rectangle([[c.bbox[1],c.bbox[0]],[c.bbox[3],c.bbox[2]]],{color:c.status==='checked'?'#1f9a4a':'#c8371e',weight:1,fillOpacity:.04,dashArray:'4 4'}).bindTooltip(c.name).on('click',()=>pick(c)).addTo(map))}
+}).catch(()=>show('Could not load the colony list'));
+}
+</script>
+</body></html>
