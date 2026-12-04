@@ -26,7 +26,7 @@ main{flex:1;display:flex;min-height:0}
 aside{width:440px;border-left:1px solid #e3e3e8;display:flex;flex-direction:column;background:#fff;min-height:0}
 .lh{padding:14px 16px 8px}.lh h1{font-size:20px;margin:0 0 2px}.lh .sub{color:#545454;display:flex;justify-content:space-between;align-items:center;gap:8px}
 .lh select{border:0;font:inherit;font-weight:600;color:#006aff;background:none;cursor:pointer}
-.list{flex:1;overflow:auto;padding:4px 12px 16px;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.list{flex:1;overflow:auto;padding:4px 12px 16px;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start;grid-auto-rows:max-content}
 .card{border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.18);overflow:hidden;cursor:pointer;background:#fff;transition:box-shadow .15s}
 .card:hover,.card.hi{box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .card .thumb{height:96px;background:#c9d6e3 center/cover;position:relative}
@@ -45,6 +45,7 @@ aside{width:440px;border-left:1px solid #e3e3e8;display:flex;flex-direction:colu
 .det .cta{display:block;margin-top:14px;text-align:center;background:#006aff;color:#fff;border-radius:8px;padding:11px;font-weight:700;text-decoration:none}
 .asw{position:relative;display:flex;flex-direction:column;min-height:0;flex:1}
 .pill{background:#fff;color:#2a2a33;border-radius:16px;padding:4px 10px;font-weight:700;font-size:12px;box-shadow:0 1px 6px rgba(0,0,0,.35);white-space:nowrap;transform:translate(-50%,-50%);cursor:pointer;border:2px solid #fff}
+.dot{width:10px;height:10px;border-radius:50%;background:#006aff;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);transform:translate(-50%,-50%);cursor:pointer}
 .pill:hover{background:#006aff;color:#fff}.pill b{color:#006aff;margin-left:4px}.pill:hover b{color:#fff}
 .mlbl{background:rgba(0,90,255,.92);color:#fff;border-radius:4px;font-size:11px;font-weight:700;padding:1px 6px;white-space:nowrap;border:0;box-shadow:none}
 .mlbl.com{background:rgba(123,44,191,.95)}.mlbl:before{display:none}
@@ -119,13 +120,16 @@ function walk(c,f){if(typeof c[0]==='number')f(c);else c.forEach(x=>walk(x,f))}
 function hullOf(pts){pts=pts.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);if(pts.length<3)return pts;const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);const lo=[],up=[];
  for(const p of pts){while(lo.length>=2&&cr(lo[lo.length-2],lo[lo.length-1],p)<=0)lo.pop();lo.push(p)}for(let i=pts.length-1;i>=0;i--){const p=pts[i];while(up.length>=2&&cr(up[up.length-2],up[up.length-1],p)<=0)up.pop();up.push(p)}up.pop();lo.pop();return lo.concat(up)}
 function inPoly(pt,poly){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const a=poly[i],b=poly[j];if((a[1]>pt[1])!==(b[1]>pt[1])&&pt[0]<(b[0]-a[0])*(pt[1]-a[1])/(b[1]-a[1])+a[0])c=!c}return c}
-function cen(g){let x=0,y=0,n=0;walk(g.coordinates,c=>{x+=c[0];y+=c[1];n++});return [y/n,x/n]}
+function cen(g){let x=0,y=0,n=0;try{walk(g.coordinates,c=>{if(isFinite(c[0])&&isFinite(c[1])){x+=c[0];y+=c[1];n++}})}catch(e){}return n?[y/n,x/n]:null}
 // ---------- areas ----------
 async function ensure(nm){const A=AREAS[nm];if(A.file&&!A.loaded){busy('Loading '+nm+'…');const g=await fetch(A.file).then(r=>r.json());A.feats=g.features.filter(f=>f.geometry).map(f=>({g:f.geometry,p:norm(f.properties)}));A.loaded=true;busy('')}
- if(!A.prep){A.feats.forEach((f,i)=>{f.c=cen(f.g);f.i=i;if(f.p.t)types.add(f.p.t)});const pts=[];A.feats.forEach(f=>walk(f.g.coordinates,c=>pts.push([c[0],c[1]])));A.hull=hullOf(pts);A.prep=true;fillTypes()}}
-function areaCenter(nm){const A=AREAS[nm];if(A.bbox)return [(A.bbox[1]+A.bbox[3])/2,(A.bbox[0]+A.bbox[2])/2];let x=0,y=0,n=0;for(const f of A.feats.slice(0,400)){const c=f.c||cen(f.g);y+=c[0];x+=c[1];n++}return n?[y/n,x/n]:null}
+ if(!A.prep){A.feats=A.feats.filter(f=>f.g&&(f.c=cen(f.g)));A.feats.forEach((f,i)=>{f.i=i;if(f.p.t)types.add(f.p.t)});const pts=[];A.feats.forEach(f=>walk(f.g.coordinates,c=>{if(isFinite(c[0])&&isFinite(c[1]))pts.push([c[0],c[1]])}));A.hull=hullOf(pts);A.prep=true;fillTypes()}}
+function areaCenter(nm){const A=AREAS[nm];if(A.bbox)return [(A.bbox[1]+A.bbox[3])/2,(A.bbox[0]+A.bbox[2])/2];let x=0,y=0,n=0;for(const f of A.feats.slice(0,400)){const c=f.c||cen(f.g);if(!c)continue;y+=c[0];x+=c[1];n++}return n?[y/n,x/n]:null}
 function areaCount(nm){const A=AREAS[nm];return A.plots||A.feats.length}
-function drawPills(){PILLS.clearLayers();if(cur)return;for(const nm of Object.keys(AREAS)){const c=areaCenter(nm);if(!c)continue;const m=L.marker(c,{icon:L.divIcon({className:'',html:'<div class="pill">'+esc(nm)+'<b>'+fmt(areaCount(nm))+'</b></div>',iconSize:null})});m.on('click',()=>selectArea(nm));PILLS.addLayer(m)}}
+function drawPills(){PILLS.clearLayers();if(cur)return;const all=Object.keys(AREAS).map(nm=>({nm,c:areaCenter(nm),n:areaCount(nm)})).filter(x=>x.c).sort((a,b)=>b.n-a.n);const placed=[];const vb=map.getBounds().pad(.2);
+ for(const x of all){if(!vb.contains(x.c))continue;const p=map.latLngToContainerPoint(x.c);const w=x.nm.length*7+50,h=26;const r={l:p.x-w/2,r:p.x+w/2,t:p.y-h/2,b:p.y+h/2};const hit=placed.some(q=>!(r.r<q.l||r.l>q.r||r.b<q.t||r.t>q.b));
+  const html=hit?'<div class="dot" title="'+esc(x.nm)+'"></div>':'<div class="pill">'+esc(x.nm)+'<b>'+fmt(x.n)+'</b></div>';if(!hit)placed.push(r);
+  const m=L.marker(x.c,{icon:L.divIcon({className:'',html,iconSize:null}),zIndexOffset:hit?0:1000});if(hit)m.bindTooltip(esc(x.nm)+' · '+fmt(x.n)+' plots');m.on('click',()=>selectArea(x.nm));PILLS.addLayer(m)}}
 // ---------- filters ----------
 function sizeOpts(){const u=$('unit').value,k=U[u];const steps=u==='sqyd'?[0,100,150,200,250,300,400,500,750,1000,2000]:u==='sqft'?[0,900,1350,1800,2250,2700,3600,4500,6750,9000,18000]:[0,80,125,170,210,250,335,420,630,840,1670];
  const mk=(id,lbl)=>{const v=$(id).value;$(id).innerHTML='<option value="">'+lbl+'</option>'+steps.slice(1).map(s=>'<option value="'+(s/k)+'">'+fmt(s)+' '+UN[u]+'</option>').join('');};mk('smin','No min');mk('smax','No max')}
@@ -201,7 +205,7 @@ $('bsize').onclick=()=>popAt('bsize','psize');$('btype').onclick=()=>popAt('btyp
 const onF=()=>{filtersLabel();drawPlots();LIM=60;buildList()};['smin','smax','tsel','fc','fp'].forEach(id=>$(id).addEventListener('change',onF));$('unit').addEventListener('change',()=>{const a=$('smin').value,b=$('smax').value;sizeOpts();$('smin').value=a;$('smax').value=b;onF()});
 $('sort').onchange=()=>{LIM=60;buildList()};
 $('mtog').onclick=()=>{const s=$('side');s.classList.toggle('min');$('mtog').textContent=s.classList.contains('min')?'List':'Map'};
-let mt=0;map.on('moveend',()=>{clearTimeout(mt);mt=setTimeout(()=>{if(cur&&map.getZoom()<12)return clearArea();buildList();if(cur)SOC.eachLayer(l=>{const t=l.getTooltip&&l.getTooltip();if(t){const p=map.getZoom()>=15;if(t.options.permanent!==p){const c=t.getContent();l.unbindTooltip();l.bindTooltip(c,{permanent:p,direction:'top',className:t.options.className})}}})},120)});
+let mt=0;map.on('moveend',()=>{clearTimeout(mt);mt=setTimeout(()=>{if(cur&&map.getZoom()<12)return clearArea();if(!cur)drawPills();buildList();if(cur)SOC.eachLayer(l=>{const t=l.getTooltip&&l.getTooltip();if(t){const p=map.getZoom()>=15;if(t.options.permanent!==p){const c=t.getContent();l.unbindTooltip();l.bindTooltip(c,{permanent:p,direction:'top',className:t.options.className})}}})},120)});
 sizeOpts();filtersLabel();
 // ---------- data ----------
 const COMM=/\b(mall|plaza|market|sco|commercial|business|office|offices|tech ?park|cyber|hotel|retail|square|arcade|complex|it park|trade|centre|center|hub|shops?)\b/i;
