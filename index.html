@@ -26,14 +26,16 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 .pp h3{margin:0 0 6px;font-size:15px}.pp table{border-collapse:collapse;width:100%}.pp td{padding:2px 0;vertical-align:top}.pp td:last-child{text-align:right;padding-left:10px}
 .pp .n{color:#6e7781;font-size:11px;margin-top:6px}
 @media(max-width:600px){.panel{left:10px;top:auto;bottom:10px;width:calc(100% - 44px);max-height:55%}}
+.aptlbl{background:rgba(0,40,140,.85);color:#fff;border-radius:3px;font-size:11px;font-weight:600;padding:1px 5px;white-space:nowrap;transform:translate(-50%,-50%);width:auto!important;height:auto!important;pointer-events:none}
 </style></head><body>
 <div id="map"></div>
 <div class="load" id="load"></div>
 <div class="panel" id="panel">
   <div class="hd panel-header"><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon properties</h2><button id="min" aria-label="Collapse panel">−</button></div>
   <div class="body panel-body">
-    <select id="area" class="area-filter" aria-label="Area"></select>
-    <input type="text" id="q" placeholder="Search plot ID or number" aria-label="Search plot">
+    <label style="display:flex;gap:6px;align-items:center;margin:0 0 8px"><input type="checkbox" id="apt" checked> <span><b style="color:#005aff">Apartments</b> <span id="aptn" style="color:#57606a;font-size:11px"></span></span></label>
+    <select id="area" class="area-filter" aria-label="Area"></select><datalist id="sugg"></datalist>
+    <input type="text" id="q" placeholder="Search apartment, area or plot no." aria-label="Search" list="sugg">
     <select id="ptype" aria-label="Plot type"><option value="">All plot types</option></select>
     <div class="sz">
       <div class="szh"><b>Plot size</b><select id="unit" aria-label="Unit"><option value="sqft">sq ft</option><option value="m2">m²</option><option value="sqyd">sq yd</option></select></div>
@@ -113,10 +115,32 @@ async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown
   maxA=1;for(const nm of shown)for(const f of AREAS[nm].feats)if(f.p.a>maxA&&f.p.a<20000)maxA=f.p.a;
   const b=L.latLngBounds([]);for(const nm of shown)layers[nm].eachLayer(l=>b.extend(l.getBounds()));if(b.isValid())map.fitBounds(b,{padding:[20,20]});
   refresh();try{history.replaceState(null,'','#'+encodeURIComponent(sel))}catch(e){}}
-function search(){const v=$('q').value.trim().toLowerCase();if(!v)return;const k=v.replace(/[^a-z0-9]/g,'');let hit=null;
+function plotSearch(){const v=$('q').value.trim().toLowerCase();if(!v)return;const k=v.replace(/[^a-z0-9]/g,'');let hit=null;
   for(const nm of shown){layers[nm].eachLayer(l=>{if(hit)return;const n=String(l._p.n).toLowerCase();if(n===v||n.replace(/[^a-z0-9]/g,'')===k)hit=l})}
   if(!hit){busy('No plot '+v+' in this area');setTimeout(()=>busy(''),1800);return}
   map.fitBounds(hit.getBounds(),{maxZoom:19});hit.setStyle({color:'#ffd400',weight:3});hit.openPopup()}
+
+// ---------- apartments (from the old ChatGPT site data: 2,143 societies, 272 boundaries, 111 OSM candidates) ----------
+const APT=L.layerGroup().addTo(map);const aptIdx=[];const nrm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const aptStyle={color:'#005aff',weight:2,fillColor:'#005aff',fillOpacity:.15};
+const money=v=>v>=1e7?(v/1e7).toFixed(2).replace(/\.?0+$/,'')+' Cr':v>=1e5?(v/1e5).toFixed(0)+' L':fmt(v);
+function aptPopup(s){const rows=[['Developer',s.developer],['Locality',s.locality],['Status',s.status],['Possession',s.possession],['Units',s.units],['Towers',s.towers],['Land',s.acres?s.acres+' acres':''],['Price',s.price_min?('₹'+money(s.price_min)+(s.price_max?' – ₹'+money(s.price_max):'')):''],['Rate',s.psf_now?'₹'+fmt(s.psf_now)+'/sq ft':''],['Configs',s.config_text],['RERA',s.rera_id]].filter(r=>r[1]);
+  return '<div class="pp"><h3>'+esc(s.name)+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table><div class="n">'+(s.src?esc(s.src)+' · ':'')+'Boundary approximate.</div></div>'}
+function addApt(s,geo){let l;if(geo){l=L.geoJSON({type:'Feature',geometry:geo,properties:{}},{style:()=>aptStyle}).getLayers()[0]}else{l=L.circleMarker([s.lat,s.lng],{radius:6,color:'#fff',weight:1.5,fillColor:'#005aff',fillOpacity:.95})}
+  l.bindPopup(()=>aptPopup(s));APT.addLayer(l);const c=l.getBounds?l.getBounds().getCenter():l.getLatLng();aptIdx.push({k:nrm(s.name),n:s.name,l,c});}
+fetch('apartments.json').then(r=>r.json()).then(D=>{const B={};for(const b of D.boundaries)(B[b.sid]=B[b.sid]||[]).push(b);const seen=new Set();
+  for(const s of D.societies){const bs=B[s.id];if(bs&&bs.length){const main=bs.find(b=>/site|main|boundary/i.test(b.role||''))||bs[0];addApt(s,main.g)}else addApt(s,null);seen.add(nrm(s.name))}
+  for(const c of D.candidates){if(seen.has(nrm(c.name)))continue;addApt({name:c.name,developer:c.developer,src:c.src},c.g)}
+  $('aptn').textContent='('+fmt(aptIdx.length)+')';fillSugg();zoomLbl()}).catch(()=>{$('aptn').textContent='(not loaded)'});
+const LBL=L.layerGroup().addTo(map);function zoomLbl(){LBL.clearLayers();if(map.getZoom()<15||!$('apt').checked)return;const b=map.getBounds();let n=0;for(const a of aptIdx){if(!b.contains(a.c))continue;if(++n>250)break;LBL.addLayer(L.marker(a.c,{interactive:false,icon:L.divIcon({className:'aptlbl',html:esc(a.n),iconSize:null})}))}}map.on('moveend',zoomLbl);
+$('apt').onchange=e=>{e.target.checked?APT.addTo(map):map.removeLayer(APT);zoomLbl()};
+function fillSugg(){const o=[...aptIdx.map(a=>a.n),...Object.keys(AREAS)];$('sugg').innerHTML=[...new Set(o)].sort().map(n=>'<option value="'+esc(n)+'">').join('')}
+async function search(){const v=$('q').value.trim();if(!v)return;const k=nrm(v);
+  const ar=Object.keys(AREAS).find(n=>nrm(n)===k);if(ar){$('area').value=ar;await show(ar);return}
+  let a=aptIdx.find(x=>x.k===k)||aptIdx.find(x=>x.k.startsWith(k))||(k.length>=3&&aptIdx.find(x=>x.k.includes(k)));
+  if(a){if(!$('apt').checked){$('apt').checked=true;APT.addTo(map)}const b=a.l.getBounds?a.l.getBounds():null;if(b)map.fitBounds(b,{maxZoom:17});else map.setView(a.l.getLatLng(),17);a.l.openPopup();return}
+  const ar2=Object.keys(AREAS).find(n=>k.length>=3&&nrm(n).includes(k));if(ar2){$('area').value=ar2;await show(ar2);return}
+  plotSearch()}
 // ---------- wiring ----------
 $('min').onclick=()=>{const p=$('panel');p.classList.toggle('min');$('min').textContent=p.classList.contains('min')?'+':'−'};
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')search()});$('q').addEventListener('change',search);
@@ -137,11 +161,9 @@ fetch('index.json').then(r=>r.json()).then(ix=>{
   const TOP=['DLF Phase 1','DLF Phase 2','DLF Phase 3','DLF Phase 4','DLF Phase 5','Sushant Lok I','South City I','Malibu Town'];
   const ord=n=>{const i=TOP.indexOf(n);if(i>=0)return 'a'+i;if(/^Sector/.test(n)){const d=n.match(/(\d+)/);return 'b'+String(d?d[1]:0).padStart(4,'0')+n}return 'c'+n};
   const names=Object.keys(AREAS).sort((a,b)=>ord(a)<ord(b)?-1:ord(a)>ord(b)?1:0);
-  $('area').innerHTML=names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('')+'<option value="__all">All areas</option>';
+  setTimeout(()=>{try{fillSugg()}catch(e){}},0);$('area').innerHTML=names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('')+'<option value="__all">All areas</option>';
   const h=decodeURIComponent((location.hash||'').slice(1));const start=AREAS[h]||h==='__all'?h:names[0];$('area').value=start;show(start);
 });
 }
 </script>
-<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/apartments/integration.js?v=hide-legacy-20261203"></script>
-<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/apartments/candidates-29.js?v=111-20261204"></script>
 </body></html>
