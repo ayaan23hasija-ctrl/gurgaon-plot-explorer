@@ -81,7 +81,7 @@ const NAME={'4':'DLF Phase 4','sc1':'South City I','mt':'Malibu Town','sector23'
 const nice=a=>NAME[a]||String(a).replace(/^sector\s*/i,'Sector ').replace(/\b\w/g,c=>c.toUpperCase());
 const AREAS={};   // name -> {feats:[], file?, bbox?}
 const norm=(p,src)=>({n:p.plot_number??p.plot_no??p.dlf_plot_no??p.n??'',t:p.plot_type??p.standard_type??p.t??'',b:p.block??p.b??'',a:+(p.area_sqm??p.area_sqm_official??p.area_sqm_dlf??p.a??p.area_sqm_polygon??p.m??0)||0,
-  dims:p.dims_m??(p.fr&&p.dp?p.fr+' × '+p.dp+' m':''),c:p.corner_plot===true||p.corner_plot==='yes'||p.c===1,pk:p.park_facing===true||p.park_facing==='yes'||p.pk===1,w:p.front_road_width_m??p.w??'',rn:p.front_road_name??p.rn??'',f:p.facing??p.f??'',mt:p.dist_metro_m??p.mt??'',st:p.nearest_station??p.st??''});
+  dims:p.dims_m??(p.fr&&p.dp?p.fr+' × '+p.dp+' m':''),c:p.corner_plot===true||p.corner_plot==='yes'||p.c===1,pk:p.park_facing===true||p.park_facing==='yes'||p.pk===1,w:p.front_road_width_m??p.w??'',rn:p.front_road_name??p.rn??'',f:p.facing??p.f??'',mt:p.dist_metro_m??p.mt??'',st:p.nearest_station??p.st??'',ov:p.ov===1});
 const DS=[['polishedData','DLF Phase 1'],['phase2Data','DLF Phase 2'],['phase3Data','DLF Phase 3'],['phase4Data','DLF Phase 4'],['phase5Data','DLF Phase 5'],['sl1Data','Sushant Lok I'],['sc1Data','South City I'],['mtData','Malibu Town'],['jatinData',''],['sector57Data','Sector 57'],['sector17Data','Sector 17'],['sector22Data','Sector 22']];
 for(const [v,def] of DS){let fc;try{fc=eval(v)}catch(e){continue}if(!fc||!fc.features)continue;const seen=new Set();
   for(const f of fc.features){try{if(!f||!f.geometry)continue;const pr=f.properties||{};const nm=def&&v!=='jatinData'?def:nice(pr.area_name||pr.phase||def||'Other');
@@ -92,13 +92,13 @@ const CLEAN=s=>s.replace(/ Full$/,'');
 let types=new Set();
 const layers={};let shown=[];
 function addFeat(lst,f){lst.push(f);if(f.p.t)types.add(f.p.t)}
-const style=()=>({color:'#ffffff',weight:1,opacity:.95,fill:$('fill').checked,fillColor:'#ffffff',fillOpacity:.18,renderer:rend});
+const style=(ft)=>{const o=ft&&ft.properties&&ft.properties.ov;return {color:o?'#ff3b30':'#ffffff',weight:o?1.6:1,opacity:.95,fill:$('fill').checked,fillColor:o?'#ff3b30':'#ffffff',fillOpacity:o?.3:.18,renderer:rend}};
 function popup(p,area){const u=$('unit').value;
   const rows=[['Area',area],['Block',p.b],['Plot type',p.t],['Size',p.a?fmt(p.a*U[u])+' '+UN[u]:''],['Dimensions',p.dims],['Corner plot',p.c?'Yes':''],['Park facing',p.pk?'Yes':''],['Front road',p.w?p.w+' m'+(p.rn?' · '+p.rn:''):''],['Facing',p.f],['Metro',p.mt?fmt(Math.round(p.mt))+' m'+(p.st?' · '+p.st:''):'']].filter(r=>r[1]);
-  return '<div class="pp"><h3>Plot '+esc(p.n||'—')+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table><div class="n">Boundaries are approximate.</div></div>'}
+  return '<div class="pp"><h3>Plot '+esc(p.n||'—')+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table><div class="n">'+(p.ov?'<b style="color:#d70015">Overlaps another colony\'s plot - being checked.</b><br>':'')+'Boundaries are approximate.</div></div>'}
 function layerFor(name){if(layers[name])return layers[name];
   const A=AREAS[name];const lg=L.layerGroup();
-  for(const f of A.feats){const l=L.geoJSON({type:'Feature',geometry:f.g,properties:{}},{style}).getLayers()[0];l._p=f.p;l.bindPopup(()=>popup(f.p,name));lg.addLayer(l)}
+  for(const f of A.feats){const l=L.geoJSON({type:'Feature',geometry:f.g,properties:{ov:f.p.ov?1:0}},{style}).getLayers()[0];l._p=f.p;l.bindPopup(()=>popup(f.p,name));lg.addLayer(l)}
   return layers[name]=lg}
 const loadEl=$('load');const busy=t=>{loadEl.textContent=t;loadEl.style.display=t?'block':'none'};
 async function ensure(name){const A=AREAS[name];if(A.file&&!A.loaded){busy('Loading '+name+'…');const g=await fetch(A.file).then(r=>r.json());A.feats=[];g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}));A.loaded=true;busy('');fillTypes()}}
@@ -108,7 +108,7 @@ let maxA=1;
 function sizeVals(){const u=U[$('unit').value];const lo=+$('rmin').value/100*maxA,hi=+$('rmax').value/100*maxA;return [lo,hi,u]}
 function sizeLabel(){const [lo,hi,u]=sizeVals();const un=UN[$('unit').value];$('szlbl').textContent=(+$('rmin').value===0&&+$('rmax').value===100)?'All sizes · up to '+fmt(maxA*u)+' '+un:fmt(lo*u)+' – '+fmt(hi*u)+' '+un}
 function passes(p){const t=$('ptype').value;if(t&&p.t!==t)return false;const [lo,hi]=sizeVals();if(!(+$('rmin').value===0&&+$('rmax').value===100)){if(!p.a||p.a<lo||p.a>hi)return false}return true}
-let tmr=0;function refresh(){clearTimeout(tmr);tmr=setTimeout(()=>{let n=0;const st=style();for(const nm of shown){layers[nm].eachLayer(l=>{const ok=passes(l._p);if(ok){n++;l.setStyle(st);l.options.interactive=true}else{l.setStyle({opacity:0,fillOpacity:0});l.options.interactive=false}})}$('cnt').textContent=fmt(n)+' plot outlines';sizeLabel()},60)}
+let tmr=0;function refresh(){clearTimeout(tmr);tmr=setTimeout(()=>{let n=0;const st=style();for(const nm of shown){layers[nm].eachLayer(l=>{const ok=passes(l._p);if(ok){n++;l.setStyle(l._p.ov?style({properties:{ov:1}}):st);l.options.interactive=true}else{l.setStyle({opacity:0,fillOpacity:0});l.options.interactive=false}})}$('cnt').textContent=fmt(n)+' plot outlines';sizeLabel()},60)}
 async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown=[];
   const names=sel==='__all'?Object.keys(AREAS):[sel];let i=0;
   for(const nm of names){i++;if(names.length>1)busy('Loading '+i+' of '+names.length+'…');await ensure(nm);layerFor(nm).addTo(map);shown.push(nm)}busy('');
