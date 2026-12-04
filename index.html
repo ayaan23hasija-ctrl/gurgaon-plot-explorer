@@ -26,6 +26,8 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 .pp h3{margin:0 0 6px;font-size:15px}.pp table{border-collapse:collapse;width:100%}.pp td{padding:2px 0;vertical-align:top}.pp td:last-child{text-align:right;padding-left:10px}
 .pp .n{color:#6e7781;font-size:11px;margin-top:6px}
 @media(max-width:600px){.panel{left:10px;top:auto;bottom:10px;width:calc(100% - 44px);max-height:55%}}
+.comlbl{background:rgba(110,30,150,.9)!important}.arealbl{background:rgba(31,111,235,.95)!important;font-size:12px!important}
+.leg{font-size:11px;color:#57606a;margin:-2px 0 8px;display:none}.leg i{display:inline-block;width:10px;height:10px;border:2px solid;border-radius:2px;margin:0 3px -2px 6px}.leg i:first-child{margin-left:0}
 .aptlbl{background:rgba(0,40,140,.85);color:#fff;border-radius:3px;font-size:11px;font-weight:600;padding:1px 5px;white-space:nowrap;transform:translate(-50%,-50%);width:auto!important;height:auto!important;pointer-events:none}
 </style></head><body>
 <div id="map"></div>
@@ -33,9 +35,9 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 <div class="panel" id="panel">
   <div class="hd panel-header"><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon properties</h2><button id="min" aria-label="Collapse panel">−</button></div>
   <div class="body panel-body">
-    <label style="display:flex;gap:6px;align-items:center;margin:0 0 8px"><input type="checkbox" id="apt" checked> <span><b style="color:#005aff">Apartments</b> / <b style="color:#8e44ad">Commercial</b> <span id="aptn" style="color:#57606a;font-size:11px"></span></span></label>
-    <select id="area" class="area-filter" aria-label="Area"></select><datalist id="sugg"></datalist>
-    <input type="text" id="q" placeholder="Search apartment, area or plot no." aria-label="Search" list="sugg">
+    <input type="text" id="q" placeholder="Search area, society or plot no." aria-label="Search" list="sugg"><datalist id="sugg"></datalist>
+    <select id="area" class="area-filter" aria-label="Area"></select>
+    <div class="leg" id="leg"><i style="border-color:#1f6feb"></i>Area <i style="border-color:#005aff;background:rgba(0,90,255,.3)"></i>Societies / group housing <i style="border-color:#a020f0;background:rgba(160,32,240,.3)"></i>Commercial <span id="aptn"></span></div>
     <select id="ptype" aria-label="Plot type"><option value="">All plot types</option></select>
     <div class="sz">
       <div class="szh"><b>Plot size</b><select id="unit" aria-label="Unit"><option value="sqft">sq ft</option><option value="m2">m²</option><option value="sqyd">sq yd</option></select></div>
@@ -45,6 +47,7 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
       <button class="btn" id="rst">Reset size</button>
     </div>
     <details><summary>Map tools &amp; settings</summary>
+      <label><input type="checkbox" id="apt"> All societies &amp; commercial (whole city)</label>
       <label><input type="checkbox" id="fill"> Plot fill</label>
       <label><input type="checkbox" id="lbls"> Place names</label>
       <button class="btn" id="loc">Find my location</button>
@@ -98,7 +101,7 @@ function popup(p,area){const u=$('unit').value;
   return '<div class="pp"><h3>Plot '+esc(p.n||'—')+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table><div class="n">'+(p.ov?'<b style="color:#d70015">Overlaps another colony\'s plot - being checked.</b><br>':'')+'Boundaries are approximate.</div></div>'}
 function layerFor(name){if(layers[name])return layers[name];
   const A=AREAS[name];const lg=L.layerGroup();
-  for(const f of A.feats){const l=L.geoJSON({type:'Feature',geometry:f.g,properties:{ov:f.p.ov?1:0}},{style}).getLayers()[0];l._p=f.p;l.bindPopup(()=>popup(f.p,name));lg.addLayer(l)}
+  for(const f of A.feats){const l=L.geoJSON({type:'Feature',geometry:f.g,properties:{ov:f.p.ov?1:0}},{style}).getLayers()[0];l._p=f.p;l.bindPopup(()=>popup(f.p,name));l.on('click',()=>{if(shown.length>1&&hlNames[0]!==name)highlight([name])});lg.addLayer(l)}
   return layers[name]=lg}
 const loadEl=$('load');const busy=t=>{loadEl.textContent=t;loadEl.style.display=t?'block':'none'};
 async function ensure(name){const A=AREAS[name];if(A.file&&!A.loaded){busy('Loading '+name+'…');const g=await fetch(A.file).then(r=>r.json());A.feats=[];g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}));A.loaded=true;busy('');fillTypes()}}
@@ -114,14 +117,14 @@ async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown
   for(const nm of names){i++;if(names.length>1)busy('Loading '+i+' of '+names.length+'…');await ensure(nm);layerFor(nm).addTo(map);shown.push(nm)}busy('');
   maxA=1;for(const nm of shown)for(const f of AREAS[nm].feats)if(f.p.a>maxA&&f.p.a<20000)maxA=f.p.a;
   const b=L.latLngBounds([]);for(const nm of shown)layers[nm].eachLayer(l=>b.extend(l.getBounds()));if(b.isValid())map.fitBounds(b,{padding:[20,20]});
-  refresh();try{history.replaceState(null,'','#'+encodeURIComponent(sel))}catch(e){}}
+  refresh();highlight(sel==='__all'?[]:[sel]);try{history.replaceState(null,'','#'+encodeURIComponent(sel))}catch(e){}}
 function plotSearch(){const v=$('q').value.trim().toLowerCase();if(!v)return;const k=v.replace(/[^a-z0-9]/g,'');let hit=null;
   for(const nm of shown){layers[nm].eachLayer(l=>{if(hit)return;const n=String(l._p.n).toLowerCase();if(n===v||n.replace(/[^a-z0-9]/g,'')===k)hit=l})}
   if(!hit){busy('No plot '+v+' in this area');setTimeout(()=>busy(''),1800);return}
   map.fitBounds(hit.getBounds(),{maxZoom:19});hit.setStyle({color:'#ffd400',weight:3});hit.openPopup()}
 
 // ---------- apartments (from the old ChatGPT site data: 2,143 societies, 272 boundaries, 111 OSM candidates) ----------
-const APT=L.layerGroup().addTo(map);const aptIdx=[];const nrm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const APT=L.layerGroup();const HL=L.layerGroup().addTo(map);let hlNames=[];const aptIdx=[];const nrm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 const aptStyle={color:'#005aff',weight:2,fillColor:'#005aff',fillOpacity:.15};
 const money=v=>v>=1e7?(v/1e7).toFixed(2).replace(/\.?0+$/,'')+' Cr':v>=1e5?(v/1e5).toFixed(0)+' L':fmt(v);
 function aptPopup(s){const rows=[['Type',s.kind2],['Developer',s.developer],['Locality',s.locality],['Status',s.status],['Possession',s.possession],['Units',s.units],['Towers',s.towers],['Land',s.acres?s.acres+' acres':''],['Price',s.price_min?('₹'+money(s.price_min)+(s.price_max?' – ₹'+money(s.price_max):'')):''],['Rate',s.psf_now?'₹'+fmt(s.psf_now)+'/sq ft':''],['Configs',s.config_text],['RERA',s.rera_id]].filter(r=>r[1]);
@@ -129,18 +132,33 @@ function aptPopup(s){const rows=[['Type',s.kind2],['Developer',s.developer],['Lo
 function haOK(g,ac){try{let r=g.type==='Polygon'?g.coordinates[0]:g.coordinates[0][0];let a=0;for(let i=0;i<r.length-1;i++)a+=r[i][0]*r[i+1][1]-r[i+1][0]*r[i][1];a=Math.abs(a)/2*111320*111320*Math.cos(r[0][1]*Math.PI/180);return a<(ac?Math.max(ac*4047*1.6,20000):60000)}catch(e){return false}}
 const COMM=/\b(mall|plaza|market|sco|commercial|business|office|offices|tech ?park|cyber|hotel|retail|square|arcade|complex|it park|trade|centre|center|hub|shops?)\b/i;
 function addApt(s,geo){let l,drawn=!!geo;const com=COMM.test((s.name||'')+' '+(s.config_text||''))&&!/apartment|residen|home|floors|villa/i.test(s.config_text||'');s.kind2=com?'Commercial':'Apartment / group housing';if(geo){const col=com?'#8e44ad':'#005aff';l=L.geoJSON({type:'Feature',geometry:geo,properties:{}},{style:()=>({color:col,weight:2,fill:true,fillOpacity:0})}).getLayers()[0];l.bindTooltip(esc(s.name),{sticky:true})}else{l=L.circleMarker([s.lat,s.lng],{radius:5,color:'#005aff',weight:2,fillOpacity:0})}
-  l.bindPopup(()=>aptPopup(s));if(drawn)APT.addLayer(l);const c=l.getBounds?l.getBounds().getCenter():l.getLatLng();aptIdx.push({k:nrm(s.name),n:s.name,l,c});}
+  l.bindPopup(()=>aptPopup(s));if(drawn)APT.addLayer(l);const c=l.getBounds?l.getBounds().getCenter():l.getLatLng();aptIdx.push({geo,com,s,k:nrm(s.name),n:s.name,l,c});}
 fetch('apartments.json').then(r=>r.json()).then(D=>{const B={};for(const b of D.boundaries)(B[b.sid]=B[b.sid]||[]).push(b);const seen=new Set();
   for(const s of D.societies){const bs=B[s.id];if(bs&&bs.length){const main=bs.find(b=>/site|main|boundary/i.test(b.role||''))||bs[0];addApt(s,haOK(main.g,s.acres)?main.g:null)}else addApt(s,null);seen.add(nrm(s.name))}
 
-  $('aptn').textContent='('+fmt(aptIdx.length)+')';fillSugg();zoomLbl()}).catch(()=>{$('aptn').textContent='(not loaded)'});
+  fillSugg();if(hlNames.length)highlight(hlNames)}).catch(()=>{$('aptn').textContent='(societies not loaded)'});
 const LBL=L.layerGroup().addTo(map);function zoomLbl(){return;const b=map.getBounds();let n=0;for(const a of aptIdx){if(!b.contains(a.c))continue;if(++n>250)break;LBL.addLayer(L.marker(a.c,{interactive:false,icon:L.divIcon({className:'aptlbl',html:esc(a.n),iconSize:null})}))}}map.on('moveend',zoomLbl);
 $('apt').onchange=e=>{e.target.checked?APT.addTo(map):map.removeLayer(APT);zoomLbl()};
-function fillSugg(){const o=[...aptIdx.map(a=>a.n),...Object.keys(AREAS)];$('sugg').innerHTML=[...new Set(o)].sort().map(n=>'<option value="'+esc(n)+'">').join('')}
+function fillSugg(){const ar=Object.keys(AREAS).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));const o=[...ar,...aptIdx.map(a=>a.n).sort()];$('sugg').innerHTML=[...new Set(o)].map(n=>'<option value="'+esc(n)+'">').join('')}
+
+function hullOf(pts){pts=pts.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);if(pts.length<3)return pts;const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);const lo=[],up=[];
+  for(const p of pts){while(lo.length>=2&&cr(lo[lo.length-2],lo[lo.length-1],p)<=0)lo.pop();lo.push(p)}
+  for(let i=pts.length-1;i>=0;i--){const p=pts[i];while(up.length>=2&&cr(up[up.length-2],up[up.length-1],p)<=0)up.pop();up.push(p)}up.pop();lo.pop();return lo.concat(up)}
+function inPoly(pt,poly){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const a=poly[i],b=poly[j];if((a[1]>pt[1])!==(b[1]>pt[1])&&pt[0]<(b[0]-a[0])*(pt[1]-a[1])/(b[1]-a[1])+a[0])c=!c}return c}
+function areaHull(nm){const A=AREAS[nm];if(A.hull)return A.hull;const pts=[];const walk=c=>{if(typeof c[0]==='number')pts.push([c[0],c[1]]);else c.forEach(walk)};for(const f of A.feats)try{walk(f.g.coordinates)}catch(e){}return A.hull=hullOf(pts)}
+function drawApt(a){const col=a.com?'#a020f0':'#005aff';let l;
+  if(a.geo)l=L.geoJSON({type:'Feature',geometry:a.geo,properties:{}},{style:()=>({color:col,weight:3,fill:true,fillColor:col,fillOpacity:.3})}).getLayers()[0];
+  else l=L.circleMarker(a.c,{radius:7,color:col,weight:3,fillColor:col,fillOpacity:.5});
+  l.bindPopup(()=>aptPopup(a.s));l.bindTooltip(esc(a.n),{permanent:true,direction:'center',className:'aptlbl'+(a.com?' comlbl':'')});HL.addLayer(l);return l}
+function highlight(names){HL.clearLayers();hlNames=names;let ns=0,nc=0;
+  for(const nm of names){const h=areaHull(nm);if(h.length<3)continue;const ll=h.map(p=>[p[1],p[0]]);
+    HL.addLayer(L.polygon(ll,{color:'#1f6feb',weight:4,fill:false,interactive:false}));
+    for(const a of aptIdx){const c=a.c.lat!=null?[a.c.lng,a.c.lat]:null;if(c&&inPoly(c,h)){drawApt(a);a.com?nc++:ns++}}}
+  $('leg').style.display=names.length?'block':'none';$('aptn').textContent=names.length?'· '+ns+' societies, '+nc+' commercial':''}
 async function search(){const v=$('q').value.trim();if(!v)return;const k=nrm(v);
   const ar=Object.keys(AREAS).find(n=>nrm(n)===k);if(ar){$('area').value=ar;await show(ar);return}
   let a=aptIdx.find(x=>x.k===k)||aptIdx.find(x=>x.k.startsWith(k))||(k.length>=3&&aptIdx.find(x=>x.k.includes(k)));
-  if(a){if(!$('apt').checked){$('apt').checked=true;APT.addTo(map)}if(!APT.hasLayer(a.l)){LBL.clearLayers();LBL.addLayer(a.l)}const b=a.l.getBounds?a.l.getBounds():null;if(b)map.fitBounds(b,{maxZoom:17});else map.setView(a.l.getLatLng(),17);a.l.openPopup();return}
+  if(a){HL.clearLayers();hlNames=[];const hl=drawApt(a);$('leg').style.display='block';$('aptn').textContent='';const b=hl.getBounds?hl.getBounds():null;if(b)map.fitBounds(b,{maxZoom:17});else map.setView(hl.getLatLng(),17);setTimeout(()=>hl.openPopup(),300);return}
   const ar2=Object.keys(AREAS).find(n=>k.length>=3&&nrm(n).includes(k));if(ar2){$('area').value=ar2;await show(ar2);return}
   plotSearch()}
 // ---------- wiring ----------
