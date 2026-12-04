@@ -125,7 +125,7 @@ $('rst').onclick=()=>{$('rmin').value=0;$('rmax').value=100;refresh()};
 $('lbls').onchange=e=>e.target.checked?labels.addTo(map):map.removeLayer(labels);
 $('loc').onclick=()=>{map.locate({setView:true,maxZoom:17});map.once('locationfound',e=>L.circleMarker(e.latlng,{radius:7,color:'#1f6feb',fillOpacity:.8}).addTo(map));map.once('locationerror',()=>{busy('Location not available');setTimeout(()=>busy(''),1800)})};
 $('area').onchange=e=>show(e.target.value);
-window.map=map;window.style=window.style||(()=>({color:'#fff',weight:1}));
+window.map=map;document.getElementById('panel').addEventListener('change',e=>{if(e.target.tagName==='SELECT'&&[...e.target.options].some(o=>/^plots$/i.test(o.textContent.trim())))setTimeout(()=>window.render(),0)});window.style=window.style||(()=>({color:'#fff',weight:1}));
 window.render=function(){const ms=[...document.querySelectorAll('.panel-body select')].find(x=>[...x.options].some(o=>/apartment/i.test(o.textContent))&&[...x.options].some(o=>/^plots$/i.test(o.textContent.trim())));
   const m=ms?ms.value.toLowerCase():'plots';const showPlots=!/^apartments?$/.test(m.trim())&&!(ms&&/^apartments?$/i.test(ms.options[ms.selectedIndex].textContent.trim()));
   for(const nm of shown){const lg=layers[nm];if(showPlots&&!map.hasLayer(lg))lg.addTo(map);if(!showPlots&&map.hasLayer(lg))map.removeLayer(lg)}};
