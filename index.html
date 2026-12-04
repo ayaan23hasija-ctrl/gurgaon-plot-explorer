@@ -44,7 +44,7 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
     </div>
     <details><summary>Map tools &amp; settings</summary>
       <label><input type="checkbox" id="fill"> Plot fill</label>
-      <label><input type="checkbox" id="lbls" checked> Place names</label>
+      <label><input type="checkbox" id="lbls"> Place names</label>
       <button class="btn" id="loc">Find my location</button>
       <div class="note">Boundaries are approximate.</div>
     </details>
@@ -53,6 +53,17 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-polishedData.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase2Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase3Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase4Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase5Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-sl1Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-sc1Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-mtData.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-jatinData.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-sector57Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-sector17Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-sector22Data.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -60,7 +71,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});
 const map=L.map('map',{preferCanvas:true,zoomControl:true}).setView([28.45,77.05],13);
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers'}).addTo(map);
-const labels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19}).addTo(map);
+const labels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19});
 const rend=L.canvas({padding:.4});
 const U={sqft:10.7639,m2:1,sqyd:1.19599},UN={sqft:'sq ft',m2:'m²',sqyd:'sq yd'};
 // ---------- areas ----------
@@ -69,7 +80,11 @@ const nice=a=>NAME[a]||String(a).replace(/^sector\s*/i,'Sector ').replace(/\b\w/
 const AREAS={};   // name -> {feats:[], file?, bbox?}
 const norm=(p,src)=>({n:p.plot_number??p.plot_no??p.dlf_plot_no??p.n??'',t:p.plot_type??p.standard_type??p.t??'',b:p.block??p.b??'',a:+(p.area_sqm??p.area_sqm_official??p.area_sqm_dlf??p.a??p.area_sqm_polygon??p.m??0)||0,
   dims:p.dims_m??(p.fr&&p.dp?p.fr+' × '+p.dp+' m':''),c:p.corner_plot===true||p.corner_plot==='yes'||p.c===1,pk:p.park_facing===true||p.park_facing==='yes'||p.pk===1,w:p.front_road_width_m??p.w??'',rn:p.front_road_name??p.rn??'',f:p.facing??p.f??'',mt:p.dist_metro_m??p.mt??'',st:p.nearest_station??p.st??''});
-try{for(const f of polishedData.features){const nm=nice(f.properties.area_name||f.properties.phase||'Other');(AREAS[nm]||(AREAS[nm]={feats:[]})).feats.push({g:f.geometry,p:norm(f.properties)})}}catch(e){}
+const DS=[['polishedData','DLF Phase 1'],['phase2Data','DLF Phase 2'],['phase3Data','DLF Phase 3'],['phase4Data','DLF Phase 4'],['phase5Data','DLF Phase 5'],['sl1Data','Sushant Lok I'],['sc1Data','South City I'],['mtData','Malibu Town'],['jatinData',''],['sector57Data','Sector 57'],['sector17Data','Sector 17'],['sector22Data','Sector 22']];
+for(const [v,def] of DS){let fc;try{fc=eval(v)}catch(e){continue}if(!fc||!fc.features)continue;const seen=new Set();
+  for(const f of fc.features){try{if(!f||!f.geometry)continue;const pr=f.properties||{};const nm=def&&v!=='jatinData'?def:nice(pr.area_name||pr.phase||def||'Other');
+    const id=nm+'|'+(pr.plot_id??pr.fid??'')+'|'+(pr.plot_number??pr.plot_no??'');if(pr.plot_id!=null||pr.fid!=null){if(seen.has(id))continue;seen.add(id)}
+    (AREAS[nm]||(AREAS[nm]={feats:[]})).feats.push({g:f.geometry,p:norm(pr)})}catch(e){}}}
 const SKIP=new Set(['sector_4_checked','sector_9a_checked','sector_17_checked','sector_22_checked','sector_27_28_checked','sector_45_checked']);
 const CLEAN=s=>s.replace(/ Full$/,'');
 let types=new Set();
