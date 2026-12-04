@@ -33,7 +33,7 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 <div class="panel" id="panel">
   <div class="hd panel-header"><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon properties</h2><button id="min" aria-label="Collapse panel">−</button></div>
   <div class="body panel-body">
-    <label style="display:flex;gap:6px;align-items:center;margin:0 0 8px"><input type="checkbox" id="apt" checked> <span><b style="color:#005aff">Apartments</b> <span id="aptn" style="color:#57606a;font-size:11px"></span></span></label>
+    <label style="display:flex;gap:6px;align-items:center;margin:0 0 8px"><input type="checkbox" id="apt" checked> <span><b style="color:#005aff">Apartments</b> / <b style="color:#8e44ad">Commercial</b> <span id="aptn" style="color:#57606a;font-size:11px"></span></span></label>
     <select id="area" class="area-filter" aria-label="Area"></select><datalist id="sugg"></datalist>
     <input type="text" id="q" placeholder="Search apartment, area or plot no." aria-label="Search" list="sugg">
     <select id="ptype" aria-label="Plot type"><option value="">All plot types</option></select>
@@ -124,21 +124,22 @@ function plotSearch(){const v=$('q').value.trim().toLowerCase();if(!v)return;con
 const APT=L.layerGroup().addTo(map);const aptIdx=[];const nrm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 const aptStyle={color:'#005aff',weight:2,fillColor:'#005aff',fillOpacity:.15};
 const money=v=>v>=1e7?(v/1e7).toFixed(2).replace(/\.?0+$/,'')+' Cr':v>=1e5?(v/1e5).toFixed(0)+' L':fmt(v);
-function aptPopup(s){const rows=[['Developer',s.developer],['Locality',s.locality],['Status',s.status],['Possession',s.possession],['Units',s.units],['Towers',s.towers],['Land',s.acres?s.acres+' acres':''],['Price',s.price_min?('₹'+money(s.price_min)+(s.price_max?' – ₹'+money(s.price_max):'')):''],['Rate',s.psf_now?'₹'+fmt(s.psf_now)+'/sq ft':''],['Configs',s.config_text],['RERA',s.rera_id]].filter(r=>r[1]);
+function aptPopup(s){const rows=[['Type',s.kind2],['Developer',s.developer],['Locality',s.locality],['Status',s.status],['Possession',s.possession],['Units',s.units],['Towers',s.towers],['Land',s.acres?s.acres+' acres':''],['Price',s.price_min?('₹'+money(s.price_min)+(s.price_max?' – ₹'+money(s.price_max):'')):''],['Rate',s.psf_now?'₹'+fmt(s.psf_now)+'/sq ft':''],['Configs',s.config_text],['RERA',s.rera_id]].filter(r=>r[1]);
   return '<div class="pp"><h3>'+esc(s.name)+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table><div class="n">'+(s.src?esc(s.src)+' · ':'')+'Boundary approximate.</div></div>'}
-function addApt(s,geo){let l;if(geo){l=L.geoJSON({type:'Feature',geometry:geo,properties:{}},{style:()=>aptStyle}).getLayers()[0]}else{l=L.circleMarker([s.lat,s.lng],{radius:6,color:'#fff',weight:1.5,fillColor:'#005aff',fillOpacity:.95})}
-  l.bindPopup(()=>aptPopup(s));APT.addLayer(l);const c=l.getBounds?l.getBounds().getCenter():l.getLatLng();aptIdx.push({k:nrm(s.name),n:s.name,l,c});}
+const COMM=/\b(mall|plaza|market|sco|commercial|business|office|offices|tech ?park|cyber|hotel|retail|square|arcade|complex|it park|trade|centre|center|hub|shops?)\b/i;
+function addApt(s,geo){let l,drawn=!!geo;const com=COMM.test((s.name||'')+' '+(s.config_text||''))&&!/apartment|residen|home|floors|villa/i.test(s.config_text||'');s.kind2=com?'Commercial':'Apartment / group housing';if(geo){const col=com?'#8e44ad':'#005aff';l=L.geoJSON({type:'Feature',geometry:geo,properties:{}},{style:()=>({color:col,weight:2,fill:true,fillOpacity:0})}).getLayers()[0];l.bindTooltip(esc(s.name),{sticky:true})}else{l=L.circleMarker([s.lat,s.lng],{radius:5,color:'#005aff',weight:2,fillOpacity:0})}
+  l.bindPopup(()=>aptPopup(s));if(drawn)APT.addLayer(l);const c=l.getBounds?l.getBounds().getCenter():l.getLatLng();aptIdx.push({k:nrm(s.name),n:s.name,l,c});}
 fetch('apartments.json').then(r=>r.json()).then(D=>{const B={};for(const b of D.boundaries)(B[b.sid]=B[b.sid]||[]).push(b);const seen=new Set();
   for(const s of D.societies){const bs=B[s.id];if(bs&&bs.length){const main=bs.find(b=>/site|main|boundary/i.test(b.role||''))||bs[0];addApt(s,main.g)}else addApt(s,null);seen.add(nrm(s.name))}
   for(const c of D.candidates){if(seen.has(nrm(c.name)))continue;addApt({name:c.name,developer:c.developer,src:c.src},c.g)}
   $('aptn').textContent='('+fmt(aptIdx.length)+')';fillSugg();zoomLbl()}).catch(()=>{$('aptn').textContent='(not loaded)'});
-const LBL=L.layerGroup().addTo(map);function zoomLbl(){LBL.clearLayers();if(map.getZoom()<15||!$('apt').checked)return;const b=map.getBounds();let n=0;for(const a of aptIdx){if(!b.contains(a.c))continue;if(++n>250)break;LBL.addLayer(L.marker(a.c,{interactive:false,icon:L.divIcon({className:'aptlbl',html:esc(a.n),iconSize:null})}))}}map.on('moveend',zoomLbl);
+const LBL=L.layerGroup().addTo(map);function zoomLbl(){return;const b=map.getBounds();let n=0;for(const a of aptIdx){if(!b.contains(a.c))continue;if(++n>250)break;LBL.addLayer(L.marker(a.c,{interactive:false,icon:L.divIcon({className:'aptlbl',html:esc(a.n),iconSize:null})}))}}map.on('moveend',zoomLbl);
 $('apt').onchange=e=>{e.target.checked?APT.addTo(map):map.removeLayer(APT);zoomLbl()};
 function fillSugg(){const o=[...aptIdx.map(a=>a.n),...Object.keys(AREAS)];$('sugg').innerHTML=[...new Set(o)].sort().map(n=>'<option value="'+esc(n)+'">').join('')}
 async function search(){const v=$('q').value.trim();if(!v)return;const k=nrm(v);
   const ar=Object.keys(AREAS).find(n=>nrm(n)===k);if(ar){$('area').value=ar;await show(ar);return}
   let a=aptIdx.find(x=>x.k===k)||aptIdx.find(x=>x.k.startsWith(k))||(k.length>=3&&aptIdx.find(x=>x.k.includes(k)));
-  if(a){if(!$('apt').checked){$('apt').checked=true;APT.addTo(map)}const b=a.l.getBounds?a.l.getBounds():null;if(b)map.fitBounds(b,{maxZoom:17});else map.setView(a.l.getLatLng(),17);a.l.openPopup();return}
+  if(a){if(!$('apt').checked){$('apt').checked=true;APT.addTo(map)}if(!APT.hasLayer(a.l)){LBL.clearLayers();LBL.addLayer(a.l)}const b=a.l.getBounds?a.l.getBounds():null;if(b)map.fitBounds(b,{maxZoom:17});else map.setView(a.l.getLatLng(),17);a.l.openPopup();return}
   const ar2=Object.keys(AREAS).find(n=>k.length>=3&&nrm(n).includes(k));if(ar2){$('area').value=ar2;await show(ar2);return}
   plotSearch()}
 // ---------- wiring ----------
