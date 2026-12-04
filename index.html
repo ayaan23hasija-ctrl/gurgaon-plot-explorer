@@ -129,8 +129,9 @@ fetch('index.json').then(r=>r.json()).then(ix=>{
   for(const c of ix){if(SKIP.has(c.slug))continue;const nm=CLEAN(c.name);if(AREAS[nm])continue;AREAS[nm]={feats:[],file:c.slug+'.json',bbox:c.bbox}}
 }).catch(()=>{}).finally(()=>{
   for(const nm in AREAS)for(const f of AREAS[nm].feats)if(f.p.t)types.add(f.p.t);fillTypes();
-  const ord=n=>{const m=n.match(/^DLF Phase (\d)/);if(m)return '0'+m[1];if(/^Sector/.test(n)){const d=n.match(/(\d+)/);return '2'+String(d?d[1]:0).padStart(3,'0')+n}return '1'+n};
-  const names=Object.keys(AREAS).sort((a,b)=>ord(a).localeCompare(ord(b),undefined,{numeric:true}));
+  const TOP=['DLF Phase 1','DLF Phase 2','DLF Phase 3','DLF Phase 4','DLF Phase 5','Sushant Lok I','South City I','Malibu Town'];
+  const ord=n=>{const i=TOP.indexOf(n);if(i>=0)return 'a'+i;if(/^Sector/.test(n)){const d=n.match(/(\d+)/);return 'b'+String(d?d[1]:0).padStart(4,'0')+n}return 'c'+n};
+  const names=Object.keys(AREAS).sort((a,b)=>ord(a)<ord(b)?-1:ord(a)>ord(b)?1:0);
   $('area').innerHTML=names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('')+'<option value="__all">All areas</option>';
   const h=decodeURIComponent((location.hash||'').slice(1));const start=AREAS[h]||h==='__all'?h:names[0];$('area').value=start;show(start);
 });
