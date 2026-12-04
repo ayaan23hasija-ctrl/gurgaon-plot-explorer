@@ -30,9 +30,9 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 <div id="map"></div>
 <div class="load" id="load"></div>
 <div class="panel" id="panel">
-  <div class="hd"><h1>Gurgaon properties</h1><button id="min" aria-label="Collapse panel">−</button></div>
-  <div class="body">
-    <select id="area" aria-label="Area"></select>
+  <div class="hd panel-header"><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon properties</h2><button id="min" aria-label="Collapse panel">−</button></div>
+  <div class="body panel-body">
+    <select id="area" class="area-filter" aria-label="Area"></select>
     <input type="text" id="q" placeholder="Search plot ID or number" aria-label="Search plot">
     <select id="ptype" aria-label="Plot type"><option value="">All plot types</option></select>
     <div class="sz">
@@ -125,6 +125,11 @@ $('rst').onclick=()=>{$('rmin').value=0;$('rmax').value=100;refresh()};
 $('lbls').onchange=e=>e.target.checked?labels.addTo(map):map.removeLayer(labels);
 $('loc').onclick=()=>{map.locate({setView:true,maxZoom:17});map.once('locationfound',e=>L.circleMarker(e.latlng,{radius:7,color:'#1f6feb',fillOpacity:.8}).addTo(map));map.once('locationerror',()=>{busy('Location not available');setTimeout(()=>busy(''),1800)})};
 $('area').onchange=e=>show(e.target.value);
+window.map=map;window.style=window.style||(()=>({color:'#fff',weight:1}));
+window.render=function(){const ms=[...document.querySelectorAll('.panel-body select')].find(x=>[...x.options].some(o=>/apartment/i.test(o.textContent))&&[...x.options].some(o=>/^plots$/i.test(o.textContent.trim())));
+  const m=ms?ms.value.toLowerCase():'plots';const showPlots=!/^apartments?$/.test(m.trim())&&!(ms&&/^apartments?$/i.test(ms.options[ms.selectedIndex].textContent.trim()));
+  for(const nm of shown){const lg=layers[nm];if(showPlots&&!map.hasLayer(lg))lg.addTo(map);if(!showPlots&&map.hasLayer(lg))map.removeLayer(lg)}};
+
 fetch('index.json').then(r=>r.json()).then(ix=>{
   for(const c of ix){if(SKIP.has(c.slug))continue;const nm=CLEAN(c.name);if(AREAS[nm])continue;AREAS[nm]={feats:[],file:c.slug+'.json',bbox:c.bbox}}
 }).catch(()=>{}).finally(()=>{
@@ -137,4 +142,6 @@ fetch('index.json').then(r=>r.json()).then(ix=>{
 });
 }
 </script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/apartments/integration.js?v=hide-legacy-20261203"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/apartments/candidates-29.js?v=111-20261204"></script>
 </body></html>
