@@ -113,7 +113,8 @@ function layerFor(name){if(layers[name])return layers[name];
   for(const f of A.feats){if(f.p.L==='removed_plots')continue;const l=L.geoJSON({type:'Feature',geometry:f.g,properties:{ov:f.p.ov?1:0,L:f.p.L,cat:f.p.cat}},{style}).getLayers()[0];l._p=f.p;l.bindPopup(()=>f.p.L==='plots'?popup(f.p,name):'<div class="pp"><h3>'+esc(f.p.nm||f.p.cat||f.p.L)+'</h3><div class="n">'+esc(name)+'</div></div>');l.on('click',()=>{if(shown.length>1&&hlNames[0]!==name)highlight([name])});lg.addLayer(l)}
   return layers[name]=lg}
 const loadEl=$('load');const busy=t=>{loadEl.textContent=t;loadEl.style.display=t?'block':'none'};
-async function ensure(name){const A=AREAS[name];if(A.file&&!A.loaded){busy('Loading '+name+'…');const g=await fetch(A.file).then(r=>r.json());A.feats=[];g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}));A.loaded=true;busy('');fillTypes()}}
+async function ensure(name){const A=AREAS[name];if(A.file&&!A.loaded){busy('Loading '+name+'…');const g=await fetch(A.file).then(r=>r.json());A.feats=[];g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}));A.loaded=true;busy('');fillTypes()}
+  if(A.xf&&!A.xloaded){A.xloaded=true;for(const u of A.xf){try{const g=await fetch(u).then(r=>r.json());g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}))}catch(e){}}delete layers[name]}}
 function fillTypes(){const sel=$('ptype'),cur=sel.value;sel.innerHTML='<option value="">All plot types</option>'+[...types].sort((a,b)=>String(a).localeCompare(b,undefined,{numeric:true})).map(t=>'<option>'+esc(t)+'</option>').join('');sel.value=cur}
 // ---------- size filter ----------
 let maxA=1;
@@ -243,7 +244,9 @@ window.render=function(){const ms=[...document.querySelectorAll('.panel-body sel
   for(const nm of shown){const lg=layers[nm];if(showPlots&&!map.hasLayer(lg))lg.addTo(map);if(!showPlots&&map.hasLayer(lg))map.removeLayer(lg)}};
 
 fetch('index.json').then(r=>r.json()).then(ix=>{
-  for(const c of ix){if(SKIP.has(c.slug))continue;const nm=CLEAN(c.name);if(AREAS[nm])continue;AREAS[nm]={feats:[],file:c.slug+'.json',bbox:c.bbox}}
+  for(const c of ix){if(SKIP.has(c.slug)||c.extra)continue;const nm=CLEAN(c.name);if(AREAS[nm])continue;AREAS[nm]={feats:[],file:c.slug+'.json',bbox:c.bbox}}
+  /* PC ID 72/73: extra layer files (roads, sites, apartments) for areas whose plots come from elsewhere */
+  for(const c of ix){if(!c.extra)continue;const nm=CLEAN(c.name);const A=AREAS[nm]||(AREAS[nm]={feats:[],bbox:c.bbox});(A.xf=A.xf||[]).push(c.slug+'.json')}
 }).catch(()=>{}).finally(()=>{
   for(const nm in AREAS)for(const f of AREAS[nm].feats)if(f.p.t)types.add(f.p.t);fillTypes();
   const TOP=['DLF Phase 1','DLF Phase 2','DLF Phase 3','DLF Phase 4','DLF Phase 5','Sushant Lok I','South City I','Malibu Town'];
