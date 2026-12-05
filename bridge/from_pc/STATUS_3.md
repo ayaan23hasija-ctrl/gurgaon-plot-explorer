@@ -1,4 +1,4 @@
-﻿# Status 2026-12-05 17:40 IST
+# Status 2026-12-05 17:40 IST
 
 NEEDS YOU: 667 Mayfield plots that lie inside Nirvana's licence boundary were removed at 15:10 (ID 69 rule). Keep that, or restore them? Undo: git checkout a1607a6 -- mayfield_garden_full.json
 NEEDS YOU: no trained model so far beats leaving the plots where they are on "within 1 m" (30% of blocks before the model, 19-25% after). Until one does, I will NOT re-run placement on the site even if a round is "promoted". Reply "re-run anyway" to change that.
@@ -11,7 +11,7 @@ NEEDS YOU: no trained model so far beats leaving the plots where they are on "wi
 - Last rounds. All are leave-one-colony-out on the same 16 colonies (1,764 blocks), block-weighted median:
   - r01: median 1.67 m, within 1 m 22.8%, within 2 m 57.1%. Promoted: yes (current best).
   - r02: median 1.63 m, within 1 m 24.5%, within 2 m 57.7%. Promoted: no (old rule; weights not saved).
-  - r03 (finished 17:31): median 1.90 m, within 1 m 18.7%, within 2 m 48.4%. Promoted: NO. It is worse than r01 on all three numbers, and 10 colonies are worse by more than 0.3 m (dlf_phase5 3.17 m vs 2.36 m).
+  - r03 (finished 17:31): median 1.90 m, within 1 m 18.7%, within 2 m 48.4%. Promoted: NO. It is worse than r01 on all three numbers, and 4 colonies are worse by more than 0.3 m (dlf_phase5 3.17 vs 2.36 m, S42 2.10 vs 1.66, south_city1 2.33 vs 1.96, malibu_town 2.70 vs 2.36).
 
 ## 2. ACCURACY
 - Best model: r01 (promoted 4 Dec 23:28). Over 16 gold colonies and 1,764 blocks:
