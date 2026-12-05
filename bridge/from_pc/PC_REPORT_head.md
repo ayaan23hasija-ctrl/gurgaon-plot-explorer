@@ -48,3 +48,13 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 - **House numbers: 11 of 341 empty filled, 330 still empty in 32 blocks.**
   - Fills: 8 from Jatin's own map-read numbers (map_no_suggest, "ns":"map label (Jatin file)") and 3 by row sequence ("ns":"sequence"). No fill reuses a number in its block.
   - Most empty: B018 26, B061 20, B100 20, B057 19, B092 18, B034 18, B059 15, B095 15, B014 14, B032 14.
+  - Jatin's audit already read the georeferenced rosewood map and found numbers for only 8 of these plots, so the plan does not print them. A fresh OCR pass would not add much.
+  - List: coverage\id82_rosewood\rosewood_unnumbered.csv.
+- **Site names cleaned:** OCR junk such as "COMMU COMMERCIAL ( OMMUNITY..." is replaced with plain names: Senior Secondary School, Primary School, Nursery School, Creche, Nursing Home, Commercial Complex x2, Park, Green Belt, Open Space.
+- **Overlaps, with Rosewood (checked) winning:** Nirvana lost 207 duplicate plots, Uppal 178, Mayfield 5.
+  - **Please check:** the same resolver run also removed **667 Mayfield plots** that lie inside Nirvana's licence boundary. This is the ID 69 boundary rule; the Nirvana boundary was added in ID 78. This is the "Mayfield vs Nirvana 791" double I asked you about at 14:30.
+  - To undo only that: restore mayfield_garden_full.json from a1607a6 (git checkout a1607a6 -- mayfield_garden_full.json).
+  - All removals are logged in coverage\OVERLAP_RESOLVED.csv. 841 covered-vs-covered pairs are left that no rule decides.
+- **Gold:** gold_v10\GOLD_INDEX_v12.md = v11 + Rosewood. Only fixed=1 plots count as gold; the 2 red duplicates are excluded. Note that Greenwood counted all plots, but for Rosewood nobody said that fixed=0 is accepted.
+  - v10_build "RWC" gives 77 blocks, 1,169 plots, median shift 0.67 m, 93.5% within 2 m. blocks_RWC.pkl is in v10\data, so the next ID 53 round trains with it automatically.
+  - Backup: v10_build_backup_id82.py.
