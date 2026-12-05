@@ -1,12 +1,12 @@
-﻿# Status 2026-12-06 00:10 IST
+# Status 2026-12-06 00:40 IST
 
 NEEDS YOU: 667 Mayfield plots that lie inside Nirvana's licence boundary were removed at 15:10 (ID 69 rule). Keep that, or restore them? Undo: git checkout a1607a6 -- mayfield_garden_full.json
 NEEDS YOU: r04 was PROMOTED by the standing rule (it beats r01), but it still does worse than leaving the plots where they are on "within 1 m" (27.7% vs 30.2% on the same 1,764 blocks). So I did NOT re-run placement on the site. Reply "re-run anyway" to change that.
 
 ## 1. TRAINING
-- Running: yes. v10_loop PID 20448, trainer PID 12072 (r05), GPU 100%, 4.9 GB. Running since 22:07 (resumed after the 21:29 power-off).
+- Running: yes. v10_loop PID 20448, trainer PID 12072 (r05), GPU 98%, 6.6 GB. Running since 22:07 (resumed after the 21:29 power-off).
 - Restarts today (5 Dec): 2, both clean power-offs by SYSTEM via winlogon (event 1074, reason 0x500ff) at 03:30 and 21:29. That looks like a power-button press or a shutdown from the lock screen, not Windows Update.
-- Round r05 (resnet50, 40 epochs, batch 32) started 23:43. It is on fold 1/17 (Greenwood), epoch 16/40, about 83 s per epoch. That is about 55 min per fold, so the ETA is about 16:30 on 6 Dec, including the final model. Gold: 18 colonies, 1,900 blocks (newest: Rosewood, added 5 Dec 15:08).
+- Round r05 (resnet50, 40 epochs, batch 32) started 23:43. It is on fold 1/17 (Greenwood), epoch 31/40. Since 00:24 epochs take 230-250 s instead of about 90 s, because a game (Fortnite) is running on the PC and using the CPU. The GPU is fine (98%, 73 C). At the normal speed the ETA is about 17:00 on 6 Dec, including the final model. It will be later for as long as the game runs. Gold: 18 colonies, 1,900 blocks (newest: Rosewood, added 5 Dec 15:08).
 - Last rounds. All are leave-one-colony-out, block-weighted, on the same 16 colonies / 1,764 blocks (no move: 1.82 m, 30.2%):
   - r01: 1.67 m, within 1 m 22.8%. Promoted 4 Dec.
   - r02: 1.63 m, 24.5%. Not promoted (old rule).
@@ -33,5 +33,5 @@ NEEDS YOU: r04 was PROMOTED by the standing rule (it beats r01), but it still do
 ## 3. GITHUB
 - Last site push: 5 Dec 15:10, commit 8c3c013: Rosewood City checked. Since then there have been only bridge/status commits.
 - Live check: not re-run, because the site has not changed. The last full headless check (5 Dec 14:45) passed: the page loads, clicks work, and the 3 searches work.
-- Pushed today (6 Dec): this status only.
+- Pushed today (6 Dec): status updates only (00:10, 00:40).
 - Next push: status every 30 min. The site changes only when a model beats "no move" on within 1 m (or you reply "re-run anyway"), or when new PC_NEXT work arrives.
