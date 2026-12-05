@@ -123,7 +123,13 @@ async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown
   for(const nm of names){i++;if(names.length>1)busy('Loading '+i+' of '+names.length+'…');await ensure(nm);layerFor(nm).addTo(map);shown.push(nm)}busy('');
   maxA=1;for(const nm of shown)for(const f of AREAS[nm].feats)if(f.p.a>maxA&&f.p.a<20000)maxA=f.p.a;
   const b=L.latLngBounds([]);for(const nm of shown)layers[nm].eachLayer(l=>b.extend(l.getBounds()));if(b.isValid())map.fitBounds(b,{padding:[20,20]});
-  refresh();highlight(sel==='__all'?[]:[sel]);try{history.replaceState(null,'','#'+encodeURIComponent(sel))}catch(e){}}
+  refresh();highlight(sel==='__all'?[]:[sel]);try{history.replaceState(null,'','#'+encodeURIComponent(sel))}catch(e){}
+  drawBoundary(sel)}
+// ID 67: exact area boundary (GMDA licence parcels) for the selected area; nothing when the area has none
+let BND=null,bndLayer=null;
+async function drawBoundary(sel){try{if(bndLayer){map.removeLayer(bndLayer);bndLayer=null}if(sel==='__all')return;
+  if(!BND)BND=await fetch('boundaries.json').then(r=>r.ok?r.json():{}).catch(()=>({}));const g=BND[sel];if(!g)return;
+  bndLayer=L.geoJSON({type:'Feature',geometry:g,properties:{}},{style:()=>({color:'#1f6feb',weight:3,fill:false}),interactive:false}).addTo(map)}catch(e){}}
 function plotSearch(){const v=$('q').value.trim().toLowerCase();if(!v)return;const k=v.replace(/[^a-z0-9]/g,'');let hit=null;
   for(const nm of shown){layers[nm].eachLayer(l=>{if(hit)return;const n=String(l._p.n).toLowerCase();if(n===v||n.replace(/[^a-z0-9]/g,'')===k)hit=l})}
   if(!hit){busy('No plot '+v+' in this area');setTimeout(()=>busy(''),1800);return}
