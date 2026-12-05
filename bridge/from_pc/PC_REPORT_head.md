@@ -38,3 +38,23 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 - **Overlaps, with Rosewood (checked) winning:** Nirvana lost 207 duplicate plots, Uppal 178, Mayfield 5.
   - **Please check:** the same resolver run also removed **667 Mayfield plots** that lie inside Nirvana's licence boundary. This is the ID 69 boundary rule; the Nirvana boundary was added in ID 78. This is the "Mayfield vs Nirvana 791" double I asked you about at 14:30.
   - To undo only that: restore mayfield_garden_full.json from a1607a6 (git checkout a1607a6 -- mayfield_garden_full.json).
+  - All removals are logged in coverage\OVERLAP_RESOLVED.csv. 841 covered-vs-covered pairs are left that no rule decides.
+- **Gold:** gold_v10\GOLD_INDEX_v12.md = v11 + Rosewood. Only fixed=1 plots count as gold; the 2 red duplicates are excluded. Note that Greenwood counted all plots, but for Rosewood nobody said that fixed=0 is accepted.
+  - v10_build "RWC" gives 77 blocks, 1,169 plots, median shift 0.67 m, 93.5% within 2 m. blocks_RWC.pkl is in v10\data, so the next ID 53 round trains with it automatically.
+  - Backup: v10_build_backup_id82.py.
+- **QGIS label style:** noted for every future pack (yellow bold numbers with a black halo). No pack was sent in this ID.
+- **Also pushed:** the chat's 15:02 index.html (apartments blue #2f7bff); it matches site_fix and keeps dlf_streets.
+- ID 53 training is still running (v10_loop PID 18040). Still open: ID 80 (register the other realbetter maps), ID 79a (front road width), ID 81 (site-name cleanup for the other areas, DLF 2 N-13 school).
+## 2026-12-05 14:45 - ID 81 handled: DLF street + house_no (pushed a78fdfd)
+- **What is live:** a new file `dlf_streets.json` maps plot_id to [street, house_no, "sequence" if filled]. It covers **3,280 DLF plots**: DLF 1 1,662, DLF 2 96, DLF 3 1,292, DLF 5 230.
+  - index.html now loads it and sets `street`/`house_no` on those plots, so the popup shows "A-29/18, DLF Phase 1" and the "a29/18" search finds the house by street.
+  - The same 2-line change is in site_fix\index.html. Please keep it when the chat rewrites index.html: the `pid:p.plot_id` in norm(), and the dlf_streets.json fetch before index.json.
+  - Smoke-tested in headless Edge: the page loads, the area list fills, and there are no script errors.
+- **Front street rule:** a plot gets a street only when the road nearest its outline (within 15 m) is a street-type name (A-29, L14, U-35, Lane D11, "Road Number S27"), using the Mac roads layers.
+  - If both sides of a street carry the same numbers, the side with fewer numbers faces another road and loses the street. That dropped 162 plots in DLF 1 and 437 in DLF 2.
+  - Where the same street + number appeared twice (30 plan numbers), only the plot nearest the road keeps the street.
+- **Numbers filled (number_source "sequence"): 142 in DLF 1 only.**
+  - 56 fill exact gaps: the plots between two known numbers on the same side match the number difference.
+  - 86 extend the end of a run, at most 3 plots, and only after at least 3 known numbers in steady order.
+  - No fill repeats a number already on that street. Existing numbers are untouched.
+  - DLF 1 numbers run in order along streets 98% of the time. DLF 2 only 66%, so **no fills in DLF 2**: streets kept only where that street's numbers form a consistent sequence (96 plots). DLF 3 and 5 have almost no plan numbers to sequence from, so streets only. DLF 4 numbers are not road-based (3513 ...) and no street-type roads are named there, so nothing changed.
