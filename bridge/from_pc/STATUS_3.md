@@ -1,4 +1,4 @@
-# Status 2026-12-05 20:07 IST
+# Status 2026-12-05 20:38 IST
 
 NEEDS YOU: 667 Mayfield plots that lie inside Nirvana's licence boundary were removed at 15:10 (ID 69 rule). Keep that, or restore them? Undo: git checkout a1607a6 -- mayfield_garden_full.json
 NEEDS YOU: no trained model so far beats leaving the plots where they are on "within 1 m" (30% of blocks before the model, 19-25% after). Until one does, I will NOT re-run placement on the site even if a round is "promoted". Reply "re-run anyway" to change that.
@@ -6,8 +6,8 @@ NEEDS YOU: no trained model so far beats leaving the plots where they are on "wi
 ## 1. TRAINING
 - Running: yes. v10_loop PID 18040, trainer PID 21928, GPU 99%, 6.2 GB used. Loop running since 11:24.
 - Restarts today: 1. The PC was shut down cleanly at 03:30 (SYSTEM/winlogon power-off, event 1074, reason 0x500ff). It came back at 10:24; training resumed from its checkpoint at 11:24.
-- Round r04 (resnet18, 40 epochs, red weight 2) started 17:31. Fold 9 of 17 (S45), epoch 28/40, about 19-20 min per fold. ETA about 23:10, including the final model (later than the 22:10 I gave before: folds take longer than I estimated).
-- r04 folds so far (model vs no move, median / within 1 m): Greenwood 1.31 vs 0.97 m, 37% vs 51%; Rosewood 1.16 vs 0.67 m, 39% vs 71%; S17 1.23 vs 1.44 m, 40% vs 31%; S21 1.28 vs 1.25 m, 41% vs 35%; S22 1.08 vs 1.09 m, 45% vs 41%; S23 1.14 vs 0.78 m, 37% vs 66%; S27_28 0.82 vs 0.82 m, 57% vs 63%; S42 1.48 vs 1.42 m, 26% vs 38%. Where the plots were already close (Greenwood, Rosewood, S23, S27_28) the model makes them worse; where they were off (S17, S21, S22) it helps a little. Red flags catch 14-80% of bad blocks in the top 20%.
+- Round r04 (resnet18, 40 epochs, red weight 2) started 17:31. Fold 10 of 17 (S9A), epoch 34/40, about 19-20 min per fold. ETA about 23:10, including the final model (later than the 22:10 I gave before: folds take longer than I estimated).
+- r04 folds so far (model vs no move, median / within 1 m): Greenwood 1.31 vs 0.97 m, 37% vs 51%; Rosewood 1.16 vs 0.67 m, 39% vs 71%; S17 1.23 vs 1.44 m, 40% vs 31%; S21 1.28 vs 1.25 m, 41% vs 35%; S22 1.08 vs 1.09 m, 45% vs 41%; S23 1.14 vs 0.78 m, 37% vs 66%; S27_28 0.82 vs 0.82 m, 57% vs 63%; S42 1.48 vs 1.42 m, 26% vs 38%; S45 0.99 vs 1.38 m, 51% vs 35%. 9 folds together: 1.16 vs 1.25 m, within 1 m 42% vs 47%. Where the plots were already close (Greenwood, Rosewood, S23, S27_28) the model makes them worse; where they were off (S17, S21, S22, S45) it helps, most clearly on S45. Red flags catch 14-80% of bad blocks in the top 20%.
 - Gold in r04: 18 colonies, 1,900 blocks. Newest: Rosewood (77 blocks / 1,169 checked plots, added 15:08); Greenwood added 13:10. r04 is the first round judged by the standing promotion rule.
 - Last rounds. All are leave-one-colony-out on the same 16 colonies (1,764 blocks), block-weighted median:
   - r01: median 1.67 m, within 1 m 22.8%, within 2 m 57.1%. Promoted: yes (current best).
@@ -31,6 +31,6 @@ NEEDS YOU: no trained model so far beats leaving the plots where they are on "wi
 
 ## 3. GITHUB
 - Last site push: 15:10, commit 8c3c013: Rosewood City checked (Jatin, 1,361 plots + roads/sites); Rosewood wins overlaps. Since then only bridge/status commits.
-- Last status push: 20:07. Live check: not re-run this run (no site change). The last full headless check was at 14:45 and passed (page loads, clicks, 3 searches).
+- Last status push: 20:38. Live check: not re-run this run (no site change). The last full headless check was at 14:45 and passed (page loads, clicks, 3 searches).
 - Pushed today: about 30 commits, including 31 PC colonies, the classic layout, boundaries, overlaps, Greenwood, Mac packs, S9A, GMDA commercial, index.html updates, outlines, Palam Vihar numbers, DLF streets and Rosewood.
 - Next push planned: status every 30 min. The r04 result comes at about 23:10; the site changes only if r04 is promoted AND beats no-move.
