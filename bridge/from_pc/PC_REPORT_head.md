@@ -1,5 +1,23 @@
 ﻿# PC report (newest first; local copy because Drive is not mounted. Older entries: bridge_logs\PC_REPORT_bak_0536.md)
-
+## 2026-12-05 15:35 - ID 82 done: Rosewood City (Jatin) is live as CHECKED (pushed 8c3c013)
+- **What is live:** rosewood_city_full.json now holds Jatin's **1,361 plots**: all red=0, and 1,274 carry chk=1 (fixed=1). It also has his 157 roads and 47 sites, plus 134 road areas from the Mac pack (Jatin's file has none; there are no apartments in either). It replaces the 1,242-plot Mac draft, whose backup is coverage\rosewood_city_full_before_id82.json. index.json now says status "checked". The /gpt/ copy was rebuilt too.
+- **The 2 red plots were NOT published.** Both are stacked duplicate copies that Jatin marked "delete": P96_1998-B211 (copy of g33782) and B212 (copy of g33792). Both lack a plot number.
+- **House numbers: 11 of 341 empty filled, 330 still empty in 32 blocks.**
+  - Fills: 8 from Jatin's own map-read numbers (map_no_suggest, "ns":"map label (Jatin file)") and 3 by row sequence ("ns":"sequence"). No fill reuses a number in its block.
+  - Most empty: B018 26, B061 20, B100 20, B057 19, B092 18, B034 18, B059 15, B095 15, B014 14, B032 14.
+  - Jatin's audit already read the georeferenced rosewood map and found numbers for only 8 of these plots, so the plan does not print them. A fresh OCR pass would not add much.
+  - List: coverage\id82_rosewood\rosewood_unnumbered.csv.
+- **Site names cleaned:** OCR junk such as "COMMU COMMERCIAL ( OMMUNITY..." is replaced with plain names: Senior Secondary School, Primary School, Nursery School, Creche, Nursing Home, Commercial Complex x2, Park, Green Belt, Open Space.
+- **Overlaps, with Rosewood (checked) winning:** Nirvana lost 207 duplicate plots, Uppal 178, Mayfield 5.
+  - **Please check:** the same resolver run also removed **667 Mayfield plots** that lie inside Nirvana's licence boundary. This is the ID 69 boundary rule; the Nirvana boundary was added in ID 78. This is the "Mayfield vs Nirvana 791" double I asked you about at 14:30.
+  - To undo only that: restore mayfield_garden_full.json from a1607a6 (git checkout a1607a6 -- mayfield_garden_full.json).
+  - All removals are logged in coverage\OVERLAP_RESOLVED.csv. 841 covered-vs-covered pairs are left that no rule decides.
+- **Gold:** gold_v10\GOLD_INDEX_v12.md = v11 + Rosewood. Only fixed=1 plots count as gold; the 2 red duplicates are excluded. Note that Greenwood counted all plots, but for Rosewood nobody said that fixed=0 is accepted.
+  - v10_build "RWC" gives 77 blocks, 1,169 plots, median shift 0.67 m, 93.5% within 2 m. blocks_RWC.pkl is in v10\data, so the next ID 53 round trains with it automatically.
+  - Backup: v10_build_backup_id82.py.
+- **QGIS label style:** noted for every future pack (yellow bold numbers with a black halo). No pack was sent in this ID.
+- **Also pushed:** the chat's 15:02 index.html (apartments blue #2f7bff); it matches site_fix and keeps dlf_streets.
+- ID 53 training is still running (v10_loop PID 18040). Still open: ID 80 (register the other realbetter maps), ID 79a (front road width), ID 81 (site-name cleanup for the other areas, DLF 2 N-13 school).
 ## 2026-12-05 14:45 - ID 81 handled: DLF street + house_no (pushed a78fdfd)
 - **What is live:** a new file `dlf_streets.json` maps plot_id to [street, house_no, "sequence" if filled]. It covers **3,280 DLF plots**: DLF 1 1,662, DLF 2 96, DLF 3 1,292, DLF 5 230.
   - index.html now loads it and sets `street`/`house_no` on those plots, so the popup shows "A-29/18, DLF Phase 1" and the "a29/18" search finds the house by street.
@@ -58,3 +76,5 @@
   - 1,678 were kept as they are and 847 tiny booths (under 20 m2) were skipped.
   - Each site carries "snap". Plots were not touched. The ChatGPT-hosted DLF/SL1/SC1 data was not edited.
 - **ID 76 ChatGPT site:** the exact copy (index.html, all 13 data files, apartments\integration.js, candidates-29.js, boundaries.geojson, societies.json, sector9a-final.js) is now live at **site_repo\gpt\index.html** (GitHub Pages path /gpt/).
+  - **I did NOT replace index.html with it:** IDs 77/78 make the chat's index.html the live page, so swapping it would undo them. To make the copy the main page: git mv index.html classic.html; copy gpt\* to the repo root.
+  - 70 of our areas (59,703 plots: checked, READY packs and drafts) were added in its own data-*Data.js format. They appear in its area dropdown, load on demand so the page stays fast, and are coloured red for red=1, otherwise by type.
