@@ -92,7 +92,7 @@ const NAME={'4':'DLF Phase 4','sc1':'South City I','mt':'Malibu Town','sector23'
 const nice=a=>NAME[a]||String(a).replace(/^sector\s*/i,'Sector ').replace(/\b\w/g,c=>c.toUpperCase());
 const AREAS={};   // name -> {feats:[], file?, bbox?}
 const norm=(p,src)=>({L:String(p.layer||'plots').toLowerCase(),cat:String(p.category||p.site_type||p.kind||'').toLowerCase(),nm:p.name||p.label||'',n:p.plot_number??p.plot_no??p.dlf_plot_no??p.n??'',t:p.plot_type??p.standard_type??p.t??'',b:p.block??p.b??'',sb:p.sl_block??p.pocket??p.block_name??p.sb??'',sec:p.sector??p.sec??'',str:p.street??'',hn2:p.house_no??'',rw:p.width_m??p.road_width_m??p.width??'',a:+(p.area_sqm??p.area_sqm_official??p.area_sqm_dlf??p.a??p.area_sqm_polygon??p.m??0)||0,
-  dims:p.dims_m??(p.fr&&p.dp?p.fr+' × '+p.dp+' m':''),c:p.corner_plot===true||p.corner_plot==='yes'||p.c===1,pk:p.park_facing===true||p.park_facing==='yes'||p.pk===1,w:p.front_road_width_m??p.w??'',rn:p.front_road_name??p.rn??'',f:p.facing??p.f??'',mt:p.dist_metro_m??p.mt??'',st:p.nearest_station??p.st??'',ov:p.ov===1});
+  dims:p.dims_m??(p.fr&&p.dp?p.fr+' × '+p.dp+' m':''),c:p.corner_plot===true||p.corner_plot==='yes'||p.c===1,pk:p.park_facing===true||p.park_facing==='yes'||p.pk===1,w:p.front_road_width_m??p.w??'',rn:p.front_road_name??p.rn??'',f:p.facing??p.f??'',mt:p.dist_metro_m??p.mt??'',st:p.nearest_station??p.st??'',ov:p.ov===1,pid:p.plot_id??''});
 const DS=[['polishedData','DLF Phase 1'],['phase2Data','DLF Phase 2'],['phase3Data','DLF Phase 3'],['phase4Data','DLF Phase 4'],['phase5Data','DLF Phase 5'],['sl1Data','Sushant Lok I'],['sc1Data','South City I'],['mtData','Malibu Town'],['jatinData',''],['sector57Data','Sector 57'],['sector17Data','Sector 17'],['sector22Data','Sector 22']];
 for(const [v,def] of DS){let fc;try{fc=eval(v)}catch(e){continue}if(!fc||!fc.features)continue;const seen=new Set();
   for(const f of fc.features){try{if(!f||!f.geometry)continue;const pr=f.properties||{};const nm=def&&v!=='jatinData'?def:nice(pr.area_name||pr.phase||def||'Other');
@@ -309,7 +309,8 @@ window.render=function(){const ms=[...document.querySelectorAll('.panel-body sel
   const m=ms?ms.value.toLowerCase():'plots';const showPlots=!/^apartments?$/.test(m.trim())&&!(ms&&/^apartments?$/i.test(ms.options[ms.selectedIndex].textContent.trim()));
   for(const nm of shown){const lg=layers[nm];if(showPlots&&!map.hasLayer(lg))lg.addTo(map);if(!showPlots&&map.hasLayer(lg))map.removeLayer(lg)}};
 
-fetch('index.json').then(r=>r.json()).then(ix=>{
+/* PC ID 81: DLF street + house_no (A-29/20) keyed by plot_id */
+fetch('dlf_streets.json').then(r=>r.ok?r.json():{}).then(S=>{for(const nm in AREAS)for(const f of AREAS[nm].feats){const s=f.p.pid&&S[f.p.pid];if(s){f.p.str=s[0];f.p.hn2=s[1];if(f.p.n===''||f.p.n==null)f.p.n=s[1];if(s[2])f.p.ns=s[2]}}}).catch(()=>{}).then(()=>fetch('index.json')).then(r=>r.json()).then(ix=>{
   for(const c of ix){if(SKIP.has(c.slug)||c.extra)continue;const nm=CLEAN(c.name);if(AREAS[nm])continue;AREAS[nm]={feats:[],file:c.slug+'.json',bbox:c.bbox}}
   /* PC ID 72/73: extra layer files (roads, sites, apartments) for areas whose plots come from elsewhere */
   for(const c of ix){if(!c.extra)continue;const nm=CLEAN(c.name);const A=AREAS[nm]||(AREAS[nm]={feats:[],bbox:c.bbox});(A.xf=A.xf||[]).push(c.slug+'.json')}
