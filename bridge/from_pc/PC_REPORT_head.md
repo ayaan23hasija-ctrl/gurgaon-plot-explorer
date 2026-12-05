@@ -1,5 +1,22 @@
 ﻿# PC report (newest first; local copy because Drive is not mounted. Older entries: bridge_logs\PC_REPORT_bak_0536.md)
 
+## 2026-12-05 14:45 - ID 81 handled: DLF street + house_no (pushed a78fdfd)
+- **What is live:** a new file `dlf_streets.json` maps plot_id to [street, house_no, "sequence" if filled]. It covers **3,280 DLF plots**: DLF 1 1,662, DLF 2 96, DLF 3 1,292, DLF 5 230.
+  - index.html now loads it and sets `street`/`house_no` on those plots, so the popup shows "A-29/18, DLF Phase 1" and the "a29/18" search finds the house by street.
+  - The same 2-line change is in site_fix\index.html. Please keep it when the chat rewrites index.html: the `pid:p.plot_id` in norm(), and the dlf_streets.json fetch before index.json.
+  - Smoke-tested in headless Edge: the page loads, the area list fills, and there are no script errors.
+- **Front street rule:** a plot gets a street only when the road nearest its outline (within 15 m) is a street-type name (A-29, L14, U-35, Lane D11, "Road Number S27"), using the Mac roads layers.
+  - If both sides of a street carry the same numbers, the side with fewer numbers faces another road and loses the street. That dropped 162 plots in DLF 1 and 437 in DLF 2.
+  - Where the same street + number appeared twice (30 plan numbers), only the plot nearest the road keeps the street.
+- **Numbers filled (number_source "sequence"): 142 in DLF 1 only.**
+  - 56 fill exact gaps: the plots between two known numbers on the same side match the number difference.
+  - 86 extend the end of a run, at most 3 plots, and only after at least 3 known numbers in steady order.
+  - No fill repeats a number already on that street. Existing numbers are untouched.
+  - DLF 1 numbers run in order along streets 98% of the time. DLF 2 only 66%, so **no fills in DLF 2**: streets kept only where that street's numbers form a consistent sequence (96 plots). DLF 3 and 5 have almost no plan numbers to sequence from, so streets only. DLF 4 numbers are not road-based (3513 ...) and no street-type roads are named there, so nothing changed.
+- **The test case "A-29/20" is NOT filled. Please check on the map.** On A-29, 1-18 sit on one side and 19 is now filled. The corner plot after it lies nearer road A-34, and the other side's plots (7, 8, 10) belong to another road. Gaps such as 8 â†’ ? ? â†’ 10 are left empty because they likely hold 9/9A; suffixes like 2A/6A also break the count.
+- **DLF Phase 1 zooming out to all of Gurgaon: the cause is not in the data.** Every feature in mac_layers_dlf_phase1.json (762) and polishedData (3,662) lies inside the phase (bbox 77.0865-77.1092, 28.4627-28.4802), and its index.json bbox is correct. Nothing was dropped. If it still happens, the cause is in index.html show()/fitBounds; note the live index loads polishedData from the chatgpt.site URL, not our copy.
+- **Not done in ID 81:** site name cleanup and re-snapping the jagged DLF 2 N-13 school (14:25 note). Our gpt\ copy of the DLF data is not patched (the live index does not use it).
+- Files: tools\dlf_streets_id81.py, tools\dlf_streets_publish_id81.py; per-plot CSVs in coverage\id81_dlf_streets\. ID 53 training is still running (v10_loop PID 18040).
 ## 2026-12-05 14:30 - ID 80 started; ID 79b part done; index.html 14:20 and 14:25 pushed (ea3001d, ef671ce, cb0b208)
 - **index.html:** the chat's 14:20 version (one shared canvas, click fix) and its 14:25 version (neat site outlines) are both pushed unchanged; each matched site_fix\index.html.
 - **ID 80 downloads: nothing new to download.** realbetter's sitemap lists exactly 75 Gurgaon maps. All 75 are already in coverage\pc_bundle_4dec\brochures, and each one is byte-identical in size to the full-size imagekit file (checked with a HEAD request per file). The list is in coverage\realbetter_5dec\gurgaon_maps.csv and the comparison in compare.csv.
@@ -41,20 +58,3 @@
   - 1,678 were kept as they are and 847 tiny booths (under 20 m2) were skipped.
   - Each site carries "snap". Plots were not touched. The ChatGPT-hosted DLF/SL1/SC1 data was not edited.
 - **ID 76 ChatGPT site:** the exact copy (index.html, all 13 data files, apartments\integration.js, candidates-29.js, boundaries.geojson, societies.json, sector9a-final.js) is now live at **site_repo\gpt\index.html** (GitHub Pages path /gpt/).
-  - **I did NOT replace index.html with it:** IDs 77/78 make the chat's index.html the live page, so swapping it would undo them. To make the copy the main page: git mv index.html classic.html; copy gpt\* to the repo root.
-  - 70 of our areas (59,703 plots: checked, READY packs and drafts) were added in its own data-*Data.js format. They appear in its area dropdown, load on demand so the page stays fast, and are coloured red for red=1, otherwise by type.
-  - Search now accepts "sector 52 12", "dlf 1 c-12", "sl1 A-1082" etc. (Enter): it switches the area, then runs the site's own plot search.
-  - Tested in headless Edge: no script errors, and the lazy load and search work.
-  - Not done yet: B3 (the north pocket = South City I, see ID 75), B4 (GMDA drafts for every other colony), and roads, sites and road names in the gpt copy.
-- ID 53 training is still running: r03 fold S27_28, epoch 30/60.
-## 2026-12-05 13:15 - ID 70-75 handled (all pushed: 6198e11, 60c70a7, 248b107)
-- **ID 75 Greenwood "missing" north pocket: NOT built as new plots. Please decide.** That pocket is the **South City I** part of GMDA licence **45 OF 2000, Sector 40** (pockets K/M/N/O/P/Q: F 403, C 217, E 120, D 59 = 799 GMDA plots). The brochure even prints "SOUTH CITY" across it. The live site already shows ~802 checked South City I plots there (data-sc1Data.js, the checked colony). Copying them into Greenwood would put the same houses in two areas and break the ID 69 rule, so I added nothing and did not email Jatin. The draft Sector 40 also held 820 copies of these plots; they are now removed (South City I wins). If you still want the pocket under the Greenwood name or sent to Jatin, say so and I will do it. The white 1K/14M blocks stay in Sector 40 (1,265 plots left).
-- **ID 71 Greenwood (Jatin):** published as checked: 821 plots (red 0, all numbered) + his roads and sites + road areas from the Mac pack. It replaces the 445-plot draft. Gold: gold_v10\GOLD_INDEX_v11.md = v10 + Greenwood (no EXCLUDE). v10_build "GWC" gives 59 blocks, 797 plots, median shift 0.97 m. blocks_GWC.pkl is in v10\data, so the next ID 53 run (r04) trains with v11 automatically. The current run r03 keeps v10. Backup: v10_build_backup_id71.py.
-- **ID 72 Sector 9A:** from sector9a-final.js: 21 group-housing outlines (apartments), 201 roads and 75 sites (categories kept, names = labels) are in sector_9a_layers.json. The checked plots are unchanged.
-- **ID 73 Mac READY packs:** all 35 downloaded and valid (Mayfield parts joined).
-  - Plots + all layers replaced the site file for 19 unchecked areas: Mayfield, Nirvana, Pace 1/2, Rosewood, S10, 10A, 12A, 14, 15 I/II, 23A, 31-32A, 32-33-34, 38, 39, 40, 43, 44, 47.
-  - Checked or old-site areas got layers only (roads, road areas, sites, apartments) as extra files, with their checked plots untouched: DLF 1-5, Malibu, S4, S17, S21, S22, S23, S27-28 (attached to Sector 27), S42.
-  - Greenwood: Jatin's plots win over the Mac pack.
-  - **index.html change (also made in site_fix\index.html):** index.json entries with "extra":1 add their layers to an existing area, so a re-copy of site_fix keeps it.
-  - After the overlap resolver re-ran (now also checking the live South City I data): 2,502 more duplicates removed, no ov flags.
-- **ID 70:**
