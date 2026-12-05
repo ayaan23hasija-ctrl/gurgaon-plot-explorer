@@ -1,4 +1,9 @@
-﻿## 2026-12-06 00:10 - check-in: no new ID; r04 PROMOTED (rule) but site NOT re-run; r05 started; STATUS_3 pushed
+﻿## 2026-12-06 00:40 - check-in: no new ID; r05 training OK but slowed by a game; STATUS_3 pushed
+- r05 PID 12072 (loop 20448), GPU 98%, fold 1/17 Greenwood, epoch 31/40. Since 00:24 epochs take 230-250 s instead of about 90 s, because Fortnite has been running since 00:20 and uses the CPU. Nothing was stopped.
+- ETA at the normal speed is about 17:00 on 6 Dec. It slips while the game runs. No site changes.
+NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
+NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
+## 2026-12-06 00:10 - check-in: no new ID; r04 PROMOTED (rule) but site NOT re-run; r05 started; STATUS_3 pushed
 - r04 promoted 23:42: median 1.57 m vs r01 1.67, within 1 m 27.7% vs 22.8% (16 common colonies), no colony worse by >0.3 m. Still below no move (1.82 m but 30.2% within 1 m), so no placement re-run on the site.
 - r05 (resnet50, 40 ep) started 23:43, PID 12072, GPU 100%, ~55 min per fold, ETA about 16:30 on 6 Dec. No site changes.
 NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
@@ -53,8 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
   - Leave-one-colony-out results so far: r01 median 1.67 m, within 1 m 22.8%; r02 1.63 m, 24.5%.
   - r03 partial (9 colonies) is worse than r02 on the same colonies: 1.48 m vs 1.36 m.
   - Before the model, the same blocks score 1.82 m and 30.2% within 1 m.
-- The PC_NEXT.md header says ID 84, but the file has no ID 84 section; it ends inside ID 83 item 5 ("...inside Nirvana's"). I treated 84 as the ID 83 urgent block. If 84 was meant to be a separate job, please re-send it.
-- Still open: ID 80 (register the other realbetter maps), ID 79a (front road width), ID 81 site-name cleanup / N-13 school, ID 76 B4 (GMDA drafts).
-# PC report (newest first; local copy because Drive is not mounted. Older entries: bridge_logs\PC_REPORT_bak_0536.md)
-## 2026-12-05 15:35 - ID 82 done: Rosewood City (Jatin) is live as CHECKED (pushed 8c3c013)
-- **What is live:** rosewood_city_full.json now holds Jatin's **1,361 plots**: all red=0, and 1,274 carry chk=1 (fixed=1). It also has his 157 roads and 47 sites, plus 134 road areas from the Mac pack (Jatin's file has none; there are no apartments in either). It replaces the 1,242-plot Mac draft, whose backup is coverage\rosewood_city_full_before_id82.json. index.json now says status "checked". The /gpt/ copy was rebuilt too.
