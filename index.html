@@ -32,13 +32,14 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 .seg{display:flex;margin:0 0 8px;border:1px solid #c9ccd1;border-radius:6px;overflow:hidden}.seg button{flex:1;border:0;background:#fff;padding:6px 0;font:inherit;cursor:pointer}.seg button.on{background:#1f6feb;color:#fff}
 .chips2{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 8px}.chips2 button{border:1px solid #c9ccd1;background:#fff;border-radius:12px;padding:3px 8px;font:12px inherit;cursor:pointer}.chips2 button.on{background:#e7f0ff;border-color:#1f6feb;color:#0a4dbd}
 .albl{background:rgba(0,70,200,.85);color:#fff;border-radius:3px;font-size:11px;font-weight:600;padding:1px 6px;white-space:nowrap;transform:translate(-50%,-50%);width:auto!important;height:auto!important;pointer-events:none}.albl.acom{background:rgba(120,40,160,.85)}
+.rlbl{color:#fff;font:600 11px/1.1 system-ui,sans-serif;text-shadow:0 0 3px #000,0 0 3px #000;white-space:nowrap;pointer-events:none}
 </style></head><body>
 <div id="map"></div>
 <div class="load" id="load"></div>
 <div class="panel" id="panel">
   <div class="hd panel-header"><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon properties</h2><button id="min" aria-label="Collapse panel">−</button></div>
   <div class="body panel-body">
-    <input type="text" id="q" placeholder="Search area (sector, colony), society or plot no." aria-label="Search" list="sugg"><datalist id="sugg"></datalist>
+    <input type="text" id="q" placeholder="Search area (sector, colony), society or plot no." aria-label="Search"><datalist id="sugg"></datalist>
     <div class="seg" id="seg"><button data-k="all" class="on">All</button><button data-k="res">Residential</button><button data-k="com">Commercial</button></div>
     <div class="chips2" id="rchips" style="display:none"><button data-r="apt" class="on">Apartment</button><button data-r="plot" class="on">Plot</button><button data-r="villa" class="on">Villa</button><button data-r="bf" class="on">Builder floor</button><button data-r="house" class="on">House</button></div>
     <select id="area" class="area-filter" aria-label="Area"></select>
@@ -88,7 +89,7 @@ const U={sqft:10.7639,m2:1,sqyd:1.19599},UN={sqft:'sq ft',m2:'m²',sqyd:'sq yd'}
 const NAME={'4':'DLF Phase 4','sc1':'South City I','mt':'Malibu Town','sector23':'Sector 23','sector45':'Sector 45','sector46':'Sector 46','sector27':'Sector 27','sector28':'Sector 28','sector4':'Sector 4','sector9a':'Sector 9A','sector57':'Sector 57','sector17':'Sector 17','sector22':'Sector 22'};
 const nice=a=>NAME[a]||String(a).replace(/^sector\s*/i,'Sector ').replace(/\b\w/g,c=>c.toUpperCase());
 const AREAS={};   // name -> {feats:[], file?, bbox?}
-const norm=(p,src)=>({L:String(p.layer||'plots').toLowerCase(),cat:String(p.category||p.site_type||p.kind||'').toLowerCase(),nm:p.name||p.label||'',n:p.plot_number??p.plot_no??p.dlf_plot_no??p.n??'',t:p.plot_type??p.standard_type??p.t??'',b:p.block??p.b??'',a:+(p.area_sqm??p.area_sqm_official??p.area_sqm_dlf??p.a??p.area_sqm_polygon??p.m??0)||0,
+const norm=(p,src)=>({L:String(p.layer||'plots').toLowerCase(),cat:String(p.category||p.site_type||p.kind||'').toLowerCase(),nm:p.name||p.label||'',n:p.plot_number??p.plot_no??p.dlf_plot_no??p.n??'',t:p.plot_type??p.standard_type??p.t??'',b:p.block??p.b??'',sb:p.sl_block??p.pocket??p.block_name??p.sb??'',a:+(p.area_sqm??p.area_sqm_official??p.area_sqm_dlf??p.a??p.area_sqm_polygon??p.m??0)||0,
   dims:p.dims_m??(p.fr&&p.dp?p.fr+' × '+p.dp+' m':''),c:p.corner_plot===true||p.corner_plot==='yes'||p.c===1,pk:p.park_facing===true||p.park_facing==='yes'||p.pk===1,w:p.front_road_width_m??p.w??'',rn:p.front_road_name??p.rn??'',f:p.facing??p.f??'',mt:p.dist_metro_m??p.mt??'',st:p.nearest_station??p.st??'',ov:p.ov===1});
 const DS=[['polishedData','DLF Phase 1'],['phase2Data','DLF Phase 2'],['phase3Data','DLF Phase 3'],['phase4Data','DLF Phase 4'],['phase5Data','DLF Phase 5'],['sl1Data','Sushant Lok I'],['sc1Data','South City I'],['mtData','Malibu Town'],['jatinData',''],['sector57Data','Sector 57'],['sector17Data','Sector 17'],['sector22Data','Sector 22']];
 for(const [v,def] of DS){let fc;try{fc=eval(v)}catch(e){continue}if(!fc||!fc.features)continue;const seen=new Set();
@@ -100,17 +101,19 @@ const CLEAN=s=>s.replace(/ Full$/,'');
 let types=new Set();
 const layers={};let shown=[];
 function addFeat(lst,f){lst.push(f);if(f.p.t)types.add(f.p.t)}
-const LST={roads:{color:'#9aa4b2',weight:2,opacity:.9,fill:false},road_areas:{color:'#9aa4b2',weight:.5,opacity:.6,fill:true,fillColor:'#9aa4b2',fillOpacity:.25},apartments:{color:'#bf9cff',weight:2,fill:true,fillColor:'#bf9cff',fillOpacity:.08},removed_plots:null};
-const CCOL={commercial:'#38a4ff',apartments:'#bf9cff',education:'#ffbc69',health:'#55ded0',green:'#69d17b',worship:'#f2b4dc',other:'#e7c994'};
+const LST={roads:{color:'#9aa4b2',weight:2,opacity:.9,fill:false},road_areas:{color:'#9aa4b2',weight:.5,opacity:.6,fill:true,fillColor:'#9aa4b2',fillOpacity:.25},apartments:{color:'#38a4ff',weight:2,fill:true,fillColor:'#38a4ff',fillOpacity:.08},removed_plots:null};
+const CCOL={commercial:'#bf9cff',apartments:'#38a4ff',education:'#ffbc69',health:'#55ded0',green:'#69d17b',worship:'#f2b4dc',other:'#e7c994'};
 function siteCat(c){c=c||'';return /comm|shop|market|sco|office|hotel|petrol|fuel|mall|booth/.test(c)?'commercial':/group housing|apartment|gh\b|flat/.test(c)?'apartments':/school|college|educ/.test(c)?'education':/health|hospital|dispens|clinic/.test(c)?'health':/park|green|open|play/.test(c)?'green':/temple|mosque|church|gurudwara|worship|relig/.test(c)?'worship':'other'}
-function siteStyle(c){const col=CCOL[siteCat(c)];return {color:col,weight:2,opacity:1,fill:true,fillColor:col,fillOpacity:.08}}
+function siteStyle(c){const k=siteCat(c);if(k!=='commercial'&&k!=='apartments')return {color:'#ffffff',weight:1.2,opacity:.95,fill:true,fillColor:'#ffffff',fillOpacity:.06};const col=CCOL[k];return {color:col,weight:2,opacity:1,fill:true,fillColor:col,fillOpacity:.08}}
+const CATNAME={commercial:'Commercial',apartments:'Group housing / apartments',education:'School',health:'Health centre / dispensary',worship:'Religious site',green:'Park',other:'Site'};
+function sitePopup(p,name){const k=siteCat(p.cat+' '+p.nm);const t=CATNAME[k]||'Site';const nm=String(p.nm||'').trim();return '<div class="pp"><h3>'+esc(nm&&nm.toLowerCase()!==t.toLowerCase()?nm:t)+'</h3><table><tr><td>Type</td><td>'+esc(t)+'</td></tr><tr><td>Area</td><td>'+esc(name)+'</td></tr></table></div>'}
 const style=(ft)=>{const pl=ft&&ft.properties&&ft.properties.L;if(pl&&pl!=='plots'){const s=pl==='sites'?siteStyle(ft.properties.cat||''):LST[pl];if(s)return Object.assign({renderer:rend},s)}const o=ft&&ft.properties&&ft.properties.ov;return {color:o?'#ff3b30':'#ffffff',weight:o?1.6:1,opacity:.95,fill:$('fill').checked,fillColor:o?'#ff3b30':'#ffffff',fillOpacity:o?.3:.18,renderer:rend}};
 function popup(p,area){const u=$('unit').value;
-  const rows=[['Area',area],['Block',p.b],['Plot type',p.t],['Size',p.a?fmt(p.a*U[u])+' '+UN[u]:''],['Dimensions',p.dims],['Corner plot',p.c?'Yes':''],['Park facing',p.pk?'Yes':''],['Front road',p.w?p.w+' m'+(p.rn?' · '+p.rn:''):''],['Facing',p.f],['Metro',p.mt?fmt(Math.round(p.mt))+' m'+(p.st?' · '+p.st:''):'']].filter(r=>r[1]);
+  const rows=[['Area',area],['Block',p.sb||p.b],['Plot type',p.t],['Size',p.a?fmt(p.a*U[u])+' '+UN[u]:''],['Dimensions',p.dims],['Corner plot',p.c?'Yes':''],['Park facing',p.pk?'Yes':''],['Front road',p.w?p.w+' m'+(p.rn?' · '+p.rn:''):''],['Facing',p.f],['Metro',p.mt?fmt(Math.round(p.mt))+' m'+(p.st?' · '+p.st:''):'']].filter(r=>r[1]);
   return '<div class="pp"><h3>Plot '+esc(p.n||'—')+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table><div class="n">'+(p.ov?'<b style="color:#d70015">Overlaps another colony\'s plot - being checked.</b><br>':'')+'Boundaries are approximate.</div></div>'}
 function layerFor(name){if(layers[name])return layers[name];
   const A=AREAS[name];const lg=L.layerGroup();
-  for(const f of A.feats){if(f.p.L==='removed_plots')continue;const l=L.geoJSON({type:'Feature',geometry:f.g,properties:{ov:f.p.ov?1:0,L:f.p.L,cat:f.p.cat}},{style}).getLayers()[0];l._p=f.p;l.bindPopup(()=>f.p.L==='plots'?popup(f.p,name):'<div class="pp"><h3>'+esc(f.p.nm||f.p.cat||f.p.L)+'</h3><div class="n">'+esc(name)+'</div></div>');l.on('click',()=>{if(shown.length>1&&hlNames[0]!==name)highlight([name])});lg.addLayer(l)}
+  for(const f of A.feats){if(f.p.L==='removed_plots')continue;if(f.p.L==='sites'&&siteCat(f.p.cat+' '+f.p.nm)==='other')continue;if(f.p.L==='plots'&&/sub.?station|electric|water works|sewage|stp\b|disposal|ess\b|utility|tube ?well|ugt|oht|pump/i.test(f.p.t+' '+f.p.nm))continue;if((f.p.L==='sites'||f.p.L==='apartments'||f.p.L==='plots')&&/park|green belt|^green$|open space|playground/.test((f.p.cat+' '+(f.p.L!=='plots'?f.p.nm:'')+' '+(f.p.L==='plots'?f.p.t:'')).toLowerCase()))continue;const l=L.geoJSON({type:'Feature',geometry:f.g,properties:{ov:f.p.ov?1:0,L:f.p.L,cat:f.p.cat}},{style}).getLayers()[0];l._p=f.p;l.bindPopup(()=>f.p.L==='plots'?popup(f.p,name):(f.p.L==='sites'?sitePopup(f.p,name):'<div class="pp"><h3>'+esc(f.p.nm||f.p.cat||f.p.L)+'</h3><div class="n">'+esc(name)+'</div></div>'));l.on('click',()=>{if(shown.length>1&&hlNames[0]!==name)highlight([name])});lg.addLayer(l)}
   return layers[name]=lg}
 const loadEl=$('load');const busy=t=>{loadEl.textContent=t;loadEl.style.display=t?'block':'none'};
 async function ensure(name){const A=AREAS[name];if(A.file&&!A.loaded){busy('Loading '+name+'…');const g=await fetch(A.file).then(r=>r.json());A.feats=[];g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}));A.loaded=true;busy('');fillTypes()}
@@ -174,17 +177,31 @@ function highlight(names){HL.clearLayers();hlNames=names;let ns=0,nc=0;
     
     for(const a of aptIdx){const c=a.c.lat!=null?[a.c.lng,a.c.lat]:null;if(c&&inPoly(c,h)){drawApt(a);a.com?nc++:ns++}}}
   $('leg').style.display='none';$('aptn').textContent=''}
+
+const akey=s=>{s=' '+String(s||'').toLowerCase().replace(/[()]/g,' ').replace(/[-_,\/]/g,' ')+' ';s=s.replace(/ iii /g,' 3 ').replace(/ ii /g,' 2 ').replace(/ i /g,' 1 ').replace(/ iv /g,' 4 ').replace(/ v /g,' 5 ');
+  s=s.replace(/ (phase|ph|the|full|part) /g,' ').replace(/ (sector|sec) /g,' s ');return s.replace(/[^a-z0-9]/g,'')};
+const ainit=s=>{const w=String(s||'').toLowerCase().replace(/\(.*?\)/g,'').split(/[\s-]+/).filter(Boolean);return w.map(x=>/^\d+$/.test(x)?x:x==='i'?'1':x==='ii'?'2':x==='iii'?'3':x[0]).join('')};
+function areaKeys(){if(areaKeys.c&&areaKeys.n===Object.keys(AREAS).length)return areaKeys.c;const m=new Map();for(const nm of Object.keys(AREAS)){const ai=/^sector/i.test(nm)||!/\d/.test(ainit(nm))?'':ainit(nm);for(const k of [akey(nm),nrm(nm),ai]){if(k&&k.length>=2&&!m.has(k))m.set(k,nm)}}areaKeys.n=Object.keys(AREAS).length;return areaKeys.c=m}
+async function smartSearch(v){const toks=v.trim().split(/[\s,]+/).filter(Boolean);const K=areaKeys();let best=null;
+  for(let i=0;i<toks.length;i++)for(let j=i+1;j<=toks.length;j++){const span=toks.slice(i,j).join(' ');const k=akey(span);const nm=K.get(k)||K.get(nrm(span));if(nm&&(!best||span.length>best.len))best={i,j,nm,len:span.length}}
+  if(!best)return false;const ar=best.nm;let rest=toks.slice(0,best.i).concat(toks.slice(best.j)).join(' ').replace(/\b(house|plot|no\.?|h\.?\s?no\.?|number|#)\b/gi,' ').trim();
+  if(!rest){$('area').value=ar;await show(ar);return true}
+  $('area').value=ar;await show(ar);const lg=layers[ar];if(!lg)return false;
+  const q=rest.toLowerCase().replace(/\s+/g,' ').trim();const qk=q.replace(/[^a-z0-9]/g,'');
+  const mm=q.match(/^([a-z]{1,2}\d?)\s*[-\/ ]?\s*(\d+[a-z]?)$/)||q.match(/^(\d+[a-z]?)\s*[-\/ ]?\s*([a-z]{1,2}\d?)$/);
+  let blk='',num=qk;if(mm){if(/^\d/.test(mm[1])){num=mm[1];blk=mm[2]}else{blk=mm[1];num=mm[2]}}
+  const exact=[],byNum=[];lg.eachLayer(l=>{const p=l._p;if(!p||p.L!=='plots')return;const n=String(p.n).toLowerCase(),nk=n.replace(/[^a-z0-9]/g,'');const bs=[p.sb,p.b].map(x=>String(x||'').toLowerCase().replace(/[^a-z0-9]/g,''));
+    if(nk===qk||bs.some(b=>b&&(b+nk===qk||nk+b===qk)))exact.push(l);else if(nk===num){if(!blk||bs.some(b=>b===blk||b.endsWith(blk)))byNum.push(l)}});
+  let hits=exact.length?exact:byNum;if(!hits.length&&blk){lg.eachLayer(l=>{const p=l._p;if(p&&p.L==='plots'&&String(p.n).toLowerCase().replace(/[^a-z0-9]/g,'')===num)hits.push(l)})}
+  if(!hits.length){busy('No house '+rest+' found in '+ar);setTimeout(()=>busy(''),3000);return true}
+  const fg=L.featureGroup(hits);map.fitBounds(fg.getBounds(),{maxZoom:19,padding:[60,60]});hits.forEach(l=>{l.setStyle({color:'#ffd400',weight:3.5});l.bringToFront&&l.bringToFront()});
+  if(hits.length===1)setTimeout(()=>hits[0].openPopup(),400);else{busy(hits.length+' houses numbered '+rest+' in '+ar+' (blocks: '+[...new Set(hits.map(l=>l._p.sb||l._p.b||'?'))].join(', ')+') - add the block, e.g. '+(hits[0]._p.sb||hits[0]._p.b||'A')+'-'+num);setTimeout(()=>busy(''),7000)}
+  return true}
 async function search(){try{return await search0()}catch(e){busy('')}}
 async function search0(){const v=$('q').value.trim();if(!v)return;const k=nrm(v);
-  // "DLF Phase 1 308", "dlf 1 308", "sector 45 1234", "S45 1234": area + plot number
-  if(!Object.keys(AREAS).some(n=>nrm(n)===k||nrm(n)===k.replace(/^s(\d)/,'sector$1')))
-  {const m=v.match(/^(.*?)[\s,#-]+(?:plot|house|no\.?|h\.?no\.?)?\s*([A-Za-z]?-?\d+[A-Za-z0-9\/-]*)$/i);
-   if(m&&m[1].trim()){const ak=nrm(m[1]).replace(/^s(\d)/,'sector$1').replace(/^dlf(\d)$/,'dlfphase$1');
-    const ar=Object.keys(AREAS).find(n=>nrm(n)===ak)||Object.keys(AREAS).find(n=>nrm(n).startsWith(ak))||Object.keys(AREAS).find(n=>ak.length>=3&&nrm(n).includes(ak));
-    if(ar){const pn=m[2].toLowerCase(),pk=pn.replace(/[^a-z0-9]/g,'');await ensure(ar);layerFor(ar);if(!map.hasLayer(layers[ar]))layers[ar].addTo(map);
-     let hit=null;layers[ar].eachLayer(l=>{if(hit||!l._p||l._p.L!=='plots')return;const n=String(l._p.n).toLowerCase();if(n===pn||n.replace(/[^a-z0-9]/g,'')===pk)hit=l});
-     if(hit){map.fitBounds(hit.getBounds(),{maxZoom:19});hit.setStyle({color:'#ffd400',weight:3});hit.openPopup();return}
-     busy('No plot '+m[2]+' in '+ar);setTimeout(()=>busy(''),2000);return}}}
+  // smart search: area name anywhere + house number in any order ("A-1082 Sushant Lok 1", "sushant lok 1 a 1082", "dlf 1 c-12", "sector 45 1234")
+  {const r=await smartSearch(v);if(r)return}
+
   const ar=Object.keys(AREAS).find(n=>nrm(n)===k);if(ar){$('area').value=ar;await show(ar);return}
   let a=aptIdx.find(x=>x.k===k)||aptIdx.find(x=>x.k.startsWith(k))||(k.length>=3&&aptIdx.find(x=>x.k.includes(k)));
   if(a){HL.clearLayers();hlNames=[];const hl=drawApt(a);$('leg').style.display='block';$('aptn').textContent='';const b=hl.getBounds?hl.getBounds():null;if(b)map.fitBounds(b,{maxZoom:17});else map.setView(hl.getLatLng(),17);setTimeout(()=>hl.openPopup(),300);return}
@@ -195,6 +212,7 @@ const AUTO=new Set();
 function bbOf(nm){const A=AREAS[nm];if(A.bb)return A.bb;if(A.bbox)return A.bb=A.bbox;if(A.feats&&A.feats.length){const h=areaHull(nm);if(h.length){const xs=h.map(p=>p[0]),ys=h.map(p=>p[1]);return A.bb=[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)]}}return null}
 let autoBusy=false;
 async function autoShow(){if(autoBusy)return;autoBusy=true;try{const z=map.getZoom();
+ if($('area').value&&$('area').value!=='__all'){for(const nm of AUTO){if(!shown.includes(nm))map.removeLayer(layers[nm])}AUTO.clear();return}
  if(z<14){for(const nm of AUTO){if(!shown.includes(nm))map.removeLayer(layers[nm])}AUTO.clear();return}
  const v=map.getBounds(),c=map.getCenter();const cand=[];for(const nm in AREAS){if(AUTO.has(nm)||shown.includes(nm))continue;const b=bbOf(nm);if(!b)continue;
   if(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth())continue;cand.push([Math.hypot((b[0]+b[2])/2-c.lng,(b[1]+b[3])/2-c.lat),nm])}
@@ -230,6 +248,19 @@ function cull(){const v=map.getBounds().pad(0.3);for(const nm of Object.keys(lay
   const inView=!b||!(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth());
   if(inView&&!map.hasLayer(lg))lg.addTo(map);else if(!inView&&map.hasLayer(lg))map.removeLayer(lg)}}
 map.on('moveend',()=>{try{cull()}catch(e){}});
+
+// road names along the roads (zoom 16+)
+const RL=L.layerGroup().addTo(map);
+function roadLabels(){RL.clearLayers();if(map.getZoom()<16)return;const v=map.getBounds();const placed=[];let n=0;
+  for(const nm of Object.keys(layers)){const lg=layers[nm];if(!map.hasLayer(lg))continue;
+    lg.eachLayer(l=>{if(n>160||!l._p||l._p.L!=='roads'||!l.getLatLngs)return;const name=String(l._p.nm||'').trim();if(!name||/^\d+(\.\d+)?$/.test(name))return;
+      let pts=l.getLatLngs();while(pts.length&&Array.isArray(pts[0]))pts=pts.reduce((a,b)=>a.length>b.length?a:b);if(pts.length<2)return;
+      let best=null,bl=0;for(let i=0;i<pts.length-1;i++){const p1=map.latLngToContainerPoint(pts[i]),p2=map.latLngToContainerPoint(pts[i+1]);const d=p1.distanceTo(p2);if(d>bl){bl=d;best=[pts[i],pts[i+1],p1,p2]}}
+      if(!best||bl<name.length*6)return;const mid=L.latLng((best[0].lat+best[1].lat)/2,(best[0].lng+best[1].lng)/2);if(!v.contains(mid))return;
+      const mp=map.latLngToContainerPoint(mid);if(placed.some(q=>q.n===name?q.p.distanceTo(mp)<260:q.p.distanceTo(mp)<40))return;placed.push({n:name,p:mp});
+      let a=Math.atan2(best[3].y-best[2].y,best[3].x-best[2].x)*180/Math.PI;if(a>90)a-=180;if(a<-90)a+=180;
+      RL.addLayer(L.marker(mid,{interactive:false,icon:L.divIcon({className:'',iconSize:[0,0],html:'<div class="rlbl" style="transform:translate(-50%,-50%) rotate('+a.toFixed(1)+'deg)">'+esc(name)+'</div>'})}));n++})}}
+map.on('moveend',()=>{try{roadLabels()}catch(e){}});
 // ---------- wiring ----------
 $('min').onclick=()=>{const p=$('panel');p.classList.toggle('min');$('min').textContent=p.classList.contains('min')?'+':'−'};
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')search()});$('q').addEventListener('change',search);
