@@ -1,17 +1,17 @@
-# Status 2026-12-05 16:38 IST
+﻿# Status 2026-12-05 17:08 IST
 
 NEEDS YOU: 667 Mayfield plots that lie inside Nirvana's licence boundary were removed at 15:10 (ID 69 rule). Keep that, or restore them? Undo: git checkout a1607a6 -- mayfield_garden_full.json
 NEEDS YOU: no trained model so far beats leaving the plots where they are on "within 1 m" (30% of blocks before the model, 21-25% after). Until one does, I will NOT re-run placement on the site even if a round is "promoted". Reply "re-run anyway" to change that.
 
 ## 1. TRAINING
-- Running: yes. v10_loop PID 18040, trainer PID 21092, GPU 48-99%, 4.3 GB used. Running since 11:24.
+- Running: yes. v10_loop PID 18040, trainer PID 21092, GPU 100%, 4.3 GB used. Running since 11:24.
 - Restarts today: 1. The PC was shut down cleanly at 03:30 (SYSTEM/winlogon power-off, event 1074, reason 0x500ff). It came back on at 10:24, and training resumed from its checkpoint at 11:24.
-- Round r03 (resnet18, 60 epochs, ±8 m): fold 13 of 16 (dlf_phase5), epoch 58/60. Three folds left (malibu_town, south_city1, sushant_lok1) at about 20 min each, so r03 should finish about 17:40.
+- Round r03 (resnet18, 60 epochs, +-8 m): fold 15 of 16 (south_city1), epoch 33/60. One fold left after it (sushant_lok1, about 20 min), so r03 should finish about 17:35.
 - Gold in r03: 16 colonies, 1,764 blocks. Greenwood (added 13:10) and Rosewood (newest, 77 blocks / 1,169 checked plots, added 15:08) join in r04. r04 starts automatically after r03.
 - Last rounds. All are leave-one-colony-out, with a block-weighted median:
   - r01: median 1.67 m, within 1 m 22.8%, within 2 m 57.1%. Promoted: yes, and it is the current best.
   - r02: median 1.63 m, within 1 m 24.5%, within 2 m 57.7%. Promoted: no (old rule). Its final weights were not saved.
-  - r03 (partial, 12 of 16 colonies): median 1.90 m, within 1 m 20.1%, within 2 m 50.7%. On the same 12 colonies, r01 got 1.67 m / 23.2% and r02 got 1.63 m / 25.7% (no move: 1.83 m / 29.1%), so r03 will very likely be "not promoted".
+  - r03 (partial, 14 of 16 colonies): median 2.10 m, within 1 m 19.3%, within 2 m 48.5%. On the same 14 colonies, r01 got 1.78 m / 22.6% and r02 1.92 m / 24.8% (no move: 1.95 m / 28.7%), so r03 will very likely be "not promoted".
 
 ## 2. ACCURACY
 - Best model: r01 (promoted 4 Dec 23:28). Over 16 gold colonies and 1,764 blocks:
