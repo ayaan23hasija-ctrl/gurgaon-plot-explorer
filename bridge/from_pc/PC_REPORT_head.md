@@ -1,4 +1,7 @@
-﻿NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
+﻿## 2026-12-05 23:37 - check-in: no new ID; r04 folds all done; final model training; STATUS_3 pushed
+- r04 PID 20448 / trainer 1440, GPU 99%. Last folds: south_city1 median 1.88 m (no move 1.14), within 1 m 19% (46%); sushant_lok1 1.46 m (1.82), 31% (29%).
+- r04 summary: within 1 m 32.4% vs 39.0% no move, within 2 m 69.8% vs 69.1%, red recall@20 40.7%. Final model epoch 21/40, done about 23:44; probably not promoted (within 1 m dropped). No site changes.
+NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
 NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 23-25% after), so I am not re-running placement on the site. Reply "re-run anyway" to change that.
 ## 2026-12-05 23:07 - check-in: no new ID; r04 training OK (fold 17/17); STATUS_3 pushed
 - r04 PID 20448 / trainer 1440, GPU 100%. New folds: dlf_phase5 median 2.39 m (no move 1.48), within 1 m 5% (26%), 38 blocks; malibu_town 1.85 m (2.28), 23% (25%), 102 blocks.
@@ -55,6 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
   - Fills: 8 from Jatin's own map-read numbers (map_no_suggest, "ns":"map label (Jatin file)") and 3 by row sequence ("ns":"sequence"). No fill reuses a number in its block.
   - Most empty: B018 26, B061 20, B100 20, B057 19, B092 18, B034 18, B059 15, B095 15, B014 14, B032 14.
   - Jatin's audit already read the georeferenced rosewood map and found numbers for only 8 of these plots, so the plan does not print them. A fresh OCR pass would not add much.
-  - List: coverage\id82_rosewood\rosewood_unnumbered.csv.
-- **Site names cleaned:** OCR junk such as "COMMU COMMERCIAL ( OMMUNITY..." is replaced with plain names: Senior Secondary School, Primary School, Nursery School, Creche, Nursing Home, Commercial Complex x2, Park, Green Belt, Open Space.
-- **Overlaps, with Rosewood (checked) winning:** Nirvana lost 207 duplicate plots, Uppal 178, Mayfield 5.
