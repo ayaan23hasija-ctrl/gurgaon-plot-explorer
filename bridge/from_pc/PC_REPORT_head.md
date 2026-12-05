@@ -1,5 +1,9 @@
 ﻿NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
 NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 23-25% after), so I am not re-running placement on the site. Reply "re-run anyway" to change that.
+## 2026-12-05 22:10 - check-in: no new ID; PC powered off 21:29, training RESTARTED 22:07; STATUS_3 pushed
+- The PC was powered off cleanly at 21:29 (SYSTEM via winlogon, event 1074, reason 0x500ff), the same pattern as 03:30, and was back on at 21:32. r04 stopped at dlf_phase3 epoch 21. Restarted v10_loop at 22:07 (PID 20448, trainer 1440); it resumed from the checkpoint and the GPU is at 99%. 38 min were lost.
+- New fold before the stop: dlf_phase2 median 1.84 m (no move 2.34), within 1 m 18% (17%). r04 ETA is now about 00:45. No site changes.
+- To keep the PC from switching off: Control Panel > Power Options > "Choose what the power buttons do" > When I press the power button = Do nothing / Sleep, and do not use Shut down from the lock screen. Event 1074 here means a manual or power-button shutdown, not Windows Update.
 ## 2026-12-05 21:06 - check-in: no new ID; r04 training OK (fold 12/17); STATUS_3 pushed
 - r04 PID 21928, GPU 98%. New folds: S9A median 0.93 m (no move 0.71), within 1 m 59% (71%); dlf_phase1 1.57 m (1.95), 28% (17%), 206 blocks. Now on dlf_phase2, epoch 3/40. ETA about 23:30 (DLF folds are bigger). No site changes.
 ## 2026-12-05 20:38 - check-in: no new ID; r04 training OK (fold 10/17); STATUS_3 pushed
@@ -44,17 +48,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 - **House numbers: 11 of 341 empty filled, 330 still empty in 32 blocks.**
   - Fills: 8 from Jatin's own map-read numbers (map_no_suggest, "ns":"map label (Jatin file)") and 3 by row sequence ("ns":"sequence"). No fill reuses a number in its block.
   - Most empty: B018 26, B061 20, B100 20, B057 19, B092 18, B034 18, B059 15, B095 15, B014 14, B032 14.
-  - Jatin's audit already read the georeferenced rosewood map and found numbers for only 8 of these plots, so the plan does not print them. A fresh OCR pass would not add much.
-  - List: coverage\id82_rosewood\rosewood_unnumbered.csv.
-- **Site names cleaned:** OCR junk such as "COMMU COMMERCIAL ( OMMUNITY..." is replaced with plain names: Senior Secondary School, Primary School, Nursery School, Creche, Nursing Home, Commercial Complex x2, Park, Green Belt, Open Space.
-- **Overlaps, with Rosewood (checked) winning:** Nirvana lost 207 duplicate plots, Uppal 178, Mayfield 5.
-  - **Please check:** the same resolver run also removed **667 Mayfield plots** that lie inside Nirvana's licence boundary. This is the ID 69 boundary rule; the Nirvana boundary was added in ID 78. This is the "Mayfield vs Nirvana 791" double I asked you about at 14:30.
-  - To undo only that: restore mayfield_garden_full.json from a1607a6 (git checkout a1607a6 -- mayfield_garden_full.json).
-  - All removals are logged in coverage\OVERLAP_RESOLVED.csv. 841 covered-vs-covered pairs are left that no rule decides.
-- **Gold:** gold_v10\GOLD_INDEX_v12.md = v11 + Rosewood. Only fixed=1 plots count as gold; the 2 red duplicates are excluded. Note that Greenwood counted all plots, but for Rosewood nobody said that fixed=0 is accepted.
-  - v10_build "RWC" gives 77 blocks, 1,169 plots, median shift 0.67 m, 93.5% within 2 m. blocks_RWC.pkl is in v10\data, so the next ID 53 round trains with it automatically.
-  - Backup: v10_build_backup_id82.py.
-- **QGIS label style:** noted for every future pack (yellow bold numbers with a black halo). No pack was sent in this ID.
-- **Also pushed:** the chat's 15:02 index.html (apartments blue #2f7bff); it matches site_fix and keeps dlf_streets.
-- ID 53 training is still running (v10_loop PID 18040). Still open: ID 80 (register the other realbetter maps), ID 79a (front road width), ID 81 (site-name cleanup for the other areas, DLF 2 N-13 school).
-## 2026-12-05 14:45 - ID 81 handled: DLF street + house_no (pushed a78fdfd)
