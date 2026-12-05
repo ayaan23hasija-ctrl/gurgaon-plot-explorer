@@ -1,5 +1,7 @@
 ﻿NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
 NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 23-25% after), so I am not re-running placement on the site. Reply "re-run anyway" to change that.
+## 2026-12-05 20:08 - check-in: no new ID; r04 training OK (fold 9/17); STATUS_3 pushed (e0aa27f)
+- r04 PID 21928, GPU 99%. New fold: S42 median 1.48 m (no move 1.42), within 1 m 26% (38%). Now on S45, epoch 28/40. ETA still about 23:10. No site changes.
 ## 2026-12-05 19:40 - check-in: no new ID; r04 training OK (fold 8/17); STATUS_3 pushed
 - r04 PID 21928, GPU 19-99%. New fold: S27_28 median 0.82 m (no move 0.82), within 1 m 57% (63%). Now on S42, epoch 21/40. ETA still about 23:10. No site changes.
 ## 2026-12-05 19:10 - check-in: no new ID; r04 training OK (fold 6/17); STATUS_3 pushed
@@ -56,5 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
   - index.html now loads it and sets `street`/`house_no` on those plots, so the popup shows "A-29/18, DLF Phase 1" and the "a29/18" search finds the house by street.
   - The same 2-line change is in site_fix\index.html. Please keep it when the chat rewrites index.html: the `pid:p.plot_id` in norm(), and the dlf_streets.json fetch before index.json.
   - Smoke-tested in headless Edge: the page loads, the area list fills, and there are no script errors.
-- **Front street rule:** a plot gets a street only when the road nearest its outline (within 15 m) is a street-type name (A-29, L14, U-35, Lane D11, "Road Number S27"), using the Mac roads layers.
-  - If both sides of a street carry the same numbers, the side with fewer numbers faces another road and loses the street. That dropped 162 plots in DLF 1 and 437 in DLF 2.
