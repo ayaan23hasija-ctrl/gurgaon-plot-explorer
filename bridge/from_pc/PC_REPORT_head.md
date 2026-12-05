@@ -1,4 +1,8 @@
-﻿## 2026-12-06 01:10 - check-in: no new ID; r05 fold 1 done, back to normal speed; STATUS_3 pushed
+﻿## 2026-12-06 01:38 - check-in: no new ID; r05 training OK (fold 2/17 Rosewood, epoch 22/40); STATUS_3 pushed
+- r05 PID 12072 (loop 20448), GPU 100%, 5.1 GB, 87-88 s per epoch. ETA still about 17:00 on 6 Dec. No site changes.
+NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
+NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
+## 2026-12-06 01:10 - check-in: no new ID; r05 fold 1 done, back to normal speed; STATUS_3 pushed
 - r05 PID 12072 (loop 20448), GPU 100%. Greenwood fold: median 1.39 m (no move 0.97), within 1 m 32% (51%), red recall@20 37.5%. Now on Rosewood, epoch 2/40, about 85 s per epoch again (the game has stopped).
 - ETA about 17:00 on 6 Dec. No site changes.
 NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
@@ -54,7 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 - ID 53 r03 is on fold 12 of 16 (dlf_phase4, epoch 26/60). PID 18040, GPU at 99%. r03 should finish about 17:30.
 - r03 is worse than r02 on the 11 colonies done so far: median 1.90 m vs 1.63 m, within 1 m 20.6% vs 26.7%. It will very likely not be promoted. r04 (with Greenwood and Rosewood) starts after it.
 - No site changes in this run. Still open: ID 80, ID 79a, ID 81 site names, ID 76 B4.
-## 2026-12-05 15:55 - ID 83/84: STATUS_3.md live (88e0e94); standing orders wired in; promotion rule in the trainer
-- **STATUS_3.md** is in bridge\from_pc with the 3 sections (TRAINING / ACCURACY / GITHUB) and is pushed. It will be overwritten and pushed every run. Numbers come from tools\status3_id83.py, which writes coverage\status3_numbers.json.
-- **pc_next_check.ps1:** every run now appends PC_STANDING_ORDERS.md to the claude prompt, plus step 8 (check training, write STATUS_3, push). Backup: pc_next_check_backup_id83.ps1. A parse check passed.
-- **v10_train.py:** every round now trains and saves its final model. It is promoted only by the standing rule: lower block-weighted median, within 1 m equal or higher, and no colony worse by more than 0.3 m, compared on the colonies both rounds share. The log is models_v10\promotion_log.txt. Backup: v10_train_backup_id83.py. The change takes effect from r04; r03 (already running) keeps the old rule.
