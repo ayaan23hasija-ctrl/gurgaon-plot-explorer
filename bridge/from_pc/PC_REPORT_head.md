@@ -1,4 +1,16 @@
-﻿# PC report (newest first; local copy because Drive is not mounted. Older entries: bridge_logs\PC_REPORT_bak_0536.md)
+﻿NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
+NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 23-25% after), so I am not re-running placement on the site. Reply "re-run anyway" to change that.
+## 2026-12-05 15:55 - ID 83/84: STATUS_3.md live (88e0e94); standing orders wired in; promotion rule in the trainer
+- **STATUS_3.md** is in bridge\from_pc with the 3 sections (TRAINING / ACCURACY / GITHUB) and is pushed. It will be overwritten and pushed every run. Numbers come from tools\status3_id83.py, which writes coverage\status3_numbers.json.
+- **pc_next_check.ps1:** every run now appends PC_STANDING_ORDERS.md to the claude prompt, plus step 8 (check training, write STATUS_3, push). Backup: pc_next_check_backup_id83.ps1. A parse check passed.
+- **v10_train.py:** every round now trains and saves its final model. It is promoted only by the standing rule: lower block-weighted median, within 1 m equal or higher, and no colony worse by more than 0.3 m, compared on the colonies both rounds share. The log is models_v10\promotion_log.txt. Backup: v10_train_backup_id83.py. The change takes effect from r04; r03 (already running) keeps the old rule.
+- **Training:** PID 18040 / 21092, r03 fold 9/15 (dlf_phase2, epoch 47/60), ETA about 17:45. Greenwood and Rosewood join in r04.
+  - Leave-one-colony-out results so far: r01 median 1.67 m, within 1 m 22.8%; r02 1.63 m, 24.5%.
+  - r03 partial (9 colonies) is worse than r02 on the same colonies: 1.48 m vs 1.36 m.
+  - Before the model, the same blocks score 1.82 m and 30.2% within 1 m.
+- The PC_NEXT.md header says ID 84, but the file has no ID 84 section; it ends inside ID 83 item 5 ("...inside Nirvana's"). I treated 84 as the ID 83 urgent block. If 84 was meant to be a separate job, please re-send it.
+- Still open: ID 80 (register the other realbetter maps), ID 79a (front road width), ID 81 site-name cleanup / N-13 school, ID 76 B4 (GMDA drafts).
+# PC report (newest first; local copy because Drive is not mounted. Older entries: bridge_logs\PC_REPORT_bak_0536.md)
 ## 2026-12-05 15:35 - ID 82 done: Rosewood City (Jatin) is live as CHECKED (pushed 8c3c013)
 - **What is live:** rosewood_city_full.json now holds Jatin's **1,361 plots**: all red=0, and 1,274 carry chk=1 (fixed=1). It also has his 157 roads and 47 sites, plus 134 road areas from the Mac pack (Jatin's file has none; there are no apartments in either). It replaces the 1,242-plot Mac draft, whose backup is coverage\rosewood_city_full_before_id82.json. index.json now says status "checked". The /gpt/ copy was rebuilt too.
 - **The 2 red plots were NOT published.** Both are stacked duplicate copies that Jatin marked "delete": P96_1998-B211 (copy of g33782) and B212 (copy of g33792). Both lack a plot number.
@@ -46,15 +58,3 @@
   - Each filled plot carries "ns":"brochure OCR". The remaining 4,664 have no readable or consistent end labels. Unchecked plots stay red.
   - Tools: tools\ocr_labels_id80.py, number_rows_id80.py, patch_numbers_id80.py. Backup: ready_v2\palam_vihar_likely\*_website_pre_id80.geojson.
 - **The other slugs are not done yet.** The OCR needs each brochure registered to the plots first. Today only Palam Vihar, Pataudi, S47 and S57 have that. The next step is to register uppal-southend, sector-52, mayfield-garden, vatika-2/4 and sector-51 (cov_id60 config needs legend boxes), and the same for the new-colony maps.
-
-| slug | downloaded | numbers filled | built |
-|---|---|---|---|
-| Palam Vihar (orion) | had it | 628 / 5,292 | already built |
-| uppal-southend, sector-52, mayfield-garden, vatika-2, vatika-4, sector-51 | had them | not yet | already built |
-| vatika-1/3/5, sushant-lok-2/3/4, emerald-floors, dlf-alameda, raheja, vipul-world, anant-raj-estate, bptp-amstoria, saraswati-vihar, sector-29/7/34, udyog-vihar, south-city-2, dharuhera, manesar, sohna-masterplan | had them | - | not yet |
-
-- **ID 79b doubled outlines (Greenwood / S45): fixed.** sector_45_checked held 373 exact copies of Jatin's Greenwood plots: same area, about 1 m apart, 93% overlap, from blocks P74_2010 = the Greenwood licence. They were removed from S45 under the ID 71 rule that Greenwood wins. The rows are logged in OVERLAP_RESOLVED.csv; backup: coverage\sector_45_checked_before_id79.json.
-- **Other doubles still on the site. Please decide.** Neither rule decides these, because both copies come from checked or covered packs:
-  - Sector 21 vs Sector 22: both checked, 1,002 plots.
-  - Mayfield vs Nirvana: 791 plots.
-  - Mayfield vs Sector 51: 673 plots.
