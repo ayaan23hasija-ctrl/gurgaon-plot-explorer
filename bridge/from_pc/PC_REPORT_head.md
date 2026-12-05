@@ -1,5 +1,8 @@
 ﻿NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
 NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 23-25% after), so I am not re-running placement on the site. Reply "re-run anyway" to change that.
+## 2026-12-05 23:07 - check-in: no new ID; r04 training OK (fold 17/17); STATUS_3 pushed
+- r04 PID 20448 / trainer 1440, GPU 100%. New folds: dlf_phase5 median 2.39 m (no move 1.48), within 1 m 5% (26%), 38 blocks; malibu_town 1.85 m (2.28), 23% (25%), 102 blocks.
+- Now on south_city1 (last fold), epoch 15/40. Folds end about 23:15; final model + promotion decision about 00:00. No site changes.
 ## 2026-12-05 22:40 - check-in: no new ID; r04 training OK (fold 15/17); STATUS_3 pushed
 - r04 PID 20448 / trainer 1440, GPU 100%, running since the 22:07 restart. New folds: dlf_phase3 median 2.75 m (no move 2.74), within 1 m 9% (11%), 242 blocks; dlf_phase4 1.99 m (1.83), 18% (30%), 111 blocks.
 - Now on dlf_phase5, epoch 17/40. ETA about 00:00 including the final model. No site changes.
@@ -55,6 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
   - List: coverage\id82_rosewood\rosewood_unnumbered.csv.
 - **Site names cleaned:** OCR junk such as "COMMU COMMERCIAL ( OMMUNITY..." is replaced with plain names: Senior Secondary School, Primary School, Nursery School, Creche, Nursing Home, Commercial Complex x2, Park, Green Belt, Open Space.
 - **Overlaps, with Rosewood (checked) winning:** Nirvana lost 207 duplicate plots, Uppal 178, Mayfield 5.
-  - **Please check:** the same resolver run also removed **667 Mayfield plots** that lie inside Nirvana's licence boundary. This is the ID 69 boundary rule; the Nirvana boundary was added in ID 78. This is the "Mayfield vs Nirvana 791" double I asked you about at 14:30.
-  - To undo only that: restore mayfield_garden_full.json from a1607a6 (git checkout a1607a6 -- mayfield_garden_full.json).
-  - All removals are logged in coverage\OVERLAP_RESOLVED.csv. 841 covered-vs-covered pairs are left that no rule decides.
