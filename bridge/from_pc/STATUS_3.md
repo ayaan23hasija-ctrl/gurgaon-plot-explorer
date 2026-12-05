@@ -1,4 +1,4 @@
-# Status 2026-12-06 03:10 IST
+# Status 2026-12-06 03:37 IST
 
 NEEDS YOU: 667 Mayfield plots that lie inside Nirvana's licence boundary were removed at 15:10 (ID 69 rule). Keep that, or restore them? Undo: git checkout a1607a6 -- mayfield_garden_full.json
 NEEDS YOU: r04 was PROMOTED by the standing rule (it beats r01), but it still does worse than leaving the plots where they are on "within 1 m" (27.7% vs 30.2% on the same 1,764 blocks). So I did NOT re-run placement on the site. Reply "re-run anyway" to change that.
@@ -10,14 +10,15 @@ NEEDS YOU: r04 was PROMOTED by the standing rule (it beats r01), but it still do
 - Round r05 (resnet50, 40 epochs, batch 32) started 23:43.
   - Fold 1/17 (Greenwood): median 1.39 m (no move 0.97), within 1 m 32% (51%), bad blocks caught (top 20%) 37.5%.
   - Fold 2/17 (Rosewood), done 02:02: median 1.44 m (no move 0.67), within 1 m 30% (71%), bad blocks caught (top 20%) 0% (top 30%: 60%).
-  - Now on fold 3/17 (S17), epoch 38/40 (03:05), about 90 s per epoch. ETA about 17:00 on 6 Dec, including the final model.
+  - Fold 3/17 (S17), done 03:08: median 1.48 m (no move 1.44), within 1 m 32% (31%), bad blocks caught (top 20%) 40%.
+  - Now on fold 4/17 (S21_22), epoch 18/40 (03:35), about 88 s per epoch. ETA about 17:00 on 6 Dec, including the final model.
 - Gold: 18 colonies, 1,900 blocks (newest: Rosewood, added 5 Dec 15:08).
 - Last rounds. All are leave-one-colony-out, block-weighted, on the same 16 colonies / 1,764 blocks (no move: 1.82 m, 30.2%):
   - r01: 1.67 m, within 1 m 22.8%. Promoted 4 Dec.
   - r02: 1.63 m, 24.5%. Not promoted (old rule).
   - r03: 1.90 m, 18.7%. Not promoted.
   - r04 (resnet18, red weight 2, TTA 8): 1.57 m, 27.7%. PROMOTED 5 Dec 23:42.
-  - r05: running. So far it is worse than no move on both folds done.
+  - r05: running. Worse than no move on Greenwood and Rosewood; about even on S17.
 
 ## 2. ACCURACY
 - Best model: r04 (promoted 5 Dec 23:42). Leave-one-colony-out over 18 gold colonies (each colony counted once):
@@ -35,5 +36,5 @@ NEEDS YOU: r04 was PROMOTED by the standing rule (it beats r01), but it still do
 ## 3. GITHUB
 - Last site push: 5 Dec 15:10, commit 8c3c013: Rosewood City checked. Since then there have been only bridge/status commits.
 - Live check: not re-run, because the site has not changed. The last full headless check (5 Dec 14:45) passed: the page loads, clicks work, and the 3 searches work.
-- Pushed today (6 Dec): status updates only (00:10, 00:40, 01:10, 01:38, 03:10).
+- Pushed today (6 Dec): status updates only (00:10, 00:40, 01:10, 01:38, 03:10, 03:37).
 - Next push: status every 30 min. The site changes only when a model beats "no move" on within 1 m (or you reply "re-run anyway"), or when new PC_NEXT work arrives.
