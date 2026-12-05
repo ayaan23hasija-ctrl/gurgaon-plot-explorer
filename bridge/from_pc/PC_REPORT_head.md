@@ -1,5 +1,7 @@
 ﻿NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
 NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 23-25% after), so I am not re-running placement on the site. Reply "re-run anyway" to change that.
+## 2026-12-05 19:40 - check-in: no new ID; r04 training OK (fold 8/17); STATUS_3 pushed
+- r04 PID 21928, GPU 19-99%. New fold: S27_28 median 0.82 m (no move 0.82), within 1 m 57% (63%). Now on S42, epoch 21/40. ETA still about 23:10. No site changes.
 ## 2026-12-05 19:10 - check-in: no new ID; r04 training OK (fold 6/17); STATUS_3 pushed
 - r04 PID 21928, GPU 99%. New folds: S21 1.28 m (no move 1.25), within 1 m 41% (35%); S22 1.08 m (1.09), 45% (41%); S23 1.14 m (0.78), 37% (66%). ETA moved to about 23:10 (folds take ~19-20 min). No site changes.
 ## 2026-12-05 18:40 - check-in: no new ID; r04 training OK (fold 4/17); STATUS_3 pushed
@@ -56,5 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
   - Smoke-tested in headless Edge: the page loads, the area list fills, and there are no script errors.
 - **Front street rule:** a plot gets a street only when the road nearest its outline (within 15 m) is a street-type name (A-29, L14, U-35, Lane D11, "Road Number S27"), using the Mac roads layers.
   - If both sides of a street carry the same numbers, the side with fewer numbers faces another road and loses the street. That dropped 162 plots in DLF 1 and 437 in DLF 2.
-  - Where the same street + number appeared twice (30 plan numbers), only the plot nearest the road keeps the street.
-- **Numbers filled (number_source "sequence"): 142 in DLF 1 only.**

@@ -1,1 +1,1 @@
-﻿2026-12-05T19:10:00+05:30 | check-in: no new ID; ID 53 r04 fold 6/17 (PID 18040/21928), ETA 23:10; STATUS_3 pushed | NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary removed at 15:10 - keep or restore? (bridge\from_pc\STATUS_3.md)
+﻿2026-12-05T19:36:34+05:30 | check-in: no new ID; ID 53 r04 fold 8/17 (S42), PID 21928, ETA 23:10; STATUS_3 pushed | NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
