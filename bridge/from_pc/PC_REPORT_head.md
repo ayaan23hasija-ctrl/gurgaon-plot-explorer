@@ -1,5 +1,7 @@
 ﻿NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
 NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 23-25% after), so I am not re-running placement on the site. Reply "re-run anyway" to change that.
+## 2026-12-05 21:06 - check-in: no new ID; r04 training OK (fold 12/17); STATUS_3 pushed
+- r04 PID 21928, GPU 98%. New folds: S9A median 0.93 m (no move 0.71), within 1 m 59% (71%); dlf_phase1 1.57 m (1.95), 28% (17%), 206 blocks. Now on dlf_phase2, epoch 3/40. ETA about 23:30 (DLF folds are bigger). No site changes.
 ## 2026-12-05 20:38 - check-in: no new ID; r04 training OK (fold 10/17); STATUS_3 pushed
 - r04 PID 21928, GPU 99%. New fold: S45 median 0.99 m (no move 1.38), within 1 m 51% (35%) - the model's best fold so far. Now on S9A, epoch 34/40. 9 folds together: 1.16 m vs 1.25 m, within 1 m 42% vs 47%. ETA still about 23:10. No site changes.
 ## 2026-12-05 20:08 - check-in: no new ID; r04 training OK (fold 9/17); STATUS_3 pushed (e0aa27f)
@@ -56,5 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 - **Also pushed:** the chat's 15:02 index.html (apartments blue #2f7bff); it matches site_fix and keeps dlf_streets.
 - ID 53 training is still running (v10_loop PID 18040). Still open: ID 80 (register the other realbetter maps), ID 79a (front road width), ID 81 (site-name cleanup for the other areas, DLF 2 N-13 school).
 ## 2026-12-05 14:45 - ID 81 handled: DLF street + house_no (pushed a78fdfd)
-- **What is live:** a new file `dlf_streets.json` maps plot_id to [street, house_no, "sequence" if filled]. It covers **3,280 DLF plots**: DLF 1 1,662, DLF 2 96, DLF 3 1,292, DLF 5 230.
-  - index.html now loads it and sets `street`/`house_no` on those plots, so the popup shows "A-29/18, DLF Phase 1" and the "a29/18" search finds the house by street.
