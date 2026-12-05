@@ -1,5 +1,35 @@
 ﻿# PC report (newest first; local copy because Drive is not mounted. Older entries: bridge_logs\PC_REPORT_bak_0536.md)
 
+## 2026-12-05 14:30 - ID 80 started; ID 79b part done; index.html 14:20 and 14:25 pushed (ea3001d, ef671ce, cb0b208)
+- **index.html:** the chat's 14:20 version (one shared canvas, click fix) and its 14:25 version (neat site outlines) are both pushed unchanged; each matched site_fix\index.html.
+- **ID 80 downloads: nothing new to download.** realbetter's sitemap lists exactly 75 Gurgaon maps. All 75 are already in coverage\pc_bundle_4dec\brochures, and each one is byte-identical in size to the full-size imagekit file (checked with a HEAD request per file). The list is in coverage\realbetter_5dec\gurgaon_maps.csv and the comparison in compare.csv.
+- **ID 80 house numbers, Palam Vihar: 628 of 5,292 plots now numbered (live).**
+  - Source: the orion palam-vihar-map.pdf. The PC now has an OCR engine: RapidOCR in a separate venv_ocr, so the training venv is untouched.
+  - What the map shows: it prints only the first and last number of each plot row. OCR found 1,437 such labels.
+  - Rule: a row is numbered only when the labels at its two ends differ by exactly (plots in the row - 1). Rows where two candidates claim the same numbers are dropped (23 rows).
+  - A visual check against the brochure matched every row I could read, direction included (coverage\id80_numbers\check_pv_a.png).
+  - Each filled plot carries "ns":"brochure OCR". The remaining 4,664 have no readable or consistent end labels. Unchecked plots stay red.
+  - Tools: tools\ocr_labels_id80.py, number_rows_id80.py, patch_numbers_id80.py. Backup: ready_v2\palam_vihar_likely\*_website_pre_id80.geojson.
+- **The other slugs are not done yet.** The OCR needs each brochure registered to the plots first. Today only Palam Vihar, Pataudi, S47 and S57 have that. The next step is to register uppal-southend, sector-52, mayfield-garden, vatika-2/4 and sector-51 (cov_id60 config needs legend boxes), and the same for the new-colony maps.
+
+| slug | downloaded | numbers filled | built |
+|---|---|---|---|
+| Palam Vihar (orion) | had it | 628 / 5,292 | already built |
+| uppal-southend, sector-52, mayfield-garden, vatika-2, vatika-4, sector-51 | had them | not yet | already built |
+| vatika-1/3/5, sushant-lok-2/3/4, emerald-floors, dlf-alameda, raheja, vipul-world, anant-raj-estate, bptp-amstoria, saraswati-vihar, sector-29/7/34, udyog-vihar, south-city-2, dharuhera, manesar, sohna-masterplan | had them | - | not yet |
+
+- **ID 79b doubled outlines (Greenwood / S45): fixed.** sector_45_checked held 373 exact copies of Jatin's Greenwood plots: same area, about 1 m apart, 93% overlap, from blocks P74_2010 = the Greenwood licence. They were removed from S45 under the ID 71 rule that Greenwood wins. The rows are logged in OVERLAP_RESOLVED.csv; backup: coverage\sector_45_checked_before_id79.json.
+- **Other doubles still on the site. Please decide.** Neither rule decides these, because both copies come from checked or covered packs:
+  - Sector 21 vs Sector 22: both checked, 1,002 plots.
+  - Mayfield vs Nirvana: 791 plots.
+  - Mayfield vs Sector 51: 673 plots.
+  - Nirvana vs Rosewood: 194 plots.
+  - Rosewood vs Uppal: 71 plots.
+  - Vatika 2 vs Vatika 4: 49 plots.
+  - Diagnostic tool: tools\diag_overlaps_id79.py.
+- **Still open:** ID 79a (per-plot front_road_width_m and facing, wrong width_m on inner roads; sector_45 plots carry w = 41-42 m) and ID 79c. ID 81 (DLF street + house_no) is next.
+- ID 53 training is still running (v10_loop PID 18040).
+
 ## 2026-12-05 13:55 - ID 76-78 handled (pushed: d691268, 83fdb8a, 3ddf659, b5eda2a, a0fff84, 031eb95)
 - **ID 77/78 index.html:** the chat's versions are pushed (13:35, 13:44 and 13:49 copies; each matched site_fix\index.html).
 - **ID 78 outlines:** boundaries.json now has **47 of 88 areas** (was 18). Methods: GMDA licence parcels for 21 areas (18 kept from ID 67, plus DLF 4, Nirvana and South City I at 91-94% of plots inside). OSM named polygons for 9: Sushant Lok I (the union of the 4 relations, 99% of plots inside), DLF Phase 2, Malibu Town, Sector 4, 5, 9, 9A, 14 and 40. Sector faces from OSM main roads for 17 sectors (10, 10A, 15 I/II, 17, 18 Ind, 22, 23, 27, 31-32A, 32-33-34, 38, 44, 45, 46, 52, 57).
@@ -28,33 +58,3 @@
   - **index.html change (also made in site_fix\index.html):** index.json entries with "extra":1 add their layers to an existing area, so a re-copy of site_fix keeps it.
   - After the overlap resolver re-ran (now also checking the live South City I data): 2,502 more duplicates removed, no ov flags.
 - **ID 70:**
-  - (1) site_fix index.html is pushed: orange dashed boundary, ChatGPT-site colours, area + house-number search.
-  - (2) Boundaries are unchanged. They are already one per colony from that colony's own licence parcels. No HSVP sector polygon is public (Planning_GMDA has no sector layer), so HSVP sectors get no boundary instead of a blob.
-  - (3) Commercial: GMDA layer 32 Commercial_plot gave 7,354 plots. Layer 33 is an identical copy. 1,071 named sites (name + plot no, e.g. "BOOTHS 1", else "SCO <no>") were added to 41 areas; 2,201 were already on the site; the other 4,081 are outside our areas. Most commercial: S55-56 225, S5 118, S31-32A 115, S45 111, S46 109. Zero commercial: the licence colonies (GMDA has commercial for HSVP sectors only), the 6 Mac colonies, Suncity, Vatika 2/4, South City I, Sushant Lok I. Table: coverage\id70_commercial.json.
-- **ID 74 numbers:** 18,209 of 72,332 site-file plots have no house number, in 44 areas. Biggest gaps: Palam Vihar 5,292 (all), 107/2010 1,486 (all), Uppal 1,308, S52 1,128, Vatika 2 1,072, 199/2008 841 (all), Mayfield 806, DLF Garden City 779, M1 773, Eden 679, Marbella 640, Astaire 636, 88/2010 636 (all). GMDA has no plot_no there; the brochures need OCR, and the PC has none. List: coverage\id71_73_result.json.
-- ID 53 is still training (r03_r18_e60_d8, PID 21092).
-
-## 2026-12-05 12:39 - ID 69 done: overlapping plots resolved, no plot on the site carries overlap=1 (pushed, commit cf57319)
-- **Push works now.** The push went through (d17ff06..cf57319), so the GitHub sign-in is in place. All earlier local commits (ID 63-68) are live too. The NEEDS YOU item about GitHub sign-in is cleared.
-- **Rule** (tools\resolve_overlaps.py): a pair is two plots from different areas that overlap by more than 20% of the smaller plot. The owner is decided in this order: (1) a checked colony always wins: site *_checked files plus local references for DLF 1-5, SL I, SC I, Malibu, S23, S46 and S57. (2) The area whose boundaries.json boundary contains the overlap wins. (3) The brochure version wins, and covered colonies count as brochure-built. (4) A covered colony wins over a pass-1 draft. (5) A green plot wins over a red one. (6) If still tied, the bigger draft wins.
-- **Result:** 21,276 pairs found; 13,853 duplicates removed from the losing area. Reasons: 5,822 boundary, 4,333 checked colony, 1,579 brochure, 1,050 covered over draft, 1,067 green over red, 2 bigger colony. Log: coverage\OVERLAP_RESOLVED.csv (copy in bridge\from_pc). No checked colony was touched.
-  - Biggest removals: S57 Part II -2,593 (kept in checked Sector 57); Sector 51 -2,282 (kept in Mayfield, inside its licence boundary); S81-85 113/2008 -1,393 (kept in Vatika 2/4); Nirvana -1,181 (kept in Mayfield/Rosewood); Ardee 1-9/1997 -1,155 (kept in Sector 52); S47 HSVP layout -1,049 (kept in Sector 47); S57 Part I A-C -854; Lic 74/2010 -825 (kept in Greenwood/S45); Mayfield -715; Uppal -419; Vatika 4 -405; Greenwood -376.
-  - Several drafts are now almost empty: S57 Part II 83 plots, Sector 49 2, Lic 74/2010 7, Ardee 34. They were mostly copies of covered or checked colonies.
-- **Left alone:** 1,874 pairs between two covered (unchecked) colonies where no boundary or brochure decides and both plots are red. Neither copy is deleted, and they carry no ov flag. "ov left" = 0 across all site files.
-- **To undo:** git revert cf57319 in site_repo. publish_site.py now skips plots listed in OVERLAP_RESOLVED.csv and runs the resolver after every publish. When the Mac versions of its 6 colonies arrive, the resolver runs again after they are published.
-- ID 53 training is still running (v10_loop PID 18040).
-
-## 2026-12-05 12:21 - ID 60 brochure: Palam Vihar (likely) (5308 plots; orionrealtors palam-vihar-map.pdf (https://www.orionrealtors.com/img/LICENSED%20COLONIES/palam-vihar-map.pdf))
-- Registration: residual 4.4 m after the global fit (ncc 0.555, ECC 0.687); block shifts to the brochure, median 3.0 m; typed 2290/5292, unclear 3002.
-- vs GMDA: +16 added from the brochure (no numbers yet), -0 removed (removed_plots layer), 95 school/commercial/green sites; overlap 702; red 5083.
-- Types (GMDA-typed / legend count): Type II (8.5x17.0 m) 652/1348, Type IV (14.5x30.0 m) 504/718, Type III (12.0x25.0 m) 414/785, Type II(b) (10.25x22.0 m) 335/710, Type I (5.0x11.0 m) 193/1071, Type II(c) (10.25x22.5 m) 76/141, Type II(i) (9.0x22.675 m) 63/24, Type II(k) (10.0x18.0 m) 19/26, Type V (16.75x40.0 m) 11/149, Type III(c) (9.0x25.0 m) 10/20, Type II(f) (7.53x17.0 m) 4/12, Type VII (20.0x50.0 m) 3/3, Type III(a) (9.5x25.0 m) 3/20, Type II(e) (10.25x21.0 m) 1/18, Type II(m) (10.48x24.5 m) 1/5, Type II(g) (10.48x17.0 m) 1/13. Check FAIL(brochure fit weak, kept red). Numbers still from GMDA (no OCR on the PC).
-NEEDS YOU: approve GitHub sign-in on the PC once (account ayaan23hasija-ctrl) so the PC can push. Open PowerShell and run: C:\plan2map_gpu\tools\mingit\cmd\git.exe -C C:\plan2map_gpu\site_repo push  and sign in in the browser window. 5 commits (ID 63-68) are waiting locally and go up with that push.
-## 2026-12-05 12:35 - ID 64-68 done locally; the push is still blocked; Palam Vihar brochure pass running
-- **Push:** still fails with "Cannot prompt because user interactivity has been disabled". Everything below is committed in site_repo and goes up with the first push. Commits: classic index.html (1110861), re-publish with all layers (5f9f530), boundaries (9d45418), plus the two from ID 63.
-- **ID 65/68 index.html:** copied the latest site_fix\index.html (12:01). The portal design is safe as v2.html, which is identical to the old index.html.
-- **ID 68 layers:** tools\publish_site.py now keeps every layer except removed_plots. Brochure school/commercial/green become layer "sites" with category school, commercial or park, so the site colours them. I re-published the 31 PC colonies (24,289 plots), and the 4 brochure colonies now carry 129 sites. from_mac\ready_web does not exist yet, so there were no Mac packs to publish.
-- **ID 66 downloads:** all 12 Orion PDFs downloaded to coverage\brochures_orion (DOWNLOAD_LOG.txt has sizes) and rendered to JPG in coverage\id60_work.
-  - The Palam Vihar map is a good colour plan: 26 plot types, legend total 5,346 vs GMDA 5,292.
-  - Its brochure pass is running detached: cov_id60.py --only palam_vihar, PID 19244, log bridge_logs\cov_id60.log. The config backup is id60_config_backup_id66.json.
-  - S52/Ardee, S33/48, S34 and the other Orion maps come next; they need legend boxes set up first.
-- **ID 67 boundaries:** site_repo\boundaries.json has 18 areas. Each boundary is the union of GMDA licence parcels (OneMap layer 1, 978 parcels, saved as coverage\gmda_layer1_licences.geojson). Each parcel belongs to one area only, and covered colonies take priority over drafts.
