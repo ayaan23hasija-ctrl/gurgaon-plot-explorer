@@ -1,5 +1,9 @@
 ﻿NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
 NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 23-25% after), so I am not re-running placement on the site. Reply "re-run anyway" to change that.
+## 2026-12-05 16:10 - check-in: no new ID; training OK; STATUS_3 pushed (2d89138)
+- ID 53 r03 is on fold 12 of 16 (dlf_phase4, epoch 26/60). PID 18040, GPU at 99%. r03 should finish about 17:30.
+- r03 is worse than r02 on the 11 colonies done so far: median 1.90 m vs 1.63 m, within 1 m 20.6% vs 26.7%. It will very likely not be promoted. r04 (with Greenwood and Rosewood) starts after it.
+- No site changes in this run. Still open: ID 80, ID 79a, ID 81 site names, ID 76 B4.
 ## 2026-12-05 15:55 - ID 83/84: STATUS_3.md live (88e0e94); standing orders wired in; promotion rule in the trainer
 - **STATUS_3.md** is in bridge\from_pc with the 3 sections (TRAINING / ACCURACY / GITHUB) and is pushed. It will be overwritten and pushed every run. Numbers come from tools\status3_id83.py, which writes coverage\status3_numbers.json.
 - **pc_next_check.ps1:** every run now appends PC_STANDING_ORDERS.md to the claude prompt, plus step 8 (check training, write STATUS_3, push). Backup: pc_next_check_backup_id83.ps1. A parse check passed.
@@ -54,7 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
   - Source: the orion palam-vihar-map.pdf. The PC now has an OCR engine: RapidOCR in a separate venv_ocr, so the training venv is untouched.
   - What the map shows: it prints only the first and last number of each plot row. OCR found 1,437 such labels.
   - Rule: a row is numbered only when the labels at its two ends differ by exactly (plots in the row - 1). Rows where two candidates claim the same numbers are dropped (23 rows).
-  - A visual check against the brochure matched every row I could read, direction included (coverage\id80_numbers\check_pv_a.png).
-  - Each filled plot carries "ns":"brochure OCR". The remaining 4,664 have no readable or consistent end labels. Unchecked plots stay red.
-  - Tools: tools\ocr_labels_id80.py, number_rows_id80.py, patch_numbers_id80.py. Backup: ready_v2\palam_vihar_likely\*_website_pre_id80.geojson.
-- **The other slugs are not done yet.** The OCR needs each brochure registered to the plots first. Today only Palam Vihar, Pataudi, S47 and S57 have that. The next step is to register uppal-southend, sector-52, mayfield-garden, vatika-2/4 and sector-51 (cov_id60 config needs legend boxes), and the same for the new-colony maps.
