@@ -1,4 +1,8 @@
-﻿## 2026-12-06 03:10 - check-in: no new ID; r05 training OK (fold 3/17 S17, epoch 38/40); STATUS_3 pushed
+﻿## 2026-12-06 03:37 - check-in: no new ID; r05 training OK (fold 4/17 S21_22, epoch 18/40); STATUS_3 pushed
+- r05 PID 12072 (loop 20448), GPU 99%, 6.0 GB, about 88 s per epoch. S17 fold: median 1.48 m (no move 1.44), within 1 m 32% (31%), red recall@20 40%. ETA still about 17:00 on 6 Dec. No site changes.
+NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
+NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
+## 2026-12-06 03:10 - check-in: no new ID; r05 training OK (fold 3/17 S17, epoch 38/40); STATUS_3 pushed
 - r05 PID 12072 (loop 20448), GPU 100%, 5.5 GB, about 90 s per epoch. Rosewood fold: median 1.44 m (no move 0.67), within 1 m 30% (71%), red recall@20 0% (@30 60%). ETA still about 17:00 on 6 Dec. No site changes.
 - The 02:05 and 02:35 scheduled check-ins did not run. There was no power or sleep event, and training was not affected.
 NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
@@ -54,7 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 - r04 (resnet18, 40 epochs, red_w 2, 18 gold colonies incl. Greenwood + Rosewood, 1,900 blocks) started 17:31, PID 21928, GPU 95%. ETA about 21:55. It is the first round judged by the standing promotion rule. No site changes this run.
 ## 2026-12-05 17:08 - check-in: no new ID; training OK; STATUS_3 pushed (e365800)
 - ID 53 r03 on fold 15 of 16 (south_city1, epoch 33/60), PID 18040, GPU 100%. ETA about 17:35, then r04 (with Greenwood + Rosewood) starts by itself.
-- r03 on 14 colonies: median 2.10 m, within 1 m 19.3% (r01 1.78 m / 22.6%, r02 1.92 m / 24.8%, no move 1.95 m / 28.7%). Will very likely not be promoted. No site changes this run.
-## 2026-12-05 16:39 - check-in: no new ID; training OK; STATUS_3 pushed (5c0bf96)
-- ID 53 r03 on fold 13 of 16 (dlf_phase5, epoch 58/60), PID 18040. ETA about 17:40, then r04 (with Greenwood + Rosewood) starts by itself.
-- r03 on 12 colonies: median 1.90 m, within 1 m 20.1% (r02 on the same: 1.63 m / 25.7%; no move 1.83 m / 29.1%). Will very likely not be promoted. No site changes this run.
