@@ -1,4 +1,9 @@
-﻿## 2026-12-05 23:37 - check-in: no new ID; r04 folds all done; final model training; STATUS_3 pushed
+﻿## 2026-12-06 00:10 - check-in: no new ID; r04 PROMOTED (rule) but site NOT re-run; r05 started; STATUS_3 pushed
+- r04 promoted 23:42: median 1.57 m vs r01 1.67, within 1 m 27.7% vs 22.8% (16 common colonies), no colony worse by >0.3 m. Still below no move (1.82 m but 30.2% within 1 m), so no placement re-run on the site.
+- r05 (resnet50, 40 ep) started 23:43, PID 12072, GPU 100%, ~55 min per fold, ETA about 16:30 on 6 Dec. No site changes.
+NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
+NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
+## 2026-12-05 23:37 - check-in: no new ID; r04 folds all done; final model training; STATUS_3 pushed
 - r04 PID 20448 / trainer 1440, GPU 99%. Last folds: south_city1 median 1.88 m (no move 1.14), within 1 m 19% (46%); sushant_lok1 1.46 m (1.82), 31% (29%).
 - r04 summary: within 1 m 32.4% vs 39.0% no move, within 2 m 69.8% vs 69.1%, red recall@20 40.7%. Final model epoch 21/40, done about 23:44; probably not promoted (within 1 m dropped). No site changes.
 NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
@@ -53,8 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 # PC report (newest first; local copy because Drive is not mounted. Older entries: bridge_logs\PC_REPORT_bak_0536.md)
 ## 2026-12-05 15:35 - ID 82 done: Rosewood City (Jatin) is live as CHECKED (pushed 8c3c013)
 - **What is live:** rosewood_city_full.json now holds Jatin's **1,361 plots**: all red=0, and 1,274 carry chk=1 (fixed=1). It also has his 157 roads and 47 sites, plus 134 road areas from the Mac pack (Jatin's file has none; there are no apartments in either). It replaces the 1,242-plot Mac draft, whose backup is coverage\rosewood_city_full_before_id82.json. index.json now says status "checked". The /gpt/ copy was rebuilt too.
-- **The 2 red plots were NOT published.** Both are stacked duplicate copies that Jatin marked "delete": P96_1998-B211 (copy of g33782) and B212 (copy of g33792). Both lack a plot number.
-- **House numbers: 11 of 341 empty filled, 330 still empty in 32 blocks.**
-  - Fills: 8 from Jatin's own map-read numbers (map_no_suggest, "ns":"map label (Jatin file)") and 3 by row sequence ("ns":"sequence"). No fill reuses a number in its block.
-  - Most empty: B018 26, B061 20, B100 20, B057 19, B092 18, B034 18, B059 15, B095 15, B014 14, B032 14.
-  - Jatin's audit already read the georeferenced rosewood map and found numbers for only 8 of these plots, so the plan does not print them. A fresh OCR pass would not add much.
