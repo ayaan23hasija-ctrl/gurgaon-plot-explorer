@@ -31,6 +31,7 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 .aptlbl{background:rgba(0,40,140,.85);color:#fff;border-radius:3px;font-size:11px;font-weight:600;padding:1px 5px;white-space:nowrap;transform:translate(-50%,-50%);width:auto!important;height:auto!important;pointer-events:none}
 .seg{display:flex;margin:0 0 8px;border:1px solid #c9ccd1;border-radius:6px;overflow:hidden}.seg button{flex:1;border:0;background:#fff;padding:6px 0;font:inherit;cursor:pointer}.seg button.on{background:#1f6feb;color:#fff}
 .chips2{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 8px}.chips2 button{border:1px solid #c9ccd1;background:#fff;border-radius:12px;padding:3px 8px;font:12px inherit;cursor:pointer}.chips2 button.on{background:#e7f0ff;border-color:#1f6feb;color:#0a4dbd}
+.albl{background:rgba(0,70,200,.85);color:#fff;border-radius:3px;font-size:11px;font-weight:600;padding:1px 6px;white-space:nowrap;transform:translate(-50%,-50%);width:auto!important;height:auto!important;pointer-events:none}.albl.acom{background:rgba(120,40,160,.85)}
 </style></head><body>
 <div id="map"></div>
 <div class="load" id="load"></div>
@@ -99,8 +100,10 @@ const CLEAN=s=>s.replace(/ Full$/,'');
 let types=new Set();
 const layers={};let shown=[];
 function addFeat(lst,f){lst.push(f);if(f.p.t)types.add(f.p.t)}
-const LST={roads:{color:'#9aa4b2',weight:2,opacity:.9,fill:false},road_areas:{color:'#9aa4b2',weight:.5,opacity:.6,fill:true,fillColor:'#9aa4b2',fillOpacity:.25},apartments:{color:'#005aff',weight:2,fill:false},removed_plots:null};
-function siteStyle(c){const com=/comm|shop|market|sco|office|hotel|petrol|fuel|mall/.test(c);return com?{color:'#8e44ad',weight:2,fill:false}:/park|green/.test(c)?{color:'#2ea043',weight:1.5,fill:false}:{color:'#d29922',weight:1.5,fill:false}}
+const LST={roads:{color:'#9aa4b2',weight:2,opacity:.9,fill:false},road_areas:{color:'#9aa4b2',weight:.5,opacity:.6,fill:true,fillColor:'#9aa4b2',fillOpacity:.25},apartments:{color:'#bf9cff',weight:2,fill:true,fillColor:'#bf9cff',fillOpacity:.08},removed_plots:null};
+const CCOL={commercial:'#38a4ff',apartments:'#bf9cff',education:'#ffbc69',health:'#55ded0',green:'#69d17b',worship:'#f2b4dc',other:'#e7c994'};
+function siteCat(c){c=c||'';return /comm|shop|market|sco|office|hotel|petrol|fuel|mall|booth/.test(c)?'commercial':/group housing|apartment|gh\b|flat/.test(c)?'apartments':/school|college|educ/.test(c)?'education':/health|hospital|dispens|clinic/.test(c)?'health':/park|green|open|play/.test(c)?'green':/temple|mosque|church|gurudwara|worship|relig/.test(c)?'worship':'other'}
+function siteStyle(c){const col=CCOL[siteCat(c)];return {color:col,weight:2,opacity:1,fill:true,fillColor:col,fillOpacity:.08}}
 const style=(ft)=>{const pl=ft&&ft.properties&&ft.properties.L;if(pl&&pl!=='plots'){const s=pl==='sites'?siteStyle(ft.properties.cat||''):LST[pl];if(s)return Object.assign({renderer:rend},s)}const o=ft&&ft.properties&&ft.properties.ov;return {color:o?'#ff3b30':'#ffffff',weight:o?1.6:1,opacity:.95,fill:$('fill').checked,fillColor:o?'#ff3b30':'#ffffff',fillOpacity:o?.3:.18,renderer:rend}};
 function popup(p,area){const u=$('unit').value;
   const rows=[['Area',area],['Block',p.b],['Plot type',p.t],['Size',p.a?fmt(p.a*U[u])+' '+UN[u]:''],['Dimensions',p.dims],['Corner plot',p.c?'Yes':''],['Park facing',p.pk?'Yes':''],['Front road',p.w?p.w+' m'+(p.rn?' · '+p.rn:''):''],['Facing',p.f],['Metro',p.mt?fmt(Math.round(p.mt))+' m'+(p.st?' · '+p.st:''):'']].filter(r=>r[1]);
@@ -129,7 +132,7 @@ async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown
 let BND=null,bndLayer=null;
 async function drawBoundary(sel){try{if(bndLayer){map.removeLayer(bndLayer);bndLayer=null}if(sel==='__all')return;
   if(!BND)BND=await fetch('boundaries.json').then(r=>r.ok?r.json():{}).catch(()=>({}));const g=BND[sel];if(!g)return;
-  bndLayer=L.geoJSON({type:'Feature',geometry:g,properties:{}},{style:()=>({color:'#1f6feb',weight:3,fill:false}),interactive:false}).addTo(map)}catch(e){}}
+  bndLayer=L.geoJSON({type:'Feature',geometry:g,properties:{}},{style:()=>({color:'#ff9f1a',weight:2.5,dashArray:'8 6',fill:false}),interactive:false}).addTo(map)}catch(e){}}
 function plotSearch(){const v=$('q').value.trim().toLowerCase();if(!v)return;const k=v.replace(/[^a-z0-9]/g,'');let hit=null;
   for(const nm of shown){layers[nm].eachLayer(l=>{if(hit)return;const n=String(l._p.n).toLowerCase();if(n===v||n.replace(/[^a-z0-9]/g,'')===k)hit=l})}
   if(!hit){busy('No plot '+v+' in this area');setTimeout(()=>busy(''),1800);return}
@@ -146,8 +149,8 @@ const COMM=/\b(mall|plaza|market|sco|commercial|business|office|offices|tech ?pa
 function addApt(s,geo){return; /* 5 Dec: user - no unverified boundaries or dots; societies come back only when outlines are verified from brochures */let l,drawn=!!geo;const com=COMM.test((s.name||'')+' '+(s.config_text||''))&&!/apartment|residen|home|floors|villa/i.test(s.config_text||'');s.kind2=com?'Commercial':'Apartment / group housing';if(geo){const col=com?'#8e44ad':'#005aff';l=L.geoJSON({type:'Feature',geometry:geo,properties:{}},{style:()=>({color:col,weight:2,fill:true,fillOpacity:0})}).getLayers()[0];0}else{l=L.circleMarker([s.lat,s.lng],{radius:5,color:'#005aff',weight:2,fillOpacity:0})}
   l.bindPopup(()=>aptPopup(s));if(drawn)APT.addLayer(l);const c=l.getBounds?l.getBounds().getCenter():l.getLatLng();aptIdx.push({geo,com,s,k:nrm(s.name),n:s.name,l,c});}
 fetch('apartments.json').then(r=>r.json()).then(D=>{
-  for(const c of (D.candidates||[])){if(!c.g)continue;const com=COMM.test(c.name||'');const col=com?'#8e44ad':'#005aff';const s={name:c.name,developer:c.developer,kind2:com?'Commercial':'Apartment / group housing'};
-   const l=L.geoJSON({type:'Feature',geometry:c.g,properties:{}},{style:()=>({color:col,weight:2,fill:true,fillOpacity:0})}).getLayers()[0];l.bindPopup(()=>aptPopup(s));APT.addLayer(l);
+  for(const c of (D.candidates||[])){if(!c.g)continue;const com=COMM.test(c.name||'');const col=com?'#8e44ad':'#32c5ed';const s={name:c.name,developer:c.developer,kind2:com?'Commercial':'Apartment / group housing'};
+   const l=L.geoJSON({type:'Feature',geometry:c.g,properties:{}},{style:()=>({color:col,weight:2,fill:true,fillColor:col,fillOpacity:.12})}).getLayers()[0];l.bindPopup(()=>aptPopup(s));l.bindTooltip(esc(c.name),{sticky:true});l.on('click',()=>{if(window._aptAct&&window._aptAct!==l)window._aptAct.setStyle({color:window._aptAct._col,weight:2,fillOpacity:.12});l.setStyle({color:'#ffe078',weight:3,fillOpacity:.16});window._aptAct=l});l._col=col;APT.addLayer(l);
    aptIdx.push({geo:c.g,com,s,k:nrm(c.name),n:c.name,l,c:l.getBounds().getCenter()})}const B={};for(const b of D.boundaries)(B[b.sid]=B[b.sid]||[]).push(b);const seen=new Set();
   for(const s of D.societies){const bs=B[s.id];if(bs&&bs.length){const main=bs.find(b=>/site|main|boundary/i.test(b.role||''))||bs[0];addApt(s,haOK(main.g,s.acres)?main.g:null)}else addApt(s,null);seen.add(nrm(s.name))}
 
@@ -172,6 +175,15 @@ function highlight(names){HL.clearLayers();hlNames=names;let ns=0,nc=0;
   $('leg').style.display='none';$('aptn').textContent=''}
 async function search(){try{return await search0()}catch(e){busy('')}}
 async function search0(){const v=$('q').value.trim();if(!v)return;const k=nrm(v);
+  // "DLF Phase 1 308", "dlf 1 308", "sector 45 1234", "S45 1234": area + plot number
+  if(!Object.keys(AREAS).some(n=>nrm(n)===k||nrm(n)===k.replace(/^s(\d)/,'sector$1')))
+  {const m=v.match(/^(.*?)[\s,#-]+(?:plot|house|no\.?|h\.?no\.?)?\s*([A-Za-z]?-?\d+[A-Za-z0-9\/-]*)$/i);
+   if(m&&m[1].trim()){const ak=nrm(m[1]).replace(/^s(\d)/,'sector$1').replace(/^dlf(\d)$/,'dlfphase$1');
+    const ar=Object.keys(AREAS).find(n=>nrm(n)===ak)||Object.keys(AREAS).find(n=>nrm(n).startsWith(ak))||Object.keys(AREAS).find(n=>ak.length>=3&&nrm(n).includes(ak));
+    if(ar){const pn=m[2].toLowerCase(),pk=pn.replace(/[^a-z0-9]/g,'');await ensure(ar);layerFor(ar);if(!map.hasLayer(layers[ar]))layers[ar].addTo(map);
+     let hit=null;layers[ar].eachLayer(l=>{if(hit||!l._p||l._p.L!=='plots')return;const n=String(l._p.n).toLowerCase();if(n===pn||n.replace(/[^a-z0-9]/g,'')===pk)hit=l});
+     if(hit){map.fitBounds(hit.getBounds(),{maxZoom:19});hit.setStyle({color:'#ffd400',weight:3});hit.openPopup();return}
+     busy('No plot '+m[2]+' in '+ar);setTimeout(()=>busy(''),2000);return}}}
   const ar=Object.keys(AREAS).find(n=>nrm(n)===k);if(ar){$('area').value=ar;await show(ar);return}
   let a=aptIdx.find(x=>x.k===k)||aptIdx.find(x=>x.k.startsWith(k))||(k.length>=3&&aptIdx.find(x=>x.k.includes(k)));
   if(a){HL.clearLayers();hlNames=[];const hl=drawApt(a);$('leg').style.display='block';$('aptn').textContent='';const b=hl.getBounds?hl.getBounds():null;if(b)map.fitBounds(b,{maxZoom:17});else map.setView(hl.getLatLng(),17);setTimeout(()=>hl.openPopup(),300);return}
@@ -192,7 +204,7 @@ map.on('moveend',autoShow);
 
 // ---------- Residential / Commercial filter ----------
 let KIND='all';const RON=new Set(['apt','plot','villa','bf','house']);
-function isCom(p){return p.L==='sites'&&/comm|shop|market|sco|office|hotel|petrol|fuel|mall/.test(p.cat)}
+function isCom(p){return p.L==='sites'&&siteCat(p.cat)==='commercial'}
 function visible(p){if(p.L==='plots'){if(KIND==='com')return false;if(KIND==='res'){const v=/villa/i.test(p.t||'');return v?RON.has('villa'):(RON.has('plot')||RON.has('bf')||RON.has('house'))}return true}
  if(p.L==='apartments')return KIND!=='com'&&(KIND==='all'||RON.has('apt'));
  if(p.L==='sites')return KIND==='all'||(KIND==='com'?isCom(p):!isCom(p));return KIND==='all'}
@@ -201,6 +213,22 @@ function applyKind(){for(const nm in layers){layers[nm].eachLayer(l=>{const p=l.
 document.querySelectorAll('#seg button').forEach(b=>b.onclick=()=>{KIND=b.dataset.k;document.querySelectorAll('#seg button').forEach(x=>x.classList.toggle('on',x===b));$('rchips').style.display=KIND==='res'?'flex':'none';applyKind()});
 document.querySelectorAll('#rchips button').forEach(b=>b.onclick=()=>{const r=b.dataset.r;RON.has(r)?RON.delete(r):RON.add(r);b.classList.toggle('on',RON.has(r));applyKind()});
 
+
+// apartment labels: "Apartment" at sector zoom (15-16), the name when zoomed further (17+)
+const ALBL=L.layerGroup().addTo(map);
+function aptLabels(){ALBL.clearLayers();const z=map.getZoom();if(z<15||!map.hasLayer(APT))return;const b=map.getBounds();let n=0;
+ for(const a of aptIdx){if(!a.c||!b.contains(a.c))continue;if(++n>200)break;if(typeof KIND!=='undefined'&&KIND==='com'&&!a.com)continue;if(typeof KIND!=='undefined'&&KIND==='res'&&a.com)continue;
+  const t=z>=17?a.n:(a.com?'Commercial':'Apartment');ALBL.addLayer(L.marker(a.c,{interactive:false,icon:L.divIcon({className:'albl'+(a.com?' acom':''),html:esc(t),iconSize:null})}))}}
+const _aptLabels=aptLabels;aptLabels=function(){_aptLabels();const z=map.getZoom();if(z<17)return;const b=map.getBounds();let n=0;
+ for(const nm in layers){if(!map.hasLayer(layers[nm]))continue;layers[nm].eachLayer(l=>{const p=l._p;if(!p||p.L!=='sites'||!isCom(p)||n>200)return;const c=l.getBounds?l.getBounds().getCenter():null;if(!c||!b.contains(c))return;n++;
+  ALBL.addLayer(L.marker(c,{interactive:false,icon:L.divIcon({className:'albl acom',html:esc(p.nm||'Commercial'),iconSize:null})}))})}};
+/* 5 Dec 12:55 user: no label boxes - names only on hover/click like the ChatGPT site */
+
+// keep the map fast and clickable: only areas near the screen stay on the map (others are re-added when you pan back)
+function cull(){const v=map.getBounds().pad(0.3);for(const nm of Object.keys(layers)){const lg=layers[nm];const want=shown.includes(nm)||AUTO.has(nm);if(!want)continue;const b=bbOf(nm);
+  const inView=!b||!(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth());
+  if(inView&&!map.hasLayer(lg))lg.addTo(map);else if(!inView&&map.hasLayer(lg))map.removeLayer(lg)}}
+map.on('moveend',()=>{try{cull()}catch(e){}});
 // ---------- wiring ----------
 $('min').onclick=()=>{const p=$('panel');p.classList.toggle('min');$('min').textContent=p.classList.contains('min')?'+':'−'};
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')search()});$('q').addEventListener('change',search);
