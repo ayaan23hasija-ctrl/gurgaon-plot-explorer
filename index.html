@@ -81,10 +81,11 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});
-const map=L.map('map',{preferCanvas:true,zoomControl:true}).setView([28.45,77.05],13);
+const rend=L.canvas({padding:.4,tolerance:2});
+const map=L.map('map',{preferCanvas:true,renderer:rend,zoomControl:true}).setView([28.45,77.05],13);
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers'}).addTo(map);
 const labels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19});
-const rend=L.canvas({padding:.4});
+
 const U={sqft:10.7639,m2:1,sqyd:1.19599},UN={sqft:'sq ft',m2:'sq m',sqyd:'sq yd'};
 // ---------- areas ----------
 const NAME={'4':'DLF Phase 4','sc1':'South City I','mt':'Malibu Town','sector23':'Sector 23','sector45':'Sector 45','sector46':'Sector 46','sector27':'Sector 27','sector28':'Sector 28','sector4':'Sector 4','sector9a':'Sector 9A','sector57':'Sector 57','sector17':'Sector 17','sector22':'Sector 22'};
@@ -129,7 +130,7 @@ function popup(p,area){const u=$('unit').value;const fc=facingOf(p,area);
   return '<div class="pp"><h3>'+esc(addrOf(p,area))+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+(r[1]==='@@AREA@@'?areaCell(p.a):esc(r[1]))+'</td></tr>').join('')+'</table><div class="n">'+(p.ov?'<b style="color:#d70015">Overlaps another colony\'s plot - being checked.</b><br>':'')+'Boundaries are approximate.</div></div>'}
 function layerFor(name){if(layers[name])return layers[name];
   const A=AREAS[name];const lg=L.layerGroup();
-  for(const f of A.feats){if(f.p.L==='removed_plots'||f.p.L==='road_areas')continue;if(f.p.L==='sites'&&siteCat(f.p.cat+' '+f.p.nm)==='other')continue;if(f.p.L==='plots'&&/sub.?station|electric|water works|sewage|stp\b|disposal|ess\b|utility|tube ?well|ugt|oht|pump/i.test(f.p.t+' '+f.p.nm))continue;if((f.p.L==='sites'||f.p.L==='apartments'||f.p.L==='plots')&&/park|green belt|^green$|open space|playground/.test((f.p.cat+' '+(f.p.L!=='plots'?f.p.nm:'')+' '+(f.p.L==='plots'?f.p.t:'')).toLowerCase()))continue;const isR=f.p.L==='roads';const l=L.geoJSON({type:'Feature',geometry:f.g,properties:{ov:f.p.ov?1:0,L:f.p.L,cat:f.p.cat}},{style,interactive:!isR}).getLayers()[0];l._p=f.p;if(isR){lg.addLayer(l);continue}if(f.p.L==='plots'){try{f.p._c=l.getBounds().getCenter()}catch(e){}}l.bindPopup(()=>f.p.L==='plots'?popup(f.p,name):(f.p.L==='sites'?sitePopup(f.p,name):'<div class="pp"><h3>'+esc(f.p.nm||f.p.cat||f.p.L)+'</h3><div class="n">'+esc(name)+'</div></div>'));l.on('click',()=>{if(shown.length>1&&hlNames[0]!==name)highlight([name])});lg.addLayer(l)}
+  const ordered=A.feats.filter(f=>f.p.L!=='plots').concat(A.feats.filter(f=>f.p.L==='plots'));for(const f of ordered){if(f.p.L==='removed_plots'||f.p.L==='road_areas')continue;if(f.p.L==='sites'&&siteCat(f.p.cat+' '+f.p.nm)==='other')continue;if(f.p.L==='plots'&&/sub.?station|electric|water works|sewage|stp\b|disposal|ess\b|utility|tube ?well|ugt|oht|pump/i.test(f.p.t+' '+f.p.nm))continue;if((f.p.L==='sites'||f.p.L==='apartments'||f.p.L==='plots')&&/park|green belt|^green$|open space|playground/.test((f.p.cat+' '+(f.p.L!=='plots'?f.p.nm:'')+' '+(f.p.L==='plots'?f.p.t:'')).toLowerCase()))continue;const isR=f.p.L==='roads';const l=L.geoJSON({type:'Feature',geometry:f.g,properties:{ov:f.p.ov?1:0,L:f.p.L,cat:f.p.cat}},{style,interactive:!isR}).getLayers()[0];l._p=f.p;if(isR){lg.addLayer(l);continue}if(f.p.L==='plots'){try{f.p._c=l.getBounds().getCenter()}catch(e){}}l.bindPopup(()=>f.p.L==='plots'?popup(f.p,name):(f.p.L==='sites'?sitePopup(f.p,name):'<div class="pp"><h3>'+esc(f.p.nm||f.p.cat||f.p.L)+'</h3><div class="n">'+esc(name)+'</div></div>'));l.on('click',()=>{if(shown.length>1&&hlNames[0]!==name)highlight([name])});lg.addLayer(l)}
   return layers[name]=lg}
 const loadEl=$('load');const busy=t=>{loadEl.textContent=t;loadEl.style.display=t?'block':'none'};
 async function ensure(name){const A=AREAS[name];if(A.file&&!A.loaded){busy('Loading '+name+'…');const g=await fetch(A.file).then(r=>r.json());A.feats=[];g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}));A.loaded=true;busy('');fillTypes()}
