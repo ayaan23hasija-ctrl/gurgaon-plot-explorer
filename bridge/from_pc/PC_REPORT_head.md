@@ -1,4 +1,19 @@
 ﻿# PC report (newest first; local copy because Drive is not mounted. Older entries: bridge_logs\PC_REPORT_bak_0536.md)
+
+## 2026-12-05 12:39 - ID 69 done: overlapping plots resolved, no plot on the site carries overlap=1 (pushed, commit cf57319)
+- **Push works now.** The push went through (d17ff06..cf57319), so the GitHub sign-in is in place. All earlier local commits (ID 63-68) are live too. The NEEDS YOU item about GitHub sign-in is cleared.
+- **Rule** (tools\resolve_overlaps.py): a pair is two plots from different areas that overlap by more than 20% of the smaller plot. The owner is decided in this order: (1) a checked colony always wins: site *_checked files plus local references for DLF 1-5, SL I, SC I, Malibu, S23, S46 and S57. (2) The area whose boundaries.json boundary contains the overlap wins. (3) The brochure version wins, and covered colonies count as brochure-built. (4) A covered colony wins over a pass-1 draft. (5) A green plot wins over a red one. (6) If still tied, the bigger draft wins.
+- **Result:** 21,276 pairs found; 13,853 duplicates removed from the losing area. Reasons: 5,822 boundary, 4,333 checked colony, 1,579 brochure, 1,050 covered over draft, 1,067 green over red, 2 bigger colony. Log: coverage\OVERLAP_RESOLVED.csv (copy in bridge\from_pc). No checked colony was touched.
+  - Biggest removals: S57 Part II -2,593 (kept in checked Sector 57); Sector 51 -2,282 (kept in Mayfield, inside its licence boundary); S81-85 113/2008 -1,393 (kept in Vatika 2/4); Nirvana -1,181 (kept in Mayfield/Rosewood); Ardee 1-9/1997 -1,155 (kept in Sector 52); S47 HSVP layout -1,049 (kept in Sector 47); S57 Part I A-C -854; Lic 74/2010 -825 (kept in Greenwood/S45); Mayfield -715; Uppal -419; Vatika 4 -405; Greenwood -376.
+  - Several drafts are now almost empty: S57 Part II 83 plots, Sector 49 2, Lic 74/2010 7, Ardee 34. They were mostly copies of covered or checked colonies.
+- **Left alone:** 1,874 pairs between two covered (unchecked) colonies where no boundary or brochure decides and both plots are red. Neither copy is deleted, and they carry no ov flag. "ov left" = 0 across all site files.
+- **To undo:** git revert cf57319 in site_repo. publish_site.py now skips plots listed in OVERLAP_RESOLVED.csv and runs the resolver after every publish. When the Mac versions of its 6 colonies arrive, the resolver runs again after they are published.
+- ID 53 training is still running (v10_loop PID 18040).
+
+## 2026-12-05 12:21 - ID 60 brochure: Palam Vihar (likely) (5308 plots; orionrealtors palam-vihar-map.pdf (https://www.orionrealtors.com/img/LICENSED%20COLONIES/palam-vihar-map.pdf))
+- Registration: residual 4.4 m after the global fit (ncc 0.555, ECC 0.687); block shifts to the brochure, median 3.0 m; typed 2290/5292, unclear 3002.
+- vs GMDA: +16 added from the brochure (no numbers yet), -0 removed (removed_plots layer), 95 school/commercial/green sites; overlap 702; red 5083.
+- Types (GMDA-typed / legend count): Type II (8.5x17.0 m) 652/1348, Type IV (14.5x30.0 m) 504/718, Type III (12.0x25.0 m) 414/785, Type II(b) (10.25x22.0 m) 335/710, Type I (5.0x11.0 m) 193/1071, Type II(c) (10.25x22.5 m) 76/141, Type II(i) (9.0x22.675 m) 63/24, Type II(k) (10.0x18.0 m) 19/26, Type V (16.75x40.0 m) 11/149, Type III(c) (9.0x25.0 m) 10/20, Type II(f) (7.53x17.0 m) 4/12, Type VII (20.0x50.0 m) 3/3, Type III(a) (9.5x25.0 m) 3/20, Type II(e) (10.25x21.0 m) 1/18, Type II(m) (10.48x24.5 m) 1/5, Type II(g) (10.48x17.0 m) 1/13. Check FAIL(brochure fit weak, kept red). Numbers still from GMDA (no OCR on the PC).
 NEEDS YOU: approve GitHub sign-in on the PC once (account ayaan23hasija-ctrl) so the PC can push. Open PowerShell and run: C:\plan2map_gpu\tools\mingit\cmd\git.exe -C C:\plan2map_gpu\site_repo push  and sign in in the browser window. 5 commits (ID 63-68) are waiting locally and go up with that push.
 ## 2026-12-05 12:35 - ID 64-68 done locally; the push is still blocked; Palam Vihar brochure pass running
 - **Push:** still fails with "Cannot prompt because user interactivity has been disabled". Everything below is committed in site_repo and goes up with the first push. Commits: classic index.html (1110861), re-publish with all layers (5f9f530), boundaries (9d45418), plus the two from ID 63.
@@ -43,18 +58,3 @@ NEEDS YOU: approve GitHub sign-in on the PC once (account ayaan23hasija-ctrl) so
 ## 2026-12-05 01:08 - bridge check (ID 62, no new ID)
 - I added 33 rows to coverage\website_upload\READY_TO_PUSH.txt. These colonies were aligned and copied in ID 59, before the list existed. The list now covers all 37 colonies.
   - 21 pass the check and 12 fail and stay red.
-  - The six Mac colonies (Emerald Hills, Eden Estate, Marbella, Astaire, Alura, DLF Garden City) are listed as their ID 59 drafts. The Mac versions replace them when they arrive.
-- ID 53: v10_loop (PID 7016) and v10_train r02_r34_e40 (PID 18388) are still running. No colony worker is running: worker A and worker B are both finished.
-- Still to do: at 07:30, refresh ALL_COLONIES.md so it shows the pass-2 brochure colonies. NEEDS: same as the 01:00 entry (OCR engine, better brochures).
-## 2026-12-05 01:00 - ID 60/61/62 status: worker A (brochure) pass done for every usable brochure; training kept at full power
-- **Brochure applied (4 colonies, 6,708 plots):** Pataudi (1,809 typed, 1.8 m residual), S57 Part II (1,932 typed, 2.7 m), S47 layout (780 typed, 3.8 m), S57 Part I blocks A-C (604 typed, 2.5 m).
-  - Type comes from the brochure colour, read block by block after a local shift. Pataudi type counts match the legend table within 1-3 plots, except 4 Marla (317 vs 396; narrow plots and the watermark leave them unclear).
-  - Plots with an unclear type stay red. Plot numbers are still GMDA's: there is no OCR engine on the PC.
-- **Not applied:**
-  - The Mac does Emerald Hills, Eden Estate, Marbella, Astaire, Alura and DLF Garden City.
-  - 107/2010: the S63A VP pdf is a 62-page Godrej marketing deck (Canva), not a layout plan.
-  - 113/2008 S81-85: vatika-1's legend colours do not match its map; vatika-3 does not register, because GMDA files most of 82A as 82; vatika-5 is S84, outside the colony.
-  - Manesar 66/2009: the realbetter manesar map is the IMT industrial master plan (ncc 0.25).
-  - S6 demarcation of S5: realbetter sector-5 was rejected by the quality gate (7.3 m residual).
-  - S47 demarcation (36 plots) is not on the brochure. Ardee City (1-9/1997) is drawn uncoloured on sector-52.
-  - Those colonies stay on the ID 59 version.
