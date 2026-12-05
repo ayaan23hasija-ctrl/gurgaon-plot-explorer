@@ -1,4 +1,8 @@
-﻿## 2026-12-06 03:37 - check-in: no new ID; r05 training OK (fold 4/17 S21_22, epoch 18/40); STATUS_3 pushed
+﻿## 2026-12-06 04:07 - check-in: no new ID; r05 training OK (fold 4/17 S21_22, epoch 39/40); STATUS_3 pushed
+- r05 PID 12072 (loop 20448), GPU 100%, 6.0 GB, about 88 s per epoch. S21_22 fold result comes at the next check-in. ETA still about 17:00 on 6 Dec. No site changes.
+NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
+NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
+## 2026-12-06 03:37 - check-in: no new ID; r05 training OK (fold 4/17 S21_22, epoch 18/40); STATUS_3 pushed
 - r05 PID 12072 (loop 20448), GPU 99%, 6.0 GB, about 88 s per epoch. S17 fold: median 1.48 m (no move 1.44), within 1 m 32% (31%), red recall@20 40%. ETA still about 17:00 on 6 Dec. No site changes.
 NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
 NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
@@ -54,7 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 ## 2026-12-05 18:10 - check-in: no new ID; r04 training OK (fold 3/17); STATUS_3 pushed
 - r04 PID 21928, GPU 100%. Folds done: Greenwood median 1.31 m (no move 0.97), within 1 m 37% (51%); Rosewood 1.16 m (0.67), 39% (71%). The model again makes placement worse on these; its red flags are the useful part (Rosewood 80% of bad blocks in top 20%). ETA 21:55. No site changes.
 ## 2026-12-05 17:40 - check-in: no new ID; r03 finished, NOT promoted; r04 started; STATUS_3 pushed (4c276c3)
-- r03 final (16 colonies, 1,764 blocks): median 1.90 m, within 1 m 18.7%, within 2 m 48.4%. r01 (still best): 1.67 m / 22.8% / 57.1%. No move: 1.82 m / 30.2%. 4 colonies are worse than r01 by more than 0.3 m (dlf_phase5 3.17 vs 2.36, S42 2.10 vs 1.66, south_city1 2.33 vs 1.96, malibu_town 2.70 vs 2.36).
-- r04 (resnet18, 40 epochs, red_w 2, 18 gold colonies incl. Greenwood + Rosewood, 1,900 blocks) started 17:31, PID 21928, GPU 95%. ETA about 21:55. It is the first round judged by the standing promotion rule. No site changes this run.
-## 2026-12-05 17:08 - check-in: no new ID; training OK; STATUS_3 pushed (e365800)
-- ID 53 r03 on fold 15 of 16 (south_city1, epoch 33/60), PID 18040, GPU 100%. ETA about 17:35, then r04 (with Greenwood + Rosewood) starts by itself.
