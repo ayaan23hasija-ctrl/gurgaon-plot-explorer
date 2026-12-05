@@ -1,5 +1,7 @@
 ﻿NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
 NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 23-25% after), so I am not re-running placement on the site. Reply "re-run anyway" to change that.
+## 2026-12-05 18:40 - check-in: no new ID; r04 training OK (fold 4/17); STATUS_3 pushed
+- r04 PID 21928. S17 fold: median 1.23 m (no move 1.44), within 1 m 40% (31%) - first r04 fold where the model helps. ETA about 22:10. No site changes.
 ## 2026-12-05 18:10 - check-in: no new ID; r04 training OK (fold 3/17); STATUS_3 pushed
 - r04 PID 21928, GPU 100%. Folds done: Greenwood median 1.31 m (no move 0.97), within 1 m 37% (51%); Rosewood 1.16 m (0.67), 39% (71%). The model again makes placement worse on these; its red flags are the useful part (Rosewood 80% of bad blocks in top 20%). ETA 21:55. No site changes.
 ## 2026-12-05 17:40 - check-in: no new ID; r03 finished, NOT promoted; r04 started; STATUS_3 pushed (4c276c3)
@@ -56,5 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 - **Numbers filled (number_source "sequence"): 142 in DLF 1 only.**
   - 56 fill exact gaps: the plots between two known numbers on the same side match the number difference.
   - 86 extend the end of a run, at most 3 plots, and only after at least 3 known numbers in steady order.
-  - No fill repeats a number already on that street. Existing numbers are untouched.
-  - DLF 1 numbers run in order along streets 98% of the time. DLF 2 only 66%, so **no fills in DLF 2**: streets kept only where that street's numbers form a consistent sequence (96 plots). DLF 3 and 5 have almost no plan numbers to sequence from, so streets only. DLF 4 numbers are not road-based (3513 ...) and no street-type roads are named there, so nothing changed.
