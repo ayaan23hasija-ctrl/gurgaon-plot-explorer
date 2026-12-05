@@ -1,5 +1,8 @@
 ﻿NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them? (details in bridge\from_pc\STATUS_3.md)
 NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 23-25% after), so I am not re-running placement on the site. Reply "re-run anyway" to change that.
+## 2026-12-05 16:39 - check-in: no new ID; training OK; STATUS_3 pushed (5c0bf96)
+- ID 53 r03 on fold 13 of 16 (dlf_phase5, epoch 58/60), PID 18040. ETA about 17:40, then r04 (with Greenwood + Rosewood) starts by itself.
+- r03 on 12 colonies: median 1.90 m, within 1 m 20.1% (r02 on the same: 1.63 m / 25.7%; no move 1.83 m / 29.1%). Will very likely not be promoted. No site changes this run.
 ## 2026-12-05 16:10 - check-in: no new ID; training OK; STATUS_3 pushed (2d89138)
 - ID 53 r03 is on fold 12 of 16 (dlf_phase4, epoch 26/60). PID 18040, GPU at 99%. r03 should finish about 17:30.
 - r03 is worse than r02 on the 11 colonies done so far: median 1.90 m vs 1.63 m, within 1 m 20.6% vs 26.7%. It will very likely not be promoted. r04 (with Greenwood and Rosewood) starts after it.
@@ -47,7 +50,7 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
   - 86 extend the end of a run, at most 3 plots, and only after at least 3 known numbers in steady order.
   - No fill repeats a number already on that street. Existing numbers are untouched.
   - DLF 1 numbers run in order along streets 98% of the time. DLF 2 only 66%, so **no fills in DLF 2**: streets kept only where that street's numbers form a consistent sequence (96 plots). DLF 3 and 5 have almost no plan numbers to sequence from, so streets only. DLF 4 numbers are not road-based (3513 ...) and no street-type roads are named there, so nothing changed.
-- **The test case "A-29/20" is NOT filled. Please check on the map.** On A-29, 1-18 sit on one side and 19 is now filled. The corner plot after it lies nearer road A-34, and the other side's plots (7, 8, 10) belong to another road. Gaps such as 8 â†’ ? ? â†’ 10 are left empty because they likely hold 9/9A; suffixes like 2A/6A also break the count.
+- **The test case "A-29/20" is NOT filled. Please check on the map.** On A-29, 1-18 sit on one side and 19 is now filled. The corner plot after it lies nearer road A-34, and the other side's plots (7, 8, 10) belong to another road. Gaps such as 8 Ã¢â€ â€™ ? ? Ã¢â€ â€™ 10 are left empty because they likely hold 9/9A; suffixes like 2A/6A also break the count.
 - **DLF Phase 1 zooming out to all of Gurgaon: the cause is not in the data.** Every feature in mac_layers_dlf_phase1.json (762) and polishedData (3,662) lies inside the phase (bbox 77.0865-77.1092, 28.4627-28.4802), and its index.json bbox is correct. Nothing was dropped. If it still happens, the cause is in index.html show()/fitBounds; note the live index loads polishedData from the chatgpt.site URL, not our copy.
 - **Not done in ID 81:** site name cleanup and re-snapping the jagged DLF 2 N-13 school (14:25 note). Our gpt\ copy of the DLF data is not patched (the live index does not use it).
 - Files: tools\dlf_streets_id81.py, tools\dlf_streets_publish_id81.py; per-plot CSVs in coverage\id81_dlf_streets\. ID 53 training is still running (v10_loop PID 18040).
@@ -55,6 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 - **index.html:** the chat's 14:20 version (one shared canvas, click fix) and its 14:25 version (neat site outlines) are both pushed unchanged; each matched site_fix\index.html.
 - **ID 80 downloads: nothing new to download.** realbetter's sitemap lists exactly 75 Gurgaon maps. All 75 are already in coverage\pc_bundle_4dec\brochures, and each one is byte-identical in size to the full-size imagekit file (checked with a HEAD request per file). The list is in coverage\realbetter_5dec\gurgaon_maps.csv and the comparison in compare.csv.
 - **ID 80 house numbers, Palam Vihar: 628 of 5,292 plots now numbered (live).**
-  - Source: the orion palam-vihar-map.pdf. The PC now has an OCR engine: RapidOCR in a separate venv_ocr, so the training venv is untouched.
-  - What the map shows: it prints only the first and last number of each plot row. OCR found 1,437 such labels.
-  - Rule: a row is numbered only when the labels at its two ends differ by exactly (plots in the row - 1). Rows where two candidates claim the same numbers are dropped (23 rows).
