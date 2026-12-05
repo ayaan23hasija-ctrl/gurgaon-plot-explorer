@@ -1,12 +1,13 @@
-# Status 2026-12-05 17:40 IST
+﻿# Status 2026-12-05 18:10 IST
 
 NEEDS YOU: 667 Mayfield plots that lie inside Nirvana's licence boundary were removed at 15:10 (ID 69 rule). Keep that, or restore them? Undo: git checkout a1607a6 -- mayfield_garden_full.json
 NEEDS YOU: no trained model so far beats leaving the plots where they are on "within 1 m" (30% of blocks before the model, 19-25% after). Until one does, I will NOT re-run placement on the site even if a round is "promoted". Reply "re-run anyway" to change that.
 
 ## 1. TRAINING
-- Running: yes. v10_loop PID 18040, trainer PID 21928, GPU 95%, 3.1 GB used. Loop running since 11:24.
+- Running: yes. v10_loop PID 18040, trainer PID 21928, GPU 100%, 5.8 GB used. Loop running since 11:24.
 - Restarts today: 1. The PC was shut down cleanly at 03:30 (SYSTEM/winlogon power-off, event 1074, reason 0x500ff). It came back at 10:24; training resumed from its checkpoint at 11:24.
-- Round r04 (resnet18, 40 epochs, red weight 2) started 17:31. Fold 1 of 17 (GWC), epoch 11/40, about 14.5 min per fold. ETA about 21:55, including the final model.
+- Round r04 (resnet18, 40 epochs, red weight 2) started 17:31. Fold 3 of 17 (S17), epoch 12/40, about 14.5 min per fold. ETA about 21:55, including the final model.
+- r04 first 2 folds (new gold colonies, model vs no move): Greenwood median 1.31 m vs 0.97 m, within 1 m 37% vs 51%; Rosewood 1.16 m vs 0.67 m, 39% vs 71%. The model makes both worse; red flags catch 38% / 80% of bad blocks in the top 20%.
 - Gold in r04: 18 colonies, 1,900 blocks. Newest: Rosewood (77 blocks / 1,169 checked plots, added 15:08); Greenwood added 13:10. r04 is the first round judged by the standing promotion rule.
 - Last rounds. All are leave-one-colony-out on the same 16 colonies (1,764 blocks), block-weighted median:
   - r01: median 1.67 m, within 1 m 22.8%, within 2 m 57.1%. Promoted: yes (current best).
