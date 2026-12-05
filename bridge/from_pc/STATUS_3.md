@@ -1,17 +1,17 @@
-﻿# Status 2026-12-05 17:08 IST
+﻿# Status 2026-12-05 17:40 IST
 
 NEEDS YOU: 667 Mayfield plots that lie inside Nirvana's licence boundary were removed at 15:10 (ID 69 rule). Keep that, or restore them? Undo: git checkout a1607a6 -- mayfield_garden_full.json
-NEEDS YOU: no trained model so far beats leaving the plots where they are on "within 1 m" (30% of blocks before the model, 21-25% after). Until one does, I will NOT re-run placement on the site even if a round is "promoted". Reply "re-run anyway" to change that.
+NEEDS YOU: no trained model so far beats leaving the plots where they are on "within 1 m" (30% of blocks before the model, 19-25% after). Until one does, I will NOT re-run placement on the site even if a round is "promoted". Reply "re-run anyway" to change that.
 
 ## 1. TRAINING
-- Running: yes. v10_loop PID 18040, trainer PID 21092, GPU 100%, 4.3 GB used. Running since 11:24.
-- Restarts today: 1. The PC was shut down cleanly at 03:30 (SYSTEM/winlogon power-off, event 1074, reason 0x500ff). It came back on at 10:24, and training resumed from its checkpoint at 11:24.
-- Round r03 (resnet18, 60 epochs, +-8 m): fold 15 of 16 (south_city1), epoch 33/60. One fold left after it (sushant_lok1, about 20 min), so r03 should finish about 17:35.
-- Gold in r03: 16 colonies, 1,764 blocks. Greenwood (added 13:10) and Rosewood (newest, 77 blocks / 1,169 checked plots, added 15:08) join in r04. r04 starts automatically after r03.
-- Last rounds. All are leave-one-colony-out, with a block-weighted median:
-  - r01: median 1.67 m, within 1 m 22.8%, within 2 m 57.1%. Promoted: yes, and it is the current best.
-  - r02: median 1.63 m, within 1 m 24.5%, within 2 m 57.7%. Promoted: no (old rule). Its final weights were not saved.
-  - r03 (partial, 14 of 16 colonies): median 2.10 m, within 1 m 19.3%, within 2 m 48.5%. On the same 14 colonies, r01 got 1.78 m / 22.6% and r02 1.92 m / 24.8% (no move: 1.95 m / 28.7%), so r03 will very likely be "not promoted".
+- Running: yes. v10_loop PID 18040, trainer PID 21928, GPU 95%, 3.1 GB used. Loop running since 11:24.
+- Restarts today: 1. The PC was shut down cleanly at 03:30 (SYSTEM/winlogon power-off, event 1074, reason 0x500ff). It came back at 10:24; training resumed from its checkpoint at 11:24.
+- Round r04 (resnet18, 40 epochs, red weight 2) started 17:31. Fold 1 of 17 (GWC), epoch 11/40, about 14.5 min per fold. ETA about 21:55, including the final model.
+- Gold in r04: 18 colonies, 1,900 blocks. Newest: Rosewood (77 blocks / 1,169 checked plots, added 15:08); Greenwood added 13:10. r04 is the first round judged by the standing promotion rule.
+- Last rounds. All are leave-one-colony-out on the same 16 colonies (1,764 blocks), block-weighted median:
+  - r01: median 1.67 m, within 1 m 22.8%, within 2 m 57.1%. Promoted: yes (current best).
+  - r02: median 1.63 m, within 1 m 24.5%, within 2 m 57.7%. Promoted: no (old rule; weights not saved).
+  - r03 (finished 17:31): median 1.90 m, within 1 m 18.7%, within 2 m 48.4%. Promoted: NO. It is worse than r01 on all three numbers, and 10 colonies are worse by more than 0.3 m (dlf_phase5 3.17 m vs 2.36 m).
 
 ## 2. ACCURACY
 - Best model: r01 (promoted 4 Dec 23:28). Over 16 gold colonies and 1,764 blocks:
@@ -19,10 +19,10 @@ NEEDS YOU: no trained model so far beats leaving the plots where they are on "wi
   - Within 1 m 22.8% (30.2% before). Within 2 m 57.1% (58.7% before).
   - Bad blocks caught: 29.4% (the checker's fixed blocks that fall in the model's top 20% of red flags).
   - Counts right: NOT measured. v10 predicts block shifts and red flags only; it does not count plots.
-- Change vs previous best: none yet (r01 is the first promoted model).
+- Change vs previous best: none (r02 and r03 not promoted).
 - Site plots (our files): 68,519. Checked 15,044, unchecked 32,892, draft 20,583, GMDA draft 0 (ID 76 B4 not done yet).
   - The checked areas hosted from the ChatGPT site are not in these counts (DLF 1-5, SL I, SC I, Malibu, S57/17/22).
-- House numbers: 51,163 of 68,519 plots. Most missing: Palam Vihar 4,664/5,292; Lic 107/2010 1,486/1,486; Sector 52 1,128; Uppal 1,087; Vatika 2 1,072; Lic 199/2008 841/841; Mayfield 787; DLF Garden City 779/779.
+- House numbers: 51,163 of 68,519 plots. Most missing: Palam Vihar 4,664 of 5,292; Lic 107/2010 1,486 of 1,486; Sector 52 1,128; Uppal 1,087; Vatika 2 1,072; Lic 199/2008 841 of 841; Mayfield 787; DLF Garden City 779 of 779.
 - Outlines: 45 of 86 areas.
 - Honest note:
   - The model makes the median a little better but within 1 m worse. It is not ready to move plots on its own; its useful output is the red flags.
@@ -30,6 +30,6 @@ NEEDS YOU: no trained model so far beats leaving the plots where they are on "wi
 
 ## 3. GITHUB
 - Last site push: 15:10, commit 8c3c013: Rosewood City checked (Jatin, 1,361 plots + roads/sites); Rosewood wins overlaps. Since then only bridge/status commits.
-- Live check: not re-run this run (no site change). The last full headless check was at 14:45 and passed (page loads, clicks, 3 searches). HTTP check at 15:55 passed.
+- Live check: not re-run this run (no site change). The last full headless check was at 14:45 and passed (page loads, clicks, 3 searches).
 - Pushed today: about 30 commits, including 31 PC colonies, the classic layout, boundaries, overlaps, Greenwood, Mac packs, S9A, GMDA commercial, index.html updates, outlines, Palam Vihar numbers, DLF streets and Rosewood.
-- Next push planned: the r03 result at about 17:40 (evaluation only; no site change unless a model is promoted AND beats no-move). Pending colony work on the 30-min runs: ID 80 numbers and ID 79a road width.
+- Next push planned: status every 30 min. The r04 result comes at about 22:00; the site changes only if r04 is promoted AND beats no-move.
