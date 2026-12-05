@@ -1,4 +1,8 @@
-﻿## 2026-12-06 00:40 - check-in: no new ID; r05 training OK but slowed by a game; STATUS_3 pushed
+﻿## 2026-12-06 01:10 - check-in: no new ID; r05 fold 1 done, back to normal speed; STATUS_3 pushed
+- r05 PID 12072 (loop 20448), GPU 100%. Greenwood fold: median 1.39 m (no move 0.97), within 1 m 32% (51%), red recall@20 37.5%. Now on Rosewood, epoch 2/40, about 85 s per epoch again (the game has stopped).
+- ETA about 17:00 on 6 Dec. No site changes.
+NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
+NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.## 2026-12-06 00:40 - check-in: no new ID; r05 training OK but slowed by a game; STATUS_3 pushed
 - r05 PID 12072 (loop 20448), GPU 98%, fold 1/17 Greenwood, epoch 31/40. Since 00:24 epochs take 230-250 s instead of about 90 s, because Fortnite has been running since 00:20 and uses the CPU. Nothing was stopped.
 - ETA at the normal speed is about 17:00 on 6 Dec. It slips while the game runs. No site changes.
 NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
@@ -54,7 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 - **STATUS_3.md** is in bridge\from_pc with the 3 sections (TRAINING / ACCURACY / GITHUB) and is pushed. It will be overwritten and pushed every run. Numbers come from tools\status3_id83.py, which writes coverage\status3_numbers.json.
 - **pc_next_check.ps1:** every run now appends PC_STANDING_ORDERS.md to the claude prompt, plus step 8 (check training, write STATUS_3, push). Backup: pc_next_check_backup_id83.ps1. A parse check passed.
 - **v10_train.py:** every round now trains and saves its final model. It is promoted only by the standing rule: lower block-weighted median, within 1 m equal or higher, and no colony worse by more than 0.3 m, compared on the colonies both rounds share. The log is models_v10\promotion_log.txt. Backup: v10_train_backup_id83.py. The change takes effect from r04; r03 (already running) keeps the old rule.
-- **Training:** PID 18040 / 21092, r03 fold 9/15 (dlf_phase2, epoch 47/60), ETA about 17:45. Greenwood and Rosewood join in r04.
-  - Leave-one-colony-out results so far: r01 median 1.67 m, within 1 m 22.8%; r02 1.63 m, 24.5%.
-  - r03 partial (9 colonies) is worse than r02 on the same colonies: 1.48 m vs 1.36 m.
-  - Before the model, the same blocks score 1.82 m and 30.2% within 1 m.
