@@ -136,7 +136,7 @@ function sizeVals(){const u=U[$('unit').value];const lo=+$('rmin').value/100*max
 function sizeLabel(){const [lo,hi,u]=sizeVals();const un=UN[$('unit').value];$('szlbl').textContent=(+$('rmin').value===0&&+$('rmax').value===100)?'All sizes · up to '+fmt(maxA*u)+' '+un:fmt(lo*u)+' – '+fmt(hi*u)+' '+un}
 function passes(p){const t=$('ptype').value;if(t&&p.t!==t)return false;const [lo,hi]=sizeVals();if(!(+$('rmin').value===0&&+$('rmax').value===100)){if(!p.a||p.a<lo||p.a>hi)return false}return true}
 let tmr=0;function refresh(){clearTimeout(tmr);tmr=setTimeout(()=>{let n=0;for(const nm of shown){layers[nm].eachLayer(l=>{if(l._p&&l._p.L==='plots'&&passes(l._p))n++})}try{applyKind()}catch(e){}$('cnt').textContent=fmt(n)+' plot outlines';sizeLabel()},60)}
-async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown=[];
+async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown=[];if(sel!=='__all'){for(const nm of Object.keys(layers))if(nm!==sel&&map.hasLayer(layers[nm]))map.removeLayer(layers[nm]);AUTO.clear()}
   const names=sel==='__all'?Object.keys(AREAS):[sel];let i=0;
   for(const nm of names){i++;if(names.length>1)busy('Loading '+i+' of '+names.length+'…');await ensure(nm);layerFor(nm).addTo(map);shown.push(nm)}busy('');
   maxA=1;for(const nm of shown)for(const f of AREAS[nm].feats)if(f.p.a>maxA&&f.p.a<20000)maxA=f.p.a;
@@ -205,8 +205,8 @@ async function smartSearch(v){const toks=v.trim().split(/[\s,]+/).filter(Boolean
     if(nk===qk||bs.some(b=>b&&(b+nk===qk||nk+b===qk)))exact.push(l);else if(nk===num){if(!blk||bs.some(b=>b===blk||b.endsWith(blk)))byNum.push(l)}});
   let hits=exact.length?exact:byNum;if(!hits.length&&blk){lg.eachLayer(l=>{const p=l._p;if(p&&p.L==='plots'&&String(p.n).toLowerCase().replace(/[^a-z0-9]/g,'')===num)hits.push(l)})}
   if(!hits.length){busy('No house '+rest+' found in '+ar);setTimeout(()=>busy(''),3000);return true}
-  const fg=L.featureGroup(hits);map.fitBounds(fg.getBounds(),{maxZoom:19,padding:[60,60]});hits.forEach(l=>{l.setStyle({color:'#ffd400',weight:3.5});l.bringToFront&&l.bringToFront()});
-  if(hits.length===1)setTimeout(()=>hits[0].openPopup(),400);else{busy(hits.length+' houses numbered '+rest+' in '+ar+' (blocks: '+[...new Set(hits.map(l=>l._p.sb||l._p.b||'?'))].join(', ')+') - add the block, e.g. '+(hits[0]._p.sb||hits[0]._p.b||'A')+'-'+num);setTimeout(()=>busy(''),7000)}
+  const fg=L.featureGroup(hits);const go=()=>map.fitBounds(fg.getBounds(),{maxZoom:19,padding:[60,60],animate:false});go();setTimeout(go,700);hits.forEach(l=>{l.setStyle({color:'#ffd400',weight:3.5});l.bringToFront&&l.bringToFront()});
+  if(hits.length===1)setTimeout(()=>hits[0].openPopup(),1000);else{busy(hits.length+' houses numbered '+rest+' in '+ar+' (blocks: '+[...new Set(hits.map(l=>l._p.sb||l._p.b||'?'))].join(', ')+') - add the block, e.g. '+(hits[0]._p.sb||hits[0]._p.b||'A')+'-'+num);setTimeout(()=>busy(''),7000)}
   return true}
 async function search(){try{return await search0()}catch(e){busy('')}}
 async function search0(){const v=$('q').value.trim();if(!v)return;const k=nrm(v);
@@ -228,7 +228,7 @@ async function autoShow(){if(autoBusy)return;autoBusy=true;try{const z=map.getZo
  const v=map.getBounds(),c=map.getCenter();const cand=[];for(const nm in AREAS){if(AUTO.has(nm)||shown.includes(nm))continue;const b=bbOf(nm);if(!b)continue;
   if(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth())continue;cand.push([Math.hypot((b[0]+b[2])/2-c.lng,(b[1]+b[3])/2-c.lat),nm])}
  cand.sort((x,y)=>x[0]-y[0]);
- for(const [,nm] of cand.slice(0,6)){try{await ensure(nm)}catch(e){continue}await new Promise(r=>setTimeout(r,0));layerFor(nm).addTo(map);AUTO.add(nm)}try{applyKind()}catch(e){}
+ for(const [,nm] of cand.slice(0,6)){if($('area').value&&$('area').value!=='__all')break;try{await ensure(nm)}catch(e){continue}if($('area').value&&$('area').value!=='__all')break;await new Promise(r=>setTimeout(r,0));layerFor(nm).addTo(map);AUTO.add(nm)}try{applyKind()}catch(e){}
  for(const nm of [...AUTO]){const b=bbOf(nm);if(b&&(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth())&&!shown.includes(nm)){map.removeLayer(layers[nm]);AUTO.delete(nm)}}}finally{autoBusy=false}}
 map.on('moveend',autoShow);
 
