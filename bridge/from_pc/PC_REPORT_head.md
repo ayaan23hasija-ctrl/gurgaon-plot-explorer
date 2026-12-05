@@ -1,5 +1,22 @@
 ﻿# PC report (newest first; local copy because Drive is not mounted. Older entries: bridge_logs\PC_REPORT_bak_0536.md)
 
+## 2026-12-05 13:15 - ID 70-75 handled (all pushed: 6198e11, 60c70a7, 248b107)
+- **ID 75 Greenwood "missing" north pocket: NOT built as new plots. Please decide.** That pocket is the **South City I** part of GMDA licence **45 OF 2000, Sector 40** (pockets K/M/N/O/P/Q: F 403, C 217, E 120, D 59 = 799 GMDA plots). The brochure even prints "SOUTH CITY" across it. The live site already shows ~802 checked South City I plots there (data-sc1Data.js, the checked colony). Copying them into Greenwood would put the same houses in two areas and break the ID 69 rule, so I added nothing and did not email Jatin. The draft Sector 40 also held 820 copies of these plots; they are now removed (South City I wins). If you still want the pocket under the Greenwood name or sent to Jatin, say so and I will do it. The white 1K/14M blocks stay in Sector 40 (1,265 plots left).
+- **ID 71 Greenwood (Jatin):** published as checked: 821 plots (red 0, all numbered) + his roads and sites + road areas from the Mac pack. It replaces the 445-plot draft. Gold: gold_v10\GOLD_INDEX_v11.md = v10 + Greenwood (no EXCLUDE). v10_build "GWC" gives 59 blocks, 797 plots, median shift 0.97 m. blocks_GWC.pkl is in v10\data, so the next ID 53 run (r04) trains with v11 automatically. The current run r03 keeps v10. Backup: v10_build_backup_id71.py.
+- **ID 72 Sector 9A:** from sector9a-final.js: 21 group-housing outlines (apartments), 201 roads and 75 sites (categories kept, names = labels) are in sector_9a_layers.json. The checked plots are unchanged.
+- **ID 73 Mac READY packs:** all 35 downloaded and valid (Mayfield parts joined).
+  - Plots + all layers replaced the site file for 19 unchecked areas: Mayfield, Nirvana, Pace 1/2, Rosewood, S10, 10A, 12A, 14, 15 I/II, 23A, 31-32A, 32-33-34, 38, 39, 40, 43, 44, 47.
+  - Checked or old-site areas got layers only (roads, road areas, sites, apartments) as extra files, with their checked plots untouched: DLF 1-5, Malibu, S4, S17, S21, S22, S23, S27-28 (attached to Sector 27), S42.
+  - Greenwood: Jatin's plots win over the Mac pack.
+  - **index.html change (also made in site_fix\index.html):** index.json entries with "extra":1 add their layers to an existing area, so a re-copy of site_fix keeps it.
+  - After the overlap resolver re-ran (now also checking the live South City I data): 2,502 more duplicates removed, no ov flags.
+- **ID 70:**
+  - (1) site_fix index.html is pushed: orange dashed boundary, ChatGPT-site colours, area + house-number search.
+  - (2) Boundaries are unchanged. They are already one per colony from that colony's own licence parcels. No HSVP sector polygon is public (Planning_GMDA has no sector layer), so HSVP sectors get no boundary instead of a blob.
+  - (3) Commercial: GMDA layer 32 Commercial_plot gave 7,354 plots. Layer 33 is an identical copy. 1,071 named sites (name + plot no, e.g. "BOOTHS 1", else "SCO <no>") were added to 41 areas; 2,201 were already on the site; the other 4,081 are outside our areas. Most commercial: S55-56 225, S5 118, S31-32A 115, S45 111, S46 109. Zero commercial: the licence colonies (GMDA has commercial for HSVP sectors only), the 6 Mac colonies, Suncity, Vatika 2/4, South City I, Sushant Lok I. Table: coverage\id70_commercial.json.
+- **ID 74 numbers:** 18,209 of 72,332 site-file plots have no house number, in 44 areas. Biggest gaps: Palam Vihar 5,292 (all), 107/2010 1,486 (all), Uppal 1,308, S52 1,128, Vatika 2 1,072, 199/2008 841 (all), Mayfield 806, DLF Garden City 779, M1 773, Eden 679, Marbella 640, Astaire 636, 88/2010 636 (all). GMDA has no plot_no there; the brochures need OCR, and the PC has none. List: coverage\id71_73_result.json.
+- ID 53 is still training (r03_r18_e60_d8, PID 21092).
+
 ## 2026-12-05 12:39 - ID 69 done: overlapping plots resolved, no plot on the site carries overlap=1 (pushed, commit cf57319)
 - **Push works now.** The push went through (d17ff06..cf57319), so the GitHub sign-in is in place. All earlier local commits (ID 63-68) are live too. The NEEDS YOU item about GitHub sign-in is cleared.
 - **Rule** (tools\resolve_overlaps.py): a pair is two plots from different areas that overlap by more than 20% of the smaller plot. The owner is decided in this order: (1) a checked colony always wins: site *_checked files plus local references for DLF 1-5, SL I, SC I, Malibu, S23, S46 and S57. (2) The area whose boundaries.json boundary contains the overlap wins. (3) The brochure version wins, and covered colonies count as brochure-built. (4) A covered colony wins over a pass-1 draft. (5) A green plot wins over a red one. (6) If still tied, the bigger draft wins.
@@ -41,20 +58,3 @@ NEEDS YOU: approve GitHub sign-in on the PC once (account ayaan23hasija-ctrl) so
 - ID 53 is still training: v10_loop (PID 7016) and r02_r34_e40 (PID 18388). Fold dlf_phase2 is done. Fold dlf_phase3 is at epoch 34/40 (batch 64, about 40 s per epoch). The GPU is at 7.2 GB and 100%.
 - No colony worker is running, because A and B are finished. No new colony files from the Mac in the last 30 min.
 - Next step: refresh ALL_COLONIES.md and website_upload at 07:30. NEEDS: same as the 01:00 entry.
-## 2026-12-05 02:36 - bridge check (ID 62, no new ID)
-- ID 53 is still training: v10_loop (PID 7016) and r02_r34_e40 (PID 18388). Fold dlf_phase1 finished at 02:17. Fold dlf_phase2 is at epoch 30/40 (batch 64, about 45 s per epoch). The GPU is at 6.7 GB and 100%.
-- No colony worker is running, because A and B are finished. No new colony files from the Mac in the last 30 min.
-- Next step: refresh ALL_COLONIES.md and website_upload at 07:30. NEEDS: same as the 01:00 entry.
-## 2026-12-05 02:06 - bridge check (ID 62, no new ID)
-- ID 53 is still training: v10_loop (PID 7016) and r02_r34_e40 (PID 18388). Fold S9A finished at 01:52. Fold dlf_phase1 is at epoch 19/40 (batch 64, 43 s per epoch). The GPU is at 7.2 GB and 100%.
-- No colony worker is running, because A and B are finished. No Mac colony files have arrived yet.
-- Next step: refresh ALL_COLONIES.md and website_upload at 07:30. NEEDS: same as the 01:00 entry.
-
-## 2026-12-05 01:36 - bridge check (ID 62, no new ID)
-- ID 53 is still training: v10_loop (PID 7016) and r02_r34_e40 (PID 18388). Fold S45 is done and S9A is running. GPU is at 6.8 GB.
-- No colony worker is running, because workers A and B are finished. No Mac colony files have arrived yet. Tesseract is still not installed.
-- Next step: refresh ALL_COLONIES.md and website_upload at 07:30. NEEDS: same as the 01:00 entry.
-
-## 2026-12-05 01:08 - bridge check (ID 62, no new ID)
-- I added 33 rows to coverage\website_upload\READY_TO_PUSH.txt. These colonies were aligned and copied in ID 59, before the list existed. The list now covers all 37 colonies.
-  - 21 pass the check and 12 fail and stay red.
