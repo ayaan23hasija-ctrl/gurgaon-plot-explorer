@@ -57,9 +57,7 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
       <input type="checkbox" id="apt" style="display:none">
       <label><input type="checkbox" id="fill"> Plot fill</label>
       <label><input type="checkbox" id="lbls"> Place names</label>
-      <label><input type="checkbox" id="ddpsec" checked> Sector outlines (DDP 2031)</label>
-      <label><input type="checkbox" id="ddpvil" checked> Villages (DDP 2031)</label>
-      <button class="btn" id="loc">Find my location</button>
+            <button class="btn" id="loc">Find my location</button>
       <div class="note">Boundaries are approximate.</div>
     </details>
     <div class="cnt" id="cnt">Loading…</div>
@@ -332,9 +330,7 @@ fetch('dlf_streets.json').then(r=>r.ok?r.json():{}).then(S=>{for(const nm in ARE
 const SEC=L.layerGroup(),VIL=L.layerGroup();const st={checked:'checked',unchecked:'placed, not checked',draft:'draft','apartments only':'apartments only','not started':'not on the map yet'};
 fetch('ddp_sectors.json').then(r=>r.json()).then(g=>{L.geoJSON(g,{pane:'ddp',style:()=>({color:'#ffffff',weight:1.3,opacity:.75,dashArray:'6 5',fill:false}),onEachFeature:(f,l)=>{const p=f.properties;l.bindTooltip('Sector '+p.s+(p.n?' &middot; '+p.n.toLocaleString('en-IN')+' plots':'')+' &middot; '+(st[p.st]||p.st)+'<br><small>Outline from DDP 2031, approximate</small>',{sticky:true})}}).addTo(SEC)}).catch(()=>{});
 fetch('ddp_villages.json').then(r=>r.json()).then(g=>{g.features=g.features.filter(f=>f.geometry.type!=='Point');L.geoJSON(g,{pane:'ddp',style:()=>({color:'#e8c07a',weight:1.4,opacity:.9,dashArray:'3 3',fill:true,fillOpacity:.04}),onEachFeature:(f,l)=>l.bindTooltip('Village: '+f.properties.v+'<br><small>Abadi from DDP 2031, approximate</small>',{sticky:true})}).addTo(VIL)}).catch(()=>{});
-SEC.addTo(map);VIL.addTo(map);
-document.getElementById('ddpsec').onchange=e=>e.target.checked?SEC.addTo(map):map.removeLayer(SEC);
-document.getElementById('ddpvil').onchange=e=>e.target.checked?VIL.addTo(map):map.removeLayer(VIL);
+/* hidden until outlines are snapped to real roads */
 }catch(e){console.warn('ddp layer',e)}})();
 </script>
 </body></html>
