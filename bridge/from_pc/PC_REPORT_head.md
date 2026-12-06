@@ -1,4 +1,10 @@
-﻿## 2026-12-06 19:10 - backlog 85-B3/B5: outlines 60 -> 63 (625e02f) + Sector 3 HSVP roads (7f47c6b), live
+﻿## 2026-12-06 19:45 - backlog 84/85: duplicate plots between colonies: 4,094 removed from our drafts (6a49f63, live)
+- No new ID (88). Training r05 OK: fold 11/17 DLF Phase 1, epoch 28/40, GPU 100%, loop PID 2120. ETA about 02:00 on 7 Dec.
+- The Mac's 7 realbetter colonies are the same GMDA licence groups as our pass-1 drafts, with almost the same counts and boxes (Emerald Floors 755 = Emerald Hills 755; Anant Raj 1,485 vs 1,486; BPTP Amstoria 679 = Eden Estate 679; DLF Alameda 637 vs 636). So the site showed two copies of the same plots. New script tools\resolve_overlaps_id85.py: checked > Mac/covered > our draft > GMDA draft. Only our p1_/gmda_ files lose plots. Mac and checked files are never edited. Pairs overlap by more than 20%.
+- Removed: Lic 107/2010 1486->6 (Anant Raj), Emerald Hills 755->30 (Emerald Floors), Eden Estate 679->1 (BPTP Amstoria), S73 Lic 88/2010 636->50 (DLF Alameda), S18 Industrial 398->0 and S19 Industrial 53->0 (Udyog Vihar), S34 Tech Park 85->1 (Sector 34), S81-85 391->301 (Vatika 3/1). 1,006 of the removed plots had a number, but the Mac copy has the same plots. Log: coverage\OVERLAP_RESOLVED.csv. Rollback: coverage\rollback_20261206_id85dup. 221 index entries, all kept. Live: index.json and the files return 200.
+- NOT edited (both sides are Mac, covered or checked colonies, so no rule decides): Sector 55-56 / Sushant Lok 2 1,588 pairs; Sector 7 / 7 Extension 901; Vatika 1 / Vatika 2 790; Uppal Southend / Vipul World 724; Mayfield / Sector 51 673; Mayfield / Nirvana 119; Vatika 2/4 49; Vatika 3/4 28. Sector 21 / 22 (both checked, 1,002 pairs) is the known shared S21/22 pack. These need the Mac or the user to say which copy is right.
+- House numbers (item 2): the OCR route still fills 0, even with locally shifted labels (dry run on Mayfield and S52). It needs a new OCR pass on registered brochure crops, not just better registration.
+## 2026-12-06 19:10 - backlog 85-B3/B5: outlines 60 -> 63 (625e02f) + Sector 3 HSVP roads (7f47c6b), live
 - No new ID (88). Training r05 OK: fold 11/17 DLF Phase 1, epoch 4/40, GPU 99%, loop PID 2120. S9A fold: 0.92 m vs no move 0.71 m, within 1 m 55% (71%), red recall@20 75%. ETA about 02:00 on 7 Dec.
 - Outlines: I re-ran the road-face builder on the 14 GMDA-draft areas. It proposed 6. I kept 3 after a visual check: Sector 30 HSVP, Sector 43 rev plan, Sector 52 HSVP. I dropped 3: Sector 3 HSVP and Sector 38 HSVP (plots cross the edge) and Sector 41 HSVP (big empty lobe, one block outside). Picture: coverage\id85b3b_new_outlines.png. Backup: coverage\boundaries_before_id85b3b_1910.json.
 - Sector 3 HSVP roads: the Overpass fetch worked this time. 31 road pieces, 3 named. Front width and facing set on all 192 plots, geometry unchanged. The checker's 4 prop diffs are the same earlier house-number commits. Next: house numbers via block-by-block brochure registration (item 2).
@@ -52,9 +58,3 @@ NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placemen
 NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
 NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
 ## 2026-12-06 03:37 - check-in: no new ID; r05 training OK (fold 4/17 S21_22, epoch 18/40); STATUS_3 pushed
-- r05 PID 12072 (loop 20448), GPU 99%, 6.0 GB, about 88 s per epoch. S17 fold: median 1.48 m (no move 1.44), within 1 m 32% (31%), red recall@20 40%. ETA still about 17:00 on 6 Dec. No site changes.
-NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
-NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
-## 2026-12-06 03:10 - check-in: no new ID; r05 training OK (fold 3/17 S17, epoch 38/40); STATUS_3 pushed
-- r05 PID 12072 (loop 20448), GPU 100%, 5.5 GB, about 90 s per epoch. Rosewood fold: median 1.44 m (no move 0.67), within 1 m 30% (71%), red recall@20 0% (@30 60%). ETA still about 17:00 on 6 Dec. No site changes.
-- The 02:05 and 02:35 scheduled check-ins did not run. There was no power or sleep event, and training was not affected.

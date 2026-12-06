@@ -1,1 +1,1 @@
-﻿2026-12-06T19:10:00+05:30 | backlog: outlines 60->63 (625e02f), Sector 3 roads (7f47c6b) live; r05 fold 11/17 DLF1 ep 4/40, GPU 99% (PID 2120) | next: B2 house numbers (block-wise brochure reg) | NEEDS YOU: power button, 667 Mayfield plots, r04 re-run
+2026-12-06T19:45:00+05:30 | backlog: 4,094 duplicate draft plots removed under Mac colonies (6a49f63) live; r05 fold 11/17 DLF1 ep 28/40, GPU 100% (PID 2120) | next: covered-vs-covered pairs need decision; B2 OCR on registered crops | NEEDS YOU: power button, 667 Mayfield plots, r04 re-run, 8 Mac-vs-colony overlap pairs
