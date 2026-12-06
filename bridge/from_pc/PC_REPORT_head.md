@@ -1,4 +1,16 @@
-﻿## 2026-12-06 04:07 - check-in: no new ID; r05 training OK (fold 4/17 S21_22, epoch 39/40); STATUS_3 pushed
+﻿## 2026-12-06 13:25 - ID 85A/87: Jatin's Sector 23A + Sector 10A LIVE as CHECKED (abadde6); training restarted; gold v13 queued
+NEEDS YOU: the PC powered off at 04:22 (event 1074, SYSTEM via winlogon, 0x500ff - same as 5 Dec 03:30 and 21:29) and was off until 12:58. Set Power Options > power button = Do nothing; avoid Shut down from the lock screen.
+NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
+NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
+- **Training:** v10_loop restarted 13:15 (PID 2004, AboveNormal); r05 resumed at fold S23 epoch 9, GPU up to 99%. r05 ETA about 03:00 on 7 Dec.
+- **Sector 23A** (Jatin 5 Dec 15:49): 1,107 plots, all numbered, 1,100 checked + 7 red (number checks: 4594 used 3x; map prints 901A x2, 1120A, 1096A). Roads 112, sites 45 (2 commercial), road areas 110 kept from the Mac pack. The old 4 Dec draft had 1,110 plots.
+- **Sector 10A** (Jatin 5 Dec 17:39): 2,155 plots, all numbered, 1,796 checked + 178 red stay red on the site. The red ones: 73 inside a road on the map, 39 overlap another plot, 29 inside a park, 8 inside a school, 2 added from the map, about 27 where the map number differs (list: coverage\id87_jatin\sector_10a_full_red.csv). His MISSING.md: 4 numbers printed on the map but not drawn (4831, 484, 8541, 996), and numbering gaps 447-449, 485-486, 942-947, 962-968, 970-971, 993-995, 997, 999-1003, 1009-1012, 1037-1048, 1606. Roads 167, sites 62 (5 commercial), road areas 139, apartments 15.
+- Overlap resolver re-run: no other area's plots overlap 23A or 10A by more than 20%, so nothing was removed. Backups: coverage\sector_23a_before_id87.json, coverage\sector_10a_full_before_id87.json.
+- **Live:** index.json shows both as checked, data files served. index.html was not changed.
+- **Jatin colonies, all live as his latest file:** Greenwood 5 Dec / 821 plots / 0 red; Rosewood 5 Dec / 1,361 / 0; Sector 21 4 Dec v2 / 2,199 / 129 (his file has 111 red); Sector 42 3 Dec / 909 / 0; Sector 9A 3 Dec / 1,334 / 11; Sector 23A 5 Dec / 1,107 / 7; Sector 10A 5 Dec / 2,155 / 178.
+- **Gold:** GOLD_INDEX_v13 = v12 + Sector 23A (59 blocks, the 7 red left out) + Sector 10A (81 blocks, fixed=1 only, the 178 red left out). r05 keeps v12 (gold_v gate in v10_train.py; backups *_backup_id87.py). r06 (r04 settings + gold v13) is queued in v10\queue_extra.txt.
+- Backlog ID 84/85-B not started yet (late by about 9 h because of the power-off). Next run: road widths.
+## 2026-12-06 04:07 - check-in: no new ID; r05 training OK (fold 4/17 S21_22, epoch 39/40); STATUS_3 pushed
 - r05 PID 12072 (loop 20448), GPU 100%, 6.0 GB, about 88 s per epoch. S21_22 fold result comes at the next check-in. ETA still about 17:00 on 6 Dec. No site changes.
 NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
 NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
@@ -46,15 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 ## 2026-12-05 21:06 - check-in: no new ID; r04 training OK (fold 12/17); STATUS_3 pushed
 - r04 PID 21928, GPU 98%. New folds: S9A median 0.93 m (no move 0.71), within 1 m 59% (71%); dlf_phase1 1.57 m (1.95), 28% (17%), 206 blocks. Now on dlf_phase2, epoch 3/40. ETA about 23:30 (DLF folds are bigger). No site changes.
 ## 2026-12-05 20:38 - check-in: no new ID; r04 training OK (fold 10/17); STATUS_3 pushed
-- r04 PID 21928, GPU 99%. New fold: S45 median 0.99 m (no move 1.38), within 1 m 51% (35%) - the model's best fold so far. Now on S9A, epoch 34/40. 9 folds together: 1.16 m vs 1.25 m, within 1 m 42% vs 47%. ETA still about 23:10. No site changes.
-## 2026-12-05 20:08 - check-in: no new ID; r04 training OK (fold 9/17); STATUS_3 pushed (e0aa27f)
-- r04 PID 21928, GPU 99%. New fold: S42 median 1.48 m (no move 1.42), within 1 m 26% (38%). Now on S45, epoch 28/40. ETA still about 23:10. No site changes.
-## 2026-12-05 19:40 - check-in: no new ID; r04 training OK (fold 8/17); STATUS_3 pushed
-- r04 PID 21928, GPU 19-99%. New fold: S27_28 median 0.82 m (no move 0.82), within 1 m 57% (63%). Now on S42, epoch 21/40. ETA still about 23:10. No site changes.
-## 2026-12-05 19:10 - check-in: no new ID; r04 training OK (fold 6/17); STATUS_3 pushed
-- r04 PID 21928, GPU 99%. New folds: S21 1.28 m (no move 1.25), within 1 m 41% (35%); S22 1.08 m (1.09), 45% (41%); S23 1.14 m (0.78), 37% (66%). ETA moved to about 23:10 (folds take ~19-20 min). No site changes.
-## 2026-12-05 18:40 - check-in: no new ID; r04 training OK (fold 4/17); STATUS_3 pushed
-- r04 PID 21928. S17 fold: median 1.23 m (no move 1.44), within 1 m 40% (31%) - first r04 fold where the model helps. ETA about 22:10. No site changes.
-## 2026-12-05 18:10 - check-in: no new ID; r04 training OK (fold 3/17); STATUS_3 pushed
-- r04 PID 21928, GPU 100%. Folds done: Greenwood median 1.31 m (no move 0.97), within 1 m 37% (51%); Rosewood 1.16 m (0.67), 39% (71%). The model again makes placement worse on these; its red flags are the useful part (Rosewood 80% of bad blocks in top 20%). ETA 21:55. No site changes.
-## 2026-12-05 17:40 - check-in: no new ID; r03 finished, NOT promoted; r04 started; STATUS_3 pushed (4c276c3)
