@@ -1,12 +1,13 @@
-# Status 2026-12-06 13:25 IST
+# Status 2026-12-06 14:30 IST
 
+JATIN PACKS READY (ID 88): C:\plan2map_gpu\to_jatin_6dec\ - mayfieldgarden_1of3_pack.zip 7.99 MB, mayfieldgarden_2of3_esri.zip 6.70 MB, mayfieldgarden_3of3_esri.zip 6.49 MB; sector52_1of2_pack.zip 4.52 MB, sector52_2of2_esri.zip 6.79 MB. LOAD TEST: pass for both (QGIS 3.44, opened from the unzipped zips in another folder, every layer valid and non-empty, relative paths, no macros). Each has the realbetter brochure on satellite + Esri z19 image. Jatin must unzip all zips of a colony into one folder.
 NEEDS YOU: the PC powered off again at 04:22 (event 1074, SYSTEM via winlogon, reason 0x500ff, same as 03:30 and 21:29 on 5 Dec) and was off until 12:58. Training lost about 9 h. Please set Power Options > "When I press the power button" = Do nothing, and avoid Shut down from the lock screen.
 NEEDS YOU: 667 Mayfield plots that lie inside Nirvana's licence boundary were removed at 15:10 on 5 Dec (ID 69 rule). Keep that, or restore them? Undo: git checkout a1607a6 -- mayfield_garden_full.json
 NEEDS YOU: r04 is promoted but still worse than "no move" on within 1 m (27.7% vs 30.2%), so placement on the site was NOT re-run. Reply "re-run anyway" to change that.
 
 ## 1. TRAINING
 - Running: yes. v10_loop PID 2004 (restarted 13:15 after the 04:22 power-off), GPU 74-99%, 4.3 GB. Restarts today: 1 (power-off at 04:22).
-- Round r05 (resnet50, 40 epochs) resumed at fold 5/17 (S23) epoch 9; now epoch 12/40. ETA about 03:00 on 7 Dec (late by about 10 h vs the 17:00 ETA, because of the power-off).
+- Round r05 (resnet50, 40 epochs): now fold S27_28, epoch 20/40 (GPU 87%, 4.2 GB). ETA about 03:00 on 7 Dec (late by about 10 h vs the 17:00 ETA, because of the power-off).
 - Next: r06 (r04 settings, gold v13 = + Sector 23A + Sector 10A) is queued and starts by itself after r05.
 - Gold: v12 in r05 = 18 colonies, 1,900 blocks. v13 (from r06) = 20 colonies, 2,040 blocks (newest: Sector 23A 59 blocks + Sector 10A 81 blocks, added 6 Dec 13:20).
 - Last rounds (leave-one-colony-out, block-weighted, same 16 colonies / 1,764 blocks; no move 1.82 m, 30.2%):
@@ -28,4 +29,5 @@ NEEDS YOU: r04 is promoted but still worse than "no move" on within 1 m (27.7% v
 - Pushed today: status updates 00:10-04:07; 13:18 Sector 23A + 10A checked.
 - Jatin colonies live as his latest file: Greenwood (5 Dec), Rosewood (5 Dec), Sector 21 (4 Dec v2), Sector 42 (3 Dec), Sector 9A (3 Dec), Sector 23A (5 Dec), Sector 10A (5 Dec). All yes.
 - Backlog (ID 84/85-B), deadline today, all late by about 9 h because of the power-off: 1. road widths 0%, 2. realbetter house numbers 0%, 3. outlines 45 of 86 (target 60), 4. GMDA drafts 0%, 5. road names 0%. Next run: item 1 (road widths).
+- ID 88 Jatin packs built (not pushed to GitHub; the chat emails them). Backlog starts next run with item 1 (road widths).
 - Next push: status every 30 min; backlog items as they pass.
