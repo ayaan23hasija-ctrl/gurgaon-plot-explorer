@@ -1,4 +1,8 @@
-﻿## 2026-12-06 18:15 - training restarted after user restart at 17:30; backlog 85-B2 house numbers: +35 (33ab9a3, live)
+﻿## 2026-12-06 18:53 - backlog 85-B5: OSM roads for Sector 70 + 13 GMDA-draft areas (35a8cbb, live)
+- No new ID (88). Training r05 OK: fold S9A epoch 35/40, GPU 100%, loop PID 2120. ETA about 03:30 on 7 Dec.
+- Sector 70 (Lic 66/2011) roads fetched at last. Added 14 *_roads_osm.json files: Sector 70 + 13 of the 14 GMDA-draft HSVP areas. Front road width/facing set on 1,112 of 2,015 plots. 711 plots have no road within 20 m (Sector 70: 631, because the draft sits about 10 m off the OSM roads). Geometry unchanged. Sector 3 HSVP: Overpass failed (502). Sushant Lok 2 skipped because it is a Mac colony. The checker's 4 prop diffs are house numbers from earlier Mac/chat commits (699d331, 7aafef5), not from this run.
+- Next: outlines for the GMDA-draft areas, Sector 3 roads retry.
+## 2026-12-06 18:15 - training restarted after user restart at 17:30; backlog 85-B2 house numbers: +35 (33ab9a3, live)
 NEEDS YOU: the PC was restarted at 17:30 from the Start menu (event 1074, user ayaan). Training was killed. Restarted 18:07 (loop PID 2120, AboveNormal); r05 resumed fold S9A at epoch 14, GPU 100%. ETA now about 03:30 on 7 Dec.
 - B2: Uppal Southend +32 and Mayfield +3 numbers by strict row sequence (ns="sequence"), no geometry changes, rollback coverage\id85b2\rollback. Sector 51 has only 6 empty plots; Vatika 2/4: no sequence fills, no OCR labels yet.
 - OCR route filled 0. Bug: ocr_merge_id85b2 wrote EPSG:3857 metres into lon/lat fields; fixed copies coverage\id85b2\*_labels_4326.json (tools\labels_3857_to_4326_id85b2.py). Even then the brochure georef is 10-40 m off and varies (global vote 46/850), and most empty rows have no OCR number near either end (Mayfield 3/39, S52 1/111). Needs block-by-block brochure registration + OCR inside rows. Next run: Sector 70 roads retry, outlines for the 14 GMDA-draft areas.## 2026-12-06 16:46 - backlog 85-B4: GMDA drafts, 1,237 plots in 14 new areas (f0067c8, live)
@@ -54,7 +58,3 @@ NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 
 NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.## 2026-12-06 01:38 - check-in: no new ID; r05 training OK (fold 2/17 Rosewood, epoch 22/40); STATUS_3 pushed
 - r05 PID 12072 (loop 20448), GPU 100%, 5.1 GB, 87-88 s per epoch. ETA still about 17:00 on 6 Dec. No site changes.
 NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
-NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
-## 2026-12-06 01:10 - check-in: no new ID; r05 fold 1 done, back to normal speed; STATUS_3 pushed
-- r05 PID 12072 (loop 20448), GPU 100%. Greenwood fold: median 1.39 m (no move 0.97), within 1 m 32% (51%), red recall@20 37.5%. Now on Rosewood, epoch 2/40, about 85 s per epoch again (the game has stopped).
-- ETA about 17:00 on 6 Dec. No site changes.
