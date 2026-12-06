@@ -1,4 +1,12 @@
-﻿## 2026-12-06 13:25 - ID 85A/87: Jatin's Sector 23A + Sector 10A LIVE as CHECKED (abadde6); training restarted; gold v13 queued
+﻿## 2026-12-06 14:30 - ID 88: Jatin checking packs READY - Mayfield Garden + Sector 52 (to_jatin_6dec, LOAD TEST pass)
+- **Files** (C:\plan2map_gpu\to_jatin_6dec): mayfieldgarden_1of3_pack.zip 7.99 MB + 2of3_esri 6.70 MB + 3of3_esri 6.49 MB; sector52_1of2_pack.zip 4.52 MB + 2of2_esri 6.79 MB. Format like Rosewood: <slug>_audit.gpkg (plots, blocks, roads, sites, apartments), <slug>.qgz, <slug>_map_on_satellite.jpg/.jgw/.prj (realbetter brochure), Esri z19 image (files, split into parts), README.txt, <slug>_TO_CHECK.txt.
+- **Mayfield Garden:** 4,004 plots (228 red, 787 with no number), 299 blocks (74 with red plots), 557 roads, 248 sites, 11 OSM apartments (blue, unverified). The 667 plots removed inside Nirvana's licence are in a separate QUESTION layer, with their exact shapes from the git version before 15:10 (b5eda2a). All 667 matched.
+- **Sector 52:** 2,609 plots (1,529 red, 1,128 with no number), 162 blocks (109 with red plots), 39 OSM roads, 5 OSM apartments. Only 1 site (commercial) is drawn: the brochure's schools, parks, shopping centre and college are not in the pack yet (noted in README).
+- **Style:** plot numbers yellow bold with a black halo. Editing a plot sets fixed=1 and turns its block green (cached array_agg rule, so it stays fast with 4,000 plots). Red plots red, apartments blue.
+- **LOAD TEST: pass.** Each colony's zips were unzipped into a temp folder and the .qgz opened with PyQGIS 3.44: every layer valid and non-empty, all paths relative, no macros. Check renders saved: coverage\id88_work\check_*.jpg.
+- **Honest note:** the brochure overlays come from the 4 Dec v4 registration. They are about 5-10 m off in places (Mayfield crop near 158A-D), so they are good for numbers, counts and types, not for positions. README says so.
+- Training: r05 is on fold S27_28, epoch 20/40, GPU 87%. Backlog ID 84/85-B (road widths first) starts next run.
+## 2026-12-06 13:25 - ID 85A/87: Jatin's Sector 23A + Sector 10A LIVE as CHECKED (abadde6); training restarted; gold v13 queued
 NEEDS YOU: the PC powered off at 04:22 (event 1074, SYSTEM via winlogon, 0x500ff - same as 5 Dec 03:30 and 21:29) and was off until 12:58. Set Power Options > power button = Do nothing; avoid Shut down from the lock screen.
 NEEDS YOU: 667 Mayfield plots inside Nirvana's licence boundary were removed at 15:10. Keep them removed, or restore them?
 NEEDS YOU: r04 is promoted but worse than "no move" on within 1 m; site placement not re-run. Reply "re-run anyway" to change that.
@@ -50,11 +58,3 @@ NEEDS YOU: no model so far beats "no move" on within 1 m (30% before the model, 
 - Now on south_city1 (last fold), epoch 15/40. Folds end about 23:15; final model + promotion decision about 00:00. No site changes.
 ## 2026-12-05 22:40 - check-in: no new ID; r04 training OK (fold 15/17); STATUS_3 pushed
 - r04 PID 20448 / trainer 1440, GPU 100%, running since the 22:07 restart. New folds: dlf_phase3 median 2.75 m (no move 2.74), within 1 m 9% (11%), 242 blocks; dlf_phase4 1.99 m (1.83), 18% (30%), 111 blocks.
-- Now on dlf_phase5, epoch 17/40. ETA about 00:00 including the final model. No site changes.
-## 2026-12-05 22:10 - check-in: no new ID; PC powered off 21:29, training RESTARTED 22:07; STATUS_3 pushed
-- The PC was powered off cleanly at 21:29 (SYSTEM via winlogon, event 1074, reason 0x500ff), the same pattern as 03:30, and was back on at 21:32. r04 stopped at dlf_phase3 epoch 21. Restarted v10_loop at 22:07 (PID 20448, trainer 1440); it resumed from the checkpoint and the GPU is at 99%. 38 min were lost.
-- New fold before the stop: dlf_phase2 median 1.84 m (no move 2.34), within 1 m 18% (17%). r04 ETA is now about 00:45. No site changes.
-- To keep the PC from switching off: Control Panel > Power Options > "Choose what the power buttons do" > When I press the power button = Do nothing / Sleep, and do not use Shut down from the lock screen. Event 1074 here means a manual or power-button shutdown, not Windows Update.
-## 2026-12-05 21:06 - check-in: no new ID; r04 training OK (fold 12/17); STATUS_3 pushed
-- r04 PID 21928, GPU 98%. New folds: S9A median 0.93 m (no move 0.71), within 1 m 59% (71%); dlf_phase1 1.57 m (1.95), 28% (17%), 206 blocks. Now on dlf_phase2, epoch 3/40. ETA about 23:30 (DLF folds are bigger). No site changes.
-## 2026-12-05 20:38 - check-in: no new ID; r04 training OK (fold 10/17); STATUS_3 pushed
