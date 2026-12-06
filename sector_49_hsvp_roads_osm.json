@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"LineString","coordinates":[[77.053798,28.408168],[77.053799,28.407914],[77.053839,28.407864],[77.053862,28.407857]]},"properties":{"layer":"roads","name":"","w":9.0,"w_src":"class default","hw":"residential","osm_id":35569385}}]}
