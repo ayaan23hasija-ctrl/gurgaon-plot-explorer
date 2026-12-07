@@ -1,4 +1,7 @@
-﻿## 2026-12-07 23:06 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-07 23:36 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 3 of 20 folds done. Rosewood 1.11 m vs 0.67 m with no move (worse), Sector 10A 0.88 vs 0.98 (better). Fold 4 (S15I) epoch 33/40 at 23:35. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-07 23:06 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: fold 1 Greenwood 1.24 m vs 0.97 m with no move (seed 0 had 1.17). Fold 2 (Rosewood) epoch 35/40 at 23:05. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.## 2026-12-07 22:40 - check-in: no new ID (90); r06 PROMOTED by the loop, site NOT re-run; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
@@ -55,6 +58,3 @@
 ## 2026-12-07 14:10 - check-in: no new ID (88); training OK; nothing published
 - Training r05 OK: fold 16/17 Malibu Town, epoch 21/40 (14:06), GPU 99%, loop PID 15484. ETA about 16:45, then r06 (gold v13) starts by itself.
 - B2: checked whether the Orion brochure PDFs have a text layer (exact numbers without OCR). They don't: all 12 are single raster scans, 1213-4000 px wide (Sector 52 3000x1998, already used). No new house-number source. Mayfield and Sector 52 numbers now wait on Jatin's checks (ID 88 packs). The other backlog routes were used up in earlier runs.
-## 2026-12-07 13:40 - backlog 85-B2: GMDA plot_no fill tried, 2 matches (nothing published)
-- No new ID (88). Training r05 OK: DLF Phase 5 fold done 13:36 (2.39 m vs 1.48 m with no move, worse); next Malibu Town, GPU 100%, loop PID 15484. ETA about 16:45.
-- New tools\gmda_number_fill_id85b2g.py: copy GMDA plot_no (layers 34+31) into empty site plots with exactly one GMDA match at IoU 0.7 (checked areas skipped). Dry run: 2 matches (14 at IoU 0.3). GMDA has no numbers for the big empty licences (107/2010 Anant Raj, 199/2008, 59/2011, 66/2009, 58/2010, 97/2010, 15/2011, 88/2010, 113/2008). Log coverage\ID85B2G_GMDA_FILL.md. The empty numbers need brochures.
