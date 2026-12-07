@@ -1,4 +1,6 @@
-﻿## 2026-12-08 03:35 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 04:05 - check-in: no new ID (90); re-seed s1 NOT PROMOTED; s2 started; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1 done 03:55: Sushant Lok I 1.49 m vs 1.82 m with no move (better). Loop check: not promoted (21 colonies: median 1.49 vs r06 1.39 m, within 1 m 32.9% vs 31.6%). Best stays r06. Loop started re-seed s2 at 03:55 (Greenwood ep 27/40 at 04:05), GPU 100%, PID 15484, ETA about 09:15. STATUS_3 updated and pushed.## 2026-12-08 03:35 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: 19 of 20 folds done. Malibu Town 1.78 m vs 2.28 m with no move (better), South City I 1.81 vs 1.14 (worse). Fold 20 (Sushant Lok I) epoch 31/40 at 03:36, then final model. Loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 03:06 - check-in: no new ID (90); training OK; nothing published
@@ -56,5 +58,3 @@
 ## 2026-12-07 17:36 - check-in: no new ID (90); r06 started; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r05 finished 17:16 (final model; loop check: not promoted, best stays r04). r06 (resnet18, gold v14) started 17:17 by itself: fold 1 epoch 8/40 at 17:35, 23 s per epoch, GPU 100%, loop PID 15484. Rough ETA 22:30-23:30. STATUS_3 updated and pushed.## 2026-12-07 17:08 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Training r05 OK: final all-colony model epoch 32/40 (17:05), GPU 99%, loop PID 15484. ETA about 17:17, then r06 (resnet18, gold v14) starts by itself. Best model stays r04. STATUS_3 updated and pushed.
