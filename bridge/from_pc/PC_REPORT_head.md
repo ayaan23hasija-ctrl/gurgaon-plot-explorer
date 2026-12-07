@@ -1,4 +1,7 @@
-﻿## 2026-12-08 00:06 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 00:37 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 7 of 20 folds done. Sector 21 1.08 m vs 1.25 m with no move, Sector 22 0.89 vs 1.09 (better); Sector 23 1.17 vs 0.78 (worse). Fold 8 (S23A) epoch 29/40 at 00:35. Loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 00:06 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: 5 of 20 folds done. Sector 15 Part I 0.88 m vs 0.98 m with no move (better), Sector 17 1.05 vs 1.44 (better). Fold 6 (S21/22) epoch 32/40 at 00:05. GPU 99%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.## 2026-12-07 23:36 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
@@ -55,6 +58,3 @@
 - **Gold:** GOLD_INDEX_v14 = v13 + Sector 15 Part I (fixed=1 only, 23 red dropped): v10_build S15I = 31 blocks, 617 plots, block shift median 0.98 m, within 2 m 100%. Gate gold_v>=14 in v10_train.py (backups *_backup_id89.py); r05 keeps v12. Queue: r06 renamed r06_r18_e40_red2_g14 (gold_v=14), backup v10\queue_extra_backup_id89.txt.
 - Sector 10A re-send (7 Dec 12:53) is the same file as the one live since 6 Dec; nothing done. Training r05 OK: fold 16/17 South City I, epoch 28/40 (15:10), GPU 100%, loop PID 15484, ETA about 16:45.
 ## 2026-12-07 14:40 - check-in: no new ID (88); training OK; nothing published
-- Training r05 OK: Malibu Town fold done 14:32 (median 2.17 m vs 2.28 m with no move; within 1 m 18.6% vs 24.5%). Now fold 16/17 South City I, then Sushant Lok I. GPU in use, loop PID 15484. ETA about 16:45, then r06 (gold v13).
-- No new inputs (no new bridge files, from_mac or gold_v10 files). The backlog is still blocked (see 14:10). STATUS_3 updated and pushed.
-## 2026-12-07 14:10 - check-in: no new ID (88); training OK; nothing published
