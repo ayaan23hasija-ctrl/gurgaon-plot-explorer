@@ -1,1 +1,1 @@
-﻿2026-12-07T22:06:26+05:30 | check-in: 07 December 2026 22:07 | OK
+﻿2026-12-07T22:40:00+05:30 | r06 DONE + PROMOTED 22:36 (median 1.46 vs r04 1.57); re-seed r06_s1 running (loop PID 15484), GPU 99% | best r06 | site not re-run (within 1 m worse than no move) | no new ID (90); Mac upload not in repo; index merge 0 | NEEDS YOU: power button, 667 Mayfield plots, r06 re-run, Mayfield/S51 + Vatika 2/4 winners
