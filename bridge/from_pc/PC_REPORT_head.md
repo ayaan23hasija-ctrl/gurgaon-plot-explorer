@@ -1,4 +1,7 @@
-﻿## 2026-12-07 20:07 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-07 20:37 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- r06: 12 folds done. Sector 45 1.07 m vs 1.38 m with no move (better), Sector 9A 0.83 vs 0.71 (worse). Fold 13 (DLF Phase 1) epoch 37/40 at 20:35. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
+## 2026-12-07 20:07 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06: 10 folds done. Sector 27/28 0.99 m vs 0.82 m with no move (worse); Sector 42 1.41 vs 1.42 (same). Fold 11 (S45) epoch 37/40 at 20:05. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
 ## 2026-12-07 19:37 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@ NEEDS YOU: the PC powered off at 10:52 (event 1074, SYSTEM via winlogon, 0x500ff
 - New tools\licence_outlines_id85b3d.py: the ID 78 licence rule (parcels covered 50%/30% by plots, 90% of plots inside, fill 20%+) plus a guard (25% or less overlap with another area's outline), using both GMDA licence layers. None of the 50 areas without an outline passed. Closest: Vipul World 63% inside, DLF Phase 3 78%, Emerald Floors 80% (but that is Emerald Hills' outline), Uppal 26%. Most HSVP pockets and Mac colonies have no licence parcel. Log: coverage\ID85B3D_LICENCE.md.
 - Outlines stay at 65 of 115. Next run: OSM named landuse polygons with looser name matching for the Mac colonies.
 ## 2026-12-07 10:25 - check-in: PC was off 22:18-09:54 (SYSTEM power-off again); training restarted; no new ID (88)
-NEEDS YOU: the PC powered off at 22:18 on 6 Dec (event 1074, winlogon on behalf of SYSTEM, same as 5 Dec 03:30/21:29 and 6 Dec 04:22) and was off until 09:54 on 7 Dec. Set Power Options > "When I press the power button" = Do nothing, and don't use Shut down on the lock screen.
-- Training: v10_loop restarted 10:09 (PID 7904, AboveNormal); r05 resumed fold DLF Phase 4 at epoch 15/40 (10:14), GPU 99%, 4.3 GB. ETA about 14:30 on 7 Dec; r06 (gold v13) starts by itself after it.
-- No site changes in this run. STATUS_3.md updated and pushed. Next run: backlog B3 outlines (GMDA licence parcels for Anant Raj, Vipul World, Vatika 1/3/5).
