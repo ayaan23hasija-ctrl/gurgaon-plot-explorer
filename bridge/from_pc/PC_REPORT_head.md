@@ -1,4 +1,7 @@
-﻿## 2026-12-07 19:07 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-07 19:37 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- r06: 8 folds done. Sector 23A 0.97 m vs 0.76 m with no move, within 1 m 50.8% vs 64.4% (worse). Fold 9 (S27/28) epoch 38/40 at 19:35. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
+## 2026-12-07 19:07 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06: 7 folds done. Sector 21 1.09 m vs 1.25 m with no move, Sector 22 0.78 vs 1.09 (better); Sector 23 1.14 vs 0.78, within 1 m 41.2% vs 66.2% (worse). Fold 8 (S23A) started 19:05. GPU 99%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
 ## 2026-12-07 18:37 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@ NEEDS YOU: the PC powered off at 22:18 on 6 Dec (event 1074, winlogon on behalf 
 ## 2026-12-06 22:20 - backlog 85-B3: outlines 63 -> 65 (bdeb971, live)
 - No new ID (88). Training r05 OK: fold 14/17 DLF Phase 4, epoch 7/40, GPU 100%, loop PID 2120. DLF 3 fold: 3.01 m vs 2.74 m with no move (worse). ETA about 02:00 on 7 Dec.
 - New tools\twin_outlines_id85b3c.py: an area with no outline gets a neighbour's outline only if it is the same colony (90%+ plots inside, footprint IoU 0.5+ or the twin was emptied by the duplicate resolver, plots fill 20%+). Added BPTP Amstoria (= Eden Estate parcels, 99% inside) and DLF Alameda (= Sector 73 Lic 88/2010, 93% inside). Emerald Floors not copied (77% inside Emerald Hills). Picture coverage\id85b3c_twin_outlines.png, backup coverage\boundaries_before_id85b3c_2215.json. Next run: GMDA licence parcels for the rest of the Mac colonies (Anant Raj, Vipul World, Vatika 1/3/5).
-## 2026-12-06 21:50 - backlog 85-B2: serpentine pair numbering tried on Mayfield / Sector 52; fills 0 (nothing published)
-- No new ID (88). Training r05 OK: fold 13/17 DLF Phase 3, epoch 25/40, GPU 100%, loop PID 2120. ETA about 02:00 on 7 Dec.
-- New tools\number_site_id85b2e.py (= v2c + rule D): a 2-column block numbered as one serpentine (column A a..a+n-1, column B a+2n-1 back down), which needs labels at only ONE end (e.g. 424/499). Dry run: Mayfield found 8 back-to-back empty row pairs, S52 found 35. 0 had end labels 2n-1 apart, so 0 filled.
