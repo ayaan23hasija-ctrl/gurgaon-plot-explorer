@@ -1,4 +1,7 @@
-﻿## 2026-12-08 02:07 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 02:37 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 15 of 20 folds done. DLF Phase 2 1.94 m vs 2.34 m with no move (better), DLF Phase 3 2.69 vs 2.74 (about equal; within 1 m worse). Fold 16 (DLF Phase 4) epoch 29/40 at 02:35. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 02:07 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: 13 of 20 folds done. Sector 9A 0.72 m vs 0.71 m with no move (same; within 1 m worse), DLF Phase 1 1.49 vs 1.95 (better). Fold 14 (DLF Phase 2) epoch 26/40 at 02:05. GPU 99%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 01:38 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@
 ## 2026-12-07 16:08 - check-in: no new ID (90); index merge 0; training OK; nothing published
 - git pull: nothing new (the Mac's hand upload of its 13 colony files is not in the repo yet). tools\index_merge_id90.py --dry: 0 to add, 0 to update, so resolve_pairs_id90.py was not re-run.
 - Training r05 OK: last fold 17/17 Sushant Lok I, epoch 30/40 (16:05), GPU 100%, loop PID 15484. ETA about 16:20, then r06 (gold v14) starts by itself. STATUS_3 updated and pushed.
-## 2026-12-07 15:45 - ID 90: duplicate pairs resolved (Mac brochure colonies win), Mayfield/Nirvana geometries fixed (20ddd2a, live)
-- **Index merge:** the Mac's hand upload is not in the repo yet. Every colony .json is already in index.json (221 entries, 0 added). New tools\index_merge_id90.py adds an entry for any unlisted colony file (status unchecked) and updates plots/red/bbox only when a listed file's plot count changes. It never removes or renames entries. Run it after every git pull.
-- **Duplicates** (tools\resolve_pairs_id90.py, pair = overlap > 20% of the smaller plot). Mac brochure colony wins: Sector 7 > Sector 7 Extension 840 -> 7; Vatika 1 > Vatika 2 1,284 -> 795; Vipul World > Uppal Southend 1,371 -> 848; Vatika 3 > Vatika 4 196 -> 180. 1,861 copies removed in total, logged in coverage\OVERLAP_RESOLVED.csv, rollback in coverage\rollback_20261207_id90. Where the match was one-to-one (>50%), the loser's number, type and front road were carried onto the winner's plot without overwriting anything (1,109 plots, 130 house numbers, ns="from <colony> (ID 90)"). About 290 numbers in Vatika 2 / Uppal had no one-to-one match and left the site with their plots. Note: 629 of the removed Sector 7 Extension plots were green, and their Mac copies are red.
