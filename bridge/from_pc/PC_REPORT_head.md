@@ -1,4 +1,7 @@
-﻿## 2026-12-08 02:37 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 03:06 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 17 of 20 folds done. DLF Phase 4 2.01 m vs 1.83 m with no move (worse), DLF Phase 5 2.31 vs 1.48 (worse). Fold 18 (Malibu Town) epoch 29/40 at 03:06. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 02:37 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: 15 of 20 folds done. DLF Phase 2 1.94 m vs 2.34 m with no move (better), DLF Phase 3 2.69 vs 2.74 (about equal; within 1 m worse). Fold 16 (DLF Phase 4) epoch 29/40 at 02:35. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 02:07 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@
 ## 2026-12-07 16:40 - check-in: no new ID (90); r05 evaluated: NOT PROMOTED; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r05 (resnet50, gold v12, 18 colonies) all folds done 16:17: median of colony medians 1.58 m (r04 1.39, no move 1.40); within 1 m 28.3% (r04 32.4%); within 2 m 63.8% (r04 69.8%); bad blocks @20% 35.8% (r04 40.7%); worse than r04 by >0.3 m on S27/28, S42, Malibu. NOT PROMOTED, best stays r04, no site re-run (v10\runs\r05_r50_e40\PROMOTION_DECISION.txt). Final all-colony model epoch 12/40, ETA about 17:20, then r06 (resnet18, gold v14). Loop PID 15484, GPU 100%.
-## 2026-12-07 16:08 - check-in: no new ID (90); index merge 0; training OK; nothing published
-- git pull: nothing new (the Mac's hand upload of its 13 colony files is not in the repo yet). tools\index_merge_id90.py --dry: 0 to add, 0 to update, so resolve_pairs_id90.py was not re-run.
-- Training r05 OK: last fold 17/17 Sushant Lok I, epoch 30/40 (16:05), GPU 100%, loop PID 15484. ETA about 16:20, then r06 (gold v14) starts by itself. STATUS_3 updated and pushed.
