@@ -1,4 +1,7 @@
-﻿## 2026-12-08 04:35 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 05:05 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s2: 4 of 20 folds done. Sector 10A 0.83 m vs 0.98 m with no move (better), Sector 15 Part I 0.81 vs 0.98 (better). Fold 5 (S17) epoch 22/40 at 05:05. Loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 04:35 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 2 of 20 folds done. Greenwood 1.18 m vs 0.97 m with no move (worse), Rosewood 1.20 vs 0.67 (worse). Fold 3 (S10A) epoch 25/40 at 04:36. Loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 04:05 - check-in: no new ID (90); re-seed s1 NOT PROMOTED; s2 started; nothing published
@@ -55,6 +58,3 @@
 ## 2026-12-07 18:37 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06: 5 folds done. Sector 15 Part I 0.77 m vs 0.98 m with no move, within 1 m 64.5% vs 58.1%. Sector 17 1.19 vs 1.44, within 1 m 43.1% vs 30.6%. Fold 6 (S21/22) epoch 3/40 at 18:36. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
-## 2026-12-07 18:08 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- r06 (resnet18, gold v14): 3 folds done. Greenwood 1.17 m vs 0.97 m with no move, Rosewood 1.09 vs 0.67, Sector 10A 0.80 vs 0.98. Fold 4 (S15I) was at epoch 5/40 at 18:05. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
