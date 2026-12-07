@@ -1,4 +1,6 @@
-# Status 2026-12-07 16:08 IST
+# Status 2026-12-07 16:40 IST
+
+16:40 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo); index merge: 0 to add, 0 to update. r05 evaluation is finished: NOT PROMOTED (worse than r04 on every rule, see section 1). Best model stays r04, so the site was not re-run. r05 is training its final all-colony model (epoch 12/40 at 16:35, ETA about 17:20), then r06 (gold v14) starts by itself. No site changes this run.
 
 16:08 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo); tools\index_merge_id90.py: 0 to add, 0 to update. Training r05 OK, last fold Sushant Lok I epoch 30/40 at 16:05, ETA about 16:20, then r06 (gold v14) starts. No site changes this run.
 
@@ -17,7 +19,8 @@ NEEDS YOU (ID 90 leftovers): no rule decides Mayfield / Sector 51 (673 shared pl
 
 ## 1. TRAINING
 - Running: yes. v10_loop PID 15484 (since 7 Dec 12:36), AboveNormal, GPU 99%, 4.4 GB. Restarts: 7 Dec 2 (power-off 6 Dec 22:18, PC off until 09:54; power-off 10:52, PC back 10:55, restarted 12:36); 6 Dec 2 (04:22 power-off, 17:30 user restart).
-- Round r05 (resnet50, 40 epochs): last fold 17/17 Sushant Lok I, epoch 30/40 at 16:05, about 76 s per epoch, GPU 100%, 5.1 GB. ETA about 16:20.
+- Round r05 (resnet50, 40 epochs): all 17 folds done 16:17. Now training the final all-colony model, epoch 12/40 at 16:35 (89 s per epoch), GPU 100%, 4.6 GB. ETA about 17:20, then r06 starts.
+- r05 RESULT (18 colonies, gold v12): median of colony medians 1.58 m (r04 1.39 m, no move 1.40 m); within 1 m 28.3% (r04 32.4%, no move 39.0%); within 2 m 63.8% (r04 69.8%); bad blocks caught @20% 35.8% (r04 40.7%). Worse than r04 by more than 0.3 m on Sector 27/28 (0.82 -> 1.13), Sector 42 (1.48 -> 1.79) and Malibu (1.85 -> 2.17). NOT PROMOTED (all three rules fail). Log: v10\runs\r05_r50_e40\PROMOTION_DECISION.txt. The bigger resnet50 did not help; r06 goes back to r04's resnet18 settings with more gold.
 - Malibu Town fold (done 14:32): median 2.17 m after vs 2.28 m with no move, within 1 m 18.6% vs 24.5%, within 2 m 44.1% vs 42.2%, red recall@20 28.8%. Mixed: the median is a bit better, within 1 m is worse. ETA about 16:45 on 7 Dec (late by about 24 h vs the first 17:00 ETA on 6 Dec, because of five stops).
 - DLF Phase 5 fold (done 13:36): median 2.39 m after vs 1.48 m with no move, within 1 m 7.9% vs 26.3%, red recall@20 28.6%. Worse than no move here.
 - DLF Phase 4 fold (done 12:39): median 2.05 m after vs 1.83 m with no move, within 1 m 11.7% vs 29.7%, red recall@20 28.8%. Worse than no move here.
@@ -31,7 +34,7 @@ NEEDS YOU (ID 90 leftovers): no rule decides Mayfield / Sector 51 (673 shared pl
   - r02: 1.63 m, 24.5%, not promoted.
   - r03: 1.90 m, 18.7%, not promoted.
   - r04: 1.57 m, 27.7%, PROMOTED 5 Dec 23:42.
-  - r05 (11 folds done): mixed. Better than no move on DLF 1; worse on S9A, Rosewood, Greenwood. Full result after the last fold.
+  - r05: 28.3% within 1 m (18 colonies), NOT promoted 7 Dec 16:40.
 
 ## 2. ACCURACY
 - Best model: r04 (promoted 5 Dec 23:42). Median 1.57 m on the 16 common colonies (1.82 m before), within 1 m 32.4% (39.0% before), within 2 m 69.8% (69.1% before), bad blocks caught (top 20%) 40.7%. Counts right: not measured (v10 does not count plots).
