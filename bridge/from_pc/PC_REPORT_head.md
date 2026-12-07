@@ -1,4 +1,7 @@
-﻿## 2026-12-07 19:37 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-07 20:07 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- r06: 10 folds done. Sector 27/28 0.99 m vs 0.82 m with no move (worse); Sector 42 1.41 vs 1.42 (same). Fold 11 (S45) epoch 37/40 at 20:05. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
+## 2026-12-07 19:37 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06: 8 folds done. Sector 23A 0.97 m vs 0.76 m with no move, within 1 m 50.8% vs 64.4% (worse). Fold 9 (S27/28) epoch 38/40 at 19:35. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
 ## 2026-12-07 19:07 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@ NEEDS YOU: the PC powered off at 10:52 (event 1074, SYSTEM via winlogon, 0x500ff
 NEEDS YOU: the PC powered off at 22:18 on 6 Dec (event 1074, winlogon on behalf of SYSTEM, same as 5 Dec 03:30/21:29 and 6 Dec 04:22) and was off until 09:54 on 7 Dec. Set Power Options > "When I press the power button" = Do nothing, and don't use Shut down on the lock screen.
 - Training: v10_loop restarted 10:09 (PID 7904, AboveNormal); r05 resumed fold DLF Phase 4 at epoch 15/40 (10:14), GPU 99%, 4.3 GB. ETA about 14:30 on 7 Dec; r06 (gold v13) starts by itself after it.
 - No site changes in this run. STATUS_3.md updated and pushed. Next run: backlog B3 outlines (GMDA licence parcels for Anant Raj, Vipul World, Vatika 1/3/5).
-## 2026-12-06 22:20 - backlog 85-B3: outlines 63 -> 65 (bdeb971, live)
-- No new ID (88). Training r05 OK: fold 14/17 DLF Phase 4, epoch 7/40, GPU 100%, loop PID 2120. DLF 3 fold: 3.01 m vs 2.74 m with no move (worse). ETA about 02:00 on 7 Dec.
-- New tools\twin_outlines_id85b3c.py: an area with no outline gets a neighbour's outline only if it is the same colony (90%+ plots inside, footprint IoU 0.5+ or the twin was emptied by the duplicate resolver, plots fill 20%+). Added BPTP Amstoria (= Eden Estate parcels, 99% inside) and DLF Alameda (= Sector 73 Lic 88/2010, 93% inside). Emerald Floors not copied (77% inside Emerald Hills). Picture coverage\id85b3c_twin_outlines.png, backup coverage\boundaries_before_id85b3c_2215.json. Next run: GMDA licence parcels for the rest of the Mac colonies (Anant Raj, Vipul World, Vatika 1/3/5).
