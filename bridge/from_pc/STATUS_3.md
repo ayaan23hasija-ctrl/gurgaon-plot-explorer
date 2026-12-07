@@ -1,14 +1,14 @@
-﻿# Status 2026-12-06 22:20 IST
+# Status 2026-12-07 10:25 IST
 
 JATIN PACKS READY (ID 88): C:\plan2map_gpu\to_jatin_6dec\ - mayfieldgarden_1of3_pack.zip 7.99 MB, mayfieldgarden_2of3_esri.zip 6.70 MB, mayfieldgarden_3of3_esri.zip 6.49 MB; sector52_1of2_pack.zip 4.52 MB, sector52_2of2_esri.zip 6.79 MB. LOAD TEST: pass for both. Jatin must unzip all zips of a colony into one folder.
-NEEDS YOU: the PC was restarted at 17:30 from the Start menu (event 1074, user ayaan). That killed training (restarted 18:07 from its checkpoint). Please do not restart the PC while training runs. Earlier power-offs (04:22 today, 5 Dec 03:30 and 21:29) were SYSTEM via winlogon: set Power Options > "When I press the power button" = Do nothing.
+NEEDS YOU: the PC powered off AGAIN at 22:18 on 6 Dec (event 1074, SYSTEM via winlogon, the same as 5 Dec 03:30 / 21:29 and 6 Dec 04:22) and stayed off until 09:54 on 7 Dec. About 12 h of training were lost. Training restarted 10:09 from its checkpoint. This is a power-off started at the machine (power button or Shut down from the lock/sign-in screen), not Windows Update. Please set Control Panel > Power Options > "Choose what the power buttons do" > "When I press the power button" = Do nothing (also "Sleep button" = Do nothing), and do not use Shut down on the lock screen.
 NEEDS YOU: 667 Mayfield plots that lie inside Nirvana's licence boundary were removed at 15:10 on 5 Dec (ID 69 rule). Keep that, or restore them? Undo: git checkout a1607a6 -- mayfield_garden_full.json
 NEEDS YOU: r04 is promoted but still worse than "no move" on within 1 m (27.7% vs 30.2%), so placement on the site was NOT re-run. Reply "re-run anyway" to change that.
 NEEDS YOU (or the Mac): 8 pairs of colonies show the same plots twice, and both sides are Mac, covered or checked files, so the PC did not touch them: Sector 55-56 / Sushant Lok 2 (1,588 plots), Sector 7 / 7 Extension (901), Vatika 1 / Vatika 2 (790), Uppal Southend / Vipul World (724), Mayfield / Sector 51 (673), Mayfield / Nirvana (119), Vatika 2 / 4 (49), Vatika 3 / 4 (28). Say which copy wins, or let the Mac remove its duplicates.
 
 ## 1. TRAINING
-- Running: yes. v10_loop PID 2120 (since 18:07), AboveNormal, GPU 100%, 6.0 GB. Restarts today: 2 (04:22 power-off, 17:30 user restart).
-- Round r05 (resnet50, 40 epochs): fold 14/17 DLF Phase 4, epoch 7/40, about 88 s per epoch. ETA about 02:00 on 7 Dec (late by about 9 h vs the 17:00 ETA, because of the two stops).
+- Running: yes. v10_loop PID 7904 (since 7 Dec 10:09), AboveNormal, GPU 99%, 4.3 GB. Restarts: 7 Dec 1 (power-off 6 Dec 22:18, PC off until 09:54); 6 Dec 2 (04:22 power-off, 17:30 user restart).
+- Round r05 (resnet50, 40 epochs): fold 14/17 DLF Phase 4, resumed at epoch 15/40 at 10:14, about 88 s per epoch. ETA about 14:30 on 7 Dec (late by about 21 h vs the first 17:00 ETA on 6 Dec, because of three stops).
 - DLF Phase 3 fold (done 21:56): median 3.01 m after vs 2.74 m with no move, within 1 m 7.0% vs 11.2%, red recall@20 18.5%. Worse than no move here.
 - DLF Phase 2 fold (done 21:01): median 1.94 m after vs 2.34 m with no move, within 1 m 21.4% vs 17.1%, within 2 m 51.4% vs 43.6%, red recall@20 31.6%. Second big DLF colony where r05 beats "no move".
 - DLF Phase 1 fold (just done): median 1.72 m after vs 1.95 m with no move, within 1 m 21.4% vs 16.5%, within 2 m 61.2% vs 52.4%, red recall@20 29.6%. This is the first big colony where r05 beats "no move".
