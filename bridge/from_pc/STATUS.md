@@ -1,1 +1,1 @@
-﻿2026-12-06T22:20:00+05:30 | backlog B3: outlines 63->65 (twin rule, bdeb971 live); r05 fold 14/17 DLF4 ep 7/40, GPU 100% (PID 2120) | next: B3 licence parcels for Mac colonies | NEEDS YOU: power button, 667 Mayfield plots, r04 re-run, 8 Mac-vs-colony overlap pairs
+﻿2026-12-07T10:25:00+05:30 | PC was off 22:18-09:54 (SYSTEM power-off); training restarted 10:09 (loop PID 7904), r05 fold DLF4 ep 15/40, GPU 99%, ETA ~14:30 | next: backlog B3 outlines | NEEDS YOU: power button, 667 Mayfield plots, r04 re-run, 8 Mac-vs-colony overlap pairs
