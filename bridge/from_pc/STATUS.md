@@ -1,1 +1,1 @@
-﻿2026-12-07T10:25:00+05:30 | PC was off 22:18-09:54 (SYSTEM power-off); training restarted 10:09 (loop PID 7904), r05 fold DLF4 ep 15/40, GPU 99%, ETA ~14:30 | next: backlog B3 outlines | NEEDS YOU: power button, 667 Mayfield plots, r04 re-run, 8 Mac-vs-colony overlap pairs
+﻿2026-12-07T10:50:00+05:30 | training r05 fold DLF4 ep 29/40 (loop PID 7904), GPU 100%, ETA ~14:30 | B3 licence-parcel outlines: 0 of 50 pass, nothing published | next: B3 OSM named polygons | NEEDS YOU: power button, 667 Mayfield plots, r04 re-run, 8 Mac-vs-colony overlap pairs
