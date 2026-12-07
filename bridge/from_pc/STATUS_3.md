@@ -1,4 +1,6 @@
-﻿# Status 2026-12-07 13:40 IST
+﻿# Status 2026-12-07 14:10 IST
+
+14:10 check-in: no new ID (88). Training OK: r05 fold 16/17 Malibu Town, epoch 21/40 at 14:06, GPU 99%, loop PID 15484. ETA for r05 still about 16:45. No site changes this run. The backlog has nothing left that the PC can do safely: house numbers need sharper brochures (all Orion PDFs are raster scans, about 3000 px wide, no text layer) or Jatin's Mayfield / Sector 52 checks, and outlines need the duplicate decision below.
 
 NEEDS YOU: the PC powered off AGAIN at 10:52 today (event 1074, SYSTEM via winlogon, reason 0x500ff, the 5th time) and booted again at 10:55. Training was down from 10:52 to 12:37, when this run restarted it (resumed DLF Phase 4 at epoch 39/40). Same fix as below: power button = Do nothing.
 
