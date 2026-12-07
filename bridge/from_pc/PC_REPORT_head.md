@@ -1,4 +1,7 @@
-﻿## 2026-12-08 03:06 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 03:35 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 19 of 20 folds done. Malibu Town 1.78 m vs 2.28 m with no move (better), South City I 1.81 vs 1.14 (worse). Fold 20 (Sushant Lok I) epoch 31/40 at 03:36, then final model. Loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 03:06 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: 17 of 20 folds done. DLF Phase 4 2.01 m vs 1.83 m with no move (worse), DLF Phase 5 2.31 vs 1.48 (worse). Fold 18 (Malibu Town) epoch 29/40 at 03:06. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 02:37 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@
 - r05 finished 17:16 (final model; loop check: not promoted, best stays r04). r06 (resnet18, gold v14) started 17:17 by itself: fold 1 epoch 8/40 at 17:35, 23 s per epoch, GPU 100%, loop PID 15484. Rough ETA 22:30-23:30. STATUS_3 updated and pushed.## 2026-12-07 17:08 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Training r05 OK: final all-colony model epoch 32/40 (17:05), GPU 99%, loop PID 15484. ETA about 17:17, then r06 (resnet18, gold v14) starts by itself. Best model stays r04. STATUS_3 updated and pushed.
-## 2026-12-07 16:40 - check-in: no new ID (90); r05 evaluated: NOT PROMOTED; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- r05 (resnet50, gold v12, 18 colonies) all folds done 16:17: median of colony medians 1.58 m (r04 1.39, no move 1.40); within 1 m 28.3% (r04 32.4%); within 2 m 63.8% (r04 69.8%); bad blocks @20% 35.8% (r04 40.7%); worse than r04 by >0.3 m on S27/28, S42, Malibu. NOT PROMOTED, best stays r04, no site re-run (v10\runs\r05_r50_e40\PROMOTION_DECISION.txt). Final all-colony model epoch 12/40, ETA about 17:20, then r06 (resnet18, gold v14). Loop PID 15484, GPU 100%.
