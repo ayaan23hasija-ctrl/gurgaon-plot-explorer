@@ -1,6 +1,6 @@
-﻿# Status 2026-12-07 14:40 IST
+﻿# Status 2026-12-07 15:20 IST
 
-14:40 check-in: no new ID (88). Training OK: r05 Malibu Town fold done 14:32; fold 16/17 South City I, epoch 2/40 at 14:35, loop PID 15484. Sushant Lok I is the last fold. ETA for r05 still about 16:45. No site changes this run. The backlog has nothing left that the PC can do safely: house numbers need sharper brochures (all Orion PDFs are raster scans, about 3000 px wide, no text layer) or Jatin's Mayfield / Sector 52 checks, and outlines need the duplicate decision below.
+15:20 ID 89 DONE: Jatin's Sector 15 Part I (mail 7 Dec 14:45) is LIVE as CHECKED (commit 58bf206): 641 plots, all numbered, 617 checked + 23 red (they stay red on the site), 1 accepted unfixed. Roads 46, sites 29 (1 commercial), road areas 39. No other area overlaps it by more than 20%, so no plots were removed. Added to gold as GOLD_INDEX v14 (31 blocks, 617 plots); r06 now uses v14. Sector 10A re-send = same file, nothing to do. Training OK: r05 fold 16/17 South City I, epoch 28/40 at 15:10, loop PID 15484, ETA about 16:45.
 
 NEEDS YOU: the PC powered off AGAIN at 10:52 today (event 1074, SYSTEM via winlogon, reason 0x500ff, the 5th time) and booted again at 10:55. Training was down from 10:52 to 12:37, when this run restarted it (resumed DLF Phase 4 at epoch 39/40). Same fix as below: power button = Do nothing.
 
@@ -19,8 +19,8 @@ NEEDS YOU (or the Mac): 8 pairs of colonies show the same plots twice, and both 
 - DLF Phase 3 fold (done 21:56): median 3.01 m after vs 2.74 m with no move, within 1 m 7.0% vs 11.2%, red recall@20 18.5%. Worse than no move here.
 - DLF Phase 2 fold (done 21:01): median 1.94 m after vs 2.34 m with no move, within 1 m 21.4% vs 17.1%, within 2 m 51.4% vs 43.6%, red recall@20 31.6%. Second big DLF colony where r05 beats "no move".
 - DLF Phase 1 fold (just done): median 1.72 m after vs 1.95 m with no move, within 1 m 21.4% vs 16.5%, within 2 m 61.2% vs 52.4%, red recall@20 29.6%. This is the first big colony where r05 beats "no move".
-- Next: r06 (r04 settings, gold v13 = + Sector 23A + Sector 10A) is queued and starts by itself after r05.
-- Gold: v12 in r05 = 18 colonies, 1,900 blocks. v13 (from r06) = 20 colonies, 2,040 blocks (newest: Sector 23A + Sector 10A, added 6 Dec 13:20).
+- Next: r06 (r04 settings, gold v14 = v13 + Sector 15 Part I) is queued (r06_r18_e40_red2_g14) and starts by itself after r05.
+- Gold: v12 in r05 = 18 colonies, 1,900 blocks. v14 (from r06) = 21 colonies, about 2,071 blocks (newest: Sector 15 Part I, 31 blocks, added 7 Dec 15:09; before that Sector 23A + 10A, 6 Dec 13:20).
 - Last rounds (leave-one-colony-out, same 16 colonies / 1,764 blocks; no move 1.82 m, 30.2%):
   - r01: 1.67 m, within 1 m 22.8%, promoted 4 Dec.
   - r02: 1.63 m, 24.5%, not promoted.
@@ -31,11 +31,12 @@ NEEDS YOU (or the Mac): 8 pairs of colonies show the same plots twice, and both 
 ## 2. ACCURACY
 - Best model: r04 (promoted 5 Dec 23:42). Median 1.57 m on the 16 common colonies (1.82 m before), within 1 m 32.4% (39.0% before), within 2 m 69.8% (69.1% before), bad blocks caught (top 20%) 40.7%. Counts right: not measured (v10 does not count plots).
 - Change vs previous best (r01): median -0.10 m, within 1 m +4.9 points.
-- Site plots: checked 18,306, unchecked 29,627, draft 16,489, GMDA draft 1,237 (total 65,659). Plots with house numbers: 57,258 of 75,592 counted from the site files at 13:10 (+112 Palam Vihar at 13:35). List per area: coverage\ID85B2F_UNNUMBERED.md. Areas with outlines: 65 of 115.
+- Site plots: checked 18,947, unchecked 28,986 (Sector 15 Part I moved to checked 15:15), draft 16,489, GMDA draft 1,237 (total 65,659). Plots with house numbers: 57,258 of 75,592 counted from the site files at 13:10 (+112 Palam Vihar at 13:35). List per area: coverage\ID85B2F_UNNUMBERED.md. Areas with outlines: 65 of 115.
 - Honest note: the model is still not safe to move plots on its own. Its red flags are the useful part. These numbers cover gold colonies only. Palam Vihar, Pataudi and S58-63A have no measured accuracy. GMDA draft plots are GMDA's own shapes, not aligned, so they are all red. About 4,900 plots are still shown twice in the 8 pairs above.
 
 ## 3. GITHUB
-- Last site push: 7 Dec 13:35, commit fa01f57: Palam Vihar +112 house numbers (live raw file checked: 740 brochure-OCR numbers = 628 + 112). Before that: 6 Dec 22:15, commit bdeb971: outlines 63 -> 65 (BPTP Amstoria = Eden Estate licence parcels, DLF Alameda = Sector 73 / Lic 88/2010 parcels). Live boundaries.json returns 200 with 65 areas; index.html not changed.
+- Last site push: 7 Dec 15:15, commit 58bf206: Sector 15 Part I checked (Jatin 7 Dec), 641 plots / 23 red + roads, sites, road areas. Live check 15:17: index.html, index.json and sector_15_i.json return 200; index.json shows status checked, 641 plots. index.html not changed. Browser search test not re-run.
+- Before that: 7 Dec 13:35, commit fa01f57: Palam Vihar +112 house numbers (live raw file checked: 740 brochure-OCR numbers = 628 + 112). Before that: 6 Dec 22:15, commit bdeb971: outlines 63 -> 65 (BPTP Amstoria = Eden Estate licence parcels, DLF Alameda = Sector 73 / Lic 88/2010 parcels). Live boundaries.json returns 200 with 65 areas; index.html not changed.
 - Previous: 6 Dec 20:15, commit 0366ee0: +63 Mayfield house numbers from brochure OCR (3 rows, 2 runs; the commit message says +39 because 24 were filled in the run before it). Checked by eye against the brochure: 476-499, 500-523 and 215-230 all match the printed corner labels and directions. Geometry unchanged. Rollback: coverage\id85b2\rollback\mayfield_garden_full_before_v2_2050.json.
 - Live check: mayfield_garden_full.json returns 200 and has the 63 OCR-filled plots. Data file only, index.html not changed. Browser search test not re-run (last full pass 5 Dec 14:45).
 - Pushed today: status updates 00:10-04:07; 13:18 Sector 23A + 10A checked; 14:29 ID 88 status; 14:45 front road widths; 15:49 OSM roads for 48 areas; 16:20 outlines 47 -> 60; 16:44 GMDA drafts (1,237 plots, 14 areas); 18:15 house numbers +35; 18:50 OSM roads for 14 more areas; 19:06 outlines 60 -> 63; 19:08 Sector 3 roads; 19:43 duplicate draft plots removed; 20:15 Mayfield house numbers +63; 22:15 outlines 63 -> 65.
