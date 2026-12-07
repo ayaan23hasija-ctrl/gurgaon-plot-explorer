@@ -1,4 +1,6 @@
-# Status 2026-12-07 17:08 IST
+# Status 2026-12-07 17:36 IST
+
+17:36 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo); index merge: 0 to add, 0 to update. Training OK: r05 finished 17:16 (final model done; loop check again says NOT PROMOTED). r06 (resnet18, gold v14) started 17:17 by itself: first fold, epoch 8/40 at 17:35 (23 s per epoch), GPU 100%, loop PID 15484. Best model stays r04. No site changes this run.
 
 17:08 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo); index merge: 0 to add, 0 to update. Training OK: r05 final all-colony model epoch 32/40 at 17:05 (88 s per epoch), GPU 99%, loop PID 15484; ETA about 17:17, then r06 (resnet18, gold v14) starts by itself. Best model stays r04. No site changes this run.
 
@@ -21,7 +23,8 @@ NEEDS YOU (ID 90 leftovers): no rule decides Mayfield / Sector 51 (673 shared pl
 
 ## 1. TRAINING
 - Running: yes. v10_loop PID 15484 (since 7 Dec 12:36), AboveNormal, GPU 99%, 4.4 GB. Restarts: 7 Dec 2 (power-off 6 Dec 22:18, PC off until 09:54; power-off 10:52, PC back 10:55, restarted 12:36); 6 Dec 2 (04:22 power-off, 17:30 user restart).
-- Round r05 (resnet50, 40 epochs): all 17 folds done 16:17. Now training the final all-colony model, epoch 32/40 at 17:05 (88 s per epoch), GPU 99%, 4.6 GB. ETA about 17:17, then r06 starts.
+- Round r06 (resnet18, 40 epochs, gold v14) started 17:17: fold 1 epoch 8/40 at 17:35 (23 s per epoch), GPU 100%, 3.2 GB. Rough ETA about 22:30-23:30 on 7 Dec (folds differ in size), if the PC stays on.
+- Round r05 (resnet50, 40 epochs): all 17 folds done 16:17; final all-colony model done 17:16 (loop check: not promoted).
 - r05 RESULT (18 colonies, gold v12): median of colony medians 1.58 m (r04 1.39 m, no move 1.40 m); within 1 m 28.3% (r04 32.4%, no move 39.0%); within 2 m 63.8% (r04 69.8%); bad blocks caught @20% 35.8% (r04 40.7%). Worse than r04 by more than 0.3 m on Sector 27/28 (0.82 -> 1.13), Sector 42 (1.48 -> 1.79) and Malibu (1.85 -> 2.17). NOT PROMOTED (all three rules fail). Log: v10\runs\r05_r50_e40\PROMOTION_DECISION.txt. The bigger resnet50 did not help; r06 goes back to r04's resnet18 settings with more gold.
 - Malibu Town fold (done 14:32): median 2.17 m after vs 2.28 m with no move, within 1 m 18.6% vs 24.5%, within 2 m 44.1% vs 42.2%, red recall@20 28.8%. Mixed: the median is a bit better, within 1 m is worse. ETA about 16:45 on 7 Dec (late by about 24 h vs the first 17:00 ETA on 6 Dec, because of five stops).
 - DLF Phase 5 fold (done 13:36): median 2.39 m after vs 1.48 m with no move, within 1 m 7.9% vs 26.3%, red recall@20 28.6%. Worse than no move here.
