@@ -1,4 +1,7 @@
-﻿## 2026-12-07 17:36 - check-in: no new ID (90); r06 started; nothing published
+﻿## 2026-12-07 18:08 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- r06 (resnet18, gold v14): 3 folds done. Greenwood 1.17 m vs 0.97 m with no move, Rosewood 1.09 vs 0.67, Sector 10A 0.80 vs 0.98. Fold 4 (S15I) was at epoch 5/40 at 18:05. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
+## 2026-12-07 17:36 - check-in: no new ID (90); r06 started; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r05 finished 17:16 (final model; loop check: not promoted, best stays r04). r06 (resnet18, gold v14) started 17:17 by itself: fold 1 epoch 8/40 at 17:35, 23 s per epoch, GPU 100%, loop PID 15484. Rough ETA 22:30-23:30. STATUS_3 updated and pushed.## 2026-12-07 17:08 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
@@ -55,6 +58,3 @@ NEEDS YOU: the PC powered off at 22:18 on 6 Dec (event 1074, winlogon on behalf 
 - Uppal, Vatika 2 and Vatika 4 need a block rebuild from the brochure (pass 2), not number filling. Next: block counts ("VII/48") + one corner number on Mayfield / Sector 52.
 ## 2026-12-06 20:52 - backlog 85-B2: Uppal brochure registered without a georef; number fill blocked by geometry mismatch (nothing published)
 - No new ID (88). Training r05 OK: fold 12/17 DLF Phase 2, epoch 33/40, GPU 99%, loop PID 2120. ETA about 02:00 on 7 Dec.
-- Uppal / Vatika had no georeferenced brochure on the PC. New tools\px_register_id85b2d.py: OCR the realbetter map in pixel space, then RANSAC-fit pixel -> ground from OCR numbers that match already-numbered site plots. Uppal: 1,093 OCR numbers, 71 agree after the fit, median 2.7 m, 0.27 m per px. Then I ran the targeted row-end OCR (342 hits).
-- Result: the dry run fills only 1 row (3 plots, 82-84), so I did not publish it. Cause (picture coverage\id85b2\px_reg\diag_uppal_B162.jpg): the site's Uppal plots do not follow the brochure rows. Brochure row F 163-169 has 7 plots, while the site row there has about 9 and sits one row off. Site plot "1631" next to it is probably GMDA's typo for 163. The strict |a-b| = n-1 check rightly refuses these rows. Uppal needs a block rebuild from the brochure (pass 2), not number filling. Vatika 2/4 pixel OCR is still running in the background (coverage\id85b2\px_reg). Next run: register Vatika the same way.## 2026-12-06 20:20 - backlog 85-B2: +63 Mayfield house numbers from targeted brochure OCR (0366ee0, live)
-- No new ID (88). Training r05 OK: fold 12/17 DLF Phase 2, epoch 14/40, GPU 99%, loop PID 2120. DLF 1 fold: 1.72 m vs 1.95 m with no move, within 1 m 21% vs 16.5% (r05 beats no move here). ETA about 02:00 on 7 Dec.
