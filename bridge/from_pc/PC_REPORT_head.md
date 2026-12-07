@@ -1,4 +1,7 @@
-﻿## 2026-12-07 18:08 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-07 18:37 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- r06: 5 folds done. Sector 15 Part I 0.77 m vs 0.98 m with no move, within 1 m 64.5% vs 58.1%. Sector 17 1.19 vs 1.44, within 1 m 43.1% vs 30.6%. Fold 6 (S21/22) epoch 3/40 at 18:36. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
+## 2026-12-07 18:08 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06 (resnet18, gold v14): 3 folds done. Greenwood 1.17 m vs 0.97 m with no move, Rosewood 1.09 vs 0.67, Sector 10A 0.80 vs 0.98. Fold 4 (S15I) was at epoch 5/40 at 18:05. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
 ## 2026-12-07 17:36 - check-in: no new ID (90); r06 started; nothing published
@@ -55,6 +58,3 @@ NEEDS YOU: the PC powered off at 22:18 on 6 Dec (event 1074, winlogon on behalf 
 - Test on pairs that are already fully numbered: Mayfield 18 serpentine, 15 other (gaps, e.g. 216-230 / 247-233), 1 parallel. Uppal has 5, all other. S52 has no fully numbered pairs. The rule is right only about half the time, and the empty rows have no matching labels. The limit is the low-res brochure OCR, not the rules. Next run moves on to backlog item 3 (outlines 63/115) and leaves B2 for a higher-res brochure source.## 2026-12-06 21:15 - backlog 85-B2: Vatika 2 brochure registered without a georef; fill still 0 (rows don't line up, nothing published)
 - No new ID (88). Training r05 OK: fold 13/17 DLF Phase 3, epoch 9/40, GPU 99%, loop PID 2120. DLF 2 fold: 1.94 m vs 2.34 m with no move, within 1 m 21.4% vs 17.1%. ETA about 02:00 on 7 Dec.
 - Vatika 2 (1,001 of 1,284 plots have no number): px_register_id85b2d gave 42 matches, median 2.9 m, 0.22 m per px. Targeted row-end OCR: 424 hits, 248 new numbers (coverage\id85b2\px_reg\vatika2_labels_v2.json). Dry run fills 0. Check: of the 456 labels that land on an already-numbered plot, 367 disagree with its number and 89 agree. The site rows don't follow the brochure, as with Uppal. Vatika 4: only 13 matches (0.11 m on 13 points is overfit), not trusted.
-- Uppal, Vatika 2 and Vatika 4 need a block rebuild from the brochure (pass 2), not number filling. Next: block counts ("VII/48") + one corner number on Mayfield / Sector 52.
-## 2026-12-06 20:52 - backlog 85-B2: Uppal brochure registered without a georef; number fill blocked by geometry mismatch (nothing published)
-- No new ID (88). Training r05 OK: fold 12/17 DLF Phase 2, epoch 33/40, GPU 99%, loop PID 2120. ETA about 02:00 on 7 Dec.
