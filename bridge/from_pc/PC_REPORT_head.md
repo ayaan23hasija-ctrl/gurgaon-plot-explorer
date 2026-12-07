@@ -1,4 +1,7 @@
-﻿## 2026-12-08 04:05 - check-in: no new ID (90); re-seed s1 NOT PROMOTED; s2 started; nothing published
+﻿## 2026-12-08 04:35 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s2: 2 of 20 folds done. Greenwood 1.18 m vs 0.97 m with no move (worse), Rosewood 1.20 vs 0.67 (worse). Fold 3 (S10A) epoch 25/40 at 04:36. Loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 04:05 - check-in: no new ID (90); re-seed s1 NOT PROMOTED; s2 started; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1 done 03:55: Sushant Lok I 1.49 m vs 1.82 m with no move (better). Loop check: not promoted (21 colonies: median 1.49 vs r06 1.39 m, within 1 m 32.9% vs 31.6%). Best stays r06. Loop started re-seed s2 at 03:55 (Greenwood ep 27/40 at 04:05), GPU 100%, PID 15484, ETA about 09:15. STATUS_3 updated and pushed.## 2026-12-08 03:35 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
@@ -55,6 +58,3 @@
 ## 2026-12-07 18:08 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06 (resnet18, gold v14): 3 folds done. Greenwood 1.17 m vs 0.97 m with no move, Rosewood 1.09 vs 0.67, Sector 10A 0.80 vs 0.98. Fold 4 (S15I) was at epoch 5/40 at 18:05. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
-## 2026-12-07 17:36 - check-in: no new ID (90); r06 started; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- r05 finished 17:16 (final model; loop check: not promoted, best stays r04). r06 (resnet18, gold v14) started 17:17 by itself: fold 1 epoch 8/40 at 17:35, 23 s per epoch, GPU 100%, loop PID 15484. Rough ETA 22:30-23:30. STATUS_3 updated and pushed.## 2026-12-07 17:08 - check-in: no new ID (90); training OK; nothing published
