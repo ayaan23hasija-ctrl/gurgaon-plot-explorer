@@ -1,4 +1,7 @@
-﻿## 2026-12-07 20:37 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-07 21:07 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- r06: 14 of 20 folds done. DLF Phase 1 1.46 m vs 1.95 m with no move (better, also beats r05's 1.72), DLF Phase 2 1.94 vs 2.34 (better). Fold 15 (DLF Phase 3) epoch 39/40 at 21:06. GPU 99%, loop PID 15484. ETA about 22:45-23:30. Best model stays r04. STATUS_3 updated and pushed.
+## 2026-12-07 20:37 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06: 12 folds done. Sector 45 1.07 m vs 1.38 m with no move (better), Sector 9A 0.83 vs 0.71 (worse). Fold 13 (DLF Phase 1) epoch 37/40 at 20:35. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
 ## 2026-12-07 20:07 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@ NEEDS YOU: the PC powered off at 10:52 (event 1074, SYSTEM via winlogon, 0x500ff
 - Seen: bridge\osm_sohna_roads.txt from the user (12:39), no instructions, not used.
 ## 2026-12-07 10:50 - backlog 85-B3: GMDA licence-parcel outlines tried, 0 of 50 pass (nothing published)
 - No new ID (88). Training r05 OK: fold 14/17 DLF Phase 4, epoch 29/40, GPU 100%, loop PID 7904. ETA about 14:30.
-- New tools\licence_outlines_id85b3d.py: the ID 78 licence rule (parcels covered 50%/30% by plots, 90% of plots inside, fill 20%+) plus a guard (25% or less overlap with another area's outline), using both GMDA licence layers. None of the 50 areas without an outline passed. Closest: Vipul World 63% inside, DLF Phase 3 78%, Emerald Floors 80% (but that is Emerald Hills' outline), Uppal 26%. Most HSVP pockets and Mac colonies have no licence parcel. Log: coverage\ID85B3D_LICENCE.md.
-- Outlines stay at 65 of 115. Next run: OSM named landuse polygons with looser name matching for the Mac colonies.
-## 2026-12-07 10:25 - check-in: PC was off 22:18-09:54 (SYSTEM power-off again); training restarted; no new ID (88)
