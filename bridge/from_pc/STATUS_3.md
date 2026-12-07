@@ -1,4 +1,6 @@
-# Status 2026-12-07 15:45 IST
+# Status 2026-12-07 16:08 IST
+
+16:08 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo); tools\index_merge_id90.py: 0 to add, 0 to update. Training r05 OK, last fold Sushant Lok I epoch 30/40 at 16:05, ETA about 16:20, then r06 (gold v14) starts. No site changes this run.
 
 15:45 ID 90 DONE (commit 20ddd2a, live): duplicate pairs resolved by your rule, with the Mac brochure colony winning. Sector 7 Extension 840 -> 7 plots (Sector 7 keeps them), Vatika 2 1,284 -> 795 (Vatika 1), Uppal Southend 1,371 -> 848 (Vipul World), Vatika 4 196 -> 180 (Vatika 3). 1,861 copies removed and logged (coverage\OVERLAP_RESOLVED.csv, rollback coverage\rollback_20261207_id90). 130 house numbers + type/front road were carried onto the winning plots where the match was one-to-one. Mayfield 47 + Nirvana 30 invalid geometries fixed (nothing moved). The Mac's hand upload is not in the repo yet: index.json lists every colony file (0 to add). tools\index_merge_id90.py adds new ones on each run.
 
@@ -15,7 +17,7 @@ NEEDS YOU (ID 90 leftovers): no rule decides Mayfield / Sector 51 (673 shared pl
 
 ## 1. TRAINING
 - Running: yes. v10_loop PID 15484 (since 7 Dec 12:36), AboveNormal, GPU 99%, 4.4 GB. Restarts: 7 Dec 2 (power-off 6 Dec 22:18, PC off until 09:54; power-off 10:52, PC back 10:55, restarted 12:36); 6 Dec 2 (04:22 power-off, 17:30 user restart).
-- Round r05 (resnet50, 40 epochs): last fold 17/17 Sushant Lok I, epoch 11/40 at 15:41, about 84 s per epoch.
+- Round r05 (resnet50, 40 epochs): last fold 17/17 Sushant Lok I, epoch 30/40 at 16:05, about 76 s per epoch, GPU 100%, 5.1 GB. ETA about 16:20.
 - Malibu Town fold (done 14:32): median 2.17 m after vs 2.28 m with no move, within 1 m 18.6% vs 24.5%, within 2 m 44.1% vs 42.2%, red recall@20 28.8%. Mixed: the median is a bit better, within 1 m is worse. ETA about 16:45 on 7 Dec (late by about 24 h vs the first 17:00 ETA on 6 Dec, because of five stops).
 - DLF Phase 5 fold (done 13:36): median 2.39 m after vs 1.48 m with no move, within 1 m 7.9% vs 26.3%, red recall@20 28.6%. Worse than no move here.
 - DLF Phase 4 fold (done 12:39): median 2.05 m after vs 1.83 m with no move, within 1 m 11.7% vs 29.7%, red recall@20 28.8%. Worse than no move here.
