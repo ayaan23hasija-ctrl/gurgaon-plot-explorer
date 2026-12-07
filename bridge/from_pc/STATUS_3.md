@@ -1,6 +1,6 @@
-﻿# Status 2026-12-07 14:10 IST
+﻿# Status 2026-12-07 14:40 IST
 
-14:10 check-in: no new ID (88). Training OK: r05 fold 16/17 Malibu Town, epoch 21/40 at 14:06, GPU 99%, loop PID 15484. ETA for r05 still about 16:45. No site changes this run. The backlog has nothing left that the PC can do safely: house numbers need sharper brochures (all Orion PDFs are raster scans, about 3000 px wide, no text layer) or Jatin's Mayfield / Sector 52 checks, and outlines need the duplicate decision below.
+14:40 check-in: no new ID (88). Training OK: r05 Malibu Town fold done 14:32; fold 16/17 South City I, epoch 2/40 at 14:35, loop PID 15484. Sushant Lok I is the last fold. ETA for r05 still about 16:45. No site changes this run. The backlog has nothing left that the PC can do safely: house numbers need sharper brochures (all Orion PDFs are raster scans, about 3000 px wide, no text layer) or Jatin's Mayfield / Sector 52 checks, and outlines need the duplicate decision below.
 
 NEEDS YOU: the PC powered off AGAIN at 10:52 today (event 1074, SYSTEM via winlogon, reason 0x500ff, the 5th time) and booted again at 10:55. Training was down from 10:52 to 12:37, when this run restarted it (resumed DLF Phase 4 at epoch 39/40). Same fix as below: power button = Do nothing.
 
@@ -12,7 +12,8 @@ NEEDS YOU (or the Mac): 8 pairs of colonies show the same plots twice, and both 
 
 ## 1. TRAINING
 - Running: yes. v10_loop PID 15484 (since 7 Dec 12:36), AboveNormal, GPU 99%, 4.4 GB. Restarts: 7 Dec 2 (power-off 6 Dec 22:18, PC off until 09:54; power-off 10:52, PC back 10:55, restarted 12:36); 6 Dec 2 (04:22 power-off, 17:30 user restart).
-- Round r05 (resnet50, 40 epochs): fold 15/17 DLF Phase 5 finished 13:36; next Malibu Town, South City I and Sushant Lok I, about 87 s per epoch. ETA about 16:45 on 7 Dec (late by about 24 h vs the first 17:00 ETA on 6 Dec, because of five stops).
+- Round r05 (resnet50, 40 epochs): fold 15/17 Malibu Town finished 14:32; now South City I (16/17), then Sushant Lok I (17/17), about 84 s per epoch.
+- Malibu Town fold (done 14:32): median 2.17 m after vs 2.28 m with no move, within 1 m 18.6% vs 24.5%, within 2 m 44.1% vs 42.2%, red recall@20 28.8%. Mixed: the median is a bit better, within 1 m is worse. ETA about 16:45 on 7 Dec (late by about 24 h vs the first 17:00 ETA on 6 Dec, because of five stops).
 - DLF Phase 5 fold (done 13:36): median 2.39 m after vs 1.48 m with no move, within 1 m 7.9% vs 26.3%, red recall@20 28.6%. Worse than no move here.
 - DLF Phase 4 fold (done 12:39): median 2.05 m after vs 1.83 m with no move, within 1 m 11.7% vs 29.7%, red recall@20 28.8%. Worse than no move here.
 - DLF Phase 3 fold (done 21:56): median 3.01 m after vs 2.74 m with no move, within 1 m 7.0% vs 11.2%, red recall@20 18.5%. Worse than no move here.
