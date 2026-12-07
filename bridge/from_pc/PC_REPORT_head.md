@@ -1,4 +1,6 @@
-﻿## 2026-12-07 23:36 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 00:06 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 5 of 20 folds done. Sector 15 Part I 0.88 m vs 0.98 m with no move (better), Sector 17 1.05 vs 1.44 (better). Fold 6 (S21/22) epoch 32/40 at 00:05. GPU 99%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.## 2026-12-07 23:36 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: 3 of 20 folds done. Rosewood 1.11 m vs 0.67 m with no move (worse), Sector 10A 0.88 vs 0.98 (better). Fold 4 (S15I) epoch 33/40 at 23:35. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-07 23:06 - check-in: no new ID (90); training OK; nothing published
@@ -56,5 +58,3 @@
 - Training r05 OK: Malibu Town fold done 14:32 (median 2.17 m vs 2.28 m with no move; within 1 m 18.6% vs 24.5%). Now fold 16/17 South City I, then Sushant Lok I. GPU in use, loop PID 15484. ETA about 16:45, then r06 (gold v13).
 - No new inputs (no new bridge files, from_mac or gold_v10 files). The backlog is still blocked (see 14:10). STATUS_3 updated and pushed.
 ## 2026-12-07 14:10 - check-in: no new ID (88); training OK; nothing published
-- Training r05 OK: fold 16/17 Malibu Town, epoch 21/40 (14:06), GPU 99%, loop PID 15484. ETA about 16:45, then r06 (gold v13) starts by itself.
-- B2: checked whether the Orion brochure PDFs have a text layer (exact numbers without OCR). They don't: all 12 are single raster scans, 1213-4000 px wide (Sector 52 3000x1998, already used). No new house-number source. Mayfield and Sector 52 numbers now wait on Jatin's checks (ID 88 packs). The other backlog routes were used up in earlier runs.
