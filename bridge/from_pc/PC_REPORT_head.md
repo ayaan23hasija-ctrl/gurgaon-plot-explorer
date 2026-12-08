@@ -1,4 +1,6 @@
-﻿## 2026-12-08 17:40 - check-in: no new ID (90); TRAINING HAD DIED 17:13 -> restarted 17:36; nothing published
+﻿## 2026-12-08 18:06 - check-in: no new ID (90); training slowed by a game (VALORANT since 17:15); nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped). r07 fold 6 done: S21 1.05 m vs 1.25 no move, S22 0.91 vs 1.09 (both better). Fold 7 S23 ep 26/40 at 18:06.
+- Epochs 32 s -> ~55 s, GPU 67%: VALORANT (High prio) running since 17:15, Discord 17:13 -> likely cause of the 17:13 loop death too. Restarted trainer had BelowNormal; set PIDs 18384/14752/9804 to AboveNormal. Game not touched. r07 ETA ~23:30 if game stops, else ~01:00-02:00. Best stays r06.## 2026-12-08 17:40 - check-in: no new ID (90); TRAINING HAD DIED 17:13 -> restarted 17:36; nothing published
 - Loop PID 15484 gone at ~17:13 (r07 fold 6 S21/22 ep 34/40). No reboot (up since 7 Dec 10:55), stderr empty, no Application error -> cause unknown. Restarted 17:36: venv python v10\scripts\v10_loop.py, AboveNormal, PID 17448 (logs bridge_logs\v10_loop_std*_20261208_1736.log); resumed S21/22 at ep 34, ep 35/40 at 17:37, GPU 100%. r07 ETA ~23:15-23:59.
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped). Best stays r06.
 ## 2026-12-08 17:06 - check-in: no new ID (90); training OK; nothing published
@@ -56,5 +58,3 @@
 ## 2026-12-08 07:36 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 14 of 20 folds done. DLF Phase 1 1.60 m vs 1.95 m with no move (better), DLF Phase 2 1.87 vs 2.34 (better). Fold 15 (DLF Phase 3) epoch 19/40 at 07:36. GPU 54%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.## 2026-12-08 07:06 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s2: 12 of 20 folds done. Sector 45 0.96 m vs 1.38 m with no move (better), Sector 9A 0.82 vs 0.71 (worse). Fold 13 (DLF Phase 1) epoch 17/40 at 07:06. Loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
