@@ -1,4 +1,7 @@
-﻿## 2026-12-09 04:10 - check-in: no new ID (97 done); training OK; nothing published
+﻿## 2026-12-09 04:40 - check-in: no new ID (97 done); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
+- r08: S42 1.50 vs 1.42 no move (worse), S45 1.06 vs 1.38 (better). Fold 12 S9A ep 14/60 at 04:36, 23 s/ep, GPU 72-100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
+## 2026-12-09 04:10 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
 - ID 97 final all-colony detector model finished 03:51 (coverage\id97\model_all.pt); kept but unused because calibration failed (44.7% vs 90%).
 - r08: S27/28 0.88 vs 0.82 no move (worse). Fold 10 S42 ep 55/60 at 04:06, 23 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
@@ -55,6 +58,3 @@
 ## 2026-12-08 19:35 - check-in: no new ID (90); training OK (game stopped, 33 s/ep again); nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
 - r07 fold 9 S27/28 0.89 m vs 0.82 no move (worse; r06 0.99). Fold 10 S42 ep 20/40 at 19:35, 33 s/ep, GPU 100%, loop PID 17448, trainer 9804 AboveNormal. ETA ~01:00-01:30. Best stays r06.
-## 2026-12-08 19:05 - check-in: no new ID (90); training OK (slowed by game); nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
-- r07 fold 8 S23A 1.05 m vs 0.76 no move (worse, like r06 0.97). Fold 9 S27/28 ep 18/40 at 19:05, ~52 s/ep (VALORANT still running), GPU 99%, loop PID 17448, trainer 9804 AboveNormal. ETA ~00:30-02:00. Best stays r06.## 2026-12-08 18:36 - check-in: no new ID (90); training OK (slowed by game); nothing published
