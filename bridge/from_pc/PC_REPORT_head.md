@@ -1,4 +1,7 @@
-﻿## 2026-12-08 05:05 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 05:37 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s2: 6 of 20 folds done. Sector 17 1.16 m vs 1.44 m with no move (better), Sector 21 1.10 vs 1.25, Sector 22 0.93 vs 1.09 (better). Fold 7 (S23) epoch 22/40 at 05:36. GPU 100%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 05:05 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 4 of 20 folds done. Sector 10A 0.83 m vs 0.98 m with no move (better), Sector 15 Part I 0.81 vs 0.98 (better). Fold 5 (S17) epoch 22/40 at 05:05. Loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 04:35 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@
 ## 2026-12-07 19:07 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06: 7 folds done. Sector 21 1.09 m vs 1.25 m with no move, Sector 22 0.78 vs 1.09 (better); Sector 23 1.14 vs 0.78, within 1 m 41.2% vs 66.2% (worse). Fold 8 (S23A) started 19:05. GPU 99%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
-## 2026-12-07 18:37 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- r06: 5 folds done. Sector 15 Part I 0.77 m vs 0.98 m with no move, within 1 m 64.5% vs 58.1%. Sector 17 1.19 vs 1.44, within 1 m 43.1% vs 30.6%. Fold 6 (S21/22) epoch 3/40 at 18:36. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
