@@ -57,6 +57,7 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
       <input type="checkbox" id="apt" style="display:none">
       <label><input type="checkbox" id="fill"> Plot fill</label>
       <label><input type="checkbox" id="lbls"> Place names</label>
+      <label><input type="checkbox" id="roadsref" checked> Roads &amp; street names</label>
       <label><input type="checkbox" id="ddpsec" checked> Sector outlines (DDP 2031, approx.)</label>
       <label><input type="checkbox" id="ddpvil" checked> Villages (DDP 2031, approx.)</label>
             <button class="btn" id="loc">Find my location</button>
@@ -86,6 +87,7 @@ const fmt=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});
 const rend=L.canvas({padding:.4,tolerance:2});
 const map=L.map('map',{preferCanvas:true,renderer:rend,zoomControl:true}).setView([28.45,77.05],13);
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers'}).addTo(map);
+const roadsRef=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,opacity:0.9,attribution:'Roads &copy; Esri'}).addTo(map);
 const labels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19});
 
 const U={sqft:10.7639,m2:1,sqyd:1.19599},UN={sqft:'sq ft',m2:'sq m',sqyd:'sq yd'};
@@ -337,4 +339,5 @@ document.getElementById('ddpsec').onchange=e=>e.target.checked?SEC.addTo(map):ma
 document.getElementById('ddpvil').onchange=e=>e.target.checked?VIL.addTo(map):map.removeLayer(VIL);
 }catch(e){console.warn('ddp layer',e)}})();
 </script>
+<script>try{document.getElementById('roadsref').onchange=e=>e.target.checked?roadsRef.addTo(map):map.removeLayer(roadsRef)}catch(e){console.warn(e)}</script>
 </body></html>
