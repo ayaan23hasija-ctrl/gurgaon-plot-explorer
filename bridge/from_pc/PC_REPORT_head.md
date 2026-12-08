@@ -1,4 +1,7 @@
-﻿## 2026-12-08 15:06 - check-in: no new ID (90); r07 resnet34 started 15:03; nothing published
+﻿## 2026-12-08 15:35 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
+- r07_r34_e40_red2_g14: fold 1 Greenwood done, fold 2 Rosewood ep 17/40 at 15:35, GPU 100%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 still blocked.
+## 2026-12-08 15:06 - check-in: no new ID (90); r07 resnet34 started 15:03; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
 - r07_r34_e40_red2_g14 started 15:03: Greenwood ep 3/40, 33 s/epoch, GPU 99%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 blocked (brochure rebuilds / duplicate decisions).
 ## 2026-12-08 14:36 - check-in: no new ID (90); re-seed s3 NOT PROMOTED; queue empty -> r07 resnet34 queued
@@ -55,6 +58,3 @@
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 6 of 20 folds done. Sector 17 1.16 m vs 1.44 m with no move (better), Sector 21 1.10 vs 1.25, Sector 22 0.93 vs 1.09 (better). Fold 7 (S23) epoch 22/40 at 05:36. GPU 100%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 05:05 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s2: 4 of 20 folds done. Sector 10A 0.83 m vs 0.98 m with no move (better), Sector 15 Part I 0.81 vs 0.98 (better). Fold 5 (S17) epoch 22/40 at 05:05. Loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
-## 2026-12-08 04:35 - check-in: no new ID (90); training OK; nothing published
