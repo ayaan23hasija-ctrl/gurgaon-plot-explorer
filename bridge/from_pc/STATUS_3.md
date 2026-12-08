@@ -1,4 +1,6 @@
-﻿# Status 2026-12-08 11:36 IST
+# Status 2026-12-08 12:06 IST
+
+12:06 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo). Index merge: 0 to add, 0 to update. Re-seed s3: 11 of 20 folds done. Sector 42 1.51 m vs 1.42 m with no move (worse; within 1 m 16.7% vs 38.1%), Sector 45 1.02 vs 1.38 (better; within 1 m 47.4% vs 35.1%, red recall@20 40%). Fold 12 (Sector 9A) epoch 5/40 at 12:05. GPU 99% at the sample (3.6 GB), loop PID 15484, ETA about 14:30. Best model stays r06. No site changes this run.
 
 11:36 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo). Index merge: 0 to add, 0 to update. Re-seed s3: 9 of 20 folds done. Sector 23A 0.97 m vs 0.76 m with no move (worse; within 1 m 50.8% vs 64.4%), Sector 27/28 0.98 vs 0.82 (worse; within 1 m 52.9% vs 62.7%). Fold 10 (Sector 42) epoch 7/40 at 11:36. GPU 100% at the sample (3.6 GB), loop PID 15484, ETA about 14:30. Best model stays r06. No site changes this run.
 
@@ -95,7 +97,7 @@ NEEDS YOU (ID 90 leftovers): no rule decides Mayfield / Sector 51 (673 shared pl
 
 ## 1. TRAINING
 - Running: yes. v10_loop PID 15484 (since 7 Dec 12:36), AboveNormal, GPU busy (29% at the instant sampled, 4.0 GB; epochs steady at 22 s). Restarts: 7 Dec 2 (power-off 6 Dec 22:18, PC off until 09:54; power-off 10:52, PC back 10:55, restarted 12:36); 6 Dec 2 (04:22 power-off, 17:30 user restart).
-- Now: r06_r18_e40_red2_g14_s3 (re-seed of r06 with seed 3, queue empty) started 09:13. 20 folds + final model; 7 folds done (Greenwood 1.25 m vs 0.97, Rosewood 1.27 vs 0.67, Sector 10A 0.86 vs 0.98, Sector 15 Part I 0.98 vs 0.98, Sector 17 1.18 vs 1.44, Sector 21/22 1.10 vs 1.25 / 1.09 vs 1.09, Sector 23 1.21 vs 0.78), fold 8 (Sector 23A) epoch 10/40 at 11:05. ETA about 14:30 on 8 Dec.
+- Now: r06_r18_e40_red2_g14_s3 (re-seed of r06 with seed 3, queue empty) started 09:13. 20 folds + final model; 11 folds done (Greenwood 1.25 m vs 0.97, Rosewood 1.27 vs 0.67, Sector 10A 0.86 vs 0.98, Sector 15 Part I 0.98 vs 0.98, Sector 17 1.18 vs 1.44, Sector 21/22 1.10 vs 1.25 / 1.09 vs 1.09, Sector 23 1.21 vs 0.78, Sector 23A 0.97 vs 0.76, Sector 27/28 0.98 vs 0.82, Sector 42 1.51 vs 1.42, Sector 45 1.02 vs 1.38), fold 12 (Sector 9A) epoch 5/40 at 12:05. ETA about 14:30 on 8 Dec.
 - Re-seed s2 DONE 09:13, NOT PROMOTED (21 colonies: median 1.39 m vs r06 1.39 m (equal, not lower), within 1 m 32.4% vs 31.6%, none worse by >0.3 m).
 - s2 history: started 03:55; Greenwood done (1.18 m vs 0.97 no move), Rosewood done (1.20 vs 0.67), Sector 10A (0.83 vs 0.98), Sector 15 Part I (0.81 vs 0.98), Sector 17 (1.16 vs 1.44), Sector 21/22 (1.10 vs 1.25 / 0.93 vs 1.09), Sector 23 (1.18 vs 0.78), Sector 23A (1.07 vs 0.76), Sector 27/28 (0.92 vs 0.82), Sector 42 (1.43 vs 1.42), Sector 45 (0.96 vs 1.38), Sector 9A (0.82 vs 0.71), DLF Phase 1 (1.60 vs 1.95), DLF Phase 2 (1.87 vs 2.34), DLF Phase 3 (2.70 vs 2.74), DLF Phase 4 (2.05 vs 1.83), DLF Phase 5 (2.45 vs 1.48), Malibu Town (1.93 vs 2.28), South City I (1.92 vs 1.14), Sushant Lok I (1.39 vs 1.82); all 20 folds done, final model epoch 20/40 at 09:05; ETA about 09:15 on 8 Dec, then the promotion check.
 - Re-seed s1 DONE 03:55, NOT PROMOTED (21 colonies: median 1.49 m vs r06 1.39 m, within 1 m 32.9% vs 31.6%, none worse by >0.3 m). Last fold Sushant Lok I 1.49 m vs 1.82 no move.
