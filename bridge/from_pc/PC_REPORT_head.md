@@ -1,4 +1,6 @@
-﻿## 2026-12-08 20:50 - ID 91 DONE (deadline 23:30): GMDA fill for sectors 76-115 + Manesar, 16 sector files, 361 plots + 114 sites, live
+﻿## 2026-12-08 21:07 - check-in: no new ID (91 done); index.json count fix; training OK
+- git pull: user f7379ff (21:00) added osm_societies.json overlay (index.html loads it). tools\index_merge_id90.py: osm_societies.json added to NOT_AREAS (overlay, not an area); hard-coded HIDDEN emptied (ID 91 un-hid SC2/SL3, list now only HIDDEN_AREAS.txt). Applied: South City 2 1683->1681, Sushant Lok 3 1904->1901 plots (backup coverage\index_before_id90_1208_21xx.json).
+- r07: S42 1.40 vs 1.42, S45 1.04 vs 1.38, S9A 0.85 vs 0.71, DLF1 1.52 vs 1.95. Fold 14 DLF2 ep 26/40 at 21:05, 32 s/ep, GPU 92%, loop PID 17448. ETA ~01:00-01:30. Best stays r06.## 2026-12-08 20:50 - ID 91 DONE (deadline 23:30): GMDA fill for sectors 76-115 + Manesar, 16 sector files, 361 plots + 114 sites, live
 - Fetched GMDA 34/31/35/32/37/38 (coverage\id91\, script coverage\scripts\id91_fetch.py); tools\gmda_fill_id91.py: 5,755 features in PC sectors, 5,167 centre already in a site plot + 113 >30% on one -> left out; 16 files gmda_fill_sector_<n>.json (gmda_draft, r=1), index.json 231 -> 247 (rollback coverage\id91\index_before_id91.json), one commit+push per sector, last af83578.
 - Live smoke test (tools\smoke_cdp_id91.ps1, headless Edge): loads, Sector 82 314 outlines, new-plot popup OK, only favicon 404. HIDDEN_AREAS: SC2/SL3/Saraswati removed. 44 of 55 sectors have no GMDA plots (coverage\id91\SUMMARY.md) -> asked in STATUS_3. Training r07 fold 12, ETA ~01:00-01:30.
 ## 2026-12-08 19:35 - check-in: no new ID (90); training OK (game stopped, 33 s/ep again); nothing published
@@ -56,5 +58,3 @@
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s3: 3 of 20 folds done. Fold 4 (S15I) epoch 14/40 at 10:05. GPU 100%, loop PID 15484, ETA about 14:30. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 09:37 - check-in: no new ID (90); re-seed s2 NOT PROMOTED; s3 started; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s2 done 09:13: not promoted (21 colonies: median 1.39 m vs r06 1.39, within 1 m 32.4% vs 31.6%, none worse >0.3 m). Best stays r06. Loop started re-seed s3 at 09:13, GPU 99%, PID 15484, ETA about 14:30. STATUS_3 updated and pushed.
