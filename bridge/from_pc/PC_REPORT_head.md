@@ -1,4 +1,7 @@
-﻿## 2026-12-08 12:36 - check-in: no new ID (90); Mac pushed itself; index.json +1 Mayfield count; resolver NOT applied
+﻿## 2026-12-08 13:05 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new since the Mac's 12:30/12:31 pushes. tools\index_merge_id90.py --dry: 0 to add, 0 to update. Resolver not applied (waits for Vipul/Uppal winner).
+- Re-seed r06_..._s3: 15 of 20 folds done. DLF Phase 2 2.00 m vs 2.34 m with no move (better), DLF Phase 3 2.74 vs 2.74 (same). Fold 16 (DLF Phase 4) epoch 7/40 at 13:05. GPU 88%, loop PID 15484, ETA about 14:30. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 12:36 - check-in: no new ID (90); Mac pushed itself; index.json +1 Mayfield count; resolver NOT applied
 - git pull: Mac commits 70bdf2d (Mayfield -441 dup copies vs S51/Nirvana, Nirvana -31, S51 -8) and 28a10c0 (Uppal 892 + Vatika 2 1,173 rebuilt from brochures; S55-56 -857). 0 invalid geometries. index_merge_id90: Mayfield 3,563 -> 3,564 (pushed).
 - resolve_pairs_id90 --dry: Vipul/Uppal 387 pairs (would cut 223 of the Mac's new Uppal), Mayfield/S51 246, Vatika 2/4 155, SL2/S55-56 129, Mayfield/Nirvana 65. NOT applied: Uppal is now the newer brochure build and the Mac is editing these files; asked in STATUS_3 NEEDS YOU.
 - Re-seed s3: 13/20 folds (S9A 0.86 vs 0.71 worse, DLF Phase 1 1.46 vs 1.95 better); fold 14 DLF Phase 2 ep 8/40 at 12:36, GPU 100%, PID 15484, ETA ~14:30. Best stays r06.
@@ -54,7 +57,4 @@
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: 19 of 20 folds done. Malibu Town 1.78 m vs 2.28 m with no move (better), South City I 1.81 vs 1.14 (worse). Fold 20 (Sushant Lok I) epoch 31/40 at 03:36, then final model. Loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 03:06 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s1: 17 of 20 folds done. DLF Phase 4 2.01 m vs 1.83 m with no move (worse), DLF Phase 5 2.31 vs 1.48 (worse). Fold 18 (Malibu Town) epoch 29/40 at 03:06. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
-## 2026-12-08 02:37 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
