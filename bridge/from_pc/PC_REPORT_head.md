@@ -1,4 +1,7 @@
-﻿## 2026-12-08 14:36 - check-in: no new ID (90); re-seed s3 NOT PROMOTED; queue empty -> r07 resnet34 queued
+﻿## 2026-12-08 15:06 - check-in: no new ID (90); r07 resnet34 started 15:03; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
+- r07_r34_e40_red2_g14 started 15:03: Greenwood ep 3/40, 33 s/epoch, GPU 99%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 blocked (brochure rebuilds / duplicate decisions).
+## 2026-12-08 14:36 - check-in: no new ID (90); re-seed s3 NOT PROMOTED; queue empty -> r07 resnet34 queued
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
 - Re-seed s3 done 14:33: not promoted (median 1.35 vs 1.39, within 1 m 31.3 vs 31.6, S22 worse >0.3 m). Loop had no more work (3 re-seeds done) and went idle; queued r07_r34_e40_red2_g14 (resnet34, r06 settings) in v10\queue_extra.txt (backup queue_extra_backup_20261208_1440.txt); loop starts it ~15:03. Best stays r06.## 2026-12-08 14:06 - check-in: no new ID (90); SC2 + SL3 hidden by user, merge tool now respects it
 - git pull: cc56e3e (13:49, Mac: Sushant Lok 3 2,137 draft plots, 36 Sector 57 copies removed; South City 2 -21 under Rosewood) and 6c58559 (13:54: South City 2 + Sushant Lok 3 removed from index.json, files kept, to be rebuilt).
@@ -55,6 +58,3 @@
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 4 of 20 folds done. Sector 10A 0.83 m vs 0.98 m with no move (better), Sector 15 Part I 0.81 vs 0.98 (better). Fold 5 (S17) epoch 22/40 at 05:05. Loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 04:35 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s2: 2 of 20 folds done. Greenwood 1.18 m vs 0.97 m with no move (worse), Rosewood 1.20 vs 0.67 (worse). Fold 3 (S10A) epoch 25/40 at 04:36. Loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
-## 2026-12-08 04:05 - check-in: no new ID (90); re-seed s1 NOT PROMOTED; s2 started; nothing published
