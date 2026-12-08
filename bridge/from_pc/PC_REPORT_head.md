@@ -1,4 +1,8 @@
-﻿## 2026-12-09 02:38 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 6 of 6 folds so far; nothing published
+﻿## 2026-12-09 03:08 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 7 of 7 folds so far; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full, nothing built. No new checker files in gold_v10.
+- ID 97 detector (PID 11828, CPU): SC I 27.6% of 29 blocks moved 3-5 m (AUC 0.45, search median 1.88 m). 7 of 7 below the 90% target. Fold 8 SL I ep 13/18 at 03:05, then S23; ETA ~03:35. Nothing moved/flagged.
+- r08: S23 1.21 vs 0.78 no move (worse). Fold 8 S23A ep 21/60 at 03:06, 23 s/ep, GPU 98%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
+## 2026-12-09 02:38 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 6 of 6 folds so far; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full, nothing built. No new checker files in gold_v10.
 - ID 97 detector (PID 11828, CPU): DLF5 28.6% of 7 blocks moved 3-5 m (AUC 0.39, search median 2.46 m), Malibu 48.0% of 25 (AUC 0.58, 1.86 m). All 6 so far below the 90% target. Fold 7 SC I running, ETA ~03:35. Nothing moved/flagged.
 - r08: S17 1.15 vs 1.44, S21 1.07 vs 1.25, S22 0.83 vs 1.09 (all better than no move). Fold 7 S23 ep 5/60 at 02:35, 23 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
@@ -54,7 +58,3 @@
 - Epochs 32 s -> ~55 s, GPU 67%: VALORANT (High prio) running since 17:15, Discord 17:13 -> likely cause of the 17:13 loop death too. Restarted trainer had BelowNormal; set PIDs 18384/14752/9804 to AboveNormal. Game not touched. r07 ETA ~23:30 if game stops, else ~01:00-02:00. Best stays r06.## 2026-12-08 17:40 - check-in: no new ID (90); TRAINING HAD DIED 17:13 -> restarted 17:36; nothing published
 - Loop PID 15484 gone at ~17:13 (r07 fold 6 S21/22 ep 34/40). No reboot (up since 7 Dec 10:55), stderr empty, no Application error -> cause unknown. Restarted 17:36: venv python v10\scripts\v10_loop.py, AboveNormal, PID 17448 (logs bridge_logs\v10_loop_std*_20261208_1736.log); resumed S21/22 at ep 34, ep 35/40 at 17:37, GPU 100%. r07 ETA ~23:15-23:59.
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped). Best stays r06.
-## 2026-12-08 17:06 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
-- r07_r34_e40_red2_g14: Sector 17 1.13 m vs 1.44 no move (better); fold 6 Sector 21/22 ep 20/40 at 17:05, GPU 99%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 still blocked.## 2026-12-08 16:36 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
