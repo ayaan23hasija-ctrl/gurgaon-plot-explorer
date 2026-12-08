@@ -1,4 +1,6 @@
-# Status 2026-12-08 11:05 IST
+﻿# Status 2026-12-08 11:36 IST
+
+11:36 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo). Index merge: 0 to add, 0 to update. Re-seed s3: 9 of 20 folds done. Sector 23A 0.97 m vs 0.76 m with no move (worse; within 1 m 50.8% vs 64.4%), Sector 27/28 0.98 vs 0.82 (worse; within 1 m 52.9% vs 62.7%). Fold 10 (Sector 42) epoch 7/40 at 11:36. GPU 100% at the sample (3.6 GB), loop PID 15484, ETA about 14:30. Best model stays r06. No site changes this run.
 
 11:05 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo). Index merge: 0 to add, 0 to update. Re-seed s3: 7 of 20 folds done. Sector 21 1.10 m vs 1.25 m with no move (better; within 1 m 43.3% vs 35.1%, red recall@20 65%), Sector 22 1.09 vs 1.09 (same; within 2 m 100% vs 86.4%), Sector 23 1.21 vs 0.78 (worse; within 1 m 41.2% vs 66.2%). Fold 8 (Sector 23A) epoch 10/40 at 11:05. GPU busy (4% at the sample, between epochs; 3.1 GB), loop PID 15484, ETA about 14:30. Best model stays r06. No site changes this run.
 
