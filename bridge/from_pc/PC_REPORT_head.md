@@ -1,4 +1,7 @@
-﻿## 2026-12-09 03:08 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 7 of 7 folds so far; nothing published
+﻿## 2026-12-09 03:40 - check-in: no new ID (97 done); ID 97 detector FAILS calibration (44.7% vs 90%); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
+- ID 97 all 9 folds done: SL I 61.5% of 52 (AUC 0.53), S23 50% of 2. Pooled 44.7% of 302 blocks moved 3-5 m prefer your position; AUC yours vs pre-fix ~0.5, vs random shift ~0.68. FAIL -> nothing moved/flagged. coverage\id97\CALIBRATION_ID97.md. Final all-colony model finishing ~03:55 (PID 11828), kept but unused.
+- r08: S23A 1.12 vs 0.76 no move (worse). Fold 9 S27/28 ep 37/60 at 03:36, 23 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.## 2026-12-09 03:08 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 7 of 7 folds so far; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full, nothing built. No new checker files in gold_v10.
 - ID 97 detector (PID 11828, CPU): SC I 27.6% of 29 blocks moved 3-5 m (AUC 0.45, search median 1.88 m). 7 of 7 below the 90% target. Fold 8 SL I ep 13/18 at 03:05, then S23; ETA ~03:35. Nothing moved/flagged.
 - r08: S23 1.21 vs 0.78 no move (worse). Fold 8 S23A ep 21/60 at 03:06, 23 s/ep, GPU 98%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
@@ -55,6 +58,3 @@
 - r07 fold 7 S23 1.18 m vs 0.78 no move (worse, like r06). Fold 8 S23A ep 22/40 at 18:35, ~51 s/ep (VALORANT still running), GPU 100%, loop PID 17448, trainer 9804 AboveNormal. ETA ~00:30-02:00. Best stays r06.
 ## 2026-12-08 18:06 - check-in: no new ID (90); training slowed by a game (VALORANT since 17:15); nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped). r07 fold 6 done: S21 1.05 m vs 1.25 no move, S22 0.91 vs 1.09 (both better). Fold 7 S23 ep 26/40 at 18:06.
-- Epochs 32 s -> ~55 s, GPU 67%: VALORANT (High prio) running since 17:15, Discord 17:13 -> likely cause of the 17:13 loop death too. Restarted trainer had BelowNormal; set PIDs 18384/14752/9804 to AboveNormal. Game not touched. r07 ETA ~23:30 if game stops, else ~01:00-02:00. Best stays r06.## 2026-12-08 17:40 - check-in: no new ID (90); TRAINING HAD DIED 17:13 -> restarted 17:36; nothing published
-- Loop PID 15484 gone at ~17:13 (r07 fold 6 S21/22 ep 34/40). No reboot (up since 7 Dec 10:55), stderr empty, no Application error -> cause unknown. Restarted 17:36: venv python v10\scripts\v10_loop.py, AboveNormal, PID 17448 (logs bridge_logs\v10_loop_std*_20261208_1736.log); resumed S21/22 at ep 34, ep 35/40 at 17:37, GPU 100%. r07 ETA ~23:15-23:59.
-- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped). Best stays r06.
