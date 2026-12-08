@@ -1,4 +1,6 @@
-﻿## 2026-12-08 18:36 - check-in: no new ID (90); training OK (slowed by game); nothing published
+﻿## 2026-12-08 19:05 - check-in: no new ID (90); training OK (slowed by game); nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
+- r07 fold 8 S23A 1.05 m vs 0.76 no move (worse, like r06 0.97). Fold 9 S27/28 ep 18/40 at 19:05, ~52 s/ep (VALORANT still running), GPU 99%, loop PID 17448, trainer 9804 AboveNormal. ETA ~00:30-02:00. Best stays r06.## 2026-12-08 18:36 - check-in: no new ID (90); training OK (slowed by game); nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
 - r07 fold 7 S23 1.18 m vs 0.78 no move (worse, like r06). Fold 8 S23A ep 22/40 at 18:35, ~51 s/ep (VALORANT still running), GPU 100%, loop PID 17448, trainer 9804 AboveNormal. ETA ~00:30-02:00. Best stays r06.
 ## 2026-12-08 18:06 - check-in: no new ID (90); training slowed by a game (VALORANT since 17:15); nothing published
@@ -56,5 +58,3 @@
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 18 of 20 folds done. DLF Phase 5 2.45 m vs 1.48 m with no move (worse), Malibu Town 1.93 vs 2.28 (better). Fold 19 (South City I) epoch 19/40 at 08:36. GPU 59%, loop PID 15484, ETA about 09:20. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 08:08 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s2: 16 of 20 folds done. DLF Phase 3 2.70 m vs 2.74 m with no move (about equal), DLF Phase 4 2.05 vs 1.83 (worse). Fold 17 (DLF Phase 5) epoch 20/40 at 08:06. GPU 37%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
