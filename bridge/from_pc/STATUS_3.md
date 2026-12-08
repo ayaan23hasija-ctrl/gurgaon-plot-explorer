@@ -1,4 +1,9 @@
-# Status 2026-12-08 19:36 IST
+﻿# Status 2026-12-08 20:50 IST
+
+NEEDS YOU (ID 91): 44 of the PC's 55 sectors (76-80, 84, 86-90, 93-98, 100, 101, 103-105, 107, 108, 110-115, Manesar M2-M15) have NO plots in any of the 6 GMDA layers (31/32/34/35/37/38), so nothing could be added there. They are mostly group-housing / apartment land. Should the PC add outlines from another source (GMDA licence parcels layer 1 as group-housing outlines, or OSM landuse) as drafts? List: coverage\id91\SUMMARY.md.
+
+20:50 check-in: NEW ID 91 (fill sectors 76-115 + Manesar from GMDA, deadline 23:30) - DONE 20:42, on time. Fetched GMDA layers 34/31/35/32/37/38 fresh (111,417 features). 5,755 lie in the PC sectors; 5,167 of them already have their centre inside a site plot and 113 more are >30% on one, so they were left out (existing files untouched). Added 16 sector files gmda_fill_sector_<n>.json (status gmda_draft, every feature r=1, GMDA shapes as they are): 361 plots + 114 sites/group-housing (Sector 82 314 plots, 81 41, 99 5, M1A 1; the other 12 sectors only community sites / parks / GH). Each pushed on its own commit (cf30063 .. af83578), index.json +16 (231 -> 247). Live smoke test 20:47 (headless Edge): page loads, Sector 82 in the list, 314 outlines, click on a new plot opens its popup; only console error is favicon.ico 404. coverage\HIDDEN_AREAS.txt: South City 2 / Sushant Lok 3 / Saraswati Vihar removed (all 3 are in index.json). Training: r07 fold 12 S9A ep 17/40 at 20:17, GPU 99%, loop PID 17448, trainer 9804 AboveNormal, ETA ~01:00-01:30. Best stays r06.
+
 
 19:35 check-in: no new ID (90). git pull: nothing new. Index merge: 0 to add, 0 to update (South City 2 + Sushant Lok 3 still skipped as hidden). r07 (resnet34): fold 9 Sector 27/28 0.89 m vs 0.82 m with no move (worse; within 1 m 58.8% vs 62.7%, red recall@20 33%), close to r06 (0.99). The game has stopped: epochs are back to 33 s. Fold 10 Sector 42 epoch 20/40 at 19:35, GPU 100% (3.9 GB), loop PID 17448, trainer PID 9804 AboveNormal. 11 folds + final model left, about 6 h: ETA about 01:00-01:30 on 9 Dec (late by about 2 h vs 22:45-23:30). Best model stays r06. No site data changed.
 
@@ -165,6 +170,7 @@ NEEDS YOU (ID 90 leftovers, 7 Dec): no rule decides Mayfield / Sector 51 (673 sh
 - Honest note: the model is still not safe to move plots on its own. Its red flags are the useful part. These numbers cover gold colonies only. Palam Vihar, Pataudi and S58-63A have no measured accuracy. GMDA draft plots are GMDA's own shapes, not aligned, so they are all red. About 2,430 plots are still shown twice (Sector 55-56 / Sushant Lok 2 1,588, Mayfield / Sector 51 673, Mayfield / Nirvana 119, Vatika 2 / 4 49).
 
 ## 3. GITHUB
+- ID 91: sectors done 16 of 16 that have GMDA data (55 in scope; 44 have no GMDA plots), plots added 361 (+114 sites / group housing), all r=1 gmda_draft; pushed 20:42 (af83578), live check pass 20:47.
 - 19:06: status only (no data changes).
 - 18:37: status only (no data changes).
 - 18:08: status only (no data changes).
