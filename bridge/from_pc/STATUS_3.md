@@ -1,4 +1,6 @@
-# Status 2026-12-08 07:36 IST
+# Status 2026-12-08 08:08 IST
+
+08:08 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo). Index merge: 0 to add, 0 to update. Training OK: re-seed r06_..._s2 has finished 16 of 20 folds. DLF Phase 3 2.70 m vs 2.74 m with no move (about equal; within 1 m 10.3% vs 11.2%), DLF Phase 4 2.05 vs 1.83 (worse; within 1 m 19.8% vs 29.7%). Fold 17 (DLF Phase 5) was at epoch 20/40 at 08:06. GPU 37% at the sample, loop PID 15484, ETA about 09:15. Best model stays r06. No site changes this run.
 
 07:36 check-in: no new ID (90). git pull: nothing new (the Mac's hand upload is still not in the repo). Index merge: 0 to add, 0 to update. Training OK: re-seed r06_..._s2 has finished 14 of 20 folds. DLF Phase 1 1.60 m vs 1.95 m with no move (better; within 1 m 29.1% vs 16.5%), DLF Phase 2 1.87 vs 2.34 (better; within 1 m 20.7% vs 17.1%). Fold 15 (DLF Phase 3) was at epoch 19/40 at 07:36. GPU 54% at the sample, loop PID 15484, ETA about 09:15. Best model stays r06. No site changes this run.
 
