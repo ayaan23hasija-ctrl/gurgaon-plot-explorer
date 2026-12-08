@@ -35,6 +35,7 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 .rlbl{color:#fff;font:800 14px/1.1 system-ui,-apple-system,sans-serif;letter-spacing:.2px;text-shadow:0 0 2px #000,0 0 4px #000,0 1px 3px #000;white-space:nowrap;pointer-events:none}
 .pu{font:inherit;font-size:12px;border:1px solid #ccc;border-radius:6px;padding:1px 2px;margin-left:4px;background:#fff}
 .arin{display:flex;gap:6px;align-items:center;margin:6px 0}.arin input{width:100%;min-width:0;padding:7px 8px;border:1px solid #ccc;border-radius:8px;font:inherit}.arin span{color:#666;font-size:12px}
+.roadsref{filter:grayscale(1) brightness(1.15) contrast(.9)}
 </style></head><body>
 <div id="map"></div>
 <div class="load" id="load"></div>
@@ -88,7 +89,7 @@ const fmt=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});
 const rend=L.canvas({padding:.4,tolerance:2});
 const map=L.map('map',{preferCanvas:true,renderer:rend,zoomControl:true}).setView([28.45,77.05],13);
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers'}).addTo(map);
-const roadsRef=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,opacity:0.9,attribution:'Roads &copy; Esri'}).addTo(map);
+const roadsRef=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,opacity:0.45,className:'roadsref',attribution:'Roads &copy; Esri'}).addTo(map);
 const labels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19});
 
 const U={sqft:10.7639,m2:1,sqyd:1.19599},UN={sqft:'sq ft',m2:'sq m',sqyd:'sq yd'};
