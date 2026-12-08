@@ -1,4 +1,7 @@
-﻿## 2026-12-08 11:36 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 12:06 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s3: 11 of 20 folds done. Sector 42 1.51 m vs 1.42 m with no move (worse), Sector 45 1.02 vs 1.38 (better). Fold 12 (S9A) epoch 5/40 at 12:05. GPU 99%, loop PID 15484, ETA about 14:30. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 11:36 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s3: 9 of 20 folds done. Sector 23A 0.97 m vs 0.76 m with no move (worse), Sector 27/28 0.98 vs 0.82 (worse). Fold 10 (S42) epoch 7/40 at 11:36. GPU 100%, loop PID 15484, ETA about 14:30. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 11:05 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@
 ## 2026-12-08 02:07 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: 13 of 20 folds done. Sector 9A 0.72 m vs 0.71 m with no move (same; within 1 m worse), DLF Phase 1 1.49 vs 1.95 (better). Fold 14 (DLF Phase 2) epoch 26/40 at 02:05. GPU 99%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
-## 2026-12-08 01:38 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s1: 11 of 20 folds done. Sector 42 1.59 m vs 1.42 m with no move (worse), Sector 45 0.94 vs 1.38 (better). Fold 12 (S9A) epoch 27/40 at 01:36. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.## 2026-12-08 01:07 - check-in: no new ID (90); training OK; nothing published
