@@ -1,4 +1,7 @@
-﻿## 2026-12-08 08:08 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 08:37 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s2: 18 of 20 folds done. DLF Phase 5 2.45 m vs 1.48 m with no move (worse), Malibu Town 1.93 vs 2.28 (better). Fold 19 (South City I) epoch 19/40 at 08:36. GPU 59%, loop PID 15484, ETA about 09:20. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 08:08 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 16 of 20 folds done. DLF Phase 3 2.70 m vs 2.74 m with no move (about equal), DLF Phase 4 2.05 vs 1.83 (worse). Fold 17 (DLF Phase 5) epoch 20/40 at 08:06. GPU 37%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 07:36 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@
 - r06 done 22:36: PROMOTED (18 common colonies, block-weighted: median 1.46 m vs r04 1.57, within 1 m 29.3% vs 28.4%, none worse >0.3 m). All 21 colonies: median 1.39 m vs 1.82 no move, within 1 m 31.6% vs 34.6% (worse), within 2 m 66.7% vs 63.6%; better on 12 of 21 (South City I 1.81 vs 1.14 worse, Sushant Lok I 1.39 vs 1.82 better). Same as r04: worse than no move on within 1 m, so the site placement was NOT re-run (NEEDS YOU: reply "re-run anyway"). Queue empty: loop started re-seed r06_..._s1 at 22:37, ETA about 04:15. GPU 99%, PID 15484. STATUS_3 updated and pushed.## 2026-12-07 22:07 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06: 18 of 20 folds done. DLF Phase 5 2.44 m vs 1.48 m with no move (worse), Malibu Town 1.76 vs 2.28 (better median, within 1 m worse). Fold 19 (South City I) epoch 38/40 at 22:05, then Sushant Lok I + final model. GPU 99%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.## 2026-12-07 21:37 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- r06: 16 of 20 folds done. DLF Phase 3 2.69 m vs 2.74 m with no move (about equal; within 1 m worse), DLF Phase 4 1.90 vs 1.83 (worse). Fold 17 (DLF Phase 5) epoch 38/40 at 21:35. GPU 100%, loop PID 15484. ETA about 22:45-23:30. Best model stays r04. STATUS_3 updated and pushed.
-## 2026-12-07 21:07 - check-in: no new ID (90); training OK; nothing published
