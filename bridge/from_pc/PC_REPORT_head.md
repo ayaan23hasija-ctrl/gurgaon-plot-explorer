@@ -1,4 +1,7 @@
-﻿## 2026-12-08 05:37 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 06:07 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s2: 8 of 20 folds done. Sector 23 1.18 m vs 0.78 m with no move (worse), Sector 23A 1.07 vs 0.76 (worse). Fold 9 (S27/28) epoch 19/40 at 06:05. GPU 99%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 05:37 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 6 of 20 folds done. Sector 17 1.16 m vs 1.44 m with no move (better), Sector 21 1.10 vs 1.25, Sector 22 0.93 vs 1.09 (better). Fold 7 (S23) epoch 22/40 at 05:36. GPU 100%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 05:05 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@
 ## 2026-12-07 19:37 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06: 8 folds done. Sector 23A 0.97 m vs 0.76 m with no move, within 1 m 50.8% vs 64.4% (worse). Fold 9 (S27/28) epoch 38/40 at 19:35. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
-## 2026-12-07 19:07 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- r06: 7 folds done. Sector 21 1.09 m vs 1.25 m with no move, Sector 22 0.78 vs 1.09 (better); Sector 23 1.14 vs 0.78, within 1 m 41.2% vs 66.2% (worse). Fold 8 (S23A) started 19:05. GPU 99%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
