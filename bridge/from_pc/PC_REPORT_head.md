@@ -1,4 +1,8 @@
-﻿## 2026-12-09 02:08 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 4 of 4 folds so far; nothing published
+﻿## 2026-12-09 02:38 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 6 of 6 folds so far; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full, nothing built. No new checker files in gold_v10.
+- ID 97 detector (PID 11828, CPU): DLF5 28.6% of 7 blocks moved 3-5 m (AUC 0.39, search median 2.46 m), Malibu 48.0% of 25 (AUC 0.58, 1.86 m). All 6 so far below the 90% target. Fold 7 SC I running, ETA ~03:35. Nothing moved/flagged.
+- r08: S17 1.15 vs 1.44, S21 1.07 vs 1.25, S22 0.83 vs 1.09 (all better than no move). Fold 7 S23 ep 5/60 at 02:35, 23 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
+## 2026-12-09 02:08 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 4 of 4 folds so far; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9), so it is full and nothing was built. No new checker files in gold_v10.
 - ID 97 detector (PID 11828, CPU): DLF4 prefers your position for 43.3% of 30 blocks moved 3-5 m (AUC 0.46, +-6 m search 24.8% within 1 m, median 1.82 m). So far: DLF1 60%, DLF2 53%, DLF3 27%, DLF4 43%, against a 90% target. Fold 5 DLF5 is running; ETA ~03:30. Nothing moved or flagged.
 - r08: S15I 0.84 m vs 0.98 no move (better). Fold 5 S17 ep 47/60 at 02:05, 24 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
@@ -54,7 +58,3 @@
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
 - r07_r34_e40_red2_g14: Sector 17 1.13 m vs 1.44 no move (better); fold 6 Sector 21/22 ep 20/40 at 17:05, GPU 99%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 still blocked.## 2026-12-08 16:36 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
-- r07_r34_e40_red2_g14: Sector 10A 0.79 m vs 0.98 no move (better), Sector 15 Part I 0.77 vs 0.98 (better); fold 5 Sector 17 ep 5/40 at 16:35, GPU 100%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 still blocked.
-## 2026-12-08 16:05 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
-- r07_r34_e40_red2_g14: Greenwood 1.17 m vs 0.97 no move, Rosewood 1.22 vs 0.67 (both worse, same as r06); fold 3 Sector 10A ep 31/40 at 16:05, GPU 99%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 still blocked.## 2026-12-08 15:35 - check-in: no new ID (90); training OK; nothing published
