@@ -1,1 +1,1 @@
-﻿2026-12-09T00:40:29+05:30 | r08 fold 2 RWC ep 8/60 (loop PID 17448, GPU 100%) + ID 97 Esri house detector LOCO on CPU (PID 11828, ETA ~06:00) | OK
+﻿2026-12-09T01:05:44+05:30 | check-in: ID 97 detector: tools\house_detector_id97.py PID 11828 since 00:38 9 Dec, log bridge_logs\id97_detector_20261209_0038.log, results coverage\id97\fold_*.json + model_all.pt; when DONE write coverage\id97\CALIBRATION_ID97.md, report pref 3-5 m % / AUC per colony in STATUS_3; apply to unchecked colonies ONLY if >=90%. | OK
