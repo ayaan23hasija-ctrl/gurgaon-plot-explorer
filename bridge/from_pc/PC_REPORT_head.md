@@ -1,4 +1,8 @@
-﻿## 2026-12-09 03:40 - check-in: no new ID (97 done); ID 97 detector FAILS calibration (44.7% vs 90%); training OK; nothing published
+﻿## 2026-12-09 04:10 - check-in: no new ID (97 done); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
+- ID 97 final all-colony detector model finished 03:51 (coverage\id97\model_all.pt); kept but unused because calibration failed (44.7% vs 90%).
+- r08: S27/28 0.88 vs 0.82 no move (worse). Fold 10 S42 ep 55/60 at 04:06, 23 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
+## 2026-12-09 03:40 - check-in: no new ID (97 done); ID 97 detector FAILS calibration (44.7% vs 90%); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
 - ID 97 all 9 folds done: SL I 61.5% of 52 (AUC 0.53), S23 50% of 2. Pooled 44.7% of 302 blocks moved 3-5 m prefer your position; AUC yours vs pre-fix ~0.5, vs random shift ~0.68. FAIL -> nothing moved/flagged. coverage\id97\CALIBRATION_ID97.md. Final all-colony model finishing ~03:55 (PID 11828), kept but unused.
 - r08: S23A 1.12 vs 0.76 no move (worse). Fold 9 S27/28 ep 37/60 at 03:36, 23 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.## 2026-12-09 03:08 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 7 of 7 folds so far; nothing published
@@ -54,7 +58,3 @@
 ## 2026-12-08 19:05 - check-in: no new ID (90); training OK (slowed by game); nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
 - r07 fold 8 S23A 1.05 m vs 0.76 no move (worse, like r06 0.97). Fold 9 S27/28 ep 18/40 at 19:05, ~52 s/ep (VALORANT still running), GPU 99%, loop PID 17448, trainer 9804 AboveNormal. ETA ~00:30-02:00. Best stays r06.## 2026-12-08 18:36 - check-in: no new ID (90); training OK (slowed by game); nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
-- r07 fold 7 S23 1.18 m vs 0.78 no move (worse, like r06). Fold 8 S23A ep 22/40 at 18:35, ~51 s/ep (VALORANT still running), GPU 100%, loop PID 17448, trainer 9804 AboveNormal. ETA ~00:30-02:00. Best stays r06.
-## 2026-12-08 18:06 - check-in: no new ID (90); training slowed by a game (VALORANT since 17:15); nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped). r07 fold 6 done: S21 1.05 m vs 1.25 no move, S22 0.91 vs 1.09 (both better). Fold 7 S23 ep 26/40 at 18:06.
