@@ -1,4 +1,6 @@
-﻿## 2026-12-08 16:36 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 17:06 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
+- r07_r34_e40_red2_g14: Sector 17 1.13 m vs 1.44 no move (better); fold 6 Sector 21/22 ep 20/40 at 17:05, GPU 99%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 still blocked.## 2026-12-08 16:36 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
 - r07_r34_e40_red2_g14: Sector 10A 0.79 m vs 0.98 no move (better), Sector 15 Part I 0.77 vs 0.98 (better); fold 5 Sector 17 ep 5/40 at 16:35, GPU 100%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 still blocked.
 ## 2026-12-08 16:05 - check-in: no new ID (90); training OK; nothing published
@@ -56,5 +58,3 @@
 ## 2026-12-08 06:35 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 10 of 20 folds done. Sector 27/28 0.92 m vs 0.82 m with no move (worse), Sector 42 1.43 vs 1.42 (same). Fold 11 (S45) epoch 17/40 at 06:35. GPU 100%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
-## 2026-12-08 06:07 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
