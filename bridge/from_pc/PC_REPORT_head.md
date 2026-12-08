@@ -1,4 +1,6 @@
-﻿## 2026-12-08 23:06 - check-in: no new ID (91 done); training OK; nothing published
+﻿## 2026-12-08 23:36 - check-in: no new ID (91 done); training OK; nothing published
+- git pull: user hand uploads 23:18-23:23 (47 outlines_sector_*.json incl. PC sectors 76-114 + Manesar M3-M15, index.json); 432 entries, all files exist, all 47 valid JSON. index_merge_id90 --dry: 0/0.
+- r07: Sushant Lok I 1.39 vs 1.82 (better). All 20 folds done; final model ep 27/40 at 23:35, 34 s/ep, GPU 100%, loop PID 17448. ETA ~23:45-00:00 then promotion check. Best stays r06.## 2026-12-08 23:06 - check-in: no new ID (91 done); training OK; nothing published
 - git pull: user hand uploads 22:55-23:03 (10 outline_*.json areas, index.html x2, index.json, Mayfield/Nirvana/S51/South City 2 edits); 385 entries, all files exist, 0 invalid geometries. index_merge_id90 --dry: 0/0.
 - r07: Malibu 1.82 vs 2.28 (better), South City I 1.84 vs 1.14 (worse). Fold 20 Sushant Lok I ep 11/40 at 23:05, 30 s/ep, GPU 99%, loop PID 17448. ETA ~00:00-00:30. Best stays r06.
 ## 2026-12-08 22:36 - check-in: no new ID (91 done); training OK; nothing published
@@ -56,5 +58,3 @@
 - Re-seed s3: 13/20 folds (S9A 0.86 vs 0.71 worse, DLF Phase 1 1.46 vs 1.95 better); fold 14 DLF Phase 2 ep 8/40 at 12:36, GPU 100%, PID 15484, ETA ~14:30. Best stays r06.
 ## 2026-12-08 12:06 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s3: 11 of 20 folds done. Sector 42 1.51 m vs 1.42 m with no move (worse), Sector 45 1.02 vs 1.38 (better). Fold 12 (S9A) epoch 5/40 at 12:05. GPU 99%, loop PID 15484, ETA about 14:30. Best model stays r06. STATUS_3 updated and pushed.
-## 2026-12-08 11:36 - check-in: no new ID (90); training OK; nothing published
