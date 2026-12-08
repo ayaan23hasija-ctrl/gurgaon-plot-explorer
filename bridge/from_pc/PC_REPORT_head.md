@@ -1,4 +1,7 @@
-﻿## 2026-12-08 22:06 - check-in: no new ID (91 done); training OK; nothing published
+﻿## 2026-12-08 22:36 - check-in: no new ID (91 done); training OK; nothing published
+- git pull: nothing new since 22:06. index_merge_id90 --dry: 0/0.
+- r07: DLF5 2.41 vs 1.48 (worse, like r06 2.44). Fold 18 Malibu ep 35/40 at 22:35, 32 s/ep, GPU 100%, loop PID 17448. ETA ~01:00-01:30. Best stays r06.
+## 2026-12-08 22:06 - check-in: no new ID (91 done); training OK; nothing published
 - git pull: nothing new since 21:37. index_merge_id90 --dry: 0/0. STATUS_3 pushed 9a10889.
 - r07: DLF4 1.89 vs 1.83 (slightly worse). Fold 17 DLF5 ep 20/40 at 22:05, 33 s/ep, GPU 99%, loop PID 17448. ETA ~01:00-01:30. Best stays r06.
 ## 2026-12-08 21:37 - check-in: no new ID (91 done); training OK; nothing published
@@ -55,6 +58,3 @@
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s3: 9 of 20 folds done. Sector 23A 0.97 m vs 0.76 m with no move (worse), Sector 27/28 0.98 vs 0.82 (worse). Fold 10 (S42) epoch 7/40 at 11:36. GPU 100%, loop PID 15484, ETA about 14:30. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 11:05 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s3: 7 of 20 folds done. Sector 21 1.10 m vs 1.25 m with no move (better), Sector 22 1.09 vs 1.09 (same), Sector 23 1.21 vs 0.78 (worse). Fold 8 (S23A) epoch 10/40 at 11:05. Loop PID 15484, ETA about 14:30. Best model stays r06. STATUS_3 updated and pushed.
-## 2026-12-08 10:35 - check-in: no new ID (90); training OK; nothing published
