@@ -38,3 +38,23 @@
 ## 2026-12-08 05:05 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 4 of 20 folds done. Sector 10A 0.83 m vs 0.98 m with no move (better), Sector 15 Part I 0.81 vs 0.98 (better). Fold 5 (S17) epoch 22/40 at 05:05. Loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 04:35 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s2: 2 of 20 folds done. Greenwood 1.18 m vs 0.97 m with no move (worse), Rosewood 1.20 vs 0.67 (worse). Fold 3 (S10A) epoch 25/40 at 04:36. Loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 04:05 - check-in: no new ID (90); re-seed s1 NOT PROMOTED; s2 started; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1 done 03:55: Sushant Lok I 1.49 m vs 1.82 m with no move (better). Loop check: not promoted (21 colonies: median 1.49 vs r06 1.39 m, within 1 m 32.9% vs 31.6%). Best stays r06. Loop started re-seed s2 at 03:55 (Greenwood ep 27/40 at 04:05), GPU 100%, PID 15484, ETA about 09:15. STATUS_3 updated and pushed.## 2026-12-08 03:35 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 19 of 20 folds done. Malibu Town 1.78 m vs 2.28 m with no move (better), South City I 1.81 vs 1.14 (worse). Fold 20 (Sushant Lok I) epoch 31/40 at 03:36, then final model. Loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 03:06 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 17 of 20 folds done. DLF Phase 4 2.01 m vs 1.83 m with no move (worse), DLF Phase 5 2.31 vs 1.48 (worse). Fold 18 (Malibu Town) epoch 29/40 at 03:06. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 02:37 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 15 of 20 folds done. DLF Phase 2 1.94 m vs 2.34 m with no move (better), DLF Phase 3 2.69 vs 2.74 (about equal; within 1 m worse). Fold 16 (DLF Phase 4) epoch 29/40 at 02:35. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 02:07 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 13 of 20 folds done. Sector 9A 0.72 m vs 0.71 m with no move (same; within 1 m worse), DLF Phase 1 1.49 vs 1.95 (better). Fold 14 (DLF Phase 2) epoch 26/40 at 02:05. GPU 99%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 01:38 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s1: 11 of 20 folds done. Sector 42 1.59 m vs 1.42 m with no move (worse), Sector 45 0.94 vs 1.38 (better). Fold 12 (S9A) epoch 27/40 at 01:36. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.## 2026-12-08 01:07 - check-in: no new ID (90); training OK; nothing published
