@@ -1,4 +1,7 @@
-﻿## 2026-12-08 10:35 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 11:05 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s3: 7 of 20 folds done. Sector 21 1.10 m vs 1.25 m with no move (better), Sector 22 1.09 vs 1.09 (same), Sector 23 1.21 vs 0.78 (worse). Fold 8 (S23A) epoch 10/40 at 11:05. Loop PID 15484, ETA about 14:30. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 10:35 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s3: 5 of 20 folds done. Sector 15 Part I 0.98 m vs 0.98 m with no move (same), Sector 17 1.18 vs 1.44 (better). Fold 6 (S21/22) epoch 12/40 at 10:35. GPU busy, loop PID 15484, ETA about 14:30. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 10:05 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: 9 of 20 folds done. Sector 23A 0.93 m vs 0.76 m with no move (worse), Sector 27/28 0.89 vs 0.82 (worse). Fold 10 (S42) epoch 27/40 at 01:05. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 00:37 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s1: 7 of 20 folds done. Sector 21 1.08 m vs 1.25 m with no move, Sector 22 0.89 vs 1.09 (better); Sector 23 1.17 vs 0.78 (worse). Fold 8 (S23A) epoch 29/40 at 00:35. Loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
-## 2026-12-08 00:06 - check-in: no new ID (90); training OK; nothing published
