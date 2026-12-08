@@ -1,2 +1,1 @@
-2026-12-09T00:20:00+05:30 | r08 resnet18 e60 fold 1 (GWC ep 14/60, 23 s/ep), loop PID 17448, GPU 100%, ETA ~09:00-10:00 | best r06 | IDs 92-95: ID 92 22 outline files pushed fead855; ID 93 MS calibration failed (AUC 0.51), nothing moved; ID 95 4 packs staged (S38, S43, S9, S40) | NEEDS YOU: house-check source (Esri detector?), S38 numbers, Vipul/Uppal winner, power button, 667 Mayfield plots, r06 re-run, Mayfield/S51 + Vatika 2/4 winners
-2026-12-09T00:05:44+05:30 | check-in: ID 91 DONE 20:42 (16 sector files, 361 plots + 114 sites, af83578, live pass 20:47). 08 December 2026 19:35 | OK
+﻿2026-12-09T00:40:29+05:30 | r08 fold 2 RWC ep 8/60 (loop PID 17448, GPU 100%) + ID 97 Esri house detector LOCO on CPU (PID 11828, ETA ~06:00) | OK
