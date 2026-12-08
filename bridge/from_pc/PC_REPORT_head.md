@@ -1,4 +1,7 @@
-﻿## 2026-12-08 19:35 - check-in: no new ID (90); training OK (game stopped, 33 s/ep again); nothing published
+﻿## 2026-12-08 20:50 - ID 91 DONE (deadline 23:30): GMDA fill for sectors 76-115 + Manesar, 16 sector files, 361 plots + 114 sites, live
+- Fetched GMDA 34/31/35/32/37/38 (coverage\id91\, script coverage\scripts\id91_fetch.py); tools\gmda_fill_id91.py: 5,755 features in PC sectors, 5,167 centre already in a site plot + 113 >30% on one -> left out; 16 files gmda_fill_sector_<n>.json (gmda_draft, r=1), index.json 231 -> 247 (rollback coverage\id91\index_before_id91.json), one commit+push per sector, last af83578.
+- Live smoke test (tools\smoke_cdp_id91.ps1, headless Edge): loads, Sector 82 314 outlines, new-plot popup OK, only favicon 404. HIDDEN_AREAS: SC2/SL3/Saraswati removed. 44 of 55 sectors have no GMDA plots (coverage\id91\SUMMARY.md) -> asked in STATUS_3. Training r07 fold 12, ETA ~01:00-01:30.
+## 2026-12-08 19:35 - check-in: no new ID (90); training OK (game stopped, 33 s/ep again); nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
 - r07 fold 9 S27/28 0.89 m vs 0.82 no move (worse; r06 0.99). Fold 10 S42 ep 20/40 at 19:35, 33 s/ep, GPU 100%, loop PID 17448, trainer 9804 AboveNormal. ETA ~01:00-01:30. Best stays r06.
 ## 2026-12-08 19:05 - check-in: no new ID (90); training OK (slowed by game); nothing published
@@ -55,6 +58,3 @@
 ## 2026-12-08 09:37 - check-in: no new ID (90); re-seed s2 NOT PROMOTED; s3 started; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2 done 09:13: not promoted (21 colonies: median 1.39 m vs r06 1.39, within 1 m 32.4% vs 31.6%, none worse >0.3 m). Best stays r06. Loop started re-seed s3 at 09:13, GPU 99%, PID 15484, ETA about 14:30. STATUS_3 updated and pushed.
-## 2026-12-08 09:07 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s2: all 20 folds done. South City I 1.92 m vs 1.14 m with no move (worse), Sushant Lok I 1.39 vs 1.82 (better). Final model epoch 20/40 at 09:05, GPU 100%, loop PID 15484, ETA about 09:15, then the loop's promotion check. Best model stays r06. STATUS_3 updated and pushed.## 2026-12-08 08:37 - check-in: no new ID (90); training OK; nothing published
