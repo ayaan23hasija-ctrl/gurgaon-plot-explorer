@@ -1,13 +1,13 @@
-﻿# Status 2026-12-09 00:20 IST
+﻿# Status 2026-12-09 00:45 IST
 
-NEEDS YOU: ID 93 house check FAILED calibration on your own colonies. MS building footprints do not line up with the Esri image you placed plots on: for blocks you moved 3-5 m, the footprints prefer your position only 40% of the time (AUC 0.51 = chance). Nothing was moved or flagged with it. Proposal: detect houses on the Esri z19 image itself and redo the calibration. OK? Details: coverage\id93\CALIBRATION.md.
+ID 97 (no decision needed): Microsoft footprints are no longer read anywhere (cov_id59 and house_check_id93 switched off; files kept). A detector for houses and plot lines on the Esri image is training on your 9 colonies, leaving one colony out at a time. It runs on the CPU so the GPU stays on r08. The calibration result is due about 06:00. Nothing is moved or flagged until the detector passes (>= 90%).
 NEEDS YOU: Sector 38 on the site has the placeholder number "1571-P" on 1,298 of 1,447 plots (since your 4 Dec upload; GMDA has no numbers either). The Sector 38 checker pack asks the checker to read them from the brochure.
 NEEDS YOU (older, still open): Vipul/Uppal winner, power button setting, 667 Mayfield plots (with Jatin), r06 re-run, Mayfield/S51 + Vatika 2/4 winners.
-JATIN PACKS READY: 4 packs waiting in C:\plan2map_gpu\to_checkers\ (ID 95, max 4): sector38 (3 zips, 1.6/3.5/3.8 MB), sector43 (3 zips, 1.4/5.8/1.5 MB), sector9 (2 zips, 1.2/4.7 MB), sector40 (3 zips, 1.2/3.6/5.4 MB). LOAD TEST: pass for all 4, BROCHURE: yes for all 4, READY.txt in each folder.
+JATIN PACKS READY (ID 96): 4 packs in C:\plan2map_gpu\to_checkers\. Each has <slug>_brochure.jpg (the realbetter map itself, 2.5-2.9 MB), every zip is under 6.5 MB, LOAD TEST: pass, BROCHURE: yes. for: Jatin = sector43 (1,390 plots, for 09:10 today) and sector40 (1,265 plots, for tomorrow). for: Ayaan = sector38 (1,447 plots, mostly reading numbers) and sector9 (1,419 plots).
 
 ## 1. TRAINING
 - Running: yes. Loop PID 17448 (since 8 Dec 17:36), r08 trainer started 00:13 (set to AboveNormal), GPU 100%, 3.3 GB, 23 s/epoch. Restarts today: 0. The GPU was idle 23:43-00:13 (r07 finished and the queue was empty; r08 queued at 00:10).
-- Round r08_r18_e60_red2_g14 (resnet18, 60 epochs, gold v14): fold 1 Greenwood, epoch 14/60 at 00:18. 20 folds + final model, ETA about 09:00-10:00 on 9 Dec.
+- Round r08_r18_e60_red2_g14 (resnet18, 60 epochs, gold v14): fold 1 Greenwood done (1.15 m vs 0.97 no move - worse), fold 2 Rosewood epoch 8/60 at 00:39. 20 folds + final model, ETA about 09:00-10:00 on 9 Dec.
 - Gold v14: 21 colonies, about 2,071 blocks (newest: Sector 15 Part I, added 7 Dec 15:09).
 - Last 5 rounds (21 colonies, leave-one-colony-out; no move 1.82 m / 34.6% within 1 m):
   - r06: 1.39 m, within 1 m 31.6%, PROMOTED 7 Dec 22:36 (current best).
@@ -21,6 +21,7 @@ JATIN PACKS READY: 4 packs waiting in C:\plan2map_gpu\to_checkers\ (ID 95, max 4
 - Change vs previous best (r04): median -0.11 m, within 1 m +0.9 points. r06 is still worse than "no move" on within 1 m, so the site was not re-run with it.
 - Site plots (index.json sums, not de-duplicated): checked 18,947 (13 areas), unchecked 42,372, draft 15,736, GMDA draft 3,202; plus 107 outline-only areas and 22 new GMDA licence-outline areas (ID 92). Plots with house numbers: 57,258 of 75,592 at the last full count (6 Dec); no new numbers this run. Areas with outlines: 65 of 115 (last count).
 - ID 93: colonies 0 of M, blocks checked 1,325 (calibration only, your 9 colonies), moved 0, flagged 0, calibration pass rate 95.1% with a rule that catches only 4.9% of the pre-fix blocks that were > 1 m off, i.e. no real check. Per colony pass at that rule: DLF1 99.5, DLF2 95.7, DLF3 84.3, DLF4 95.4, DLF5 94.6, Malibu 95.9, SC I 97.9, SL I 98.9, S23 95.2. Empty-plot study (2b) not started: it needs a working house detector first.
+- ID 97: detector trained N (running since 00:38, PID 11828, 9 folds x 18 epochs on the CPU, log bridge_logs\id97_detector_20261209_0038.log, ETA about 06:00), calibration -% (AUC -), empty-plot median - m (the study runs after the detector passes). MS footprints: no longer used in any step.
 - Honest note: the accuracy numbers are against checked gold only; they say nothing about colonies far from gold (Manesar, new sectors) or about empty plots. MS footprints turned out to be unusable as a placement check here.
 - Gates (ID 94): G1 10 Dec house check - AT RISK (the MS-based check fails; needs an Esri-based detector). G2 12 Dec every sector on the site - on track (PC sectors: 16 GMDA fill + 22 licence-outline files + your 47 outline files; 9 sectors still empty: 87, 96, 97, 98, 100, 101, 115, M2, M12 - no GMDA plots or licences there). G3-G6 - not started, on track by date.
 
