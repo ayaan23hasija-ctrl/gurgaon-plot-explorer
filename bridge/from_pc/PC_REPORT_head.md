@@ -1,4 +1,7 @@
-﻿## 2026-12-09 04:40 - check-in: no new ID (97 done); training OK; nothing published
+﻿## 2026-12-09 05:08 - check-in: no new ID (97 done); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
+- r08: S9A 0.90 vs 0.71 no move (worse). Fold 13 DLF1 ep 34/60 at 05:05, 21 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
+## 2026-12-09 04:40 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
 - r08: S42 1.50 vs 1.42 no move (worse), S45 1.06 vs 1.38 (better). Fold 12 S9A ep 14/60 at 04:36, 23 s/ep, GPU 72-100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
 ## 2026-12-09 04:10 - check-in: no new ID (97 done); training OK; nothing published
@@ -55,6 +58,3 @@
 - r07: S42 1.40 vs 1.42, S45 1.04 vs 1.38, S9A 0.85 vs 0.71, DLF1 1.52 vs 1.95. Fold 14 DLF2 ep 26/40 at 21:05, 32 s/ep, GPU 92%, loop PID 17448. ETA ~01:00-01:30. Best stays r06.## 2026-12-08 20:50 - ID 91 DONE (deadline 23:30): GMDA fill for sectors 76-115 + Manesar, 16 sector files, 361 plots + 114 sites, live
 - Fetched GMDA 34/31/35/32/37/38 (coverage\id91\, script coverage\scripts\id91_fetch.py); tools\gmda_fill_id91.py: 5,755 features in PC sectors, 5,167 centre already in a site plot + 113 >30% on one -> left out; 16 files gmda_fill_sector_<n>.json (gmda_draft, r=1), index.json 231 -> 247 (rollback coverage\id91\index_before_id91.json), one commit+push per sector, last af83578.
 - Live smoke test (tools\smoke_cdp_id91.ps1, headless Edge): loads, Sector 82 314 outlines, new-plot popup OK, only favicon 404. HIDDEN_AREAS: SC2/SL3/Saraswati removed. 44 of 55 sectors have no GMDA plots (coverage\id91\SUMMARY.md) -> asked in STATUS_3. Training r07 fold 12, ETA ~01:00-01:30.
-## 2026-12-08 19:35 - check-in: no new ID (90); training OK (game stopped, 33 s/ep again); nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
-- r07 fold 9 S27/28 0.89 m vs 0.82 no move (worse; r06 0.99). Fold 10 S42 ep 20/40 at 19:35, 33 s/ep, GPU 100%, loop PID 17448, trainer 9804 AboveNormal. ETA ~01:00-01:30. Best stays r06.
