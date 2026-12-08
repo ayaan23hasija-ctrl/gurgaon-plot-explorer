@@ -1,4 +1,7 @@
-﻿## 2026-12-08 07:36 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 08:08 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s2: 16 of 20 folds done. DLF Phase 3 2.70 m vs 2.74 m with no move (about equal), DLF Phase 4 2.05 vs 1.83 (worse). Fold 17 (DLF Phase 5) epoch 20/40 at 08:06. GPU 37%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 07:36 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 14 of 20 folds done. DLF Phase 1 1.60 m vs 1.95 m with no move (better), DLF Phase 2 1.87 vs 2.34 (better). Fold 15 (DLF Phase 3) epoch 19/40 at 07:36. GPU 54%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.## 2026-12-08 07:06 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
@@ -55,6 +58,3 @@
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06: 16 of 20 folds done. DLF Phase 3 2.69 m vs 2.74 m with no move (about equal; within 1 m worse), DLF Phase 4 1.90 vs 1.83 (worse). Fold 17 (DLF Phase 5) epoch 38/40 at 21:35. GPU 100%, loop PID 15484. ETA about 22:45-23:30. Best model stays r04. STATUS_3 updated and pushed.
 ## 2026-12-07 21:07 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- r06: 14 of 20 folds done. DLF Phase 1 1.46 m vs 1.95 m with no move (better, also beats r05's 1.72), DLF Phase 2 1.94 vs 2.34 (better). Fold 15 (DLF Phase 3) epoch 39/40 at 21:06. GPU 99%, loop PID 15484. ETA about 22:45-23:30. Best model stays r04. STATUS_3 updated and pushed.
-## 2026-12-07 20:37 - check-in: no new ID (90); training OK; nothing published
