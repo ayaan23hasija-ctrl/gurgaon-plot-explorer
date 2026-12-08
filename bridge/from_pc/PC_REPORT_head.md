@@ -1,4 +1,7 @@
-﻿## 2026-12-08 09:07 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 09:37 - check-in: no new ID (90); re-seed s2 NOT PROMOTED; s3 started; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s2 done 09:13: not promoted (21 colonies: median 1.39 m vs r06 1.39, within 1 m 32.4% vs 31.6%, none worse >0.3 m). Best stays r06. Loop started re-seed s3 at 09:13, GPU 99%, PID 15484, ETA about 14:30. STATUS_3 updated and pushed.
+## 2026-12-08 09:07 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: all 20 folds done. South City I 1.92 m vs 1.14 m with no move (worse), Sushant Lok I 1.39 vs 1.82 (better). Final model epoch 20/40 at 09:05, GPU 100%, loop PID 15484, ETA about 09:15, then the loop's promotion check. Best model stays r06. STATUS_3 updated and pushed.## 2026-12-08 08:37 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
@@ -55,6 +58,3 @@
 - Re-seed r06_..._s1: 3 of 20 folds done. Rosewood 1.11 m vs 0.67 m with no move (worse), Sector 10A 0.88 vs 0.98 (better). Fold 4 (S15I) epoch 33/40 at 23:35. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-07 23:06 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- Re-seed r06_..._s1: fold 1 Greenwood 1.24 m vs 0.97 m with no move (seed 0 had 1.17). Fold 2 (Rosewood) epoch 35/40 at 23:05. GPU 100%, loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.## 2026-12-07 22:40 - check-in: no new ID (90); r06 PROMOTED by the loop, site NOT re-run; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- r06 done 22:36: PROMOTED (18 common colonies, block-weighted: median 1.46 m vs r04 1.57, within 1 m 29.3% vs 28.4%, none worse >0.3 m). All 21 colonies: median 1.39 m vs 1.82 no move, within 1 m 31.6% vs 34.6% (worse), within 2 m 66.7% vs 63.6%; better on 12 of 21 (South City I 1.81 vs 1.14 worse, Sushant Lok I 1.39 vs 1.82 better). Same as r04: worse than no move on within 1 m, so the site placement was NOT re-run (NEEDS YOU: reply "re-run anyway"). Queue empty: loop started re-seed r06_..._s1 at 22:37, ETA about 04:15. GPU 99%, PID 15484. STATUS_3 updated and pushed.## 2026-12-07 22:07 - check-in: no new ID (90); training OK; nothing published
