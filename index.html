@@ -58,6 +58,7 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
       <label><input type="checkbox" id="fill"> Plot fill</label>
       <label><input type="checkbox" id="lbls"> Place names</label>
       <label><input type="checkbox" id="roadsref" checked> Roads &amp; street names</label>
+      <label><input type="checkbox" id="osmsoc" checked> Societies (OpenStreetMap)</label>
       <label><input type="checkbox" id="ddpsec" checked> Sector outlines (DDP 2031, approx.)</label>
       <label><input type="checkbox" id="ddpvil" checked> Villages (DDP 2031, approx.)</label>
             <button class="btn" id="loc">Find my location</button>
@@ -340,4 +341,9 @@ document.getElementById('ddpvil').onchange=e=>e.target.checked?VIL.addTo(map):ma
 }catch(e){console.warn('ddp layer',e)}})();
 </script>
 <script>try{document.getElementById('roadsref').onchange=e=>e.target.checked?roadsRef.addTo(map):map.removeLayer(roadsRef)}catch(e){console.warn(e)}</script>
+<script>
+/* 8 Dec: named housing societies from OpenStreetMap (outlines as mapped there; not verified) */
+(function(){try{const SOC=L.layerGroup();fetch('osm_societies.json').then(r=>r.json()).then(g=>{L.geoJSON(g,{style:()=>({color:'#2f6fe4',weight:1.6,opacity:.9,fill:true,fillOpacity:.04}),onEachFeature:(f,l)=>l.bindTooltip(f.properties.name+'<br><small>Society outline from OpenStreetMap</small>',{sticky:true})}).addTo(SOC)}).catch(()=>{});
+SOC.addTo(map);document.getElementById('osmsoc').onchange=e=>e.target.checked?SOC.addTo(map):map.removeLayer(SOC)}catch(e){console.warn('osm soc',e)}})();
+</script>
 </body></html>
