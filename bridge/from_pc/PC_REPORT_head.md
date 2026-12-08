@@ -1,4 +1,8 @@
-﻿## 2026-12-09 01:10 - check-in: no new ID (97 running); training OK; ID 97 detector fold 1 FAILS calibration so far; nothing published
+﻿## 2026-12-09 01:38 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 3 of 3 folds so far; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full, nothing built. No new checker files in gold_v10.
+- ID 97 detector (PID 11828, CPU): prefers your position for blocks moved 3-5 m: DLF1 60.4% (AUC 0.53), DLF2 52.9% (AUC 0.53), DLF3 26.7% (AUC 0.36); target 90%. Fold 4 DLF4 running, ETA ~03:30. Nothing moved/flagged.
+- r08: S10A 0.80 m vs 0.98 no move (better); fold 4 S15I ep 31/60 at 01:36, 23 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
+## 2026-12-09 01:10 - check-in: no new ID (97 running); training OK; ID 97 detector fold 1 FAILS calibration so far; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full, nothing built.
 - ID 97 detector (PID 11828, CPU): fold 1 DLF1 prefers your position for 60.4% of 48 blocks moved 3-5 m (need 90%), AUC user vs pre-fix 0.53 (vs random 3-5 m shift 0.67), +-6 m search 28% within 1 m, median 1.64 m. 8 folds left, ~19 min each, ETA ~03:30. Nothing moved/flagged.
 - r08: Rosewood 1.17 m vs 0.67 no move (worse); fold 3 S10A ep 15/60 at 01:06, 23 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06. Fixed tools\status3_id83.py crash (None recall -> 0; backup status3_id83_backup_20261209.py); recount: numbered 57,054 of 80,257.## 2026-12-09 00:45 - IDs 96 + 97: checker packs have their brochure files; MS footprints dropped; Esri house detector training (CPU)
@@ -54,7 +58,3 @@
 - r07_r34_e40_red2_g14: fold 1 Greenwood done, fold 2 Rosewood ep 17/40 at 15:35, GPU 100%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 still blocked.
 ## 2026-12-08 15:06 - check-in: no new ID (90); r07 resnet34 started 15:03; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
-- r07_r34_e40_red2_g14 started 15:03: Greenwood ep 3/40, 33 s/epoch, GPU 99%, PID 15484, ETA ~22:45-23:30. Best stays r06. Backlog B2/B3 blocked (brochure rebuilds / duplicate decisions).
-## 2026-12-08 14:36 - check-in: no new ID (90); re-seed s3 NOT PROMOTED; queue empty -> r07 resnet34 queued
-- git pull: nothing new. index_merge_id90 --dry: 0/0 (hidden South City 2 + Sushant Lok 3 skipped).
-- Re-seed s3 done 14:33: not promoted (median 1.35 vs 1.39, within 1 m 31.3 vs 31.6, S22 worse >0.3 m). Loop had no more work (3 re-seeds done) and went idle; queued r07_r34_e40_red2_g14 (resnet34, r06 settings) in v10\queue_extra.txt (backup queue_extra_backup_20261208_1440.txt); loop starts it ~15:03. Best stays r06.## 2026-12-08 14:06 - check-in: no new ID (90); SC2 + SL3 hidden by user, merge tool now respects it
