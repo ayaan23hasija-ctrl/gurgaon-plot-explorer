@@ -1,4 +1,7 @@
-﻿## 2026-12-08 06:07 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 06:35 - check-in: no new ID (90); training OK; nothing published
+- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
+- Re-seed r06_..._s2: 10 of 20 folds done. Sector 27/28 0.92 m vs 0.82 m with no move (worse), Sector 42 1.43 vs 1.42 (same). Fold 11 (S45) epoch 17/40 at 06:35. GPU 100%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
+## 2026-12-08 06:07 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s2: 8 of 20 folds done. Sector 23 1.18 m vs 0.78 m with no move (worse), Sector 23A 1.07 vs 0.76 (worse). Fold 9 (S27/28) epoch 19/40 at 06:05. GPU 99%, loop PID 15484, ETA about 09:15. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 05:37 - check-in: no new ID (90); training OK; nothing published
@@ -55,6 +58,3 @@
 ## 2026-12-07 20:07 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - r06: 10 folds done. Sector 27/28 0.99 m vs 0.82 m with no move (worse); Sector 42 1.41 vs 1.42 (same). Fold 11 (S45) epoch 37/40 at 20:05. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
-## 2026-12-07 19:37 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
-- r06: 8 folds done. Sector 23A 0.97 m vs 0.76 m with no move, within 1 m 50.8% vs 64.4% (worse). Fold 9 (S27/28) epoch 38/40 at 19:35. GPU 100%, loop PID 15484. Best model stays r04. STATUS_3 updated and pushed.
