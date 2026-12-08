@@ -1,4 +1,6 @@
-﻿## 2026-12-08 13:05 - check-in: no new ID (90); training OK; nothing published
+﻿## 2026-12-08 13:36 - check-in: no new ID (90); Mac pushed South City 2; overlaps found, not resolved
+- git pull: Mac 0b6b55b (13:32) South City 2, 1,922 draft plots (all red), with its own index.json entry. index_merge_id90 --dry: 0 to add, 0 to update. 0 invalid geometries.
+- tools\check_new_area_overlaps.py (read-only): South City 2 overlaps S50 HSVP draft 33, Nirvana 29, Rosewood (checked) 21, Mayfield 10 plots. Not applied; asked in STATUS_3 NEEDS YOU. Re-seed s3 17/20 folds (DLF Phase 5 2.42 vs 1.48 no move, worse); fold 18 Malibu ep 6/40, GPU 99%, PID 15484, ETA ~14:30. Best stays r06.## 2026-12-08 13:05 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new since the Mac's 12:30/12:31 pushes. tools\index_merge_id90.py --dry: 0 to add, 0 to update. Resolver not applied (waits for Vipul/Uppal winner).
 - Re-seed r06_..._s3: 15 of 20 folds done. DLF Phase 2 2.00 m vs 2.34 m with no move (better), DLF Phase 3 2.74 vs 2.74 (same). Fold 16 (DLF Phase 4) epoch 7/40 at 13:05. GPU 88%, loop PID 15484, ETA about 14:30. Best model stays r06. STATUS_3 updated and pushed.
 ## 2026-12-08 12:36 - check-in: no new ID (90); Mac pushed itself; index.json +1 Mayfield count; resolver NOT applied
@@ -56,5 +58,3 @@
 - Re-seed r06_..._s1 done 03:55: Sushant Lok I 1.49 m vs 1.82 m with no move (better). Loop check: not promoted (21 colonies: median 1.49 vs r06 1.39 m, within 1 m 32.9% vs 31.6%). Best stays r06. Loop started re-seed s2 at 03:55 (Greenwood ep 27/40 at 04:05), GPU 100%, PID 15484, ETA about 09:15. STATUS_3 updated and pushed.## 2026-12-08 03:35 - check-in: no new ID (90); training OK; nothing published
 - git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
 - Re-seed r06_..._s1: 19 of 20 folds done. Malibu Town 1.78 m vs 2.28 m with no move (better), South City I 1.81 vs 1.14 (worse). Fold 20 (Sushant Lok I) epoch 31/40 at 03:36, then final model. Loop PID 15484, ETA about 04:15. Best model stays r06. STATUS_3 updated and pushed.
-## 2026-12-08 03:06 - check-in: no new ID (90); training OK; nothing published
-- git pull: nothing new (the Mac's hand upload is still not in the repo). tools\index_merge_id90.py --dry: 0 to add, 0 to update.
