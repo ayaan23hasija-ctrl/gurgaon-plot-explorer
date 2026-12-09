@@ -1,4 +1,7 @@
-﻿## 2026-12-09 06:36 - check-in: no new ID (97 done); training OK; nothing published
+﻿## 2026-12-09 07:10 - check-in: no new ID (97 done); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
+- r08: DLF5 2.44 vs 1.48 no move (worse), Malibu 1.81 vs 2.28 (better). Fold 19 SC I ep 1/60 at 07:06, 22 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
+## 2026-12-09 06:36 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
 - r08: DLF4 1.93 vs 1.83 no move (worse). Fold 17 DLF5 ep 40/60 at 06:35, 23 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
 ## 2026-12-09 06:06 - check-in: no new ID (97 done); training OK; nothing published
@@ -55,6 +58,3 @@
 ## 2026-12-08 22:36 - check-in: no new ID (91 done); training OK; nothing published
 - git pull: nothing new since 22:06. index_merge_id90 --dry: 0/0.
 - r07: DLF5 2.41 vs 1.48 (worse, like r06 2.44). Fold 18 Malibu ep 35/40 at 22:35, 32 s/ep, GPU 100%, loop PID 17448. ETA ~01:00-01:30. Best stays r06.
-## 2026-12-08 22:06 - check-in: no new ID (91 done); training OK; nothing published
-- git pull: nothing new since 21:37. index_merge_id90 --dry: 0/0. STATUS_3 pushed 9a10889.
-- r07: DLF4 1.89 vs 1.83 (slightly worse). Fold 17 DLF5 ep 20/40 at 22:05, 33 s/ep, GPU 99%, loop PID 17448. ETA ~01:00-01:30. Best stays r06.
