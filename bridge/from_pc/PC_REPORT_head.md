@@ -1,4 +1,9 @@
-﻿## 2026-12-09 11:08 - check-in: no new ID (97 done); training OK; nothing published
+﻿## 2026-12-09 11:55 - ID 98 STARTED: A watchdog done; B road-edge fit FAILS (49.0%, AUC 0.50); C1 written; E pack built; C2-4, D, F next
+- A: tools\loop_watchdog_id98.ps1 (restarts v10_loop with venv python, AboveNormal, if no v10_loop.py process; writes "WATCHDOG restart HH:MM" here). Called at the top of pc_next_check.ps1 (backup pc_next_check_backup_id98.ps1). Test: did nothing while PID 8092 runs (OK). Your game is never touched.
+- B: road-edge fit on the same 302 blocks (moved 3-5 m) as ID 97: prefers your position 49.0% (AUC 0.50); combined with the ID 97 detector (leave-one-colony-out) 37.4% (AUC 0.48); +-6 m search within 1 m 4.1% (median 5.3 m). FAIL. Edges are everywhere on Esri, so the chamfer is ~0.7 m at both positions. Nothing moved/flagged. coverage\id98\CALIBRATION_ID98.md.
+- C1: coverage\id98\UNNUMBERED_BY_AREA.csv: 135 areas, 31,731 of 80,257 plots lack a real number (8,528 of the 57,054 "numbered" are placeholders like 1338-P). Top: Palam Vihar 4,552, Anant Raj 1,485, SL3 1,431, SC2 1,414, S52 1,338, S38 1,298.
+- E: to_checkers\sector43\SENT.txt already existed (11:22). New pack to_checkers\sector31_32a\ for: Jatin (11 Dec): 1,349 plots, 64 red, 4 zips (1.78/3.99/4.14/2.47 MB), brochure jpg 3.3 MB, LOAD TEST pass. Queue now 4 waiting (S38, S40, S9, S31-32A) = full.
+- Training: r09 loop PID 8092 alive. Next check-ins: C2-4 OCR pilot (S38, test on S43/S40), D empty sectors, F gating study on r06/r08.## 2026-12-09 11:08 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, still no SENT.txt (sector43 was due 09:10). No new checker files in gold_v10.
 - r09: S15I 0.99 vs 0.98 no move (equal). Fold 5 S17 ep 51/60 at 11:06, 23 s/ep, GPU 64-100%, loop PID 8092. ETA ~19:00. Best stays r06.
 ## 2026-12-09 10:40 - check-in: no new ID (97 done); training OK; nothing published
@@ -53,8 +58,3 @@
 ## 2026-12-09 02:08 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 4 of 4 folds so far; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9), so it is full and nothing was built. No new checker files in gold_v10.
 - ID 97 detector (PID 11828, CPU): DLF4 prefers your position for 43.3% of 30 blocks moved 3-5 m (AUC 0.46, +-6 m search 24.8% within 1 m, median 1.82 m). So far: DLF1 60%, DLF2 53%, DLF3 27%, DLF4 43%, against a 90% target. Fold 5 DLF5 is running; ETA ~03:30. Nothing moved or flagged.
-- r08: S15I 0.84 m vs 0.98 no move (better). Fold 5 S17 ep 47/60 at 02:05, 24 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
-## 2026-12-09 01:38 - check-in: no new ID (97 running); training OK; ID 97 detector fails on 3 of 3 folds so far; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full, nothing built. No new checker files in gold_v10.
-- ID 97 detector (PID 11828, CPU): prefers your position for blocks moved 3-5 m: DLF1 60.4% (AUC 0.53), DLF2 52.9% (AUC 0.53), DLF3 26.7% (AUC 0.36); target 90%. Fold 4 DLF4 running, ETA ~03:30. Nothing moved/flagged.
-- r08: S10A 0.80 m vs 0.98 no move (better); fold 4 S15I ep 31/60 at 01:36, 23 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
