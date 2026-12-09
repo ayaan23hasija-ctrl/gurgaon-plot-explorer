@@ -1,4 +1,6 @@
-﻿## 2026-12-09 05:36 - check-in: no new ID (97 done); training OK; nothing published
+﻿## 2026-12-09 06:06 - check-in: no new ID (97 done); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
+- r08: DLF2 1.85 vs 2.34 no move (better), DLF3 2.74 vs 2.74 (equal). Fold 16 DLF4 ep 21/60 at 06:05, 22 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.## 2026-12-09 05:36 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
 - r08: DLF1 1.49 vs 1.95 no move (better). Fold 14 DLF2 ep 56/60 at 05:35, 22 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
 ## 2026-12-09 05:08 - check-in: no new ID (97 done); training OK; nothing published
@@ -56,5 +58,3 @@
 ## 2026-12-08 21:37 - check-in: no new ID (91 done); training OK; nothing published
 - git pull: user hand uploads 21:09-21:33 (9694e65 Mac GMDA fill S1-16, 50 outline_*.json areas status outline_only, index.json edit 8bc0f76); 375 entries, all files exist. index_merge_id90 --dry: 0/0.
 - r07: DLF2 1.82 vs 2.34 (better), DLF3 2.67 vs 2.74 (about equal). Fold 16 DLF4 ep 6/40 at 21:36, 32 s/ep, GPU 99%, loop PID 17448. ETA ~01:00-01:30. Best stays r06.
-## 2026-12-08 21:07 - check-in: no new ID (91 done); index.json count fix; training OK
-- git pull: user f7379ff (21:00) added osm_societies.json overlay (index.html loads it). tools\index_merge_id90.py: osm_societies.json added to NOT_AREAS (overlay, not an area); hard-coded HIDDEN emptied (ID 91 un-hid SC2/SL3, list now only HIDDEN_AREAS.txt). Applied: South City 2 1683->1681, Sushant Lok 3 1904->1901 plots (backup coverage\index_before_id90_1208_21xx.json).
