@@ -1,4 +1,7 @@
-﻿## 2026-12-09 10:40 - check-in: no new ID (97 done); training OK; nothing published
+﻿## 2026-12-09 11:08 - check-in: no new ID (97 done); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, still no SENT.txt (sector43 was due 09:10). No new checker files in gold_v10.
+- r09: S15I 0.99 vs 0.98 no move (equal). Fold 5 S17 ep 51/60 at 11:06, 23 s/ep, GPU 64-100%, loop PID 8092. ETA ~19:00. Best stays r06.
+## 2026-12-09 10:40 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new (first try failed to connect, retry OK). index_merge_id90 --dry: 0/0. Checker queue: 4 READY, still no SENT.txt (sector43 was due 09:10). No new checker files in gold_v10.
 - r09: S10A 1.02 vs 0.98 no move (slightly worse). Fold 4 S15I ep 34/60 at 10:36, 23 s/ep, GPU 100%, loop PID 8092. ETA ~19:00. Best stays r06.
 ## 2026-12-09 10:08 - check-in: no new ID (97 done); training OK; nothing published
@@ -55,6 +58,3 @@
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full, nothing built. No new checker files in gold_v10.
 - ID 97 detector (PID 11828, CPU): prefers your position for blocks moved 3-5 m: DLF1 60.4% (AUC 0.53), DLF2 52.9% (AUC 0.53), DLF3 26.7% (AUC 0.36); target 90%. Fold 4 DLF4 running, ETA ~03:30. Nothing moved/flagged.
 - r08: S10A 0.80 m vs 0.98 no move (better); fold 4 S15I ep 31/60 at 01:36, 23 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
-## 2026-12-09 01:10 - check-in: no new ID (97 running); training OK; ID 97 detector fold 1 FAILS calibration so far; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full, nothing built.
-- ID 97 detector (PID 11828, CPU): fold 1 DLF1 prefers your position for 60.4% of 48 blocks moved 3-5 m (need 90%), AUC user vs pre-fix 0.53 (vs random 3-5 m shift 0.67), +-6 m search 28% within 1 m, median 1.64 m. 8 folds left, ~19 min each, ETA ~03:30. Nothing moved/flagged.
