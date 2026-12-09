@@ -1,4 +1,6 @@
-﻿# Status 2026-12-09 12:20 IST
+﻿# Status 2026-12-09 12:45 IST
+
+ID 100 DONE 12:45: the Sector 31-32A pack is cancelled (folder renamed to _cancelled_sector31_32a; nothing sent or deleted). JATIN PACKS READY (12:45): NEW for: Jatin = sector47 (Sector 47, 1,084 plots, 11 red, 3 zips 1.05/4.38/2.90 MB, brochure jpg 2.38 MB, LOAD TEST pass) for 11 Dec. Waiting: sector40 + sector47 (Jatin), sector38 + sector9 (Ayaan) = 4, full. Nirvana is skipped until the Mayfield/Nirvana question comes back, and Vatika 2 until it is rebuilt.
 
 ID 99 DONE 12:20: Jatin's Sector 31-32A (1,359 plots, 1,285 checked, 74 red stay red) and Sector 32-33-34 (90 plots, all checked) are LIVE as CHECKED (commit 3f5b032), with his roads, sites and road areas. There were 0 plot overlaps with other areas, so nothing was removed. Gold v15 = v14 + Sector 31-32A (52 blocks). Sector 32-33-34 is not trainable yet: no start pack, no Esri tile. r10 (r06 config, gold v15) is queued after r09. The ID 98E Sector 31-32A pack for Jatin was WITHDRAWN (he already did it); the queue is now 3. Red list + MISSING: PC_REPORT 12:20.
 ID 98 STARTED 11:35 (cloud lead order). Done this run: A training watchdog, B road-edge fit (FAILS), C1 unnumbered list, E new Jatin pack. Next check-ins: C2-4 number-reading pilot (Sector 38), D empty sectors, F gating study.
@@ -36,3 +38,4 @@ JATIN PACKS READY (12:20): waiting = sector40 (Jatin), sector38 + sector9 (Ayaan
 - Live check: not run this time (status-only push; last full smoke test 8 Dec 20:47 pass).
 - Pushed today: c112e06 index.html roads subtle; fead855 ID 92 licence outlines; STATUS_3 updates (last 10:40, this one 11:08). git pull 11:07: nothing new; index merge 0/0. Checker queue full (4 READY, none has SENT.txt yet, including sector43, which was due at 09:10 - the mail task may not have run); no checker returns (gold_v10 newest file is still 7 Dec).
 - Next push planned: next check-in (~12:10) with the C2 OCR pilot progress; any checker return first.
+
