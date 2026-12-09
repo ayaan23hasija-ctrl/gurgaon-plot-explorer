@@ -1,1 +1,1 @@
-﻿2026-12-09T07:10:00+05:30 | check-in: no new ID (97 done). r08 fold 19 SC I running (PID 17448, GPU 99%); queue 4 READY; nothing published. | OK
+﻿2026-12-09T07:35:43+05:30 | check-in: ID 97 DONE 03:51 - detector FAILED calibration 44.7% of 302 blocks (coverage\id97\CALIBRATION_ID97.md); model_all.pt kept, unused; nothing moved/flagged. No running ID 97 process. | OK
