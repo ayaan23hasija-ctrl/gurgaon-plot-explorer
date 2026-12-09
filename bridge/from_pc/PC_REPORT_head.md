@@ -1,4 +1,7 @@
-﻿## 2026-12-09 08:08 - check-in: no new ID (97 done); training OK; nothing published
+﻿## 2026-12-09 08:40 - check-in: no new ID (97 done); r08 not promoted; r09 queued; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9), so it is full. No new checker files in gold_v10.
+- r08 DONE 08:12, NOT promoted: 1.35 m vs 1.39 m (r06), within 1 m 31.5% vs 31.6%, within 2 m 66.9%, recall 30.9%. The GPU was idle from 08:12 (queue empty, best already re-seeded 3x). Queued r09_r18_e60_lr1e4_red2_g14 (backup v10\queue_extra_backup_20261209_0838.txt); the loop (PID 17448) starts it at about 08:42, ETA about 18:30. Best stays r06.
+## 2026-12-09 08:08 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
 - r08: SL I 1.35 vs 1.82 no move (better). All 20 folds done 07:48; final model ep 43/60 at 08:05, 24 s/ep, GPU 99%, loop PID 17448. Promotion check ~08:15. Best stays r06.
 ## 2026-12-09 07:38 - check-in: no new ID (97 done); training OK; nothing published
@@ -55,6 +58,3 @@
 - Training: r07 not promoted (23:43, 1.39 vs 1.39). GPU idle 23:43-00:13; queued r08_r18_e60_red2_g14 (v10\queue_extra.txt, backup queue_extra_backup_20261209_0010.txt), running since 00:13 (AboveNormal), Greenwood ep 14/60, 23 s/ep, ETA ~09:00-10:00.
 - ID 92: index.html (roads overlay subtle) pushed c112e06. GMDA licence layer 1 fetched (978 parcels, coverage\id92\gmda_layer1.geojson); tools\gmda_outlines_id92.py -> 22 files gmda_outlines_sector_<n>.json (18 group housing as apartments, 28 commercial sites; 267 parcels skipped, centre inside existing site polygons incl. your 47 outlines; 7 >50% covered), pushed fead855. 9 sectors still empty (87, 96-98, 100, 101, 115, M2, M12): no GMDA plots and no licence parcels; OSM fallback needs sector polygons (none available).
 - ID 93: calibration on your colonies (DLF1-5, Malibu, SC I, SL I, S23; 1,325 blocks) with MS footprints: per-plot rule useless (your blocks 28.6% = pre-fix 28.6%); block rule passes 95.1% of yours but catches 4.9% of pre-fix blocks >1 m off; AUC 0.51. No moves/flags applied. coverage\id93\CALIBRATION.md; asked in STATUS_3.
-- ID 95: to_checkers\sector38, sector43, sector9, sector40 (biggest unchecked with a georeferenced v4 brochure; Palam Vihar has none yet). Each zip <7 MB, load test from unzipped zips pass, READY.txt. Scripts coverage\scripts\id95_make.ps1 / id95_build_pack.py / id95_zip_test.ps1. Sector 38: 1,298 plots have the placeholder number 1571-P (site + GMDA) - pack asks to read numbers from the brochure.
-## 2026-12-08 23:36 - check-in: no new ID (91 done); training OK; nothing published
-- git pull: user hand uploads 23:18-23:23 (47 outlines_sector_*.json incl. PC sectors 76-114 + Manesar M3-M15, index.json); 432 entries, all files exist, all 47 valid JSON. index_merge_id90 --dry: 0/0.
