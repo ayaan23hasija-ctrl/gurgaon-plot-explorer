@@ -178,9 +178,18 @@ function passes(p){const t=$('ptype').value;if(t&&p.t!==t)return false;const [lo
 let tmr=0;function refresh(){clearTimeout(tmr);tmr=setTimeout(()=>{let n=0;for(const nm of shown){layers[nm].eachLayer(l=>{if(l._p&&l._p.L==='plots'&&passes(l._p))n++})}try{applyKind()}catch(e){}$('cnt').textContent=fmt(n)+' plot outlines';sizeLabel()},60)}
 async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown=[];if(sel!=='__all'){for(const nm of Object.keys(layers))if(nm!==sel&&map.hasLayer(layers[nm]))map.removeLayer(layers[nm]);AUTO.clear()}
   const names=sel==='__all'?Object.keys(AREAS):[sel];let i=0;
-  for(const nm of names){i++;if(names.length>1)busy('Loading '+i+' of '+names.length+'…');await ensure(nm);layerFor(nm).addTo(map);shown.push(nm)}busy('');
+  if(sel==='__all'){ // 9 Dec: fast open - fetch in parallel, nearest to the view first, draw each as it arrives
+    const ALLB=L.latLngBounds([]);for(const nm of names){const bb=bbOf(nm);if(bb)ALLB.extend([[bb[1],bb[0]],[bb[3],bb[2]]])}
+    if(!window._allFitted&&ALLB.isValid()){map.fitBounds(ALLB,{padding:[20,20]});window._allFitted=1}
+    const c=map.getCenter();const q=names.map(nm=>{const bb=bbOf(nm);return [bb?Math.hypot((bb[0]+bb[2])/2-c.lng,(bb[1]+bb[3])/2-c.lat):9,nm]}).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+    let done=0,k=0;const tok=window._allTok=(window._allTok||0)+1;
+    const worker=async()=>{while(k<q.length){const nm=q[k++];try{await ensure(nm)}catch(e){}if(window._allTok!==tok||$('area').value!=='__all')return;
+      if(!shown.includes(nm)){layerFor(nm).addTo(map);shown.push(nm)}done++;if(done%40===0||done===q.length){busy(done<q.length?('Loading areas '+done+' of '+q.length+'…'):'');refresh()}}};
+    await Promise.all(Array.from({length:8},worker));busy('');
+  } else {
+  for(const nm of names){i++;await ensure(nm);layerFor(nm).addTo(map);shown.push(nm)}busy('');}
   maxA=1;for(const nm of shown)for(const f of AREAS[nm].feats)if(f.p.a>maxA&&f.p.a<20000)maxA=f.p.a;
-  const b=L.latLngBounds([]);for(const nm of shown)layers[nm].eachLayer(l=>b.extend(l.getBounds()));if(b.isValid())map.fitBounds(b,{padding:[20,20]});
+  if(sel!=='__all'){const b=L.latLngBounds([]);for(const nm of shown)layers[nm].eachLayer(l=>b.extend(l.getBounds()));if(b.isValid())map.fitBounds(b,{padding:[20,20]})}
   refresh();highlight(sel==='__all'?[]:[sel]);try{history.replaceState(null,'','#'+encodeURIComponent(sel))}catch(e){}
   drawBoundary(sel)}
 // ID 67: exact area boundary (GMDA licence parcels) for the selected area; nothing when the area has none
