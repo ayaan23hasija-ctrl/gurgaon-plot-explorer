@@ -1,4 +1,7 @@
-﻿## 2026-12-09 06:06 - check-in: no new ID (97 done); training OK; nothing published
+﻿## 2026-12-09 06:36 - check-in: no new ID (97 done); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
+- r08: DLF4 1.93 vs 1.83 no move (worse). Fold 17 DLF5 ep 40/60 at 06:35, 23 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
+## 2026-12-09 06:06 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
 - r08: DLF2 1.85 vs 2.34 no move (better), DLF3 2.74 vs 2.74 (equal). Fold 16 DLF4 ep 21/60 at 06:05, 22 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.## 2026-12-09 05:36 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
@@ -55,6 +58,3 @@
 ## 2026-12-08 22:06 - check-in: no new ID (91 done); training OK; nothing published
 - git pull: nothing new since 21:37. index_merge_id90 --dry: 0/0. STATUS_3 pushed 9a10889.
 - r07: DLF4 1.89 vs 1.83 (slightly worse). Fold 17 DLF5 ep 20/40 at 22:05, 33 s/ep, GPU 99%, loop PID 17448. ETA ~01:00-01:30. Best stays r06.
-## 2026-12-08 21:37 - check-in: no new ID (91 done); training OK; nothing published
-- git pull: user hand uploads 21:09-21:33 (9694e65 Mac GMDA fill S1-16, 50 outline_*.json areas status outline_only, index.json edit 8bc0f76); 375 entries, all files exist. index_merge_id90 --dry: 0/0.
-- r07: DLF2 1.82 vs 2.34 (better), DLF3 2.67 vs 2.74 (about equal). Fold 16 DLF4 ep 6/40 at 21:36, 32 s/ep, GPU 99%, loop PID 17448. ETA ~01:00-01:30. Best stays r06.
