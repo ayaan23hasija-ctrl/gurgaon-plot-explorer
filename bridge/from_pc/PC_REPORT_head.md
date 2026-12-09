@@ -1,4 +1,7 @@
-﻿## 2026-12-09 07:38 - check-in: no new ID (97 done); training OK; nothing published
+﻿## 2026-12-09 08:08 - check-in: no new ID (97 done); training OK; nothing published
+- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
+- r08: SL I 1.35 vs 1.82 no move (better). All 20 folds done 07:48; final model ep 43/60 at 08:05, 24 s/ep, GPU 99%, loop PID 17448. Promotion check ~08:15. Best stays r06.
+## 2026-12-09 07:38 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
 - r08: South City I 1.83 vs 1.14 no move (worse). Fold 20 SL I ep 23/60 at 07:36, 21 s/ep, GPU 100%, loop PID 17448. Final model next; ETA ~09:00-10:00. Best stays r06.
 ## 2026-12-09 07:10 - check-in: no new ID (97 done); training OK; nothing published
@@ -55,6 +58,3 @@
 - ID 95: to_checkers\sector38, sector43, sector9, sector40 (biggest unchecked with a georeferenced v4 brochure; Palam Vihar has none yet). Each zip <7 MB, load test from unzipped zips pass, READY.txt. Scripts coverage\scripts\id95_make.ps1 / id95_build_pack.py / id95_zip_test.ps1. Sector 38: 1,298 plots have the placeholder number 1571-P (site + GMDA) - pack asks to read numbers from the brochure.
 ## 2026-12-08 23:36 - check-in: no new ID (91 done); training OK; nothing published
 - git pull: user hand uploads 23:18-23:23 (47 outlines_sector_*.json incl. PC sectors 76-114 + Manesar M3-M15, index.json); 432 entries, all files exist, all 47 valid JSON. index_merge_id90 --dry: 0/0.
-- r07: Sushant Lok I 1.39 vs 1.82 (better). All 20 folds done; final model ep 27/40 at 23:35, 34 s/ep, GPU 100%, loop PID 17448. ETA ~23:45-00:00 then promotion check. Best stays r06.## 2026-12-08 23:06 - check-in: no new ID (91 done); training OK; nothing published
-- git pull: user hand uploads 22:55-23:03 (10 outline_*.json areas, index.html x2, index.json, Mayfield/Nirvana/S51/South City 2 edits); 385 entries, all files exist, 0 invalid geometries. index_merge_id90 --dry: 0/0.
-- r07: Malibu 1.82 vs 2.28 (better), South City I 1.84 vs 1.14 (worse). Fold 20 Sushant Lok I ep 11/40 at 23:05, 30 s/ep, GPU 99%, loop PID 17448. ETA ~00:00-00:30. Best stays r06.
