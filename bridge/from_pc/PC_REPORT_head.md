@@ -1,4 +1,7 @@
-﻿## 2026-12-11 00:10 - check-in: no new ID (109 handled); r12 fold 11/23
+﻿## 2026-12-11 00:40 - check-in: no new ID (109 handled); r12 fold 12/23
+- Training: v10_loop PID 5668 alive (since 23:35), GPU 83%. r12 S39 done: within 1 m 37.1 vs no move 72.6, median 1.23 vs 0.58 m (worse). S40 epoch 28/40, ETA ~03:30; r13, r14 queued. Valorant + vgc running again at 00:35 - the loop may die (watchdog restarts it).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 12ad643.
+- NEXT: r12 verdict ~03:30; keep the loop alive.## 2026-12-11 00:10 - check-in: no new ID (109 handled); r12 fold 11/23
 - Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 S31_32A done: within 1 m 63.5 vs no move 46.2, median 0.70 vs 1.02 m (better). S39 epoch 29/40, ETA ~03:30; r13, r14 queued.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 10a5668.
 - NEXT: r12 verdict ~03:30; keep the loop alive.
@@ -55,6 +58,3 @@
   - Checked wins overlaps: tools\overlap_id107.py (copy of overlap_id99) -> coverage\id107\overlaps.csv. 0 plot overlaps > 20%; the 3 hits are ddp_sectors outline polygons (plots 79, 153, 154 vs sector-outline features), not plots, so nothing was removed (same as ID 99). gmda_fill_sector_44 (4 GMDA-draft plots) does not overlap.
   - Red (stays red): ADD-14 plot 5, "inside commercial on the map". Not-checked blocks: none (every plot fixed=1). sector44_MISSING.md notes: map prints 2, 30, 52 outside the file's area; the map puts 20, 47, 48, 80 elsewhere than the file; numbering gaps 22-27, 59, 61-62, 69-74.
   - Gold: gold_v10\GOLD_INDEX_v17.md = v16 + Sector 44 (137 fixed; red dropped), unpacked to v10\gold_x\sector44_jatin_final_20261210. NOT in the v10 build: all 138 plots are "GMDA layer 31" (no pipeline-pack start match) and no esri_z19 tile fully covers S44 (S45, SL1, SC1, DLF4, 1-9/1997 tiles only partly). It joins S32-33-34 for ID 101 item 3 (GMDA-start rule + new z19 tile). v10_build.py and v10_train.py are unchanged.
-- Training: r11 PID 10812 alive; 14 of 22 colonies done (S45, S9A finished), dlf_phase1 epoch 10/40, ETA ~20:45. S9A: ungated within 1 m 70.7% = no move 70.7%, median 0.57 vs 0.71 m.
-- Site numbers (status3_id83.py): checked 25,112 (+138 S44), unchecked 36,701, draft 15,736, GMDA draft 3,202; numbered 57,906. STATUS_3 pushed.
-- NEXT: r11 verdict ~20:45 (ID 105 rule; per-colony ungated/gated/no move, DLF separately) + queue r13; F gating study on r11 folds (CPU); ID 101 item 3 (S32-33-34 + S44: Esri z19 tile + GMDA-start rule) for gold v18.
