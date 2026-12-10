@@ -1,17 +1,21 @@
-# Status 2026-12-10 12:05 IST (written by the chat from the PC's files; the PC bridge itself is still hung)
+# Status 2026-12-10 14:45 IST
 
-## 1. PC / training
-- Training ALIVE: v10_loop running r10_r18_e40_red2_g15 (gold v15), fold south_city1 ep 21/40 at 12:01 (20th of 21 folds), result soon. Best model still r06.
-- Watchdog restarted the loop 3 times (9 Dec 23:01, 10 Dec 01:35, 10:55) after the PC was off/asleep (~18:05-23:01 and ~03:40-10:55). NEEDS YOU: PC sleep setting (Settings > System > Power > Sleep: Never).
-- Task Scheduler job "plan2map PC_NEXT check" is still firing every 30 min (last 11:35).
-- BROKEN: every bridge `claude -p` run since 9 Dec 13:05 hangs (0-byte claude_run_*.log, never logs "claude exited"), so no PC_NEXT ID has run since ID 100 (.last_pc_id = 100) and this file was stuck at 9 Dec 12:45. Cause per ID 104: local_next\PC_REPORT.md is 182 MB of re-encoded mojibake; hung claude.exe processes pile up.
-- Fix prepared (not yet switched in, waiting for the user's OK): pc_next_check_id104.ps1 -> pc_next_check.ps1 (backup already written: pc_next_check_backup_id104.ps1). It stops hung bridge claude.exe > 60 min, runs one at a time, prompt via stdin file, 1700 s timeout, PC_REPORT > 5 MB guard.
-- git push from the PC: not the cause (pushes never ran because claude never got that far).
+## 1. TRAINING
+- GPU BUSY AGAIN: r11_r18_e40_red2_mv1_g15 started 14:37 (GPU 77%). It had been idle 12:38-14:37 (r10 done, queue empty, bridge was hung).
+- Running: yes, v10_loop PID 10812 (trainer under it), since 14:37. Restarts today: 3 - 01:35 and 10:55 (PC was off/asleep), 14:37 (by the new watchdog: loop idle while r11 was queued).
+- r11 = r06 config + new "move / no move" head (target |shift| > 1 m; 30% of training samples with no random shift). It is judged ONLY on the gated output (move a block only if the head says move) and promoted only if within 1 m beats no move. Gold v15: 22 colonies, 2,123 blocks. ETA ~16:45 IST.
+- Queued next: r12_r18_e40_red2_s4_g16 (r06 config, seed 4, gold v16 = takes Sector 39 + 40 fixed blocks if they are built before it starts).
+- Last 5 rounds: r06_s3 1.35 m / within 1 m 31.3% no; r07 1.39 m / 32.5% no; r08 1.35 m / 31.5% no; r09 1.51 m / 29.1% no; r10 1.42 m / 32.3% no.
 
-## 2. Checkers / site
-- Jatin's Sector 5 (received 10 Dec 11:46): LIVE as CHECKED, commit 429321a (910 plots, 860 checked, 50 red stay red, every live house number kept), live smoke test OK. Saved as gold_v10\sector5_jatin_final_20261210.zip.
-- Jatin's Sector 39 and Sector 40: already LIVE as CHECKED since 9 Dec (by the chat). S39: 1,013 plots, 98 red. S40: 1,265 plots (filtered to S40 blocks), 25 red. ID 102 on the PC can skip the publish step; gold v16 still to build.
-- Sent 10 Dec 08:55: Sector 47 -> Jatin, Sector 38 -> Ayaan. Out: Jatin S43, S47 (+ Mayfield, S52 from 6 Dec); Ayaan S38 (+ S10, S14 from 4 Dec). Both are over the max-2-out rule: send nothing more until returns.
+## 2. ACCURACY
+- Best model: r06 (promoted 7 Dec 22:36). Median error 1.39 m, within 1 m 31.6%, within 2 m 66.7%, bad blocks caught 30.7% (when 20% flagged). Counts right: not measured (the model only moves blocks; it does not count plots).
+- Change vs previous best: none since 7 Dec. 8 rounds in a row not promoted.
+- Honest: "no move" gives within 1 m 34.6%; every model so far is WORSE than not moving on within 1 m (better only on median and within 2 m). That is why r11 has the move / no move gate. Site placement was NOT re-run with any model.
+- Site plots: checked 23,584, unchecked 38,229, draft 15,736, GMDA draft 3,202 (total 80,751). Plots with house numbers: 57,906 of 80,751 (71.7%). Areas with outlines: 62 of 346.
+- Not covered by these numbers: colonies with no gold nearby (most drafts), empty plots, Sector 39/40/5 gold not yet in a training round.
 
-## 3. Next
-- Switch in the ID 104 bridge fix (user OK) -> then ID 103 steps 1-7.
+## 3. GITHUB
+- Last push: this file (14:45). Last site change: 429321a (10 Dec 11:59) Sector 5 checked (by the chat).
+- Live check: not re-run this check-in (no site change).
+- Bridge fixed: the PC bridge runs again (first clean run 14:35). PC_REPORT.md cleaned (84 KB; the 182 MB copy archived). Watchdog no longer rewrites PC_REPORT (it appends to local_next\WATCHDOG_LOG.md); the bridge script now reads PC_REPORT as UTF-8 (was the cp1252 mojibake path).
+- Next push planned: gold v16 (Sector 39 + 40 fixed blocks) + G2 empty-sector outlines (sectors 87, 96, 97, 98, 100, 101, 115, M2, M12), by 20:00 IST.
