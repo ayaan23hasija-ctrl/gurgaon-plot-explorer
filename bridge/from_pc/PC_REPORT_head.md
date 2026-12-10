@@ -1,4 +1,8 @@
-﻿## 2026-12-10 16:15 - ID 105 cont.: ID 103 step 3 DONE (Sector 15 Part II pack "for: Jatin"); r11 5/21 folds, early signal good
+﻿## 2026-12-10 16:40 - check-in: no new ID (105 handled); r11 8/22 colonies, pooled within 1 m 58.8% vs no move 50.5%
+- Training: r11 PID 10812 alive, GPU 77%, S23A epoch 18/40, ETA ~20:45. Done: GWC, RWC, S10A, S15I, S17, S21, S22, S23 (507 blocks): ungated within 1 m 58.8%, head-gated 54.4%, no move 50.5%. S23 was worse than no move (54.4 vs 66.2%, median 0.95 vs 0.78 m).
+- status3_id83.py: site numbers unchanged (checked 24,974 / unchecked 36,839 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed 3f2dea9. No site files changed.
+- NEXT: ID 101 items 5, 2, 3, OCR test on S43, F gating; r11 result + promotion check ~20:45, then r12 (gold v16).
+## 2026-12-10 16:15 - ID 105 cont.: ID 103 step 3 DONE (Sector 15 Part II pack "for: Jatin"); r11 5/21 folds, early signal good
 - Pack: to_checkers\sector15_ii (coverage\scripts\id95_make.ps1, log bridge_logs\id105_pack_sector15_ii.log). Sector 15 Part II: 1,061 plots, 90 red (27 blocks), 24 with no number, 69 blocks, 140 roads, 61 sites, 1 OSM apartment. Zips 1.26 / 3.28 / 5.72 MB (all < 6.5 MB) + sector15_ii_brochure.jpg (realbetter sector-15-ii, 2.73 MB) + TO_CHECK. LOAD TEST pass. Chosen by ID 100 rule 2: not returned/out/packed, 1,000-2,000 plots (others left: S51 791, Suncity 896 all red, S12A 394, Vatika 4 180). Not sent: Jatin has 3 out; the mail task decides.
 - Training: r11 PID 10812 alive, GPU 99%. Folds 5/21 (S17 done: gated 43.1% vs no move 30.6%). Pooled over the 5 folds, the ungated model is median 0.78 m, within 1 m 62.2% vs no move 52.5% (r10 on the same folds 51.3%) - first round ahead of no move so far; 16 folds left, ETA ~20:45.
 - STATUS_3 pushed a96d145.
@@ -54,7 +58,3 @@ WATCHDOG restart 23:01 (2026-12-09): v10_loop was not running; restarted PID 370
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, still no SENT.txt (sector43 was due 09:10). No new checker files in gold_v10.
 - r09: Rosewood 1.19 vs 0.67 no move (worse). Fold 3 S10A ep 17/60 at 10:06, 23 s/ep, GPU 100%, loop PID 8092. ETA ~19:00. Best stays r06.
 ## 2026-12-09 09:40 - check-in: no new ID (97 done); TRAINING DIED ~09:06 -> restarted 09:36; nothing published
-- Loop PID 17448 died with no error at ~09:06 (r09 fold 2 Rosewood, epoch 1). No reboot. Valorant's anti-cheat driver (vgk) unloaded at 09:09, the same pattern as the 8 Dec 17:13 death. Restarted: venv python v10\scripts\v10_loop.py, AboveNormal, PID 8092 (logs bridge_logs\v10_loop_std*_20261209_0936.log). Rosewood resumed, epoch 5/60 at 09:38, 23 s/epoch, GPU 100%. r09 fold 1 Greenwood 1.25 vs 0.97 with no move (worse). ETA ~19:00. Best stays r06.
-- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, no SENT.txt yet (sector43 was due 09:10). No new checker files in gold_v10.## 2026-12-09 08:40 - check-in: no new ID (97 done); r08 not promoted; r09 queued; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9), so it is full. No new checker files in gold_v10.
-- r08 DONE 08:12, NOT promoted: 1.35 m vs 1.39 m (r06), within 1 m 31.5% vs 31.6%, within 2 m 66.9%, recall 30.9%. The GPU was idle from 08:12 (queue empty, best already re-seeded 3x). Queued r09_r18_e60_lr1e4_red2_g14 (backup v10\queue_extra_backup_20261209_0838.txt); the loop (PID 17448) starts it at about 08:42, ETA about 18:30. Best stays r06.
