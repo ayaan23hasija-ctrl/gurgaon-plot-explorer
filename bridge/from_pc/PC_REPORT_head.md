@@ -1,4 +1,8 @@
-﻿## 2026-12-11 02:10 - check-in: no new ID (109 handled); r12 fold 16/23
+﻿## 2026-12-11 02:40 - check-in: no new ID (109 handled); r12 fold 18/23
+- Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 DLF Phase 1 done: within 1 m 25.7 vs no move 16.5, median 1.51 vs 1.95 m (better). Pooled 17 colonies (1,190 blocks): within 1 m 46.1 vs no move 47.5, within 2 m 83.5 vs 80.8, median 1.02 vs 0.98 m. DLF Phase 2 epoch 24/40 (epochs now ~28 s). ETA ~05:30-06:30; r13, r14 queued. Valorant/vgc still running. (Earlier entries said "15 folds" at S9A; it was 16.)
+- Site numbers unchanged; no site files changed. STATUS_3 pushed b7d2bb4.
+- NEXT: r12 verdict ~06:00; keep the loop alive.
+## 2026-12-11 02:10 - check-in: no new ID (109 handled); r12 fold 16/23
 - Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 S9A done: within 1 m 62.1 vs no move 70.7, median 0.76 vs 0.71 m (worse). Pooled 15 folds (984 blocks): within 1 m 50.4 vs no move 54.0, within 2 m 86.8 = 86.8. DLF Phase 1 epoch 18/40, ETA ~06:30; r13, r14 queued. Valorant/vgc still running.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed b78e6bf.
 - NEXT: r12 verdict ~06:30; keep the loop alive.
@@ -54,7 +58,3 @@
 - Site NOT re-placed with r11: ID 106 step 3 says nothing on the site moves this item (PC_NEXT wins over standing order 2). South City I, S23, S23A, RWC and DLF 3-5 would get worse than no move, so a per-colony gate is needed first.
 - Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed ad7fbf5.
 - NEXT: confirm the PROMOTED line in models_v10\promotion_log.txt (~20:22); F gating study on r11 saved fold predictions (CPU); ID 101 item 3 (S32-33-34 + S44 trainable).## 2026-12-10 19:40 - check-in: no new ID (107 handled); r11 20/22 colonies
-- Training: r11 PID 10812 alive, GPU 100%, south_city1 epoch 2/40, ETA ~20:45. Malibu Town done: median 1.88 vs 2.28 m no move, within 1 m 26.5% vs 24.5% (gated 29.4%), within 2 m 52.9% vs 42.2%. Pooled 15 non-DLF (968 blocks): ungated within 1 m 55.7% vs no move 48.1% (head-gated 52.1%), within 2 m 85.6% vs 81.2%. DLF 1-5 (737 blocks): within 1 m 19.7% vs 17.4%, within 2 m 51.6% vs 45.0%.
-- Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed c2d88d9. No site files changed.
-- NEXT: r11 verdict (ID 105 rule, DLF separate) + r13 queue ~20:45; F gating study on CPU; ID 101 item 3 (S32-33-34 + S44 trainable).## 2026-12-10 19:10 - check-in: no new ID (107 handled); r11 18/22 colonies
-- Training: r11 PID 10812 alive, GPU 100%, dlf_phase5 epoch 5/40, ETA ~20:45. 14 non-DLF colonies (866 blocks), model without gate: within 1 m 59.1% vs no move 50.9% (head-gated 55.1%), within 2 m 89.5% vs 85.8%. DLF 1-4 (699 blocks): within 1 m 19.9% vs 16.9%, within 2 m 51.8% vs 44.1%; DLF3 (9.5 vs 11.2%) and DLF4 (23.4 vs 29.7%) are worse than no move on within 1 m.
