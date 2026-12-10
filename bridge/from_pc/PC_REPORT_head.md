@@ -1,4 +1,9 @@
-﻿## 2026-12-10 16:40 - check-in: no new ID (105 handled); r11 8/22 colonies, pooled within 1 m 58.8% vs no move 50.5%
+﻿## 2026-12-10 17:12 - check-in: no new ID (105 handled); r11 10/22 colonies; ID 101 item 5 G1_STATUS.md written
+- Training: r11 PID 10812 alive, GPU 100%, S31_32A epoch 13/40, ETA ~20:45. Done 10 colonies (617 blocks): ungated within 1 m 59.6%, head-gated 55.4%, no move 52.8%. S23A (61.0 vs 64.4%) and S27_28 gated (60.8 vs 62.7%) went below no move; S27_28 ungated 66.7%.
+- ID 101 item 5: coverage\id101\G1_STATUS.md (10 lines). G1 is LATE: the MS, Esri detector and road-edge checks are all at chance. Plan B: (a) ~300 roof-labelled blocks, ~10-15 h of checker time; (b) 50-block spot-check packs, ~20-30 min per colony; (c) checker review only, which the PC keeps until the user decides.
+- status3_id83.py: site numbers unchanged (checked 24,974 / unchecked 36,839 / draft 15,736 / GMDA draft 3,202; numbered 57,906). Note: its stdout is cut at 6,000 characters by design; the full numbers are in coverage\status3_numbers.json. STATUS_3 pushed 5675ec0. No site files changed.
+- NEXT: ID 101 item 2 (GMDA numbers), item 3 (S32-33-34 trainable), OCR test on S43, F gating; r11 result + promotion check ~20:45, then r12 (gold v16).
+## 2026-12-10 16:40 - check-in: no new ID (105 handled); r11 8/22 colonies, pooled within 1 m 58.8% vs no move 50.5%
 - Training: r11 PID 10812 alive, GPU 77%, S23A epoch 18/40, ETA ~20:45. Done: GWC, RWC, S10A, S15I, S17, S21, S22, S23 (507 blocks): ungated within 1 m 58.8%, head-gated 54.4%, no move 50.5%. S23 was worse than no move (54.4 vs 66.2%, median 0.95 vs 0.78 m).
 - status3_id83.py: site numbers unchanged (checked 24,974 / unchecked 36,839 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed 3f2dea9. No site files changed.
 - NEXT: ID 101 items 5, 2, 3, OCR test on S43, F gating; r11 result + promotion check ~20:45, then r12 (gold v16).
@@ -53,8 +58,3 @@ WATCHDOG restart 23:01 (2026-12-09): v10_loop was not running; restarted PID 370
 - r09: S15I 0.99 vs 0.98 no move (equal). Fold 5 S17 ep 51/60 at 11:06, 23 s/ep, GPU 64-100%, loop PID 8092. ETA ~19:00. Best stays r06.
 ## 2026-12-09 10:40 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new (first try failed to connect, retry OK). index_merge_id90 --dry: 0/0. Checker queue: 4 READY, still no SENT.txt (sector43 was due 09:10). No new checker files in gold_v10.
-- r09: S10A 1.02 vs 0.98 no move (slightly worse). Fold 4 S15I ep 34/60 at 10:36, 23 s/ep, GPU 100%, loop PID 8092. ETA ~19:00. Best stays r06.
-## 2026-12-09 10:08 - check-in: no new ID (97 done); training OK; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, still no SENT.txt (sector43 was due 09:10). No new checker files in gold_v10.
-- r09: Rosewood 1.19 vs 0.67 no move (worse). Fold 3 S10A ep 17/60 at 10:06, 23 s/ep, GPU 100%, loop PID 8092. ETA ~19:00. Best stays r06.
-## 2026-12-09 09:40 - check-in: no new ID (97 done); TRAINING DIED ~09:06 -> restarted 09:36; nothing published
