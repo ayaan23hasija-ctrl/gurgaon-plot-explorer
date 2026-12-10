@@ -1,4 +1,8 @@
-﻿## 2026-12-10 21:08 - check-in: no new ID (107 handled); r12 fold 3/21
+﻿## 2026-12-10 21:38 - check-in: no new ID (107 handled); r12 fold 5/23
+- Training: v10_loop PID 10812 alive, GPU 100%; r12_r18_e40_red2_s4_g16 GWC, RWC, S10A, S15I done, S17 epoch 16/40, ETA ~03:00; r13 queued. Within 1 m vs no move: GWC 33.9/50.9, RWC 46.8/71.4 (worse); S10A 69.1/53.1, S15I 64.5/58.1 (better).
+- Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). No site files changed. STATUS_3 pushed 3c13294.
+- NEXT: F gating study on r11 saved fold predictions (CPU); ID 101 item 3 (S32-33-34 + S44 trainable); r12 verdict ~03:00.
+## 2026-12-10 21:08 - check-in: no new ID (107 handled); r12 fold 3/21
 - Training: v10_loop PID 10812 alive, GPU 100%; r12_r18_e40_red2_s4_g16 GWC + RWC done, S10A epoch 24/40, ETA ~02:30; r13 queued.
 - Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). No site files changed. STATUS_3 pushed 0452e07.
 - NEXT: F gating study on r11 saved fold predictions (CPU); ID 101 item 3 (S32-33-34 + S44 trainable); r12 verdict ~02:30.
@@ -54,7 +58,3 @@
 - STATUS_3 pushed a96d145.
 - NEXT: ID 101 items 5 (G1_STATUS.md), 2 (GMDA numbers), 3 (S32-33-34 trainable), OCR test on S43, F gating study, uptime line.
 ## 2026-12-10 15:45 - ID 105: G2 CLOSED (HRERA has 0 projects in 87, 96, 97, 98, 100, 101, M12); .last_pc_id = 105; r11 3/21 folds
-- G2 HRERA step: downloaded the HRERA Gurugram registered-projects list (1,062 projects incl. lapsed; coverage\id105_hrera\registered_projects_ggm.html + hrera_ggm_projects.csv). Parsed sector numbers from the address column: 0 projects in 87, 96, 97, 98, 100, 101 and M12 (nearest: 86, 88/88A/88B, 95/95A/95B, 99/99A, 102; Manesar only M1, M1A, M1D, M9/10/13/14). With OSM (0 polygons) and GMDA (0 parcels/plots) also empty, these 7 sectors have nothing to outline. FINAL G2 = 2 of 9 visible (115, M2), below the 5 of 9 target. The honest list is in coverage\id98\EMPTY_SECTORS.md (copied to site_repo\bridge\from_pc\EMPTY_SECTORS_G2.md). No site files changed.
-- Training: r11 PID 10812 alive, GPU 100%. Within 1 m, head-gated vs no move: GWC 52.5 vs 50.8, RWC 67.5 vs 71.4, S10A 61.7 vs 53.1 (the ungated model got 76.5 on S10A). Fold 4 S15I epoch 32/40; ETA ~20:45. r12 (gold v16) queued.
-- STATUS_3 pushed 104e88d. ID 105 steps 0, 1 and 2 are done, so .last_pc_id = 105.
-- NEXT: ID 103 step 3 (one more for: Jatin pack), then ID 101 items 5 (G1_STATUS.md), 2 (GMDA numbers), 3 (S32-33-34 trainable), the OCR test on S43, the F gating study (CPU) and the uptime line (step 6).
