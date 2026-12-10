@@ -1,4 +1,8 @@
-﻿## 2026-12-11 01:40 - check-in: no new ID (109 handled); r12 fold 14/23
+﻿## 2026-12-11 02:10 - check-in: no new ID (109 handled); r12 fold 16/23
+- Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 S9A done: within 1 m 62.1 vs no move 70.7, median 0.76 vs 0.71 m (worse). Pooled 15 folds (984 blocks): within 1 m 50.4 vs no move 54.0, within 2 m 86.8 = 86.8. DLF Phase 1 epoch 18/40, ETA ~06:30; r13, r14 queued. Valorant/vgc still running.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed b78e6bf.
+- NEXT: r12 verdict ~06:30; keep the loop alive.
+## 2026-12-11 01:40 - check-in: no new ID (109 handled); r12 fold 14/23
 - Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 S42: within 1 m 21.4 vs no move 38.1, median 1.61 vs 1.42 m (worse). S45: 46.4 vs 35.1, median 1.02 vs 1.38 m (better). Pooled 14 folds (926 blocks): within 1 m 49.7 vs no move 52.9, median 1.01 vs 0.98 m. S9A epoch 11/40. ~31 min per fold, so ETA is now ~06:30 (not 03:30). r13, r14 queued. Valorant/Vanguard still running.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 88d93f1. Note: status3_id83.py prints only the first 6000 chars of its JSON; read coverage\status3_numbers.json instead.
 - NEXT: r12 verdict ~06:30; keep the loop alive.
@@ -54,7 +58,3 @@
 - Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed c2d88d9. No site files changed.
 - NEXT: r11 verdict (ID 105 rule, DLF separate) + r13 queue ~20:45; F gating study on CPU; ID 101 item 3 (S32-33-34 + S44 trainable).## 2026-12-10 19:10 - check-in: no new ID (107 handled); r11 18/22 colonies
 - Training: r11 PID 10812 alive, GPU 100%, dlf_phase5 epoch 5/40, ETA ~20:45. 14 non-DLF colonies (866 blocks), model without gate: within 1 m 59.1% vs no move 50.9% (head-gated 55.1%), within 2 m 89.5% vs 85.8%. DLF 1-4 (699 blocks): within 1 m 19.9% vs 16.9%, within 2 m 51.8% vs 44.1%; DLF3 (9.5 vs 11.2%) and DLF4 (23.4 vs 29.7%) are worse than no move on within 1 m.
-- Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed a1f27cf. No site files changed.
-- NEXT: r11 verdict (ID 105 rule, DLF separate) + r13 queue ~20:45; F gating study on CPU; ID 101 item 3 (S32-33-34 + S44 trainable).
-## 2026-12-10 18:40 - check-in: no new ID (107 handled); r11 16/22 colonies, partial median 0.95 m vs no move 1.25 m
-- Training: r11 PID 10812 alive, GPU 100%, dlf_phase3 epoch 6/40, ETA ~20:45. Over 16 colonies (1,212 blocks), the model without a gate: within 1 m 49.7% vs no move 41.2%, within 2 m 81.9% vs 75.2%, bad-block recall@20 38%. DLF Phase 2: median 1.88 vs 2.34 m, within 1 m 20.7 vs 17.1%.
