@@ -1,4 +1,8 @@
-﻿## 2026-12-10 22:40 - ID 109 step 3 DONE: gold v18 (Sector 32-33-34 + Sector 44 trainable); r14 queued
+﻿## 2026-12-10 23:40 - check-in: no new ID (109 handled); training died 23:03 (Valorant), restarted 23:35
+- v10_loop PID 10812 stopped at 23:03 (S31_32A epoch 27) while Valorant/Vanguard was running (known vgk issue). The scheduler watchdog restarted it at 23:35 (PID 5668); "resumed at epoch 27". It may die again while Valorant runs.
+- r12 10/23 folds: S27_28 within 1 m 62.8 = no move 62.8. ETA ~03:30. r13, r14 queued.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 20cc702.
+- NEXT: r12 verdict ~03:30; keep the loop alive.## 2026-12-10 22:40 - ID 109 step 3 DONE: gold v18 (Sector 32-33-34 + Sector 44 trainable); r14 queued
 - tools\v10_build_gmda_id109.py (QGIS python; GMDA-start rule: start = GMDA layer 31 polygon by gmda_objectid, final = Jatin's fixed=1 plot, red dropped). New Esri z19 tiles (bbox + 150 m, warped to 3857 0.3/px) in v10\imagery_id109\esri_z19_S32_34.tif / esri_z19_S44.tif. Log bridge_logs\v10_build_gmda_id109.log.
   - S32_34: 6 blocks, 90 fixed plots (accept >= 4: yes). Start offsets: median 2.18 m, within 1 m 0%, within 2 m 33.3%, 4 blocks > 2 m. Key check GMDA vs final plot median 2.17 m, area ratio 1.00.
   - S44: 15 blocks, 136 fixed plots (1 red dropped, 1 block < 2 fixed dropped). Start offsets: median 0.00 m (9 of 15 blocks left at the GMDA spot by Jatin), within 1 m 60.0%, within 2 m 66.7%, 5 blocks > 2 m. Key check median 4.46 m.
@@ -54,7 +58,3 @@
 - Step 0: wrote to_checkers\sector38\SENT.txt (Ayaan) and to_checkers\sector47\SENT.txt (Jatin), "sent 2026-12-10 08:55 IST ... by the chat". READY.txt untouched.
 - Step 1 (tools\gmda_numbers_id106.py, coverage\id101\NUMBERS_ID101.md + test_pairs_id106.csv + 16 <slug>_numbers_id101.json): site plots have no GMDA objectid, so join = GMDA centroid inside site plot, one-to-one, area ratio 0.5-2. Test on checked areas: 17,038 plots, exact 68.7%. Per area: S4 99%, S5/S22/S32-33-34 100%, S21 92%, but S10A 25%, RWC 33%, S40 38%. Top 3 mismatch patterns: (1) off by 1-3 = neighbour plot after our rigid block moves, 4,666; (2) different number, 443; (3) same digits, different letter/suffix, 230. So the join is the problem, not GMDA numbers. Fill ceiling anyway: only 826 of 31,373 missing (598 of 8,529 placeholders), because GMDA plot_no is blank wherever the site is blank. Step 2: < 95%, so NOTHING applied; GMDA stopped.
 - Step 2 fallback: OCR test on S43 (realbetter_sector-43.jpg -> SIFT to the v4 georef map, RapidOCR 0/90/-90, BelowNormal) started 17:38, PID 17600, log coverage\id106\ocr_s43\s43_labels.json.log, ~30 min. Scorer ready: tools\ocr_eval_s43_id106.py (truth = Jatin's numbers in site sector_43.json, read-only).
-- Training: r11 PID 10812 alive, GPU 98%, S45 epoch 17/40. 12 of 22 colonies: ungated within 1 m 59.1%, head-gated 55.3%, no move 51.5%. ETA ~20:45.
-- STATUS_3 pushed 753dc63 (with the ID 106 line). Real numbered 49,378 of 80,751 = 61.1% (unchanged).
-- NEXT: score S43 OCR (one round; < 95% -> stop OCR, then .last_pc_id = 106); r11 verdict + r13 queue ~20:45; F gating study on r11; ID 101 item 3 if CPU free.## 2026-12-10 17:12 - check-in: no new ID (105 handled); r11 10/22 colonies; ID 101 item 5 G1_STATUS.md written
-- Training: r11 PID 10812 alive, GPU 100%, S31_32A epoch 13/40, ETA ~20:45. Done 10 colonies (617 blocks): ungated within 1 m 59.6%, head-gated 55.4%, no move 52.8%. S23A (61.0 vs 64.4%) and S27_28 gated (60.8 vs 62.7%) went below no move; S27_28 ungated 66.7%.
