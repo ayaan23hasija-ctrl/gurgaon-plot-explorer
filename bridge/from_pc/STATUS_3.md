@@ -1,8 +1,8 @@
-# Status 2026-12-11 01:40 IST
+﻿# Status 2026-12-11 02:10 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 5668, since 10 Dec 23:35), GPU 99%. Restarts today (11 Dec): 0. Yesterday 4, the last at 23:35 after training died at 23:03 while Valorant was running. Valorant/Vanguard processes are still running now (01:35), so it may die again (watchdog restarts it).
-- Round r12_r18_e40_red2_s4_g16 (r06 config, seed 4, gold v16): 14 of 23 folds done, S9A epoch 11/40. Folds take ~31 min each, so the new ETA is ~06:30 (the earlier ~03:30 was too early). New: S42 within 1 m 21.4 vs no move 38.1, median 1.61 vs 1.42 m (worse); S45 within 1 m 46.4 vs no move 35.1, median 1.02 vs 1.38 m (better). Pooled 14 folds (15 colonies, 926 blocks): within 1 m 49.7 vs no move 52.9, within 2 m 86.4 vs 86.4, median 1.01 vs 0.98 m, bad blocks caught 43.7% (top 20%). So far r12 is slightly worse than not moving. Next: r13_r18_e40_red2_mv1_s4_g16, then r14_r18_e40_red2_mv1_s5_g18 (r11 config, seed 5, gold v18).
+- Running: yes (v10_loop PID 5668, since 10 Dec 23:35), GPU 99%. Restarts today (11 Dec): 0. Yesterday 4, the last at 23:35 after training died at 23:03 while Valorant was running. Valorant/Vanguard processes are still running now (02:05), so it may die again (watchdog restarts it).
+- Round r12_r18_e40_red2_s4_g16 (r06 config, seed 4, gold v16): 15 of 23 folds done, DLF Phase 1 epoch 18/40, ETA ~06:30. New: S9A within 1 m 62.1 vs no move 70.7, median 0.76 vs 0.71 m (worse). Pooled so far (984 blocks): within 1 m 50.4 vs no move 54.0, within 2 m 86.8 vs 86.8, median ~1.0 vs ~1.0 m. So far r12 is slightly worse than not moving. Next: r13_r18_e40_red2_mv1_s4_g16, then r14_r18_e40_red2_mv1_s5_g18 (r11 config, seed 5, gold v18).
 - Gold: GOLD_INDEX v18 (10 Dec 22:38) = v17 + Sector 32-33-34 (6 blocks, 90 plots) and Sector 44 (15 blocks, 136 plots). Only r14 onward uses v18.
 - Last 5 rounds: r07 1.39 m / 32.5% no; r08 1.35 m / 31.5% no; r09 1.51 m / 29.1% no; r10 1.42 m / 32.3% no; r11 1.35 m / 36.3% PROMOTED (10 Dec 20:22).
 
@@ -15,6 +15,6 @@
 ## 3. GITHUB
 - Last site push: 10 Dec 22:12, d43ab6c: sequence v2 draft numbers on 22 plots in 7 areas. Before it 11b42da (22:08): rough fill, 64 empty outlines, 45,159 red plots (ID 108).
 - Live check: index loads; rough-fill files load as draft with matching counts; vatika_2 shows the new numbers: pass. Search check not re-run (index.html unchanged).
-- Pushed today (11 Dec): STATUS_3 00:10, 00:40, 01:10, 01:40. No site files changed today.
+- Pushed today (11 Dec): STATUS_3 00:10, 00:40, 01:10, 01:40, 02:10. No site files changed today.
 - Site re-placement with r11: NOT done (ID 106/109: nothing moves; no gate helps).
-- Next push planned: STATUS_3 at the next check-in (~02:10); r12 verdict ~06:30.
+- Next push planned: STATUS_3 at the next check-in (~02:40); r12 verdict ~06:30.
