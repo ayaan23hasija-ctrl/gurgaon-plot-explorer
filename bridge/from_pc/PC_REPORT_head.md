@@ -1,4 +1,9 @@
-﻿## 2026-12-10 15:45 - ID 105: G2 CLOSED (HRERA has 0 projects in 87, 96, 97, 98, 100, 101, M12); .last_pc_id = 105; r11 3/21 folds
+﻿## 2026-12-10 16:15 - ID 105 cont.: ID 103 step 3 DONE (Sector 15 Part II pack "for: Jatin"); r11 5/21 folds, early signal good
+- Pack: to_checkers\sector15_ii (coverage\scripts\id95_make.ps1, log bridge_logs\id105_pack_sector15_ii.log). Sector 15 Part II: 1,061 plots, 90 red (27 blocks), 24 with no number, 69 blocks, 140 roads, 61 sites, 1 OSM apartment. Zips 1.26 / 3.28 / 5.72 MB (all < 6.5 MB) + sector15_ii_brochure.jpg (realbetter sector-15-ii, 2.73 MB) + TO_CHECK. LOAD TEST pass. Chosen by ID 100 rule 2: not returned/out/packed, 1,000-2,000 plots (others left: S51 791, Suncity 896 all red, S12A 394, Vatika 4 180). Not sent: Jatin has 3 out; the mail task decides.
+- Training: r11 PID 10812 alive, GPU 99%. Folds 5/21 (S17 done: gated 43.1% vs no move 30.6%). Pooled over the 5 folds, the ungated model is median 0.78 m, within 1 m 62.2% vs no move 52.5% (r10 on the same folds 51.3%) - first round ahead of no move so far; 16 folds left, ETA ~20:45.
+- STATUS_3 pushed a96d145.
+- NEXT: ID 101 items 5 (G1_STATUS.md), 2 (GMDA numbers), 3 (S32-33-34 trainable), OCR test on S43, F gating study, uptime line.
+## 2026-12-10 15:45 - ID 105: G2 CLOSED (HRERA has 0 projects in 87, 96, 97, 98, 100, 101, M12); .last_pc_id = 105; r11 3/21 folds
 - G2 HRERA step: downloaded the HRERA Gurugram registered-projects list (1,062 projects incl. lapsed; coverage\id105_hrera\registered_projects_ggm.html + hrera_ggm_projects.csv). Parsed sector numbers from the address column: 0 projects in 87, 96, 97, 98, 100, 101 and M12 (nearest: 86, 88/88A/88B, 95/95A/95B, 99/99A, 102; Manesar only M1, M1A, M1D, M9/10/13/14). With OSM (0 polygons) and GMDA (0 parcels/plots) also empty, these 7 sectors have nothing to outline. FINAL G2 = 2 of 9 visible (115, M2), below the 5 of 9 target. The honest list is in coverage\id98\EMPTY_SECTORS.md (copied to site_repo\bridge\from_pc\EMPTY_SECTORS_G2.md). No site files changed.
 - Training: r11 PID 10812 alive, GPU 100%. Within 1 m, head-gated vs no move: GWC 52.5 vs 50.8, RWC 67.5 vs 71.4, S10A 61.7 vs 53.1 (the ungated model got 76.5 on S10A). Fold 4 S15I epoch 32/40; ETA ~20:45. r12 (gold v16) queued.
 - STATUS_3 pushed 104e88d. ID 105 steps 0, 1 and 2 are done, so .last_pc_id = 105.
@@ -53,8 +58,3 @@ WATCHDOG restart 23:01 (2026-12-09): v10_loop was not running; restarted PID 370
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, no SENT.txt yet (sector43 was due 09:10). No new checker files in gold_v10.## 2026-12-09 08:40 - check-in: no new ID (97 done); r08 not promoted; r09 queued; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9), so it is full. No new checker files in gold_v10.
 - r08 DONE 08:12, NOT promoted: 1.35 m vs 1.39 m (r06), within 1 m 31.5% vs 31.6%, within 2 m 66.9%, recall 30.9%. The GPU was idle from 08:12 (queue empty, best already re-seeded 3x). Queued r09_r18_e60_lr1e4_red2_g14 (backup v10\queue_extra_backup_20261209_0838.txt); the loop (PID 17448) starts it at about 08:42, ETA about 18:30. Best stays r06.
-## 2026-12-09 08:08 - check-in: no new ID (97 done); training OK; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
-- r08: SL I 1.35 vs 1.82 no move (better). All 20 folds done 07:48; final model ep 43/60 at 08:05, 24 s/ep, GPU 99%, loop PID 17448. Promotion check ~08:15. Best stays r06.
-## 2026-12-09 07:38 - check-in: no new ID (97 done); training OK; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
