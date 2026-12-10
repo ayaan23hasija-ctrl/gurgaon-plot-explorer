@@ -1,4 +1,7 @@
-﻿## 2026-12-10 19:10 - check-in: no new ID (107 handled); r11 18/22 colonies
+﻿## 2026-12-10 19:40 - check-in: no new ID (107 handled); r11 20/22 colonies
+- Training: r11 PID 10812 alive, GPU 100%, south_city1 epoch 2/40, ETA ~20:45. Malibu Town done: median 1.88 vs 2.28 m no move, within 1 m 26.5% vs 24.5% (gated 29.4%), within 2 m 52.9% vs 42.2%. Pooled 15 non-DLF (968 blocks): ungated within 1 m 55.7% vs no move 48.1% (head-gated 52.1%), within 2 m 85.6% vs 81.2%. DLF 1-5 (737 blocks): within 1 m 19.7% vs 17.4%, within 2 m 51.6% vs 45.0%.
+- Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed c2d88d9. No site files changed.
+- NEXT: r11 verdict (ID 105 rule, DLF separate) + r13 queue ~20:45; F gating study on CPU; ID 101 item 3 (S32-33-34 + S44 trainable).## 2026-12-10 19:10 - check-in: no new ID (107 handled); r11 18/22 colonies
 - Training: r11 PID 10812 alive, GPU 100%, dlf_phase5 epoch 5/40, ETA ~20:45. 14 non-DLF colonies (866 blocks), model without gate: within 1 m 59.1% vs no move 50.9% (head-gated 55.1%), within 2 m 89.5% vs 85.8%. DLF 1-4 (699 blocks): within 1 m 19.9% vs 16.9%, within 2 m 51.8% vs 44.1%; DLF3 (9.5 vs 11.2%) and DLF4 (23.4 vs 29.7%) are worse than no move on within 1 m.
 - Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed a1f27cf. No site files changed.
 - NEXT: r11 verdict (ID 105 rule, DLF separate) + r13 queue ~20:45; F gating study on CPU; ID 101 item 3 (S32-33-34 + S44 trainable).
@@ -55,6 +58,3 @@
 - NOT done yet: ID 103 step 1 (gold v16 = Sector 39 + 40 fixed blocks), step 2 (G2 empty sectors, push by 20:00), steps 3-7, and the F gating study. .last_pc_id stays 100 until steps 1 and 2 are done.
 WATCHDOG restart 10:55 (2026-12-10): v10_loop was not running; restarted PID 2352, logs bridge_logs\v10_loop_std*_20261210_1055.log
 WATCHDOG restart 01:35 (2026-12-10): v10_loop was not running; restarted PID 17476, logs bridge_logs\v10_loop_std*_20261210_0135.log
-WATCHDOG restart 23:01 (2026-12-09): v10_loop was not running; restarted PID 3700, logs bridge_logs\v10_loop_std*_20261209_2301.log
-## 2026-12-09 12:45 - ID 100 DONE: Sector 31-32A pack cancelled; new Jatin pack = Sector 47 (1,084 plots, LOAD TEST pass)
-- 1: to_checkers\sector31_32a renamed to to_checkers\_cancelled_sector31_32a. Nothing was deleted, and it has had no READY.txt since 12:20 (only READY_WITHDRAWN_id99.txt), so the mail task cannot send it.
