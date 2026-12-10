@@ -1,4 +1,8 @@
-﻿## 2026-12-11 02:40 - check-in: no new ID (109 handled); r12 fold 18/23
+﻿## 2026-12-11 03:08 - check-in: no new ID (109 handled); r12 fold 20/23
+- Training: v10_loop PID 5668 alive (since 23:35), GPU 100%. r12 DLF Phase 2: within 1 m 18.6 vs no move 17.1, median 1.88 vs 2.34 m (better). DLF Phase 3: 9.9 vs 11.2, median 2.65 vs 2.74 m (mixed). Pooled 19 folds (1,572 blocks): within 1 m 38.1 vs no move 39.2, within 2 m 73.0 vs 70.2. DLF Phase 4 epoch 11/40, ETA ~04:30-05:00; r13, r14 queued. Valorant/vgc no longer running.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 660b25c.
+- NEXT: r12 verdict ~05:00; keep the loop alive.
+## 2026-12-11 02:40 - check-in: no new ID (109 handled); r12 fold 18/23
 - Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 DLF Phase 1 done: within 1 m 25.7 vs no move 16.5, median 1.51 vs 1.95 m (better). Pooled 17 colonies (1,190 blocks): within 1 m 46.1 vs no move 47.5, within 2 m 83.5 vs 80.8, median 1.02 vs 0.98 m. DLF Phase 2 epoch 24/40 (epochs now ~28 s). ETA ~05:30-06:30; r13, r14 queued. Valorant/vgc still running. (Earlier entries said "15 folds" at S9A; it was 16.)
 - Site numbers unchanged; no site files changed. STATUS_3 pushed b7d2bb4.
 - NEXT: r12 verdict ~06:00; keep the loop alive.
@@ -54,7 +58,3 @@
 - r11 verdict (ID 106 step 3, tools\r11_verdict_id106.py -> coverage\id106\R11_VERDICT.md, pushed as bridge\from_pc\R11_VERDICT_ID106.md). Loop rule vs r06 (21 common colonies): head-gated median 1.35 vs 1.39 m, within 1 m 36.3% vs 31.6% (no move 34.6%), no colony > 0.3 m worse -> PROMOTE expected when the final model finishes (~20:22; the loop writes models_v10\best.json itself).
 - Within 1 m, no move / ungated / head-gated: GWC 50.9/54.2/52.5, RWC 71.4/67.5/67.5, S10A 53.1/76.5/61.7, S15I 58.1/71.0/61.3, S17 30.6/43.1/43.1, S21 35.0/49.5/42.3, S22 40.9/63.6/63.6, S23 66.2/54.4/55.9, S23A 64.4/61.0/59.3, S27_28 62.8/66.7/60.8, S31_32A 46.1/65.4/63.5, S42 38.1/42.9/42.9, S45 35.0/52.6/44.3, S9A 70.7/70.7/70.7, Malibu 24.5/26.5/26.5, South City I 46.1/23.1/23.1 (median 1.14 -> 1.76 m), SL1 29.4/37.5/37.5.
   DLF separately: P1 16.5/29.6/29.1, P2 17.1/20.7/20.0, P3 11.2/9.5/9.9, P4 29.7/23.4/23.4, P5 26.3/15.8/15.8. Pooled (block-weighted, 22): 34.9/38.6/36.9; non-DLF 44.2/48.7/46.2; DLF 17.4/19.7/19.5.
-- r13 queued (ungated beat no move by 3.7 points >= 2): r13_r18_e40_red2_mv1_s4_g16 (r11 config, seed 4, gold v16) after r12. Backup v10\queue_extra_backup_id106.txt.
-- Site NOT re-placed with r11: ID 106 step 3 says nothing on the site moves this item (PC_NEXT wins over standing order 2). South City I, S23, S23A, RWC and DLF 3-5 would get worse than no move, so a per-colony gate is needed first.
-- Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed ad7fbf5.
-- NEXT: confirm the PROMOTED line in models_v10\promotion_log.txt (~20:22); F gating study on r11 saved fold predictions (CPU); ID 101 item 3 (S32-33-34 + S44 trainable).## 2026-12-10 19:40 - check-in: no new ID (107 handled); r11 20/22 colonies
