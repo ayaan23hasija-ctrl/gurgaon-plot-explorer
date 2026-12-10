@@ -3,7 +3,7 @@
 ## 1. TRAINING
 - GPU BUSY AGAIN: r11_r18_e40_red2_mv1_g15 started 14:37 (GPU 77%). It had been idle 12:38-14:37 (r10 done, queue empty, bridge was hung).
 - Running: yes, v10_loop PID 10812 (trainer under it), since 14:37. Restarts today: 3 - 01:35 and 10:55 (PC was off/asleep), 14:37 (by the new watchdog: loop idle while r11 was queued).
-- r11 = r06 config + new "move / no move" head (target |shift| > 1 m; 30% of training samples with no random shift). It is judged ONLY on the gated output (move a block only if the head says move) and promoted only if within 1 m beats no move. Gold v15: 22 colonies, 2,123 blocks. ETA ~16:45 IST.
+- r11 = r06 config + new "move / no move" head (target |shift| > 1 m; 30% of training samples with no random shift). It is judged ONLY on the gated output (move a block only if the head says move) and promoted only if within 1 m beats no move. Gold v15: 22 colonies, 2,123 blocks. ETA ~20:45 IST (22 folds + final x 40 epochs x ~24 s).
 - Queued next: r12_r18_e40_red2_s4_g16 (r06 config, seed 4, gold v16 = takes Sector 39 + 40 fixed blocks if they are built before it starts).
 - Last 5 rounds: r06_s3 1.35 m / within 1 m 31.3% no; r07 1.39 m / 32.5% no; r08 1.35 m / 31.5% no; r09 1.51 m / 29.1% no; r10 1.42 m / 32.3% no.
 
