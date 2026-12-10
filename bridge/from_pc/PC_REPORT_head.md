@@ -1,4 +1,8 @@
-﻿## 2026-12-10 18:40 - check-in: no new ID (107 handled); r11 16/22 colonies, partial median 0.95 m vs no move 1.25 m
+﻿## 2026-12-10 19:10 - check-in: no new ID (107 handled); r11 18/22 colonies
+- Training: r11 PID 10812 alive, GPU 100%, dlf_phase5 epoch 5/40, ETA ~20:45. 14 non-DLF colonies (866 blocks), model without gate: within 1 m 59.1% vs no move 50.9% (head-gated 55.1%), within 2 m 89.5% vs 85.8%. DLF 1-4 (699 blocks): within 1 m 19.9% vs 16.9%, within 2 m 51.8% vs 44.1%; DLF3 (9.5 vs 11.2%) and DLF4 (23.4 vs 29.7%) are worse than no move on within 1 m.
+- Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed a1f27cf. No site files changed.
+- NEXT: r11 verdict (ID 105 rule, DLF separate) + r13 queue ~20:45; F gating study on CPU; ID 101 item 3 (S32-33-34 + S44 trainable).
+## 2026-12-10 18:40 - check-in: no new ID (107 handled); r11 16/22 colonies, partial median 0.95 m vs no move 1.25 m
 - Training: r11 PID 10812 alive, GPU 100%, dlf_phase3 epoch 6/40, ETA ~20:45. Over 16 colonies (1,212 blocks), the model without a gate: within 1 m 49.7% vs no move 41.2%, within 2 m 81.9% vs 75.2%, bad-block recall@20 38%. DLF Phase 2: median 1.88 vs 2.34 m, within 1 m 20.7 vs 17.1%.
 - status3_id83.py must run with venv\Scripts\python.exe (system python has no numpy). Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed aca2227. No site files changed.
 - NEXT: r11 verdict (ID 105 rule, DLF separate) + r13 queue ~20:45; F gating study on CPU; ID 101 item 3 (S32-33-34 + S44 trainable).## 2026-12-10 18:08 - ID 106 fallback DONE (S43 OCR FAIL 25.2%) + ID 107 (Sector 44, Jatin) handled; .last_pc_id = 107
@@ -54,7 +58,3 @@ WATCHDOG restart 01:35 (2026-12-10): v10_loop was not running; restarted PID 174
 WATCHDOG restart 23:01 (2026-12-09): v10_loop was not running; restarted PID 3700, logs bridge_logs\v10_loop_std*_20261209_2301.log
 ## 2026-12-09 12:45 - ID 100 DONE: Sector 31-32A pack cancelled; new Jatin pack = Sector 47 (1,084 plots, LOAD TEST pass)
 - 1: to_checkers\sector31_32a renamed to to_checkers\_cancelled_sector31_32a. Nothing was deleted, and it has had no READY.txt since 12:20 (only READY_WITHDRAWN_id99.txt), so the mail task cannot send it.
-- 2: before packing, checked gold_v10 + CHECKERS.md. Returned: Greenwood, Rosewood, 10A, 23A, 15 I, 31-32A, 32-33-34. Out: S43, Mayfield, S52 (Jatin); S10, S14 (Ayaan). Already packed: S38, S40, S9. Skipped Nirvana (1,508, next in size) because the Mayfield/Nirvana question is still with Jatin, and Vatika 2 (1,173) because its rows don't match the brochure and need a rebuild first.
-- 3: NEW for: Jatin = to_checkers\sector47\: Sector 47, 1,084 plots, 11 red, 11 without a number, 52 blocks, 128 roads, 74 sites, 3 OSM apartments. Zips 1.05 / 4.38 / 2.90 MB (all < 6.5 MB). sector47_brochure.jpg = realbetter sector-47 map (2.38 MB). The v4 brochure is on the satellite. LOAD TEST: pass. Built with coverage\scripts\id95_make.ps1. Queue: sector40 (Jatin), sector47 (Jatin, 11 Dec), sector38 + sector9 (Ayaan) = 4 waiting (full).
-- Training: r09 loop PID 8092 alive (watchdog OK). Fold S23A 1.07 m vs 0.76 m no move (worse). Fold S27_28 epoch 49/60 at 12:37, GPU 63%. Result ~19:00. ID 98 C2-4, D, F still to do.
-## 2026-12-09 12:20 - ID 99: Jatin's Sector 31 & 32A + Sector 32-33-34 LIVE as CHECKED (3f5b032); gold v15; r10 queued on v15
