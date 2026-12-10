@@ -10,8 +10,8 @@
 ## 2. ACCURACY
 - Best model: r06 (promoted 7 Dec 22:36). Median error 1.39 m, within 1 m 31.6%, within 2 m 66.7%, bad blocks caught 30.7% (when 20% flagged). Counts right: not measured (the model only moves blocks).
 - Change vs previous best: none since 7 Dec.
-- ID 106: GMDA numbers test exact 68.7% on 17,038; applied 0 drafts; real numbered 61.2% -> 61.2% (unchanged). FAIL (< 95%): most misses are off by 1-3, i.e. the GMDA centroid lands in the neighbour plot after our block moves (S4, S5, S22, S32-33-34 are 99-100%, so the GMDA numbers themselves are right where plots were not moved). Even a perfect join would fill only 826 plots: GMDA is blank wherever the site is blank. GMDA stopped. Fallback OCR test on Sector 43 is running (result next check-in).
-- Site plots: checked 24,974, unchecked 36,839, draft 15,736, GMDA draft 3,202 (total 80,751). Plots with house numbers: 57,906 of 80,751 (71.7%; real numbers without placeholders ~49,400 = 61.2%). Areas with outlines: 62 of 346.
+- ID 106: GMDA numbers test exact 68.7% on 17,038; applied 0 drafts; real numbered 61.1% -> 61.1% (unchanged). FAIL (< 95%): most misses are off by 1-3, i.e. the GMDA centroid lands in the neighbour plot after our block moves (S4, S5, S22, S32-33-34 are 99-100%, so the GMDA numbers themselves are right where plots were not moved). Even a perfect join would fill only 826 plots: GMDA is blank wherever the site is blank. GMDA stopped. Fallback OCR test on Sector 43 is running (result next check-in).
+- Site plots: checked 24,974, unchecked 36,839, draft 15,736, GMDA draft 3,202 (total 80,751). Plots with house numbers: 57,906 of 80,751 (71.7%; real numbers without placeholders 49,378 = 61.1%). Areas with outlines: 62 of 346.
 - Honest: "no move" beats every finished model on within 1 m. G1 house check stays on plan (c), checker review only.
 
 ## 3. GITHUB
