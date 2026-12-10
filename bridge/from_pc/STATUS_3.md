@@ -1,9 +1,9 @@
-﻿# Status 2026-12-10 16:15 IST
+﻿# Status 2026-12-10 16:40 IST
 
 ## 1. TRAINING
-- GPU: BUSY, 99%. r11_r18_e40_red2_mv1_g15 running since 14:37 (v10_loop PID 10812). Restarts today: 3 - 01:35 and 10:55 (PC was off/asleep), 14:37 (watchdog: loop idle while r11 was queued).
-- r11 = r06 config + "move / no move" head, gold v15 (22 colonies, 2,123 blocks). Folds done 5 of 21 (GWC, RWC, S10A, S15I, S17); fold 6 S21_22 epoch 22/40. ETA ~20:45 IST.
-- Early r11 signal (5 folds only, NOT a result): ungated model median 0.78 m, within 1 m 62.2% vs no move 52.5% on the same folds (r10 on those folds: 51.3%). Head-gated: GWC 52.5, RWC 67.5, S10A 61.7, S15I 61.3, S17 43.1. The other 16 folds (incl. the DLF phases, where earlier rounds lost) can still undo this.
+- GPU: BUSY, 77%. r11_r18_e40_red2_mv1_g15 running since 14:37 (v10_loop PID 10812). Restarts today: 3 - 01:35 and 10:55 (PC was off/asleep), 14:37 (watchdog: loop idle while r11 was queued).
+- r11 = r06 config + "move / no move" head, gold v15 (22 colonies, 2,123 blocks). Colonies done 8 of 22 (GWC, RWC, S10A, S15I, S17, S21, S22, S23); S23A epoch 18/40. ETA ~20:45 IST.
+- Early r11 signal (8 colonies, 507 blocks, NOT a result): ungated model within 1 m 58.8% vs no move 50.5%; head-gated 54.4%. S23 went the other way (ungated 54.4% vs no move 66.2%, median 0.95 vs 0.78 m). The 14 colonies left include the DLF phases, where earlier rounds lost.
 - Queued next: r12_r18_e40_red2_s4_g16 (r06 config, seed 4) on GOLD v16 (v15 + Jatin's Sector 39 + 40 fixed blocks).
 - Last 5 rounds: r06_s3 1.35 m / within 1 m 31.3% no; r07 1.39 m / 32.5% no; r08 1.35 m / 31.5% no; r09 1.51 m / 29.1% no; r10 1.42 m / 33.0% no.
 
@@ -16,7 +16,7 @@
 - G2 empty sectors CLOSED (honest list): 2 of 9 visible (115, M2); 87, 96, 97, 98, 100, 101, M12 have nothing in OSM, GMDA or HRERA. coverage\id98\EMPTY_SECTORS.md.
 
 ## 3. GITHUB
-- Last push: this file (16:15). Last site change: 9d91354 (10 Dec 15:40) Sector 43 checked (by the chat).
+- Last push: this file (16:40). Last site change: 9d91354 (10 Dec 15:40) Sector 43 checked (by the chat).
 - Live check: not re-run (no site change this run).
 - New checker pack (ID 103 step 3): to_checkers\sector15_ii "for: Jatin" - Sector 15 Part II, 1,061 plots, 90 red, 24 with no number, 69 blocks, realbetter brochure jpg, 3 zips 1.26 / 3.28 / 5.72 MB, LOAD TEST pass. Not sent: Jatin already has 3 out (Sector 47, Mayfield, Sector 52); the mail task decides when.
 - Next: ID 101 items 5 (G1_STATUS.md), 2 (GMDA numbers), 3 (S32-33-34 trainable), OCR test on S43, F gating study on CPU while r11 trains; r11 result ~20:45.
