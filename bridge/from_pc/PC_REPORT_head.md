@@ -1,4 +1,8 @@
-﻿## 2026-12-10 20:38 - check-in: no new ID (107 handled); r11 PROMOTED (20:22); r12 running
+﻿## 2026-12-10 21:08 - check-in: no new ID (107 handled); r12 fold 3/21
+- Training: v10_loop PID 10812 alive, GPU 100%; r12_r18_e40_red2_s4_g16 GWC + RWC done, S10A epoch 24/40, ETA ~02:30; r13 queued.
+- Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). No site files changed. STATUS_3 pushed 0452e07.
+- NEXT: F gating study on r11 saved fold predictions (CPU); ID 101 item 3 (S32-33-34 + S44 trainable); r12 verdict ~02:30.
+## 2026-12-10 20:38 - check-in: no new ID (107 handled); r11 PROMOTED (20:22); r12 running
 - v10_loop wrote "PROMOTED: [mvgated] median 1.35 vs 1.39, within1 36.3 vs 31.6 (no move 34.6), worse>0.3m: none (21 common colonies)" to models_v10\promotion_log.txt; models_v10\best.json -> r11_r18_e40_red2_mv1_g15. Final-model summary: within 1 m 42.0 -> 46.6% ungated (44.3% gated), within 2 m 73.2 -> 77.5%, red recall@20 38.1%.
 - Training: same loop PID 10812 alive, GPU 100%; r12_r18_e40_red2_s4_g16 started 20:22 (log bridge_logs\v10_r12_r18_e40_red2_s4_g16.log), GWC fold epoch 31/40, ETA ~02:30; r13 queued after it.
 - Site NOT re-placed with r11 (ID 106 holds it; r11 is worse than no move in SC I, S23, S23A, RWC, DLF 3-5 without a gate). Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed eb891b8.
@@ -54,7 +58,3 @@
 - Training: r11 PID 10812 alive, GPU 100%. Within 1 m, head-gated vs no move: GWC 52.5 vs 50.8, RWC 67.5 vs 71.4, S10A 61.7 vs 53.1 (the ungated model got 76.5 on S10A). Fold 4 S15I epoch 32/40; ETA ~20:45. r12 (gold v16) queued.
 - STATUS_3 pushed 104e88d. ID 105 steps 0, 1 and 2 are done, so .last_pc_id = 105.
 - NEXT: ID 103 step 3 (one more for: Jatin pack), then ID 101 items 5 (G1_STATUS.md), 2 (GMDA numbers), 3 (S32-33-34 trainable), the OCR test on S43, the F gating study (CPU) and the uptime line (step 6).
-## 2026-12-10 15:20 - ID 105 cont.: GOLD v16 BUILT (S39 + S40); G2 via OSM = nothing new (7 of 9 empty in OSM); r11 running
-- Gold v16 (ID 103 step 1): v10\scripts\v10_build.py got S39 + S40 specs (backup v10_build_backup_id105.py); zips unpacked to v10\gold_x. S39: 62 blocks, 902 fixed plots, start shift median 0.58 m, within 1 m 72.6%, within 2 m 91.9% (98 red dropped). S40: 56 blocks, 1,208 fixed plots, median 0.43 m, within 1 m 80.4%, within 2 m 96.4%. GOLD_V16 gate added to v10_train.py (backup v10_train_backup_id105_g16.py); gold_v10\GOLD_INDEX_v16.md written. r12_r18_e40_red2_s4_g16 (queued) will use it; r11 (gold_v=15) is unaffected.
-- FOUND: the ID 102 "not-checked" block lists are in the gpkg's "blk" column, not "block". By "block", S39-B004 is 21 fixed plots and the S40 list was 711 fixed plots; by "blk" they are exactly the 1 + 527 zero-fixed plots. Built with excl_blk (by blk). The S40 file also holds 1,328 South City I hand-done plots (blocks SC1-*, where all 527 not-checked plots sit); excluded because South City I is already gold.
-- G2 (ID 103 step 2): tools\empty_sectors_id98d.py (OSM Overpass + OSM API fallback; Overpass gave 502 once). Sector 87 shape from OSM (not in ddp_sectors.json). OSM has 0 polygons inside 87, 96, 97, 98, 100, 101, M12; 115 (180 plots + 10 apartments) and M2 (1 apartment) already show content -> 2 of 9 visible, 0 new files. coverage\id98\EMPTY_SECTORS.md. NEXT RUN: HRERA projects for the 7 (before 20:00), then close G2 with either outlines or the honest list.
