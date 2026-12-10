@@ -1,4 +1,15 @@
-﻿## 2026-12-09 12:45 - ID 100 DONE: Sector 31-32A pack cancelled; new Jatin pack = Sector 47 (1,084 plots, LOAD TEST pass)
+﻿## 2026-12-10 14:45 - ID 105 STARTED: GPU busy again (r11 running 14:37), r12 queued; ID 104 step 0 done; gold v16 + G2 next
+- Bridge: first clean run since 9 Dec 13:05 (started 14:35, `claude --version` 2.1.332). pc_next_check.log shows 0 "stopped hung" (the old hung runs were already gone). The 5 MB guard archived the 182 MB file to local_next\PC_REPORT_archive_20261210_1435.md and kept its first 400 lines (84 KB, 0 mojibake lines). The fuller clean copy is PC_REPORT_clean_id104.md.
+- Mojibake fix (ID 104 step 0): tools\loop_watchdog_id98.ps1 no longer re-writes PC_REPORT; it only appends to local_next\WATCHDOG_LOG.md (UTF-8). pc_next_check.ps1 line 68 read PC_REPORT without -Encoding utf8 (cp1252) when copying the head; now UTF-8. Backups: tools\loop_watchdog_id98_backup_id104.ps1, pc_next_check_backup_id105.ps1.
+- Step 0: v10_train.py now has an optional "move / no move" head (mv_w; target |shift| > 1 m; aug0_p = share of samples with no random shift). Runs with it are promoted only on the gated output AND only if within 1 m beats no move. Old runs are unchanged (backup v10\scripts\v10_train_backup_id105.py). Queued r11_r18_e40_red2_mv1_g15 (r06 config + mv_w=1, aug0_p=0.3, gold v15) and r12_r18_e40_red2_s4_g16 (r06 config, seed 4, gold v16).
+- Watchdog (ID 105 step 2): it now also restarts the loop when the loop is in its 30-min "queue empty" sleep while a queued run waits. Tested it with -DryRun ("idle with 2 queued"), then ran it for real at 14:37. r11 started at once: 22 colonies, 2,123 blocks, GPU 77%. The GPU was idle 12:38-14:37.
+- r10 (finished 12:38): not promoted. Median 1.42 m vs 1.39 m, within 1 m 32.3% vs 31.6% (no move gives 34.6%).
+- STATUS_3 pushed: 713020c.
+- NOT done yet: ID 103 step 1 (gold v16 = Sector 39 + 40 fixed blocks), step 2 (G2 empty sectors, push by 20:00), steps 3-7, and the F gating study. .last_pc_id stays 100 until steps 1 and 2 are done.
+WATCHDOG restart 10:55 (2026-12-10): v10_loop was not running; restarted PID 2352, logs bridge_logs\v10_loop_std*_20261210_1055.log
+WATCHDOG restart 01:35 (2026-12-10): v10_loop was not running; restarted PID 17476, logs bridge_logs\v10_loop_std*_20261210_0135.log
+WATCHDOG restart 23:01 (2026-12-09): v10_loop was not running; restarted PID 3700, logs bridge_logs\v10_loop_std*_20261209_2301.log
+## 2026-12-09 12:45 - ID 100 DONE: Sector 31-32A pack cancelled; new Jatin pack = Sector 47 (1,084 plots, LOAD TEST pass)
 - 1: to_checkers\sector31_32a renamed to to_checkers\_cancelled_sector31_32a. Nothing was deleted, and it has had no READY.txt since 12:20 (only READY_WITHDRAWN_id99.txt), so the mail task cannot send it.
 - 2: before packing, checked gold_v10 + CHECKERS.md. Returned: Greenwood, Rosewood, 10A, 23A, 15 I, 31-32A, 32-33-34. Out: S43, Mayfield, S52 (Jatin); S10, S14 (Ayaan). Already packed: S38, S40, S9. Skipped Nirvana (1,508, next in size) because the Mayfield/Nirvana question is still with Jatin, and Vatika 2 (1,173) because its rows don't match the brochure and need a rebuild first.
 - 3: NEW for: Jatin = to_checkers\sector47\: Sector 47, 1,084 plots, 11 red, 11 without a number, 52 blocks, 128 roads, 74 sites, 3 OSM apartments. Zips 1.05 / 4.38 / 2.90 MB (all < 6.5 MB). sector47_brochure.jpg = realbetter sector-47 map (2.38 MB). The v4 brochure is on the satellite. LOAD TEST: pass. Built with coverage\scripts\id95_make.ps1. Queue: sector40 (Jatin), sector47 (Jatin, 11 Dec), sector38 + sector9 (Ayaan) = 4 waiting (full).
@@ -47,14 +58,3 @@
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
 - r08: DLF2 1.85 vs 2.34 no move (better), DLF3 2.74 vs 2.74 (equal). Fold 16 DLF4 ep 21/60 at 06:05, 22 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.## 2026-12-09 05:36 - check-in: no new ID (97 done); training OK; nothing published
 - git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
-- r08: DLF1 1.49 vs 1.95 no move (better). Fold 14 DLF2 ep 56/60 at 05:35, 22 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
-## 2026-12-09 05:08 - check-in: no new ID (97 done); training OK; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
-- r08: S9A 0.90 vs 0.71 no move (worse). Fold 13 DLF1 ep 34/60 at 05:05, 21 s/ep, GPU 99%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
-## 2026-12-09 04:40 - check-in: no new ID (97 done); training OK; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
-- r08: S42 1.50 vs 1.42 no move (worse), S45 1.06 vs 1.38 (better). Fold 12 S9A ep 14/60 at 04:36, 23 s/ep, GPU 72-100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
-## 2026-12-09 04:10 - check-in: no new ID (97 done); training OK; nothing published
-- git pull: nothing new. index_merge_id90 --dry: 0/0. Checker queue: 4 READY, none SENT (sector38/40/43/9) - full. No new checker files in gold_v10.
-- ID 97 final all-colony detector model finished 03:51 (coverage\id97\model_all.pt); kept but unused because calibration failed (44.7% vs 90%).
-- r08: S27/28 0.88 vs 0.82 no move (worse). Fold 10 S42 ep 55/60 at 04:06, 23 s/ep, GPU 100%, loop PID 17448. ETA ~09:00-10:00. Best stays r06.
