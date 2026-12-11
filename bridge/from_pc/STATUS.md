@@ -1,1 +1,1 @@
-﻿2026-12-11T19:37:00+05:30 | v10_loop r13 fold 19/23 dlf_phase3 epoch 5/40 (PID 17664), r14 queued | OK
+﻿2026-12-11T22:54:00+05:30 | r13 fold 20/23 dlf_phase4 epoch ~8/40 (restarted after 20:08 power loss), ETA ~01:30-02:30; ID 112 G3 dry run pending | NEEDS YOU: PC lost power at 20:08 (unclean, event 41) - check power supply
