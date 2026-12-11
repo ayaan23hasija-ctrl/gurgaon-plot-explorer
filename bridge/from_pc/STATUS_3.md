@@ -1,11 +1,11 @@
 ﻿NEEDS YOU: the 3 overnight power-offs (9 Dec 19:05, 10 Dec 04:12, 11 Dec 03:09) were manual shutdowns right after Valorant (power button or Shut down on the lock screen), not Windows Update. Fix for Vivaan: Control Panel > Power Options > "Choose what the power buttons do" > "When I press the power button" = "Do nothing", and ask whoever plays at night to leave the PC on.
 
-# Status 2026-12-11 14:50 IST
+# Status 2026-12-11 15:10 IST
 
 ## 1. TRAINING
 - Running: yes (v10_loop PID 17664, since 12:31), GPU 100%. Restarts today (11 Dec): 1 (PC powered off by hand 03:09-12:15; the watchdog restarted the loop at 12:31).
-- Round r13_r18_e40_red2_mv1_s4_g16 (r11 config + seed 4, gold v16) started 14:04, fold 3/23 (S10A) epoch 28/40, ETA ~22:00-00:00. Then r14 (gold v18).
-- r13 so far: GWC within 1 m 55.9% vs no move 50.8%, median 0.87 vs 0.97 m (better). RWC 66.2% vs 71.4%, median 0.77 vs 0.67 m (worse).
+- Round r13_r18_e40_red2_mv1_s4_g16 (r11 config + seed 4, gold v16) started 14:04, fold 4/23 (S15I) epoch 27/40, GPU 76%, ETA ~22:00-00:00. Then r14 (gold v18).
+- r13 so far: GWC within 1 m 55.9% vs no move 50.8%, median 0.87 vs 0.97 m (better). RWC 66.2% vs 71.4%, median 0.77 vs 0.67 m (worse). S10A 81.5% vs 53.1%, median 0.60 vs 0.98 m (better; gated head 53.1%, mv-gated 65.4%). Pooled 3 folds (217 blocks): within 1 m 69.1% vs 59.0%.
 - Gold: GOLD_INDEX v19 (v18 + Sector 55-56). S55-56 stays out of training (residual 6.53 m after the common shift, ID 110).
 - Last 5 rounds: r08 1.35 m / 31.5% no; r09 1.51 m / 29.1% no; r10 1.42 m / 32.3% no; r11 1.35 m / 36.3% PROMOTED (10 Dec 20:22); r12 1.32 m / 33.8% NOT promoted (11 Dec 14:04: within 1 m lower, 5 colonies worse by > 0.3 m).
 
