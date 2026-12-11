@@ -1,11 +1,11 @@
 NEEDS YOU: the 3 overnight power-offs (9 Dec 19:05, 10 Dec 04:12, 11 Dec 03:09) were manual shutdowns right after Valorant (power button or Shut down on the lock screen), not Windows Update. Fix for Vivaan: Control Panel > Power Options > "Choose what the power buttons do" > "When I press the power button" = "Do nothing", and ask whoever plays at night to leave the PC on.
 
-# Status 2026-12-11 16:08 IST
+# Status 2026-12-11 16:38 IST
 
 ## 1. TRAINING
 - Running: yes (v10_loop PID 17664, since 12:31), GPU 100%. Restarts today (11 Dec): 1 (PC powered off by hand 03:09-12:15; the watchdog restarted the loop at 12:31).
-- Round r13_r18_e40_red2_mv1_s4_g16 (r11 config + seed 4, gold v16) started 14:04, fold 8/23 (S23A) epoch 13/40, GPU 100%, ETA ~22:00-00:00. Then r14 (gold v18).
-- r13 so far: GWC within 1 m 55.9% vs no move 50.8%, median 0.87 vs 0.97 m (better). RWC 66.2% vs 71.4%, median 0.77 vs 0.67 m (worse). S10A 81.5% vs 53.1%, median 0.60 vs 0.98 m (better; gated head 53.1%, mv-gated 65.4%). S15I 71.0% vs 58.1%, median 0.77 vs 0.98 m (better). S17 45.8% vs 30.6%, median 1.03 vs 1.44 m (better; bad blocks AUC 0.88). S21 54.6% vs 35.1%, median 0.92 vs 1.25 m (better; bad blocks AUC 0.89). S22 68.2% vs 40.9%, median 0.55 vs 1.09 m (better). S23 54.4% vs 66.2%, median 0.93 vs 0.78 m (worse). Pooled 8 folds (507 blocks): within 1 m 61.1% vs no move 50.5%, within 2 m 90.1%, median 0.87 vs 0.98 m; r12 on the same 8 folds: 49.7%, 1.01 m.
+- Round r13_r18_e40_red2_mv1_s4_g16 (r11 config + seed 4, gold v16) started 14:04, fold 11/23 (S31_32A) epoch 5/40, GPU 88%, ETA ~22:00-00:00. Then r14 (gold v18).
+- r13 so far: GWC within 1 m 55.9% vs no move 50.8%, median 0.87 vs 0.97 m (better). RWC 66.2% vs 71.4%, median 0.77 vs 0.67 m (worse). S10A 81.5% vs 53.1%, median 0.60 vs 0.98 m (better; gated head 53.1%, mv-gated 65.4%). S15I 71.0% vs 58.1%, median 0.77 vs 0.98 m (better). S17 45.8% vs 30.6%, median 1.03 vs 1.44 m (better; bad blocks AUC 0.88). S21 54.6% vs 35.1%, median 0.92 vs 1.25 m (better; bad blocks AUC 0.89). S22 68.2% vs 40.9%, median 0.55 vs 1.09 m (better). S23 54.4% vs 66.2%, median 0.93 vs 0.78 m (worse). S23A 71.2% vs 64.4%, median 0.76 vs 0.76 m (mixed: within 2 m 79.7% vs 88.1%). S27_28 66.7% vs 62.7%, median 0.65 vs 0.82 m (better). Pooled 10 folds (617 blocks): within 1 m 62.6% vs no move 52.8%, within 2 m 89.3%.
 - Gold: GOLD_INDEX v19 (v18 + Sector 55-56). S55-56 stays out of training (residual 6.53 m after the common shift, ID 110).
 - Last 5 rounds: r08 1.35 m / 31.5% no; r09 1.51 m / 29.1% no; r10 1.42 m / 32.3% no; r11 1.35 m / 36.3% PROMOTED (10 Dec 20:22); r12 1.32 m / 33.8% NOT promoted (11 Dec 14:04: within 1 m lower, 5 colonies worse by > 0.3 m).
 
