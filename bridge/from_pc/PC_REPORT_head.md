@@ -1,4 +1,8 @@
-﻿## 2026-12-11 18:08 - check-in: no new ID (111 handled); r13 fold 15/23
+﻿## 2026-12-11 18:38 - check-in: no new ID (111 handled); r13 fold 16/23
+- Training: v10_loop PID 17664 alive (since 12:31), GPU 89%. r13 S45: within 1 m 59.8 vs no move 35.1, median 0.89 vs 1.38 m (better; within 2 m 91.8 vs 84.5, red AUC 0.75). Pooled 15 folds (926 blocks): within 1 m 62.1 vs 52.9, within 2 m 89.2 vs 86.4, median 0.78 vs 0.98 m. S9A epoch 17/40. ETA ~22:00-00:00; r14 queued.
+- No new user upload; no S52 checker zip in gold_v10. Site numbers unchanged; no site files changed. STATUS_3 pushed f01dbf5.
+- NEXT: follow r13 folds (DLF folds last); keep the loop alive; build S52 gold when its zip arrives.
+## 2026-12-11 18:08 - check-in: no new ID (111 handled); r13 fold 15/23
 - Training: v10_loop PID 17664 alive (since 12:31), GPU 99%. r13 S40: within 1 m 67.9 vs no move 80.4, median 0.62 vs 0.43 m (worse; only 2 bad blocks). S42: 40.5 vs 38.1, median 1.31 vs 1.42 m (better; within 2 m 73.8 vs 57.1, red AUC 0.73). Pooled 14 folds (829 blocks): within 1 m 62.4 vs 55.0, within 2 m 88.9. S45 epoch 5/40. ETA ~22:00-00:00; r14 queued.
 - No new user upload since cd88ebf; no S52 checker zip in gold_v10. Site numbers unchanged; no site files changed. STATUS_3 pushed 9255c20.
 - NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
@@ -54,7 +58,3 @@
 - Gold v19 (standing order): sector55_56_jatin_final_20261211.zip (in gold_v10 since 12:29) extracted to v10\gold_x\sector55_56_jatin_final_20261211. tools\v10_build_gmda_s55_56.py (copy of the id109 builder; added plots dropped; the 12 m key gate is replaced by a per-block rigid-consistency check, spread <= 1 m) -> v10\data\blocks_S55_56.pkl, Esri z19 v10\imagery_id109\esri_z19_S55_56.tif (1,014 tiles). 33 blocks, 742 fixed plots; dropped 89 red, 9 duplicate keys, 8 inconsistent blocks (123 plots), 1 small block. WARNING: start offsets median 11.05 m, within 1 m 3.0%, within 2 m 6.1%; common vector +6.7 E / -3.5 N m (GMDA layer 31 ~7.5 m off). This is far outside the other gold, and many blocks exceed clip_m=12.
 - v10_train.py: GOLD_V19 = {"S55_56"}, loaded only when gold_v >= 19 (backup v10_train_backup_id110s55.py), so r12/r13/r14 are unchanged. gold_v10\GOLD_INDEX_v19.md written. No gold_v=19 round queued: GOLD_INDEX says Claude (chat) approves new returns, and the 11 m offsets need a decision (train as is / clip / subtract the common shift).
 - STATUS_3 pushed 56a0143.
-- NEXT: r12 verdict ~15:00; keep the loop alive; queue a g19 round once the lead decides.
-## 2026-12-11 03:08 - check-in: no new ID (109 handled); r12 fold 20/23
-- Training: v10_loop PID 5668 alive (since 23:35), GPU 100%. r12 DLF Phase 2: within 1 m 18.6 vs no move 17.1, median 1.88 vs 2.34 m (better). DLF Phase 3: 9.9 vs 11.2, median 2.65 vs 2.74 m (mixed). Pooled 19 folds (1,572 blocks): within 1 m 38.1 vs no move 39.2, within 2 m 73.0 vs 70.2. DLF Phase 4 epoch 11/40, ETA ~04:30-05:00; r13, r14 queued. Valorant/vgc no longer running.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 660b25c.
