@@ -1,4 +1,8 @@
-﻿## 2026-12-12 01:10 - check-in: both jobs stopped 00:08 (Valorant), restarted; no new ID (113 handled)
+﻿## 2026-12-12 01:40 - check-in: G3 dry run (ID 112 step 2) DONE and pushed; r13 on last fold
+- G3 dry run finished 01:10 (4 min after resume): 1,868 red of 3,983 blocks (19,925 of 47,095 plots); unchecked 1,049/2,372, draft 565/1,214, GMDA draft 254/397. Report only, no site change. Pushed as bridge\from_pc\G3_DRYRUN_ID112.md (f556c97). ID 112/113 now fully done.
+- Training: v10_loop PID 3780 alive, GPU 99%. r13 Malibu Town: within 1 m 23.5 vs no move 24.5, median 1.74 vs 2.28 m (AUC 0.76). South City I: 19.6 vs 46.2, median 1.70 vs 1.14 m (worse; AUC 0.69). Pooled 22 folds (1,966 blocks): median 1.31 vs 1.38 m, within 1 m 41.6 vs 38.2, within 2 m 71.9. Sushant Lok 1 (last fold) epoch 27/40, ETA ~01:50; then r14, r15.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed f556c97.
+- NEXT: r13 verdict (promotion rules vs r11) next run.## 2026-12-12 01:10 - check-in: both jobs stopped 00:08 (Valorant), restarted; no new ID (113 handled)
 - Training: trainer and G3 dry run both stopped 00:08-00:09 with no error; Riot/Vanguard was active (vgk unloaded 01:01:59, RiotClient started 01:02), same pattern as before. The 00:36 bridge run restarted both (trainer 00:37/00:40, G3 00:39) but they stopped again ~00:41 when that run ended (its log is empty). Watchdog restarted v10_loop 01:05 (PID 3780, trainer 7888), r13 Malibu Town resumed at epoch 38/40, GPU 100%. ~1 h lost. r13 ETA ~02:00-02:30, then r14, r15.
 - G3 dry run restarted 01:06 detached (PID 15780, BelowNormal), log bridge_logs\g3_dryrun_id112_20261212_0106.log; resumed from parts, 77/207 at 01:07 (remaining industrial/HSVP pockets are 0-block).
 - r13 metrics unchanged since 00:10. Site numbers unchanged; no site files changed. STATUS_3 pushed a62ec3c.
@@ -54,7 +58,3 @@
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 7dc420a. Note: system python has no numpy; status3_id83.py runs with venv\Scripts\python.exe.
 - NEXT: follow r13 folds; keep the loop alive.
 ## 2026-12-11 15:40 - check-in: no new ID (111 handled); r13 fold 6/23
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 100%. r13 S15I: within 1 m 71.0 vs no move 58.1, median 0.77 vs 0.98 m (better). S17: 45.8 vs 30.6, median 1.03 vs 1.44 m (better; red AUC 0.88). Pooled 5 folds (320 blocks): within 1 m 64.1 vs 52.5, median 0.77 vs 0.98 m (r12 same folds 50.6 / 1.01 m). S21_22 epoch 20/40. ETA ~22:00-00:00; r14 queued.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 458fa43.
-- NEXT: follow r13 folds; keep the loop alive.## 2026-12-11 15:10 - check-in: no new ID (111 handled); r13 fold 4/23
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 76%. r13 S10A: within 1 m 81.5 vs no move 53.1, median 0.60 vs 0.98 m (better; gated 53.1, mv-gated 65.4). Pooled 3 folds (217 blocks): within 1 m 69.1 vs 59.0. S15I epoch 27/40. ETA ~22:00-00:00; r14 queued.
