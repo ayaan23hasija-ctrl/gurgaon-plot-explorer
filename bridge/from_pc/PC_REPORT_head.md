@@ -1,4 +1,11 @@
-﻿## 2026-12-11 03:08 - check-in: no new ID (109 handled); r12 fold 20/23
+﻿## 2026-12-11 12:45 - check-in: PC was off 03:09-12:15; loop resumed; gold v19 (Sector 55-56) built, NOT queued
+- PC powered off at 03:09 (Windows shutdown by SYSTEM, event 1074, reason 0x500ff, so not a crash), back up at 12:15. The watchdog restarted v10_loop at 12:31 (PID 17664). r12 resumed DLF Phase 4 at epoch 16, now 36/40, GPU 99%. 4 folds left, ETA ~14:30-15:00. 9.5 h lost.
+- User upload f473a67 (12:03): Jatin's checked Sector 55-56 on the site (964 plots, 89 red). Site numbers now: checked 26,076, unchecked 36,619, draft 60,895, GMDA draft 3,202; numbered 58,806 of 126,792.
+- Gold v19 (standing order): sector55_56_jatin_final_20261211.zip (in gold_v10 since 12:29) extracted to v10\gold_x\sector55_56_jatin_final_20261211. tools\v10_build_gmda_s55_56.py (copy of the id109 builder; added plots dropped; the 12 m key gate is replaced by a per-block rigid-consistency check, spread <= 1 m) -> v10\data\blocks_S55_56.pkl, Esri z19 v10\imagery_id109\esri_z19_S55_56.tif (1,014 tiles). 33 blocks, 742 fixed plots; dropped 89 red, 9 duplicate keys, 8 inconsistent blocks (123 plots), 1 small block. WARNING: start offsets median 11.05 m, within 1 m 3.0%, within 2 m 6.1%; common vector +6.7 E / -3.5 N m (GMDA layer 31 ~7.5 m off). This is far outside the other gold, and many blocks exceed clip_m=12.
+- v10_train.py: GOLD_V19 = {"S55_56"}, loaded only when gold_v >= 19 (backup v10_train_backup_id110s55.py), so r12/r13/r14 are unchanged. gold_v10\GOLD_INDEX_v19.md written. No gold_v=19 round queued: GOLD_INDEX says Claude (chat) approves new returns, and the 11 m offsets need a decision (train as is / clip / subtract the common shift).
+- STATUS_3 pushed 56a0143.
+- NEXT: r12 verdict ~15:00; keep the loop alive; queue a g19 round once the lead decides.
+## 2026-12-11 03:08 - check-in: no new ID (109 handled); r12 fold 20/23
 - Training: v10_loop PID 5668 alive (since 23:35), GPU 100%. r12 DLF Phase 2: within 1 m 18.6 vs no move 17.1, median 1.88 vs 2.34 m (better). DLF Phase 3: 9.9 vs 11.2, median 2.65 vs 2.74 m (mixed). Pooled 19 folds (1,572 blocks): within 1 m 38.1 vs no move 39.2, within 2 m 73.0 vs 70.2. DLF Phase 4 epoch 11/40, ETA ~04:30-05:00; r13, r14 queued. Valorant/vgc no longer running.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 660b25c.
 - NEXT: r12 verdict ~05:00; keep the loop alive.
@@ -51,10 +58,3 @@
 - NEXT: F gating study on r11 saved fold predictions (CPU); ID 101 item 3 (S32-33-34 + S44 trainable); r12 verdict ~02:30.
 ## 2026-12-10 20:38 - check-in: no new ID (107 handled); r11 PROMOTED (20:22); r12 running
 - v10_loop wrote "PROMOTED: [mvgated] median 1.35 vs 1.39, within1 36.3 vs 31.6 (no move 34.6), worse>0.3m: none (21 common colonies)" to models_v10\promotion_log.txt; models_v10\best.json -> r11_r18_e40_red2_mv1_g15. Final-model summary: within 1 m 42.0 -> 46.6% ungated (44.3% gated), within 2 m 73.2 -> 77.5%, red recall@20 38.1%.
-- Training: same loop PID 10812 alive, GPU 100%; r12_r18_e40_red2_s4_g16 started 20:22 (log bridge_logs\v10_r12_r18_e40_red2_s4_g16.log), GWC fold epoch 31/40, ETA ~02:30; r13 queued after it.
-- Site NOT re-placed with r11 (ID 106 holds it; r11 is worse than no move in SC I, S23, S23A, RWC, DLF 3-5 without a gate). Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 15,736 / GMDA draft 3,202; numbered 57,906). STATUS_3 pushed eb891b8.
-- NEXT: F gating study on r11 saved fold predictions (CPU); ID 101 item 3 (S32-33-34 + S44 trainable); r12 verdict ~02:30.
-## 2026-12-10 20:10 - check-in: no new ID (107 handled); r11 ALL 22 folds done - passes the promotion rule; r13 queued
-- r11 verdict (ID 106 step 3, tools\r11_verdict_id106.py -> coverage\id106\R11_VERDICT.md, pushed as bridge\from_pc\R11_VERDICT_ID106.md). Loop rule vs r06 (21 common colonies): head-gated median 1.35 vs 1.39 m, within 1 m 36.3% vs 31.6% (no move 34.6%), no colony > 0.3 m worse -> PROMOTE expected when the final model finishes (~20:22; the loop writes models_v10\best.json itself).
-- Within 1 m, no move / ungated / head-gated: GWC 50.9/54.2/52.5, RWC 71.4/67.5/67.5, S10A 53.1/76.5/61.7, S15I 58.1/71.0/61.3, S17 30.6/43.1/43.1, S21 35.0/49.5/42.3, S22 40.9/63.6/63.6, S23 66.2/54.4/55.9, S23A 64.4/61.0/59.3, S27_28 62.8/66.7/60.8, S31_32A 46.1/65.4/63.5, S42 38.1/42.9/42.9, S45 35.0/52.6/44.3, S9A 70.7/70.7/70.7, Malibu 24.5/26.5/26.5, South City I 46.1/23.1/23.1 (median 1.14 -> 1.76 m), SL1 29.4/37.5/37.5.
-  DLF separately: P1 16.5/29.6/29.1, P2 17.1/20.7/20.0, P3 11.2/9.5/9.9, P4 29.7/23.4/23.4, P5 26.3/15.8/15.8. Pooled (block-weighted, 22): 34.9/38.6/36.9; non-DLF 44.2/48.7/46.2; DLF 17.4/19.7/19.5.
