@@ -1,4 +1,8 @@
-﻿## 2026-12-12 02:10 - check-in: r13 FINISHED, NOT PROMOTED; r14 started 01:59
+﻿## 2026-12-12 02:37 - check-in: no new ID (113 handled); r14 fold 3/25
+- Training: v10_loop PID 3780 alive (since 01:05), trainer PID 7820 (since 01:59), GPU 100%, no restarts since 01:05. r14 Greenwood City: within 1 m 57.6 vs no move 50.8, median 0.85 vs 0.97 m (better). Raheja Woods: 68.8 vs 71.4, median 0.71 vs 0.67 m (slightly worse; red AUC 0.87). S10A epoch 4/40. ~17 min/fold -> ETA ~08:30-09:00; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed e6b8563.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-12 02:10 - check-in: r13 FINISHED, NOT PROMOTED; r14 started 01:59
 - r13 done 01:59. Not promoted (head-gated, 22 colonies shared with r11): median 1.37 vs r11 1.35 m, within 1 m 37.2 vs 38.6% (no move 34.9); no colony worse by >0.3 m. Sushant Lok 1 (last fold): within 1 m 34.9 vs no move 29.5, median 1.37 vs 1.82 m (better; red AUC 0.71). All 24 colonies: median 1.37 vs 1.44 m, within 1 m 40.8 vs 37.1, within 2 m 71.2.
 - Training: v10_loop PID 3780 alive, trainer PID 7820 on r14_r18_e40_red2_mv1_s5_g18 (gold v18, 25 folds), GWC epoch 14/40 at 02:06, GPU 99%. ETA ~07:00-08:00; then r15 (gold v20). r11 stays best.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 22096c5.
@@ -54,7 +58,3 @@
 - User upload cd88ebf (16:54): Sector 52 checked on the site. Site now: checked 28,685, unchecked 34,010, draft 60,895, GMDA draft 3,202; numbered 58,782 of 126,792. No S52 checker zip in gold_v10 yet, so no gold v20.
 - STATUS_3 pushed. No PC site files changed.
 - NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
-## 2026-12-11 16:38 - check-in: no new ID (111 handled); r13 fold 11/23
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 88%. r13 S23A: within 1 m 71.2 vs no move 64.4, median 0.76 vs 0.76 m (mixed; within 2 m 79.7 vs 88.1). S27_28: 66.7 vs 62.7, median 0.65 vs 0.82 m (better). Pooled 10 folds (617 blocks): within 1 m 62.6 vs 52.8, within 2 m 89.3. S31_32A epoch 5/40. ETA ~22:00-00:00; r14 queued.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 0990ea2.
-- NEXT: follow r13 folds; keep the loop alive.## 2026-12-11 16:08 - check-in: no new ID (111 handled); r13 fold 8/23
