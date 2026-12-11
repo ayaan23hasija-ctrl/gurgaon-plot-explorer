@@ -1,4 +1,8 @@
-﻿## 2026-12-11 15:40 - check-in: no new ID (111 handled); r13 fold 6/23
+﻿## 2026-12-11 16:08 - check-in: no new ID (111 handled); r13 fold 8/23
+- Training: v10_loop PID 17664 alive (since 12:31), GPU 100%. r13 S21: within 1 m 54.6 vs no move 35.1, median 0.92 vs 1.25 m (better, red AUC 0.89). S22: 68.2 vs 40.9, median 0.55 vs 1.09 m (better). S23: 54.4 vs 66.2, median 0.93 vs 0.78 m (worse). Pooled 8 folds (507 blocks): within 1 m 61.1 vs 50.5, median 0.87 vs 0.98 m (r12 same folds 49.7 / 1.01 m). S23A epoch 13/40. ETA ~22:00-00:00; r14 queued.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 7dc420a. Note: system python has no numpy; status3_id83.py runs with venv\Scripts\python.exe.
+- NEXT: follow r13 folds; keep the loop alive.
+## 2026-12-11 15:40 - check-in: no new ID (111 handled); r13 fold 6/23
 - Training: v10_loop PID 17664 alive (since 12:31), GPU 100%. r13 S15I: within 1 m 71.0 vs no move 58.1, median 0.77 vs 0.98 m (better). S17: 45.8 vs 30.6, median 1.03 vs 1.44 m (better; red AUC 0.88). Pooled 5 folds (320 blocks): within 1 m 64.1 vs 52.5, median 0.77 vs 0.98 m (r12 same folds 50.6 / 1.01 m). S21_22 epoch 20/40. ETA ~22:00-00:00; r14 queued.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 458fa43.
 - NEXT: follow r13 folds; keep the loop alive.## 2026-12-11 15:10 - check-in: no new ID (111 handled); r13 fold 4/23
@@ -54,7 +58,3 @@
 ## 2026-12-11 01:10 - check-in: no new ID (109 handled); r12 fold 13/23
 - Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 S40 done: within 1 m 66.1 vs no move 80.4, median 0.72 vs 0.43 m (worse). Pooled 13 folds (787 blocks): within 1 m 51.6 vs no move 55.9, median 1.01 vs 0.97 m. S42 epoch 39/40, ETA ~03:30; r13, r14 queued. Valorant + vgc still running (loop may die; watchdog restarts it).
 - Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 60,895 / GMDA draft 3,202; numbered 57,924). No site files changed. STATUS_3 pushed e3f2949. Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy).
-- NEXT: r12 verdict ~03:30; keep the loop alive.## 2026-12-11 00:40 - check-in: no new ID (109 handled); r12 fold 12/23
-- Training: v10_loop PID 5668 alive (since 23:35), GPU 83%. r12 S39 done: within 1 m 37.1 vs no move 72.6, median 1.23 vs 0.58 m (worse). S40 epoch 28/40, ETA ~03:30; r13, r14 queued. Valorant + vgc running again at 00:35 - the loop may die (watchdog restarts it).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 12ad643.
-- NEXT: r12 verdict ~03:30; keep the loop alive.## 2026-12-11 00:10 - check-in: no new ID (109 handled); r12 fold 11/23
