@@ -1,4 +1,8 @@
-﻿## 2026-12-11 17:08 - check-in: no new ID (111 handled); r13 fold 12/23
+﻿## 2026-12-11 17:38 - check-in: no new ID (111 handled); r13 fold 13/23
+- Training: v10_loop PID 17664 alive (since 12:31), GPU 99%. r13 S39: within 1 m 64.5 vs no move 72.6, median 0.78 vs 0.58 m (worse; red AUC 0.83). Pooled 12 folds (731 blocks): within 1 m 63.2 vs 54.0, within 2 m 88.9. S40 epoch 34/40. ETA ~22:00-00:00; r14 queued.
+- No new user upload since cd88ebf; no S52 checker zip in gold_v10 yet. Site numbers unchanged; no site files changed. STATUS_3 pushed 2371eac.
+- NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
+## 2026-12-11 17:08 - check-in: no new ID (111 handled); r13 fold 12/23
 - Training: v10_loop PID 17664 alive (since 12:31), GPU 61%. r13 S31_32A: within 1 m 69.2 vs no move 46.2, median 0.68 vs 1.02 m (better). Pooled 11 folds (669 blocks): within 1 m 63.1 vs 52.3, within 2 m 89.4. S39 epoch 25/40. ETA ~22:00-00:00; r14 queued.
 - User upload cd88ebf (16:54): Sector 52 checked on the site. Site now: checked 28,685, unchecked 34,010, draft 60,895, GMDA draft 3,202; numbered 58,782 of 126,792. No S52 checker zip in gold_v10 yet, so no gold v20.
 - STATUS_3 pushed. No PC site files changed.
@@ -54,7 +58,3 @@
 ## 2026-12-11 02:40 - check-in: no new ID (109 handled); r12 fold 18/23
 - Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 DLF Phase 1 done: within 1 m 25.7 vs no move 16.5, median 1.51 vs 1.95 m (better). Pooled 17 colonies (1,190 blocks): within 1 m 46.1 vs no move 47.5, within 2 m 83.5 vs 80.8, median 1.02 vs 0.98 m. DLF Phase 2 epoch 24/40 (epochs now ~28 s). ETA ~05:30-06:30; r13, r14 queued. Valorant/vgc still running. (Earlier entries said "15 folds" at S9A; it was 16.)
 - Site numbers unchanged; no site files changed. STATUS_3 pushed b7d2bb4.
-- NEXT: r12 verdict ~06:00; keep the loop alive.
-## 2026-12-11 02:10 - check-in: no new ID (109 handled); r12 fold 16/23
-- Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 S9A done: within 1 m 62.1 vs no move 70.7, median 0.76 vs 0.71 m (worse). Pooled 15 folds (984 blocks): within 1 m 50.4 vs no move 54.0, within 2 m 86.8 = 86.8. DLF Phase 1 epoch 18/40, ETA ~06:30; r13, r14 queued. Valorant/vgc still running.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed b78e6bf.
