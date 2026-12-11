@@ -1,4 +1,7 @@
-﻿## 2026-12-12 02:37 - check-in: no new ID (113 handled); r14 fold 3/25
+﻿## 2026-12-12 03:07 - check-in: no new ID (113 handled); r14 fold 4/25
+- Training: v10_loop PID 3780 alive (since 01:05), trainer PID 7820 (since 01:59), GPU 97%, no restarts since 01:05. r14 Sector 10A: within 1 m 81.5 vs no move 53.1, median 0.61 vs 0.98 m (better; red AUC 0.41). S15I epoch 34/40. ETA ~08:30-09:00; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 21ef01e.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.## 2026-12-12 02:37 - check-in: no new ID (113 handled); r14 fold 3/25
 - Training: v10_loop PID 3780 alive (since 01:05), trainer PID 7820 (since 01:59), GPU 100%, no restarts since 01:05. r14 Greenwood City: within 1 m 57.6 vs no move 50.8, median 0.85 vs 0.97 m (better). Raheja Woods: 68.8 vs 71.4, median 0.71 vs 0.67 m (slightly worse; red AUC 0.87). S10A epoch 4/40. ~17 min/fold -> ETA ~08:30-09:00; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed e6b8563.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
@@ -55,6 +58,3 @@
 - NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
 ## 2026-12-11 17:08 - check-in: no new ID (111 handled); r13 fold 12/23
 - Training: v10_loop PID 17664 alive (since 12:31), GPU 61%. r13 S31_32A: within 1 m 69.2 vs no move 46.2, median 0.68 vs 1.02 m (better). Pooled 11 folds (669 blocks): within 1 m 63.1 vs 52.3, within 2 m 89.4. S39 epoch 25/40. ETA ~22:00-00:00; r14 queued.
-- User upload cd88ebf (16:54): Sector 52 checked on the site. Site now: checked 28,685, unchecked 34,010, draft 60,895, GMDA draft 3,202; numbered 58,782 of 126,792. No S52 checker zip in gold_v10 yet, so no gold v20.
-- STATUS_3 pushed. No PC site files changed.
-- NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
