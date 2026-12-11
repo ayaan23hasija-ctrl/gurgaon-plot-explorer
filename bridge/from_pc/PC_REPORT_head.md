@@ -1,4 +1,12 @@
-﻿## 2026-12-11 16:08 - check-in: no new ID (111 handled); r13 fold 8/23
+﻿## 2026-12-11 17:08 - check-in: no new ID (111 handled); r13 fold 12/23
+- Training: v10_loop PID 17664 alive (since 12:31), GPU 61%. r13 S31_32A: within 1 m 69.2 vs no move 46.2, median 0.68 vs 1.02 m (better). Pooled 11 folds (669 blocks): within 1 m 63.1 vs 52.3, within 2 m 89.4. S39 epoch 25/40. ETA ~22:00-00:00; r14 queued.
+- User upload cd88ebf (16:54): Sector 52 checked on the site. Site now: checked 28,685, unchecked 34,010, draft 60,895, GMDA draft 3,202; numbered 58,782 of 126,792. No S52 checker zip in gold_v10 yet, so no gold v20.
+- STATUS_3 pushed. No PC site files changed.
+- NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
+## 2026-12-11 16:38 - check-in: no new ID (111 handled); r13 fold 11/23
+- Training: v10_loop PID 17664 alive (since 12:31), GPU 88%. r13 S23A: within 1 m 71.2 vs no move 64.4, median 0.76 vs 0.76 m (mixed; within 2 m 79.7 vs 88.1). S27_28: 66.7 vs 62.7, median 0.65 vs 0.82 m (better). Pooled 10 folds (617 blocks): within 1 m 62.6 vs 52.8, within 2 m 89.3. S31_32A epoch 5/40. ETA ~22:00-00:00; r14 queued.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 0990ea2.
+- NEXT: follow r13 folds; keep the loop alive.## 2026-12-11 16:08 - check-in: no new ID (111 handled); r13 fold 8/23
 - Training: v10_loop PID 17664 alive (since 12:31), GPU 100%. r13 S21: within 1 m 54.6 vs no move 35.1, median 0.92 vs 1.25 m (better, red AUC 0.89). S22: 68.2 vs 40.9, median 0.55 vs 1.09 m (better). S23: 54.4 vs 66.2, median 0.93 vs 0.78 m (worse). Pooled 8 folds (507 blocks): within 1 m 61.1 vs 50.5, median 0.87 vs 0.98 m (r12 same folds 49.7 / 1.01 m). S23A epoch 13/40. ETA ~22:00-00:00; r14 queued.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 7dc420a. Note: system python has no numpy; status3_id83.py runs with venv\Scripts\python.exe.
 - NEXT: follow r13 folds; keep the loop alive.
@@ -50,11 +58,3 @@
 ## 2026-12-11 02:10 - check-in: no new ID (109 handled); r12 fold 16/23
 - Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 S9A done: within 1 m 62.1 vs no move 70.7, median 0.76 vs 0.71 m (worse). Pooled 15 folds (984 blocks): within 1 m 50.4 vs no move 54.0, within 2 m 86.8 = 86.8. DLF Phase 1 epoch 18/40, ETA ~06:30; r13, r14 queued. Valorant/vgc still running.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed b78e6bf.
-- NEXT: r12 verdict ~06:30; keep the loop alive.
-## 2026-12-11 01:40 - check-in: no new ID (109 handled); r12 fold 14/23
-- Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 S42: within 1 m 21.4 vs no move 38.1, median 1.61 vs 1.42 m (worse). S45: 46.4 vs 35.1, median 1.02 vs 1.38 m (better). Pooled 14 folds (926 blocks): within 1 m 49.7 vs no move 52.9, median 1.01 vs 0.98 m. S9A epoch 11/40. ~31 min per fold, so ETA is now ~06:30 (not 03:30). r13, r14 queued. Valorant/Vanguard still running.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 88d93f1. Note: status3_id83.py prints only the first 6000 chars of its JSON; read coverage\status3_numbers.json instead.
-- NEXT: r12 verdict ~06:30; keep the loop alive.
-## 2026-12-11 01:10 - check-in: no new ID (109 handled); r12 fold 13/23
-- Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 S40 done: within 1 m 66.1 vs no move 80.4, median 0.72 vs 0.43 m (worse). Pooled 13 folds (787 blocks): within 1 m 51.6 vs no move 55.9, median 1.01 vs 0.97 m. S42 epoch 39/40, ETA ~03:30; r13, r14 queued. Valorant + vgc still running (loop may die; watchdog restarts it).
-- Site numbers unchanged (checked 25,112 / unchecked 36,701 / draft 60,895 / GMDA draft 3,202; numbered 57,924). No site files changed. STATUS_3 pushed e3f2949. Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy).
