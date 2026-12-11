@@ -1,4 +1,8 @@
-﻿## 2026-12-11 17:38 - check-in: no new ID (111 handled); r13 fold 13/23
+﻿## 2026-12-11 18:08 - check-in: no new ID (111 handled); r13 fold 15/23
+- Training: v10_loop PID 17664 alive (since 12:31), GPU 99%. r13 S40: within 1 m 67.9 vs no move 80.4, median 0.62 vs 0.43 m (worse; only 2 bad blocks). S42: 40.5 vs 38.1, median 1.31 vs 1.42 m (better; within 2 m 73.8 vs 57.1, red AUC 0.73). Pooled 14 folds (829 blocks): within 1 m 62.4 vs 55.0, within 2 m 88.9. S45 epoch 5/40. ETA ~22:00-00:00; r14 queued.
+- No new user upload since cd88ebf; no S52 checker zip in gold_v10. Site numbers unchanged; no site files changed. STATUS_3 pushed 9255c20.
+- NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
+## 2026-12-11 17:38 - check-in: no new ID (111 handled); r13 fold 13/23
 - Training: v10_loop PID 17664 alive (since 12:31), GPU 99%. r13 S39: within 1 m 64.5 vs no move 72.6, median 0.78 vs 0.58 m (worse; red AUC 0.83). Pooled 12 folds (731 blocks): within 1 m 63.2 vs 54.0, within 2 m 88.9. S40 epoch 34/40. ETA ~22:00-00:00; r14 queued.
 - No new user upload since cd88ebf; no S52 checker zip in gold_v10 yet. Site numbers unchanged; no site files changed. STATUS_3 pushed 2371eac.
 - NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
@@ -54,7 +58,3 @@
 ## 2026-12-11 03:08 - check-in: no new ID (109 handled); r12 fold 20/23
 - Training: v10_loop PID 5668 alive (since 23:35), GPU 100%. r12 DLF Phase 2: within 1 m 18.6 vs no move 17.1, median 1.88 vs 2.34 m (better). DLF Phase 3: 9.9 vs 11.2, median 2.65 vs 2.74 m (mixed). Pooled 19 folds (1,572 blocks): within 1 m 38.1 vs no move 39.2, within 2 m 73.0 vs 70.2. DLF Phase 4 epoch 11/40, ETA ~04:30-05:00; r13, r14 queued. Valorant/vgc no longer running.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 660b25c.
-- NEXT: r12 verdict ~05:00; keep the loop alive.
-## 2026-12-11 02:40 - check-in: no new ID (109 handled); r12 fold 18/23
-- Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 DLF Phase 1 done: within 1 m 25.7 vs no move 16.5, median 1.51 vs 1.95 m (better). Pooled 17 colonies (1,190 blocks): within 1 m 46.1 vs no move 47.5, within 2 m 83.5 vs 80.8, median 1.02 vs 0.98 m. DLF Phase 2 epoch 24/40 (epochs now ~28 s). ETA ~05:30-06:30; r13, r14 queued. Valorant/vgc still running. (Earlier entries said "15 folds" at S9A; it was 16.)
-- Site numbers unchanged; no site files changed. STATUS_3 pushed b7d2bb4.
