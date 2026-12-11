@@ -1,4 +1,9 @@
-﻿## 2026-12-11 22:52 - ID 112/113: steps 1, 3, 4 + item 6 DONE; step 2 (G3 dry run) pending; .last_pc_id = 113
+﻿## 2026-12-11 23:45 - check-in: trainer died 23:10 (restarted), G3 dry run restarted detached
+- Training: the trainer stopped at 23:10:12 with no error, the same second the 23:05 bridge session exited (likely killed with that session's process tree). Watchdog restarted v10_loop 23:35 (PID 11064); r13 DLF Phase 5 resumed from epoch 7 (~25 min lost). GPU 99%. r13 DLF Phase 4 (23:06): within 1 m 25.2 vs no move 29.7, median 1.86 vs 1.83 m (worse; red AUC 0.65). ETA ~02:00-03:00; then r14, r15.
+- ID 112 step 2 G3 dry run: the 23:05 session's run was cut off after 2 slugs (GMDA draft S52: 24/24 red; S10: 1/44 red). Restarted 23:45 detached with Start-Process (PID 7304, BelowNormal, CPU only, r11 head, thr logit 1.1), log bridge_logs\g3_dryrun_id112_20261211_2345.log; 207 slugs (130 GMDA draft, 40 unchecked, 37 draft; 64 rough-fill slugs excluded). A WMI-launched attempt at 23:40 got a Ctrl+C right away.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed b722514.
+- NEXT: when G3 finishes, push G3_DRYRUN_ID112.md; r13 verdict at end of round.
+## 2026-12-11 22:52 - ID 112/113: steps 1, 3, 4 + item 6 DONE; step 2 (G3 dry run) pending; .last_pc_id = 113
 - POWER LOSS 20:08: unclean (System event 41 + 6008 "previous shutdown at 8:08:07 PM was unexpected"): power cut or hard crash, NOT a manual shutdown this time. Booted 20:42; the 30-min task only ran again at 22:36. The 20:05 run was cut off after step 1.
 - Training: watchdog restarted v10_loop 22:36, but r13's checkpoint ck_dlf_phase4.pt was corrupted by the power loss ("failed finding central directory") and the trainer hung after the error. Renamed it to ck_dlf_phase4.pt.corrupt_poweroff_20261211, killed the hung trainer; the loop retried 22:42 and DLF Phase 4 restarted from epoch 0 (lost ~13 min of training). GPU 99%. r13 DLF Phase 3 (19:55): within 1 m 10.7 vs no move 11.2, median 2.72 vs 2.74 m (no gain; red AUC 0.53). New r13 ETA ~01:30-02:30; then r14, r15.
 - Step 1 G1 LEARNED (coverage\id112\G1_LEARNED.md, tools\house_check_id112.py; written 20:07): truth = start->checked offset > 2 m. Pooled 24 colonies, 2,241 blocks: AUC 0.76, agreement 72.0% vs all-ok baseline 65.7%; non-DLF 78.3% (baseline 75.9%); DLF 59.2% (45.0%). User's 9: AUC 0.69, agreement 62.8% (baseline 51.3%), good passed 86.2%, bad caught 38.1%. G1 with learned check: 62.8% (target 90%) -> LATE by 27.2 points. DLF 4/5, Malibu, SC1, SL1 use r11 folds (r13 not finished).
@@ -53,8 +58,3 @@
 - Training: v10_loop PID 17664 alive, GPU 100%. r13 fold 3/23 (S10A ep 28/40); GWC 55.9 vs no move 50.8 within 1 m (better), RWC 66.2 vs 71.4 (worse). ETA ~22:00-00:00; r14 queued.
 - Pushed e6ad08a: STATUS_3 + G4_FORECAST_ID111 + BROCHURE_HUNT_ID111 + HRERA_APARTMENTS_ID111. No site files changed.
 - NEXT: follow r13 folds; keep the loop alive; packs wait for returns (Jatin 3 out, Ayaan 3 out).
-## 2026-12-11 14:10 - check-in: no new ID (110 handled); r12 NOT promoted, r13 started
-- r12_r18_e40_red2_s4_g16 finished 14:04: median 1.32 vs best (r11) 1.35 m, within 1 m 33.8 vs 38.6% (no move 34.9%), 22 common colonies; worse by > 0.3 m: GWC, RWC, S23, S42, DLF Phase 5 -> not promoted. r11 stays best.
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 100%. r13_r18_e40_red2_mv1_s4_g16 started 14:04, GWC epoch 2/40, ETA ~22:00-00:00; r14 (gold v18) queued.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 9ee73dd.
-- NEXT: follow r13 folds; keep the loop alive.## 2026-12-11 13:40 - check-in: no new ID (110 handled); r12 fold 23/23
