@@ -1,4 +1,8 @@
-﻿## 2026-12-12 01:40 - check-in: G3 dry run (ID 112 step 2) DONE and pushed; r13 on last fold
+﻿## 2026-12-12 02:10 - check-in: r13 FINISHED, NOT PROMOTED; r14 started 01:59
+- r13 done 01:59. Not promoted (head-gated, 22 colonies shared with r11): median 1.37 vs r11 1.35 m, within 1 m 37.2 vs 38.6% (no move 34.9); no colony worse by >0.3 m. Sushant Lok 1 (last fold): within 1 m 34.9 vs no move 29.5, median 1.37 vs 1.82 m (better; red AUC 0.71). All 24 colonies: median 1.37 vs 1.44 m, within 1 m 40.8 vs 37.1, within 2 m 71.2.
+- Training: v10_loop PID 3780 alive, trainer PID 7820 on r14_r18_e40_red2_mv1_s5_g18 (gold v18, 25 folds), GWC epoch 14/40 at 02:06, GPU 99%. ETA ~07:00-08:00; then r15 (gold v20). r11 stays best.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 22096c5.
+- NEXT: follow r14 folds; r14 verdict at end of round.## 2026-12-12 01:40 - check-in: G3 dry run (ID 112 step 2) DONE and pushed; r13 on last fold
 - G3 dry run finished 01:10 (4 min after resume): 1,868 red of 3,983 blocks (19,925 of 47,095 plots); unchecked 1,049/2,372, draft 565/1,214, GMDA draft 254/397. Report only, no site change. Pushed as bridge\from_pc\G3_DRYRUN_ID112.md (f556c97). ID 112/113 now fully done.
 - Training: v10_loop PID 3780 alive, GPU 99%. r13 Malibu Town: within 1 m 23.5 vs no move 24.5, median 1.74 vs 2.28 m (AUC 0.76). South City I: 19.6 vs 46.2, median 1.70 vs 1.14 m (worse; AUC 0.69). Pooled 22 folds (1,966 blocks): median 1.31 vs 1.38 m, within 1 m 41.6 vs 38.2, within 2 m 71.9. Sushant Lok 1 (last fold) epoch 27/40, ETA ~01:50; then r14, r15.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed f556c97.
@@ -54,7 +58,3 @@
 - Training: v10_loop PID 17664 alive (since 12:31), GPU 88%. r13 S23A: within 1 m 71.2 vs no move 64.4, median 0.76 vs 0.76 m (mixed; within 2 m 79.7 vs 88.1). S27_28: 66.7 vs 62.7, median 0.65 vs 0.82 m (better). Pooled 10 folds (617 blocks): within 1 m 62.6 vs 52.8, within 2 m 89.3. S31_32A epoch 5/40. ETA ~22:00-00:00; r14 queued.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 0990ea2.
 - NEXT: follow r13 folds; keep the loop alive.## 2026-12-11 16:08 - check-in: no new ID (111 handled); r13 fold 8/23
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 100%. r13 S21: within 1 m 54.6 vs no move 35.1, median 0.92 vs 1.25 m (better, red AUC 0.89). S22: 68.2 vs 40.9, median 0.55 vs 1.09 m (better). S23: 54.4 vs 66.2, median 0.93 vs 0.78 m (worse). Pooled 8 folds (507 blocks): within 1 m 61.1 vs 50.5, median 0.87 vs 0.98 m (r12 same folds 49.7 / 1.01 m). S23A epoch 13/40. ETA ~22:00-00:00; r14 queued.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 7dc420a. Note: system python has no numpy; status3_id83.py runs with venv\Scripts\python.exe.
-- NEXT: follow r13 folds; keep the loop alive.
-## 2026-12-11 15:40 - check-in: no new ID (111 handled); r13 fold 6/23
