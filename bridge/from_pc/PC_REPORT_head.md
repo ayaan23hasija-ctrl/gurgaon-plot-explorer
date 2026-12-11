@@ -1,4 +1,8 @@
-﻿## 2026-12-11 19:06 - check-in: no new ID (111 handled); r13 fold 17/23
+﻿## 2026-12-11 19:36 - check-in: no new ID (111 handled); r13 fold 19/23
+- Training: v10_loop PID 17664 alive (since 12:31), GPU 84%. r13 DLF Phase 1: within 1 m 29.1 vs no move 16.5, median 1.49 vs 1.95 m (better; within 2 m 70.4 vs 52.4, red AUC 0.73). DLF Phase 2: 21.4 vs 17.1, median 1.79 vs 2.34 m (better; red AUC 0.81). Pooled 18 folds (~1,330 blocks): within 1 m ~53.2 vs ~44.3. DLF Phase 3 epoch 5/40. ETA ~22:00-00:00; r14 queued.
+- No new user upload; no S52 checker zip in gold_v10. Site numbers unchanged; no site files changed. STATUS_3 pushed 23f230d.
+- NEXT: follow r13 DLF 3-5 + remaining folds; r13 verdict at end; build S52 gold when its zip arrives.
+## 2026-12-11 19:06 - check-in: no new ID (111 handled); r13 fold 17/23
 - Training: v10_loop PID 17664 alive (since 12:31), GPU 100%. r13 S9A: within 1 m 74.1 vs no move 70.7, median 0.59 vs 0.71 m (better; red AUC 0.77). Pooled 16 folds (984 blocks): within 1 m ~62.8 vs ~54.0. DLF Phase 1 epoch 30/40 (DLF folds now running). ETA ~22:00-00:00; r14 queued.
 - No new user upload; site numbers unchanged; no site files changed. STATUS_3 pushed 534e5f6.
 - NEXT: follow r13 DLF folds; r13 verdict at end; build S52 gold when its zip arrives.
@@ -54,7 +58,3 @@
 - Step 2 SEQ v3 (tools\seqfill_id110.py -> coverage\id110\SEQFILL_V3.md): leave-out test hid 2,152 numbers (runs of 1-4). (i) runs: 100.0% exact on 796, below the 1,000 needed -> NOT applied (only 23 candidates on the site anyway). (ii) row ends: 89.5% on 57 (failures are off by 1) -> FAIL, 1,412 candidates not applied. Applied 0. Real numbered excl. rough fill 61.42% -> 61.42%.
 - Step 3 PACK: to_checkers\south_city2 (for: Jatin, after sector15_ii): South City 2, 1,852 plots, all red, 1,486 with no number, 338 blocks. Two brochure images (realbetter + orion), NOT georeferenced (none exists), shipped as separate zips. 5 zips (max 4.44 MB). Load test pass. Builder: coverage\scripts\id110_build_pack.py + id110_zip_test.ps1 + id110_make.ps1 (copies of id95). NOT sent: Jatin has 3 out.
 - Training: v10_loop PID 17664 alive. r12 21/23 folds. DLF4 23.4 vs no move 29.7, DLF5 13.2 vs 26.3 within 1 m (worse). Malibu epoch 31/40, ETA ~14:15; r13, r14 queued.
-- STATUS_3 + ID 110 reports pushed e441471. No site files changed.
-- NEXT: r12 verdict ~14:15; keep the loop alive; wait for a new ID.
-## 2026-12-11 12:45 - check-in: PC was off 03:09-12:15; loop resumed; gold v19 (Sector 55-56) built, NOT queued
-- PC powered off at 03:09 (Windows shutdown by SYSTEM, event 1074, reason 0x500ff, so not a crash), back up at 12:15. The watchdog restarted v10_loop at 12:31 (PID 17664). r12 resumed DLF Phase 4 at epoch 16, now 36/40, GPU 99%. 4 folds left, ETA ~14:30-15:00. 9.5 h lost.
