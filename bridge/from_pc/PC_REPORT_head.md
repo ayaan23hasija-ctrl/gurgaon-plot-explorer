@@ -1,4 +1,7 @@
-﻿## 2026-12-11 15:10 - check-in: no new ID (111 handled); r13 fold 4/23
+﻿## 2026-12-11 15:40 - check-in: no new ID (111 handled); r13 fold 6/23
+- Training: v10_loop PID 17664 alive (since 12:31), GPU 100%. r13 S15I: within 1 m 71.0 vs no move 58.1, median 0.77 vs 0.98 m (better). S17: 45.8 vs 30.6, median 1.03 vs 1.44 m (better; red AUC 0.88). Pooled 5 folds (320 blocks): within 1 m 64.1 vs 52.5, median 0.77 vs 0.98 m (r12 same folds 50.6 / 1.01 m). S21_22 epoch 20/40. ETA ~22:00-00:00; r14 queued.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 458fa43.
+- NEXT: follow r13 folds; keep the loop alive.## 2026-12-11 15:10 - check-in: no new ID (111 handled); r13 fold 4/23
 - Training: v10_loop PID 17664 alive (since 12:31), GPU 76%. r13 S10A: within 1 m 81.5 vs no move 53.1, median 0.60 vs 0.98 m (better; gated 53.1, mv-gated 65.4). Pooled 3 folds (217 blocks): within 1 m 69.1 vs 59.0. S15I epoch 27/40. ETA ~22:00-00:00; r14 queued.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 00d9750.
 - NEXT: follow r13 folds; keep the loop alive.## 2026-12-11 14:52 - ID 111 steps 1-4 DONE; .last_pc_id = 111
@@ -55,6 +58,3 @@
 - Training: v10_loop PID 5668 alive (since 23:35), GPU 83%. r12 S39 done: within 1 m 37.1 vs no move 72.6, median 1.23 vs 0.58 m (worse). S40 epoch 28/40, ETA ~03:30; r13, r14 queued. Valorant + vgc running again at 00:35 - the loop may die (watchdog restarts it).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 12ad643.
 - NEXT: r12 verdict ~03:30; keep the loop alive.## 2026-12-11 00:10 - check-in: no new ID (109 handled); r12 fold 11/23
-- Training: v10_loop PID 5668 alive (since 23:35), GPU 99%. r12 S31_32A done: within 1 m 63.5 vs no move 46.2, median 0.70 vs 1.02 m (better). S39 epoch 29/40, ETA ~03:30; r13, r14 queued.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 10a5668.
-- NEXT: r12 verdict ~03:30; keep the loop alive.
