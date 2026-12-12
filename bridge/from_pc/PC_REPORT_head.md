@@ -1,4 +1,8 @@
-﻿## 2026-12-12 16:07 - check-in: no new ID (113 handled); r14 fold 6/25
+﻿## 2026-12-12 16:36 - check-in: no new ID (113 handled); r14 fold 7/25
+- Training: v10_loop PID 16616 alive (since 15:01), trainer PID 18492 (since 15:11), GPU 98%, no restarts since 15:11. r14 S21: within 1 m 54.6 vs no move 35.1, median 0.89 vs 1.25 m (red AUC 0.91). S22: 63.6 vs 40.9, median 0.71 vs 1.09 m. Same 7 colonies: r14 median 0.85 / w1 62.4% vs r11 0.83 / 59.5%. S23 epoch 12/40. ETA ~22:00-23:00; then r15 (gold v20).
+- Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy). Site numbers unchanged; no site files changed. STATUS_3 pushed 2b25ebd.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-12 16:07 - check-in: no new ID (113 handled); r14 fold 6/25
 - Training: v10_loop PID 16616 alive (since 15:01), trainer PID 18492 (since 15:11), GPU 99%, no restarts since 15:11. r14 S15I: within 1 m 74.2 vs no move 58.1, median 0.67 vs 0.98 m. S17: 43.1 vs 30.6, median 1.09 vs 1.44 m (red AUC 0.85). Same 5 colonies: r14 median 0.71 / w1 64.7% vs r11 0.78 / 62.2%. S21_22 epoch 9/40. ETA ~22:00-23:00; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 4dcf2fe.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
@@ -54,7 +58,3 @@
 - No new user upload; no S52 checker zip in gold_v10. Site numbers unchanged; no site files changed. STATUS_3 pushed 23f230d.
 - NEXT: follow r13 DLF 3-5 + remaining folds; r13 verdict at end; build S52 gold when its zip arrives.
 ## 2026-12-11 19:06 - check-in: no new ID (111 handled); r13 fold 17/23
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 100%. r13 S9A: within 1 m 74.1 vs no move 70.7, median 0.59 vs 0.71 m (better; red AUC 0.77). Pooled 16 folds (984 blocks): within 1 m ~62.8 vs ~54.0. DLF Phase 1 epoch 30/40 (DLF folds now running). ETA ~22:00-00:00; r14 queued.
-- No new user upload; site numbers unchanged; no site files changed. STATUS_3 pushed 534e5f6.
-- NEXT: follow r13 DLF folds; r13 verdict at end; build S52 gold when its zip arrives.
-## 2026-12-11 18:38 - check-in: no new ID (111 handled); r13 fold 16/23
