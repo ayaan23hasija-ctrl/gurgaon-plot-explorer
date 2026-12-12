@@ -1,11 +1,11 @@
-NEEDS YOU: the PC went off without shutting down cleanly AGAIN at 03:07 on 12 Dec (event 41/6008: a power cut or hard crash) and stayed off until 14:50. That cost ~12 h of training. The same thing happened at 20:08 on 11 Dec. Please check the power supply/UPS. Training also stops whenever Valorant/Vanguard runs (it stopped again ~17:01 today with Valorant open since 15:02).
+﻿NEEDS YOU: the PC went off without shutting down cleanly AGAIN at 03:07 on 12 Dec (event 41/6008: a power cut or hard crash) and stayed off until 14:50. That cost ~12 h of training. The same thing happened at 20:08 on 11 Dec. Please check the power supply/UPS. Training also stops whenever Valorant/Vanguard runs (it stopped again ~17:01 today with Valorant open since 15:02).
 
-# Status 2026-12-12 18:08 IST
+# Status 2026-12-12 18:38 IST
 
 ## 1. TRAINING
 - Running: yes (v10_loop PID 18208, trainer PID 15624, since the watchdog restart at 17:05), GPU 98%. Restarts today (12 Dec): 4 (00:08 Valorant/Riot stop; 03:07 power loss, PC off until 14:50; 15:01 watchdog restart; ~17:01 silent stop with Valorant open -> watchdog restart 17:05). None since 17:05.
-- Round r14_r18_e40_red2_mv1_s5_g18 (r11 config + seed 5, gold v18): 11/25 folds done, fold 12 (Sector 31-32A) epoch 10/40 at 18:05. Newest fold: Sector 27-28 median 0.72 vs 0.82 m with no move (within 1 m 74.5 vs 62.7%) - better; red AUC 0.87. About 17-21 min per fold, so ETA ~22:30-23:30. Then r15 (gold v20 = + Sector 52).
-- Same 10 colonies so far (617 blocks): r14 median 0.74 m / within 1 m 63.9%; r11 (best) 0.83 m / 59.6%; r13 0.77 m / 62.6%; no move 0.97 m / 52.8%. Early (the hard DLF colonies come later), not a verdict.
+- Round r14_r18_e40_red2_mv1_s5_g18 (r11 config + seed 5, gold v18): 12/25 folds done, fold 13 (Sector 32-34) epoch 14/40 at 18:35. Newest fold: Sector 31-32A median 0.70 vs 1.02 m with no move (within 1 m 65.4 vs 46.2%) - better; red AUC 0.62. About 17-21 min per fold, so ETA ~22:30-23:30. Then r15 (gold v20 = + Sector 52).
+- Same 11 colonies so far (669 blocks): r14 median 0.74 m / within 1 m 64.0%; r11 (best) 0.83 m / 60.1%; r13 0.77 m / 63.1%; no move 0.98 m / 52.3%. Early (the hard DLF colonies come later), not a verdict.
 - Last 5 rounds (median / within 1 m / promoted): r10 1.42 m / 32.3% no; r11 1.35 m / 38.6% YES (10 Dec 20:22); r12 1.32 m / 34.7% no; r13 1.37 m / 40.8% no; r14 running.
 
 ## 2. ACCURACY
