@@ -1,4 +1,9 @@
-﻿## 2026-12-12 03:07 - check-in: no new ID (113 handled); r14 fold 4/25
+﻿## 2026-12-12 15:20 - check-in: POWER LOSS 03:07 (PC off until 14:50); r14 resumed, fold 4/25 restarted
+- The PC went off without a clean shutdown at 03:07:31 (System event 41 + 6008), during the 03:05 bridge run, and booted at 14:50. Second power loss in 2 days -> NEEDS YOU in STATUS_3 (check power/UPS). ~12 h of training lost.
+- The watchdog restarted v10_loop at 15:01 (PID 16616), but r14's ck_S15I.pt (written 03:07:30) was corrupt ("failed finding central directory") and the trainer hung. Renamed it to ck_S15I.pt.corrupt_poweroff_20261212 and killed the hung trainer. The loop retried at 15:11 and S15I restarted from epoch 0; GPU 100%. r14: 3/25 folds done (GWC, RWC, S10A; metrics as in the 03:07 entry). ETA ~21:30-22:30; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 705f7fa.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at the end of the round.
+## 2026-12-12 03:07 - check-in: no new ID (113 handled); r14 fold 4/25
 - Training: v10_loop PID 3780 alive (since 01:05), trainer PID 7820 (since 01:59), GPU 97%, no restarts since 01:05. r14 Sector 10A: within 1 m 81.5 vs no move 53.1, median 0.61 vs 0.98 m (better; red AUC 0.41). S15I epoch 34/40. ETA ~08:30-09:00; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 21ef01e.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.## 2026-12-12 02:37 - check-in: no new ID (113 handled); r14 fold 3/25
@@ -53,8 +58,3 @@
 - No new user upload since cd88ebf; no S52 checker zip in gold_v10. Site numbers unchanged; no site files changed. STATUS_3 pushed 9255c20.
 - NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
 ## 2026-12-11 17:38 - check-in: no new ID (111 handled); r13 fold 13/23
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 99%. r13 S39: within 1 m 64.5 vs no move 72.6, median 0.78 vs 0.58 m (worse; red AUC 0.83). Pooled 12 folds (731 blocks): within 1 m 63.2 vs 54.0, within 2 m 88.9. S40 epoch 34/40. ETA ~22:00-00:00; r14 queued.
-- No new user upload since cd88ebf; no S52 checker zip in gold_v10 yet. Site numbers unchanged; no site files changed. STATUS_3 pushed 2371eac.
-- NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
-## 2026-12-11 17:08 - check-in: no new ID (111 handled); r13 fold 12/23
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 61%. r13 S31_32A: within 1 m 69.2 vs no move 46.2, median 0.68 vs 1.02 m (better). Pooled 11 folds (669 blocks): within 1 m 63.1 vs 52.3, within 2 m 89.4. S39 epoch 25/40. ETA ~22:00-00:00; r14 queued.
