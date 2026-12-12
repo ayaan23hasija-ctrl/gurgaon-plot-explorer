@@ -1,4 +1,8 @@
-﻿## 2026-12-12 18:08 - check-in: no new ID (113 handled); r14 fold 12/25
+﻿## 2026-12-12 18:38 - check-in: no new ID (113 handled); r14 fold 13/25
+- Training: v10_loop PID 18208 / trainer PID 15624 alive (since 17:05), GPU 99%, no restart this run. r14 S31_32A: within 1 m 65.4 vs no move 46.2, median 0.70 vs 1.02 m (better; red AUC 0.62). Same 11 colonies: r14 median 0.74 / w1 64.0% vs r11 0.83 / 60.1%, r13 0.77 / 63.1%. S32_34 epoch 14/40 (~48 s/epoch). ETA ~22:30-23:30; then r15 (gold v20). Valorant still open since 15:02.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 6a51137.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-12 18:08 - check-in: no new ID (113 handled); r14 fold 12/25
 - Training: v10_loop PID 18208 / trainer PID 15624 alive (since 17:05), GPU 98%, no restart this run. r14 S27_28: within 1 m 74.5 vs no move 62.7, median 0.72 vs 0.82 m (better; red AUC 0.87). Same 10 colonies: r14 median 0.74 / w1 63.9% vs r11 0.83 / 59.6%, r13 0.77 / 62.6%. S31_32A epoch 10/40. ETA ~22:30-23:30; then r15 (gold v20). Valorant still open since 15:02.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 0c48d03.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.## 2026-12-12 17:38 - check-in: no new ID (113 handled); r14 fold 10/25
@@ -54,7 +58,3 @@
 - Training: the trainer stopped at 23:10:12 with no error, the same second the 23:05 bridge session exited (likely killed with that session's process tree). Watchdog restarted v10_loop 23:35 (PID 11064); r13 DLF Phase 5 resumed from epoch 7 (~25 min lost). GPU 99%. r13 DLF Phase 4 (23:06): within 1 m 25.2 vs no move 29.7, median 1.86 vs 1.83 m (worse; red AUC 0.65). ETA ~02:00-03:00; then r14, r15.
 - ID 112 step 2 G3 dry run: the 23:05 session's run was cut off after 2 slugs (GMDA draft S52: 24/24 red; S10: 1/44 red). Restarted 23:45 detached with Start-Process (PID 7304, BelowNormal, CPU only, r11 head, thr logit 1.1), log bridge_logs\g3_dryrun_id112_20261211_2345.log; 207 slugs (130 GMDA draft, 40 unchecked, 37 draft; 64 rough-fill slugs excluded). A WMI-launched attempt at 23:40 got a Ctrl+C right away.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed b722514.
-- NEXT: when G3 finishes, push G3_DRYRUN_ID112.md; r13 verdict at end of round.
-## 2026-12-11 22:52 - ID 112/113: steps 1, 3, 4 + item 6 DONE; step 2 (G3 dry run) pending; .last_pc_id = 113
-- POWER LOSS 20:08: unclean (System event 41 + 6008 "previous shutdown at 8:08:07 PM was unexpected"): power cut or hard crash, NOT a manual shutdown this time. Booted 20:42; the 30-min task only ran again at 22:36. The 20:05 run was cut off after step 1.
-- Training: watchdog restarted v10_loop 22:36, but r13's checkpoint ck_dlf_phase4.pt was corrupted by the power loss ("failed finding central directory") and the trainer hung after the error. Renamed it to ck_dlf_phase4.pt.corrupt_poweroff_20261211, killed the hung trainer; the loop retried 22:42 and DLF Phase 4 restarted from epoch 0 (lost ~13 min of training). GPU 99%. r13 DLF Phase 3 (19:55): within 1 m 10.7 vs no move 11.2, median 2.72 vs 2.74 m (no gain; red AUC 0.53). New r13 ETA ~01:30-02:30; then r14, r15.
