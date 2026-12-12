@@ -1,4 +1,8 @@
-﻿## 2026-12-12 16:36 - check-in: no new ID (113 handled); r14 fold 7/25
+﻿## 2026-12-12 17:10 - check-in: no new ID (113 handled); r14 fold 9/25; loop stopped ~17:01, watchdog restarted 17:05
+- Training: v10_loop PID 16616 stopped silently ~17:01 (S23A epoch 9; empty stderr, no app/system errors; Valorant open since 15:02). Watchdog restarted it 17:05 (PID 18208, trainer 15624), resumed at epoch 9, GPU 93%. ~4 min lost.
+- r14 S23: within 1 m 61.8 vs no move 66.2, median 0.87 vs 0.78 m (worse; red AUC 0.80). Same 8 colonies: r14 median 0.85 / w1 62.3% vs r11 0.83 / 58.8%, r13 0.87 / 61.1%. ETA ~22:30-23:30; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed f62edcd.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.## 2026-12-12 16:36 - check-in: no new ID (113 handled); r14 fold 7/25
 - Training: v10_loop PID 16616 alive (since 15:01), trainer PID 18492 (since 15:11), GPU 98%, no restarts since 15:11. r14 S21: within 1 m 54.6 vs no move 35.1, median 0.89 vs 1.25 m (red AUC 0.91). S22: 63.6 vs 40.9, median 0.71 vs 1.09 m. Same 7 colonies: r14 median 0.85 / w1 62.4% vs r11 0.83 / 59.5%. S23 epoch 12/40. ETA ~22:00-23:00; then r15 (gold v20).
 - Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy). Site numbers unchanged; no site files changed. STATUS_3 pushed 2b25ebd.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
@@ -54,7 +58,3 @@
 - Step 2 G3 DRY RUN not started (needs crops for every unchecked block + a head pass; GPU is busy with r13). Next run starts it on CPU.
 - STATUS_3 pushed. No site files changed.
 ## 2026-12-11 19:36 - check-in: no new ID (111 handled); r13 fold 19/23
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 84%. r13 DLF Phase 1: within 1 m 29.1 vs no move 16.5, median 1.49 vs 1.95 m (better; within 2 m 70.4 vs 52.4, red AUC 0.73). DLF Phase 2: 21.4 vs 17.1, median 1.79 vs 2.34 m (better; red AUC 0.81). Pooled 18 folds (~1,330 blocks): within 1 m ~53.2 vs ~44.3. DLF Phase 3 epoch 5/40. ETA ~22:00-00:00; r14 queued.
-- No new user upload; no S52 checker zip in gold_v10. Site numbers unchanged; no site files changed. STATUS_3 pushed 23f230d.
-- NEXT: follow r13 DLF 3-5 + remaining folds; r13 verdict at end; build S52 gold when its zip arrives.
-## 2026-12-11 19:06 - check-in: no new ID (111 handled); r13 fold 17/23
