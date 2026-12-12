@@ -1,11 +1,11 @@
-NEEDS YOU: the PC went off without shutting down cleanly AGAIN at 03:07 on 12 Dec (event 41/6008: a power cut or hard crash) and stayed off until 14:50. That cost ~12 h of training. The same thing happened at 20:08 on 11 Dec. Please check the power supply/UPS. Training also stops whenever Valorant/Vanguard runs (it stopped again ~17:01 today with Valorant open since 15:02).
+﻿NEEDS YOU: the PC went off without shutting down cleanly AGAIN at 03:07 on 12 Dec (event 41/6008: a power cut or hard crash) and stayed off until 14:50. That cost ~12 h of training. The same thing happened at 20:08 on 11 Dec. Please check the power supply/UPS. Training also stops whenever Valorant/Vanguard runs (it stopped again ~17:01 today with Valorant open since 15:02).
 
-# Status 2026-12-12 17:10 IST
+# Status 2026-12-12 17:38 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 18208, trainer PID 15624, restarted by the watchdog at 17:05), GPU 93%. Restarts today (12 Dec): 4 (00:08 Valorant/Riot stop; 03:07 power loss, PC off until 14:50; 15:01 watchdog restart; ~17:01 silent stop, no error in logs, Valorant running -> watchdog restart 17:05, resumed at epoch 9, ~4 min lost).
-- Round r14_r18_e40_red2_mv1_s5_g18 (r11 config + seed 5, gold v18): 8/25 folds done, fold 9 (Sector 23A) epoch 9/40 at 17:05. Newest fold: Sector 23 median 0.87 vs 0.78 m with no move (within 1 m 61.8 vs 66.2%) - worse than no move there; red AUC 0.80. About 17-21 min per fold, so ETA ~22:30-23:30. Then r15 (gold v20 = + Sector 52).
-- Same 8 colonies so far (507 blocks): r14 median 0.85 m / within 1 m 62.3%; r11 (best) 0.83 m / 58.8%; r13 0.87 m / 61.1%; no move 0.98 m / 50.5%. Early, not a verdict.
+- Running: yes (v10_loop PID 18208, trainer PID 15624, restarted by the watchdog at 17:05), GPU 99%. Restarts today (12 Dec): 4 (00:08 Valorant/Riot stop; 03:07 power loss, PC off until 14:50; 15:01 watchdog restart; ~17:01 silent stop, no error in logs, Valorant running -> watchdog restart 17:05, resumed at epoch 9, ~4 min lost).
+- Round r14_r18_e40_red2_mv1_s5_g18 (r11 config + seed 5, gold v18): 9/25 folds done, fold 10 (Sector 27-28) epoch 10/40 at 17:35. Newest fold: Sector 23A median 0.74 vs 0.76 m with no move (within 1 m 67.8 vs 64.4%) - slightly better; red AUC 0.48 (no skill there). About 17-21 min per fold, so ETA ~22:30-23:30. Then r15 (gold v20 = + Sector 52).
+- Same 9 colonies so far (566 blocks): r14 median 0.85 m / within 1 m 62.9%; r11 (best) 0.84 m / 59.0%; r13 0.87 m / 62.2%; no move 0.98 m / 51.9%. Early, not a verdict.
 - Last 5 rounds (median / within 1 m / promoted): r10 1.42 m / 32.3% no; r11 1.35 m / 38.6% YES (10 Dec 20:22); r12 1.32 m / 34.7% no; r13 1.37 m / 40.8% no; r14 running.
 
 ## 2. ACCURACY
