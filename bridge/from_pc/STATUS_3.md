@@ -1,10 +1,11 @@
 NEEDS YOU: the PC went off without shutting down cleanly AGAIN at 03:07 on 12 Dec (event 41/6008: a power cut or hard crash) and stayed off until 14:50. That cost ~12 h of training. The same thing happened at 20:08 on 11 Dec. Please check the power supply/UPS. Training also stops whenever Valorant/Vanguard runs.
 
-# Status 2026-12-12 15:36 IST
+# Status 2026-12-12 16:07 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 16616 since 15:01, trainer restarted 15:11), GPU 100%. Restarts today (12 Dec): 3 (00:08 Valorant/Riot stop; 03:07 power loss, PC off until 14:50; 15:01 watchdog restart). The power loss corrupted the S15I checkpoint (renamed to ck_S15I.pt.corrupt_poweroff_20261212). The hung trainer was killed and S15I restarted from epoch 0.
-- Round r14_r18_e40_red2_mv1_s5_g18 (r11 config + seed 5, gold v18): 3/25 folds done, fold 4 (Sector 15 Part I) restarted 15:12, epoch 37/40 at 15:35 (GPU 99%). Greenwood City: median 0.85 vs 0.97 m with no move. Raheja Woods: 0.71 vs 0.67 m (slightly worse). Sector 10A: 0.61 vs 0.98 m. About 17 min per fold, so ETA ~21:30-22:30. Then r15 (gold v20 = + Sector 52).
+- Running: yes (v10_loop PID 16616 since 15:01, trainer PID 18492 since 15:11), GPU 99%. Restarts today (12 Dec): 3 (00:08 Valorant/Riot stop; 03:07 power loss, PC off until 14:50; 15:01 watchdog restart). None since 15:11.
+- Round r14_r18_e40_red2_mv1_s5_g18 (r11 config + seed 5, gold v18): 5/25 folds done, fold 6 (Sector 21-22) epoch 9/40 at 16:05. Newest folds: Sector 15 Part I median 0.67 vs 0.98 m with no move; Sector 17 1.09 vs 1.44 m. About 17-21 min per fold, so ETA ~22:00-23:00. Then r15 (gold v20 = + Sector 52).
+- Same 5 colonies so far: r14 median 0.71 m / within 1 m 64.7%; r11 (best) 0.78 m / 62.2%; r13 0.77 m / 64.1%. Early, not a verdict.
 - Last 5 rounds (median / within 1 m / promoted): r10 1.42 m / 32.3% no; r11 1.35 m / 38.6% YES (10 Dec 20:22); r12 1.32 m / 34.7% no; r13 1.37 m / 40.8% no; r14 running.
 
 ## 2. ACCURACY
@@ -17,4 +18,4 @@ NEEDS YOU: the PC went off without shutting down cleanly AGAIN at 03:07 on 12 De
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not re-run (no PC site changes).
 - Pushed today (12 Dec): STATUS_3 every 30 min (none 03:07-15:00, PC off); G3_DRYRUN_ID112.md (f556c97).
-- Next push planned: STATUS_3 every 30 min. r14 verdict ~22:00.
+- Next push planned: STATUS_3 every 30 min. r14 verdict ~22:30.
