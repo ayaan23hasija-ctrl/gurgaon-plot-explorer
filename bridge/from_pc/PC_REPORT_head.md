@@ -1,4 +1,8 @@
-﻿## 2026-12-12 15:36 - check-in: no new ID (113 handled); r14 fold 4/25
+﻿## 2026-12-12 16:07 - check-in: no new ID (113 handled); r14 fold 6/25
+- Training: v10_loop PID 16616 alive (since 15:01), trainer PID 18492 (since 15:11), GPU 99%, no restarts since 15:11. r14 S15I: within 1 m 74.2 vs no move 58.1, median 0.67 vs 0.98 m. S17: 43.1 vs 30.6, median 1.09 vs 1.44 m (red AUC 0.85). Same 5 colonies: r14 median 0.71 / w1 64.7% vs r11 0.78 / 62.2%. S21_22 epoch 9/40. ETA ~22:00-23:00; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 4dcf2fe.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-12 15:36 - check-in: no new ID (113 handled); r14 fold 4/25
 - Training: v10_loop PID 16616 alive (since 15:01), trainer PID 18492 (since 15:11), GPU 99%, no restarts since 15:11. r14 S15I epoch 37/40 at 15:35. ETA ~21:30-22:30; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 8ebb599.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
@@ -54,7 +58,3 @@
 - No new user upload; site numbers unchanged; no site files changed. STATUS_3 pushed 534e5f6.
 - NEXT: follow r13 DLF folds; r13 verdict at end; build S52 gold when its zip arrives.
 ## 2026-12-11 18:38 - check-in: no new ID (111 handled); r13 fold 16/23
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 89%. r13 S45: within 1 m 59.8 vs no move 35.1, median 0.89 vs 1.38 m (better; within 2 m 91.8 vs 84.5, red AUC 0.75). Pooled 15 folds (926 blocks): within 1 m 62.1 vs 52.9, within 2 m 89.2 vs 86.4, median 0.78 vs 0.98 m. S9A epoch 17/40. ETA ~22:00-00:00; r14 queued.
-- No new user upload; no S52 checker zip in gold_v10. Site numbers unchanged; no site files changed. STATUS_3 pushed f01dbf5.
-- NEXT: follow r13 folds (DLF folds last); keep the loop alive; build S52 gold when its zip arrives.
-## 2026-12-11 18:08 - check-in: no new ID (111 handled); r13 fold 15/23
