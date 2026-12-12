@@ -1,4 +1,8 @@
-﻿## 2026-12-12 17:10 - check-in: no new ID (113 handled); r14 fold 9/25; loop stopped ~17:01, watchdog restarted 17:05
+﻿## 2026-12-12 17:38 - check-in: no new ID (113 handled); r14 fold 10/25
+- Training: v10_loop PID 18208 / trainer PID 15624 alive (since 17:05), GPU 99%, no restart this run. r14 S23A: within 1 m 67.8 vs no move 64.4, median 0.74 vs 0.76 m (slightly better; red AUC 0.48). Same 9 colonies: r14 median 0.85 / w1 62.9% vs r11 0.84 / 59.0%, r13 0.87 / 62.2%. S27_28 epoch 10/40. ETA ~22:30-23:30; then r15 (gold v20). Valorant still open since 15:02.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed fc2c566.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-12 17:10 - check-in: no new ID (113 handled); r14 fold 9/25; loop stopped ~17:01, watchdog restarted 17:05
 - Training: v10_loop PID 16616 stopped silently ~17:01 (S23A epoch 9; empty stderr, no app/system errors; Valorant open since 15:02). Watchdog restarted it 17:05 (PID 18208, trainer 15624), resumed at epoch 9, GPU 93%. ~4 min lost.
 - r14 S23: within 1 m 61.8 vs no move 66.2, median 0.87 vs 0.78 m (worse; red AUC 0.80). Same 8 colonies: r14 median 0.85 / w1 62.3% vs r11 0.83 / 58.8%, r13 0.87 / 61.1%. ETA ~22:30-23:30; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed f62edcd.
@@ -54,7 +58,3 @@
 - Step 1 G1 LEARNED (coverage\id112\G1_LEARNED.md, tools\house_check_id112.py; written 20:07): truth = start->checked offset > 2 m. Pooled 24 colonies, 2,241 blocks: AUC 0.76, agreement 72.0% vs all-ok baseline 65.7%; non-DLF 78.3% (baseline 75.9%); DLF 59.2% (45.0%). User's 9: AUC 0.69, agreement 62.8% (baseline 51.3%), good passed 86.2%, bad caught 38.1%. G1 with learned check: 62.8% (target 90%) -> LATE by 27.2 points. DLF 4/5, Malibu, SC1, SL1 use r11 folds (r13 not finished).
 - Step 3 S52 -> GOLD v20 (coverage\id112\GOLD_INDEX_v20.md, tools\v10_build_s52_id112.py): start = 6 Dec pack sent to Jatin (plot_uid match 2,609/2,609); only blocks with every plot fixed and not red: 50 blocks, 844 plots. Residual median 0.00 m, within 1 m 88.0% -> gate PASS -> v20 = v19 + S52; v10_train.py GOLD_V20 (gold_v>=20 only, backup kept); r15_r18_e40_red2_mv1_s6_g20 queued after r14. CAVEAT: 44 of 50 blocks were not moved (the blocks that needed moves are red and excluded), so S52 mostly adds "no move" examples.
 - Step 4 G5 (coverage\id112\G5_FORECAST.md, tools\g5_forecast_id112.py): 22 checked slugs, 28,685 plots; 3,109 red plots in 320 red blocks (S52 1,529, S45 437, S17 276, S10A 178, S21 129 ...); 2,467 of them in 155 blocks with no checked plot. G5 at 28 Dec: 3,109 red plots, ~1.5 checker-days at Jatin's 2,078/day (optimistic: red plots are the hard ones).
-- Item 6 S52 publish: live sector_52.json = Jatin's zip (2,609 plots, same geometry within 0.1 m, same 1,529 red, 6 not-checked blocks have chk empty). Live holds 16 more house numbers than the zip (kept). Nothing to publish (coverage\id112\S52_COMPARE.md).
-- Step 2 G3 DRY RUN not started (needs crops for every unchecked block + a head pass; GPU is busy with r13). Next run starts it on CPU.
-- STATUS_3 pushed. No site files changed.
-## 2026-12-11 19:36 - check-in: no new ID (111 handled); r13 fold 19/23
