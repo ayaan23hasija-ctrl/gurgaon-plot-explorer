@@ -1,4 +1,8 @@
-﻿## 2026-12-12 15:20 - check-in: POWER LOSS 03:07 (PC off until 14:50); r14 resumed, fold 4/25 restarted
+﻿## 2026-12-12 15:36 - check-in: no new ID (113 handled); r14 fold 4/25
+- Training: v10_loop PID 16616 alive (since 15:01), trainer PID 18492 (since 15:11), GPU 99%, no restarts since 15:11. r14 S15I epoch 37/40 at 15:35. ETA ~21:30-22:30; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 8ebb599.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-12 15:20 - check-in: POWER LOSS 03:07 (PC off until 14:50); r14 resumed, fold 4/25 restarted
 - The PC went off without a clean shutdown at 03:07:31 (System event 41 + 6008), during the 03:05 bridge run, and booted at 14:50. Second power loss in 2 days -> NEEDS YOU in STATUS_3 (check power/UPS). ~12 h of training lost.
 - The watchdog restarted v10_loop at 15:01 (PID 16616), but r14's ck_S15I.pt (written 03:07:30) was corrupt ("failed finding central directory") and the trainer hung. Renamed it to ck_S15I.pt.corrupt_poweroff_20261212 and killed the hung trainer. The loop retried at 15:11 and S15I restarted from epoch 0; GPU 100%. r14: 3/25 folds done (GWC, RWC, S10A; metrics as in the 03:07 entry). ETA ~21:30-22:30; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 705f7fa.
@@ -54,7 +58,3 @@
 - No new user upload; no S52 checker zip in gold_v10. Site numbers unchanged; no site files changed. STATUS_3 pushed f01dbf5.
 - NEXT: follow r13 folds (DLF folds last); keep the loop alive; build S52 gold when its zip arrives.
 ## 2026-12-11 18:08 - check-in: no new ID (111 handled); r13 fold 15/23
-- Training: v10_loop PID 17664 alive (since 12:31), GPU 99%. r13 S40: within 1 m 67.9 vs no move 80.4, median 0.62 vs 0.43 m (worse; only 2 bad blocks). S42: 40.5 vs 38.1, median 1.31 vs 1.42 m (better; within 2 m 73.8 vs 57.1, red AUC 0.73). Pooled 14 folds (829 blocks): within 1 m 62.4 vs 55.0, within 2 m 88.9. S45 epoch 5/40. ETA ~22:00-00:00; r14 queued.
-- No new user upload since cd88ebf; no S52 checker zip in gold_v10. Site numbers unchanged; no site files changed. STATUS_3 pushed 9255c20.
-- NEXT: follow r13 folds; keep the loop alive; build S52 gold when its zip arrives.
-## 2026-12-11 17:38 - check-in: no new ID (111 handled); r13 fold 13/23
