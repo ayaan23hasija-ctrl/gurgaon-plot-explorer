@@ -1,4 +1,9 @@
-﻿## 2026-12-13 20:06 - check-in: no new ID (113 handled); r14 fold 21/25
+﻿## 2026-12-13 20:36 - check-in: no new ID (113 handled); r14 fold 23/25
+- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant still open (since 17:59).
+- r14 DLF Phase 4 (111 blocks): median 1.82 vs 1.83 m with no move, within 1 m 25.2 vs 29.7 (worse), within 2 m 55.9 vs 53.2 (red AUC 0.62; moved 95.5%). On 22 colonies: r14 0.89 m / w1 45.2% / w2 74.1%. Same 18 folds: r11 1.07 / 41.6%; same 20: r13 0.93 / 45.3%. DLF Phase 5 epoch 18/40. ETA ~21:30-22:30; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed a2fb2d8.
+- NEXT: last 2-3 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-13 20:06 - check-in: no new ID (113 handled); r14 fold 21/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), no restart this run. Valorant still open (since 17:59).
 - r14 DLF Phase 2 (140 blocks): median 1.77 vs 2.34 m with no move, within 1 m 22.1 vs 17.1 (better; r11 1.88, r13 1.79; red AUC 0.79). DLF Phase 3 (242 blocks): median 2.73 vs 2.74 m, within 1 m 9.5 vs 11.2 (no gain, same as r11/r13; red AUC 0.50). On 21 colonies: r14 0.89 m / w1 46.6% / w2 75.3%. Same 17 folds: r11 1.03 / 43.0%. DLF Phase 4 epoch 7/40. ETA ~21:30-22:30; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed d73cc08.
@@ -53,8 +58,3 @@
 - Training: v10_loop PID 16616 alive (since 15:01), trainer PID 18492 (since 15:11), GPU 98%, no restarts since 15:11. r14 S21: within 1 m 54.6 vs no move 35.1, median 0.89 vs 1.25 m (red AUC 0.91). S22: 63.6 vs 40.9, median 0.71 vs 1.09 m. Same 7 colonies: r14 median 0.85 / w1 62.4% vs r11 0.83 / 59.5%. S23 epoch 12/40. ETA ~22:00-23:00; then r15 (gold v20).
 - Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy). Site numbers unchanged; no site files changed. STATUS_3 pushed 2b25ebd.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-12 16:07 - check-in: no new ID (113 handled); r14 fold 6/25
-- Training: v10_loop PID 16616 alive (since 15:01), trainer PID 18492 (since 15:11), GPU 99%, no restarts since 15:11. r14 S15I: within 1 m 74.2 vs no move 58.1, median 0.67 vs 0.98 m. S17: 43.1 vs 30.6, median 1.09 vs 1.44 m (red AUC 0.85). Same 5 colonies: r14 median 0.71 / w1 64.7% vs r11 0.78 / 62.2%. S21_22 epoch 9/40. ETA ~22:00-23:00; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 4dcf2fe.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-12 15:36 - check-in: no new ID (113 handled); r14 fold 4/25
