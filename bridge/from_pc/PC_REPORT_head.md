@@ -1,4 +1,9 @@
-﻿## 2026-12-13 19:08 - check-in: no new ID (113 handled); r14 fold 20/25
+﻿## 2026-12-13 19:37 - check-in: no new ID (113 handled); r14 fold 21/25
+- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 100%, no restart this run. Valorant still open (since 17:59).
+- r14 DLF Phase 1 (206 blocks): median 1.56 vs 1.95 m with no move, within 1 m 29.1 vs 16.5, within 2 m 69.9 vs 52.4 (better than no move; red AUC 0.73), but slightly worse than r11 1.50 / r13 1.49 on this colony. On 19 colonies: r14 0.84 m / w1 56.9% / w2 85.8% (no move 0.98 / 47.4%). DLF Phase 2 epoch 31/40. ETA ~21:30-22:30; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed f689fa0.
+- NEXT: follow r14 folds (DLF 2-5 left); r14 verdict (vs r11) at end of round.
+## 2026-12-13 19:08 - check-in: no new ID (113 handled); r14 fold 20/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant still open (since 17:59).
 - r14 S9A (58 blocks): median 0.53 vs 0.71 m with no move, within 1 m 74.1 vs 70.7, within 2 m 96.6 vs 93.1 (better; red AUC 0.81). On 18 colonies: r14 0.83 m / w1 62.6% / w2 89.1% (no move 0.97 / 53.7%). DLF Phase 1 epoch 17/40 (~33 s/epoch). ETA ~21:30-22:30; then r15 (gold v20).
 - Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy). Site numbers unchanged; no site files changed. STATUS_3 pushed 01b7d18.
@@ -53,8 +58,3 @@
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 8ebb599.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
 ## 2026-12-12 15:20 - check-in: POWER LOSS 03:07 (PC off until 14:50); r14 resumed, fold 4/25 restarted
-- The PC went off without a clean shutdown at 03:07:31 (System event 41 + 6008), during the 03:05 bridge run, and booted at 14:50. Second power loss in 2 days -> NEEDS YOU in STATUS_3 (check power/UPS). ~12 h of training lost.
-- The watchdog restarted v10_loop at 15:01 (PID 16616), but r14's ck_S15I.pt (written 03:07:30) was corrupt ("failed finding central directory") and the trainer hung. Renamed it to ck_S15I.pt.corrupt_poweroff_20261212 and killed the hung trainer. The loop retried at 15:11 and S15I restarted from epoch 0; GPU 100%. r14: 3/25 folds done (GWC, RWC, S10A; metrics as in the 03:07 entry). ETA ~21:30-22:30; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 705f7fa.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at the end of the round.
-## 2026-12-12 03:07 - check-in: no new ID (113 handled); r14 fold 4/25
