@@ -1,4 +1,8 @@
-﻿## 2026-12-14 00:37 - check-in: no new ID (113 handled); r15 fold 6/27
+﻿## 2026-12-14 01:06 - check-in: no new ID (113 handled); r15 fold 7/27
+- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 14% at check (between batches), no restart this run. Valorant open (since 21:20).
+- r15 Sector 21 (97 blocks): mvgated median 1.12 vs 1.25 m no move, within 1 m 43.3 vs 35.1 (better; red AUC 0.90). Sector 22 (22 blocks): 0.82 vs 1.09 m, within 1 m 59.1 vs 40.9. Sector 23 epoch 33/40. Round ETA ~05:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 9703d67.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.## 2026-12-14 00:37 - check-in: no new ID (113 handled); r15 fold 6/27
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant open (since 21:20).
 - r15 Sector 17 (72 blocks): mvgated median 1.11 vs 1.44 m no move, within 1 m 45.8 vs 30.6, within 2 m 90.3 (better; r11 1.48; red AUC 0.85). Sector 21-22 epoch 21/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed a35cbd4.
@@ -54,7 +58,3 @@
 ## 2026-12-13 19:08 - check-in: no new ID (113 handled); r14 fold 20/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant still open (since 17:59).
 - r14 S9A (58 blocks): median 0.53 vs 0.71 m with no move, within 1 m 74.1 vs 70.7, within 2 m 96.6 vs 93.1 (better; red AUC 0.81). On 18 colonies: r14 0.83 m / w1 62.6% / w2 89.1% (no move 0.97 / 53.7%). DLF Phase 1 epoch 17/40 (~33 s/epoch). ETA ~21:30-22:30; then r15 (gold v20).
-- Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy). Site numbers unchanged; no site files changed. STATUS_3 pushed 01b7d18.
-- NEXT: follow r14 folds (DLF next); r14 verdict (vs r11) at end of round.## 2026-12-13 18:40 - check-in: no new ID (113 handled); r14 fold 19/25
-- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 100%, no restart this run. Valorant still open (since 17:59).
-- r14 S44 (15 blocks): median 3.31 vs 0.00 m with no move, within 1 m 6.7 vs 60.0 (much worse: moved 100% of blocks; red AUC 0.66). S45 (97 blocks): median 0.84 vs 1.38 m, within 1 m 59.8 vs 35.1 (better; r13 0.89, r11 0.87). On 17 colonies: r14 0.83 m / w1 61.9% / w2 88.6%. S9A epoch 4/40. ETA ~21:30-22:30; then r15 (gold v20).
