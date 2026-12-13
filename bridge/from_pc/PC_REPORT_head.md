@@ -1,4 +1,9 @@
-﻿## 2026-12-14 02:06 - check-in: no new ID (113 handled); r15 fold 11/27
+﻿## 2026-12-14 02:36 - check-in: no new ID (113 handled); r15 fold 12/27
+- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run.
+- r15 Sector 31-32A (52 blocks): mvgated median 0.91 vs 1.02 m no move, within 1 m 59.6 vs 46.2 (better; red AUC 0.66). Sector 32-33-34 epoch 32/40. Round ETA ~05:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 7afb880.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
+## 2026-12-14 02:06 - check-in: no new ID (113 handled); r15 fold 11/27
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant open (since 21:20).
 - r15 Sector 27 & 28 (51 blocks): mvgated median 0.83 vs 0.82 m no move, within 1 m 60.8 vs 62.7 (no gain; red AUC 0.84). Sector 31-32A epoch 13/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed ad3143e.
@@ -53,8 +58,3 @@
 - NEXT: last fold; r14 verdict (vs r11) at end of round.
 ## 2026-12-13 20:36 - check-in: no new ID (113 handled); r14 fold 23/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant still open (since 17:59).
-- r14 DLF Phase 4 (111 blocks): median 1.82 vs 1.83 m with no move, within 1 m 25.2 vs 29.7 (worse), within 2 m 55.9 vs 53.2 (red AUC 0.62; moved 95.5%). On 22 colonies: r14 0.89 m / w1 45.2% / w2 74.1%. Same 18 folds: r11 1.07 / 41.6%; same 20: r13 0.93 / 45.3%. DLF Phase 5 epoch 18/40. ETA ~21:30-22:30; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed a2fb2d8.
-- NEXT: last 2-3 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-13 20:06 - check-in: no new ID (113 handled); r14 fold 21/25
-- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), no restart this run. Valorant still open (since 17:59).
