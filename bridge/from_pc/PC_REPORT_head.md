@@ -1,4 +1,9 @@
-﻿## 2026-12-13 23:38 - check-in: no new ID (113 handled); r15 fold 3/27
+﻿## 2026-12-14 00:08 - check-in: no new ID (113 handled); r15 fold 5/27
+- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant open (since 21:20).
+- r15 Sector 10A done 23:36; Sector 15 Part I (31 blocks): mvgated median 0.84 vs 0.98 m no move, within 1 m 61.3 vs 58.1 (better). Sector 17 epoch 9/40. Round ETA ~05:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 2c6d312.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
+## 2026-12-13 23:38 - check-in: no new ID (113 handled); r15 fold 3/27
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 99%, no restart this run. Valorant open (since 21:20).
 - r15 Rosewood City (77 blocks): mvgated median 0.81 vs 0.67 m no move, within 1 m 62.3 vs 71.4 (worse; r11 0.68, r14 0.67; red AUC 0.81). Sector 10A epoch 39/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 973aa85. Note: plain `python` lacks numpy; use venv\Scripts\python.exe for status3_id83.py.
@@ -53,8 +58,3 @@
 ## 2026-12-13 18:10 - check-in: no new ID (113 handled); r14 fold 17/25; trainer stopped 17:36, watchdog restarted 18:05
 - Training: v10_loop PID 7556 / trainer 8120 stopped ~17:36 during S44 epoch 29 (Google Drive and Razer services were stopped at the same time; Valorant/vgk started 17:37-17:59). The watchdog restarted it at 18:05 (PID 14852, trainer 17544) and S44 resumed at epoch 29. GPU 100%. ~30 min lost.
 - r14 S42: median 1.13 vs 1.42 m with no move, within 1 m 42.9 vs 38.1, within 2 m 78.6 vs 57.1 (better; red AUC 0.76). On the 15 colonies so far, r14 is 0.74 m / w1 63.1% (r13 0.77 / 62.4% on 14; r11 0.83 / 59.1% on 12). ETA ~21:30-22:30; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 1795752 (NEEDS YOU: Valorant / power-offs kill training).
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-13 17:08 - check-in: no new ID (113 handled); r14 fold 16/25
-- Training: v10_loop PID 7556 / trainer PID 8120 alive (since 16:31), GPU 100%, no restart this run. r14 S39: median 0.83 vs 0.58 m no move, within 1 m 67.7 vs 72.6 (worse; r13 0.78; red AUC 0.79). S40: median 0.65 vs 0.43 m, within 1 m 69.6 vs 80.4 (worse; r13 0.62; red AUC 0.68). S42 epoch 1/40 (~26 s/epoch). ETA ~21:00-22:00; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed b1a86f6.
