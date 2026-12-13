@@ -1,4 +1,9 @@
-﻿## 2026-12-14 01:36 - check-in: no new ID (113 handled); r15 fold 10/27
+﻿## 2026-12-14 02:06 - check-in: no new ID (113 handled); r15 fold 11/27
+- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant open (since 21:20).
+- r15 Sector 27 & 28 (51 blocks): mvgated median 0.83 vs 0.82 m no move, within 1 m 60.8 vs 62.7 (no gain; red AUC 0.84). Sector 31-32A epoch 13/40. Round ETA ~05:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed ad3143e.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
+## 2026-12-14 01:36 - check-in: no new ID (113 handled); r15 fold 10/27
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 27% at check (fold switch), no restart this run. Valorant open (since 21:20).
 - r15 Sector 23 (68 blocks): mvgated median 0.94 vs 0.78 m no move, within 1 m 55.9 vs 66.2 (worse; red AUC low). Sector 23A (59 blocks): 0.74 vs 0.76 m, within 1 m 62.7 vs 64.4 (red AUC 0.54). Sector 27 & 28 epoch 4/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 094d813.
@@ -53,8 +58,3 @@
 - NEXT: last 2-3 folds; r14 verdict (vs r11) at end of round.
 ## 2026-12-13 20:06 - check-in: no new ID (113 handled); r14 fold 21/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), no restart this run. Valorant still open (since 17:59).
-- r14 DLF Phase 2 (140 blocks): median 1.77 vs 2.34 m with no move, within 1 m 22.1 vs 17.1 (better; r11 1.88, r13 1.79; red AUC 0.79). DLF Phase 3 (242 blocks): median 2.73 vs 2.74 m, within 1 m 9.5 vs 11.2 (no gain, same as r11/r13; red AUC 0.50). On 21 colonies: r14 0.89 m / w1 46.6% / w2 75.3%. Same 17 folds: r11 1.03 / 43.0%. DLF Phase 4 epoch 7/40. ETA ~21:30-22:30; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed d73cc08.
-- NEXT: DLF 4-5 folds; r14 verdict (vs r11) at end of round.## 2026-12-13 19:37 - check-in: no new ID (113 handled); r14 fold 21/25
-- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 100%, no restart this run. Valorant still open (since 17:59).
-- r14 DLF Phase 1 (206 blocks): median 1.56 vs 1.95 m with no move, within 1 m 29.1 vs 16.5, within 2 m 69.9 vs 52.4 (better than no move; red AUC 0.73), but slightly worse than r11 1.50 / r13 1.49 on this colony. On 19 colonies: r14 0.84 m / w1 56.9% / w2 85.8% (no move 0.98 / 47.4%). DLF Phase 2 epoch 31/40. ETA ~21:30-22:30; then r15 (gold v20).
