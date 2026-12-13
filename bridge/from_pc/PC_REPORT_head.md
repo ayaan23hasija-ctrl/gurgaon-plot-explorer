@@ -1,4 +1,9 @@
-﻿## 2026-12-13 20:36 - check-in: no new ID (113 handled); r14 fold 23/25
+﻿## 2026-12-13 21:06 - check-in: no new ID (113 handled); r14 fold 24/25
+- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 49% at check, no restart this run. Valorant still open (since 17:59).
+- r14 DLF Phase 5 (38 blocks): median 1.91 vs 1.48 m with no move, within 1 m 15.8 vs 26.3 (worse; moved 97%; red AUC 0.70). On 23 colonies: r14 1.09 m / w1 44.6% / w2 73.6% (no move 1.38 / 38.3%). Same 19 folds: r14 1.10 vs r11 1.14 m, none worse by >0.3 m; same 21: r14 1.06 vs r13 1.07. Malibu Town epoch 22/40. ETA ~22:00-22:45; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 7bab7c0.
+- NEXT: last fold; r14 verdict (vs r11) at end of round.
+## 2026-12-13 20:36 - check-in: no new ID (113 handled); r14 fold 23/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant still open (since 17:59).
 - r14 DLF Phase 4 (111 blocks): median 1.82 vs 1.83 m with no move, within 1 m 25.2 vs 29.7 (worse), within 2 m 55.9 vs 53.2 (red AUC 0.62; moved 95.5%). On 22 colonies: r14 0.89 m / w1 45.2% / w2 74.1%. Same 18 folds: r11 1.07 / 41.6%; same 20: r13 0.93 / 45.3%. DLF Phase 5 epoch 18/40. ETA ~21:30-22:30; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed a2fb2d8.
@@ -53,8 +58,3 @@
 ## 2026-12-12 17:10 - check-in: no new ID (113 handled); r14 fold 9/25; loop stopped ~17:01, watchdog restarted 17:05
 - Training: v10_loop PID 16616 stopped silently ~17:01 (S23A epoch 9; empty stderr, no app/system errors; Valorant open since 15:02). Watchdog restarted it 17:05 (PID 18208, trainer 15624), resumed at epoch 9, GPU 93%. ~4 min lost.
 - r14 S23: within 1 m 61.8 vs no move 66.2, median 0.87 vs 0.78 m (worse; red AUC 0.80). Same 8 colonies: r14 median 0.85 / w1 62.3% vs r11 0.83 / 58.8%, r13 0.87 / 61.1%. ETA ~22:30-23:30; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed f62edcd.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.## 2026-12-12 16:36 - check-in: no new ID (113 handled); r14 fold 7/25
-- Training: v10_loop PID 16616 alive (since 15:01), trainer PID 18492 (since 15:11), GPU 98%, no restarts since 15:11. r14 S21: within 1 m 54.6 vs no move 35.1, median 0.89 vs 1.25 m (red AUC 0.91). S22: 63.6 vs 40.9, median 0.71 vs 1.09 m. Same 7 colonies: r14 median 0.85 / w1 62.4% vs r11 0.83 / 59.5%. S23 epoch 12/40. ETA ~22:00-23:00; then r15 (gold v20).
-- Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy). Site numbers unchanged; no site files changed. STATUS_3 pushed 2b25ebd.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
