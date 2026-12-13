@@ -1,4 +1,9 @@
-﻿## 2026-12-13 21:06 - check-in: no new ID (113 handled); r14 fold 24/25
+﻿## 2026-12-13 21:36 - check-in: no new ID (113 handled); r14 fold 25/25
+- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 97%, no restart this run. Valorant restarted 21:20 (training survived).
+- r14 Malibu Town (102 blocks): median 1.70 vs 2.28 m with no move, within 2 m 54.9 vs 42.2 (better), within 1 m 22.6 vs 24.5 (r11 1.88, r13 1.74; red AUC 0.73). On 24 colonies: r14 1.09 m / w1 43.4% / w2 72.6% (no move 1.42 / 37.6%); no colony worse than r11 by >0.3 m. South City 1 (last fold) epoch 34/40; round ends ~21:45; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed ed7299d.
+- NEXT: r14 verdict (vs r11) next run; if promoted, re-place unchecked/draft colonies + smoke test + push.
+## 2026-12-13 21:06 - check-in: no new ID (113 handled); r14 fold 24/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 49% at check, no restart this run. Valorant still open (since 17:59).
 - r14 DLF Phase 5 (38 blocks): median 1.91 vs 1.48 m with no move, within 1 m 15.8 vs 26.3 (worse; moved 97%; red AUC 0.70). On 23 colonies: r14 1.09 m / w1 44.6% / w2 73.6% (no move 1.38 / 38.3%). Same 19 folds: r14 1.10 vs r11 1.14 m, none worse by >0.3 m; same 21: r14 1.06 vs r13 1.07. Malibu Town epoch 22/40. ETA ~22:00-22:45; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 7bab7c0.
@@ -53,8 +58,3 @@
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 0c48d03.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.## 2026-12-12 17:38 - check-in: no new ID (113 handled); r14 fold 10/25
 - Training: v10_loop PID 18208 / trainer PID 15624 alive (since 17:05), GPU 99%, no restart this run. r14 S23A: within 1 m 67.8 vs no move 64.4, median 0.74 vs 0.76 m (slightly better; red AUC 0.48). Same 9 colonies: r14 median 0.85 / w1 62.9% vs r11 0.84 / 59.0%, r13 0.87 / 62.2%. S27_28 epoch 10/40. ETA ~22:30-23:30; then r15 (gold v20). Valorant still open since 15:02.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed fc2c566.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-12 17:10 - check-in: no new ID (113 handled); r14 fold 9/25; loop stopped ~17:01, watchdog restarted 17:05
-- Training: v10_loop PID 16616 stopped silently ~17:01 (S23A epoch 9; empty stderr, no app/system errors; Valorant open since 15:02). Watchdog restarted it 17:05 (PID 18208, trainer 15624), resumed at epoch 9, GPU 93%. ~4 min lost.
-- r14 S23: within 1 m 61.8 vs no move 66.2, median 0.87 vs 0.78 m (worse; red AUC 0.80). Same 8 colonies: r14 median 0.85 / w1 62.3% vs r11 0.83 / 58.8%, r13 0.87 / 61.1%. ETA ~22:30-23:30; then r15 (gold v20).
