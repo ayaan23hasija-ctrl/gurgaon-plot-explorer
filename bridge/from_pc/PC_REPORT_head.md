@@ -1,4 +1,10 @@
-﻿## 2026-12-13 21:36 - check-in: no new ID (113 handled); r14 fold 25/25
+﻿## 2026-12-13 22:08 - check-in: no new ID (113 handled); r14 LOCO DONE, passes promotion vs r11; final model training
+- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant open (since 21:20). All 25 folds done 22:01; final all-colony model epoch 8/40 (~22:25), then r15 (gold v20).
+- Last fold Sushant Lok 1 (275 blocks): median 1.28 vs 1.82 m no move, within 1 m 38.6 vs 29.5 (red AUC 0.71). Round SUMMARY: within 1 m 43.7 -> 47.0 ungated (44.5 gated), within 2 m 73.0 -> 76.3, red recall@20 37.0.
+- r14 verdict (tools\verdict_r14_vs_r11.py, 22 shared colonies): raw median 1.28 vs 1.35 m, within 1 m 40.5 vs 38.6, within 2 m 70.5 vs 70.2; gated 1.29 vs 1.35 m, 38.5 vs 36.9; no colony worse by > 0.3 m -> PROMOTE expected when the loop finishes the final model. Still worse than no move in S44 (3.31 vs 0.00 m), DLF 4/5, S39, S40.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 00363dc.
+- NEXT: confirm PROMOTED line in models_v10\promotion_log.txt; then re-placement DRY RUN (gated r14, unchecked/draft/GMDA-draft, not rough fill, per slug) before any site change; then re-place + smoke test + push.
+## 2026-12-13 21:36 - check-in: no new ID (113 handled); r14 fold 25/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 97%, no restart this run. Valorant restarted 21:20 (training survived).
 - r14 Malibu Town (102 blocks): median 1.70 vs 2.28 m with no move, within 2 m 54.9 vs 42.2 (better), within 1 m 22.6 vs 24.5 (r11 1.88, r13 1.74; red AUC 0.73). On 24 colonies: r14 1.09 m / w1 43.4% / w2 72.6% (no move 1.42 / 37.6%); no colony worse than r11 by >0.3 m. South City 1 (last fold) epoch 34/40; round ends ~21:45; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed ed7299d.
@@ -52,9 +58,3 @@
 ## 2026-12-12 18:38 - check-in: no new ID (113 handled); r14 fold 13/25
 - Training: v10_loop PID 18208 / trainer PID 15624 alive (since 17:05), GPU 99%, no restart this run. r14 S31_32A: within 1 m 65.4 vs no move 46.2, median 0.70 vs 1.02 m (better; red AUC 0.62). Same 11 colonies: r14 median 0.74 / w1 64.0% vs r11 0.83 / 60.1%, r13 0.77 / 63.1%. S32_34 epoch 14/40 (~48 s/epoch). ETA ~22:30-23:30; then r15 (gold v20). Valorant still open since 15:02.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 6a51137.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-12 18:08 - check-in: no new ID (113 handled); r14 fold 12/25
-- Training: v10_loop PID 18208 / trainer PID 15624 alive (since 17:05), GPU 98%, no restart this run. r14 S27_28: within 1 m 74.5 vs no move 62.7, median 0.72 vs 0.82 m (better; red AUC 0.87). Same 10 colonies: r14 median 0.74 / w1 63.9% vs r11 0.83 / 59.6%, r13 0.77 / 62.6%. S31_32A epoch 10/40. ETA ~22:30-23:30; then r15 (gold v20). Valorant still open since 15:02.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 0c48d03.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.## 2026-12-12 17:38 - check-in: no new ID (113 handled); r14 fold 10/25
-- Training: v10_loop PID 18208 / trainer PID 15624 alive (since 17:05), GPU 99%, no restart this run. r14 S23A: within 1 m 67.8 vs no move 64.4, median 0.74 vs 0.76 m (slightly better; red AUC 0.48). Same 9 colonies: r14 median 0.85 / w1 62.9% vs r11 0.84 / 59.0%, r13 0.87 / 62.2%. S27_28 epoch 10/40. ETA ~22:30-23:30; then r15 (gold v20). Valorant still open since 15:02.
