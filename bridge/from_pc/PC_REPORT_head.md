@@ -1,4 +1,8 @@
-﻿## 2026-12-13 22:38 - check-in: no new ID (113 handled); r14 NOT PROMOTED; r15 started
+﻿## 2026-12-13 23:08 - check-in: no new ID (113 handled); r15 fold 2/27
+- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant open (since 21:20).
+- r15 Greenwood City (59 blocks): mvgated median 1.02 vs 0.97 m no move, within 1 m 45.8 vs 50.8 (slightly worse; r11 was 1.31; red AUC 0.64). Rosewood City epoch 28/40 (~37 s/epoch). Round ETA ~05:00-06:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 46bb85b.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.## 2026-12-13 22:38 - check-in: no new ID (113 handled); r14 NOT PROMOTED; r15 started
 - Training: v10_loop PID 14852 alive (since 18:05); r14 final model done 22:24; r15_r18_e40_red2_mv1_s6_g20 (gold v20, seed 6) trainer PID 18956 started 22:24, fold 1 Greenwood City epoch 19/40, GPU 100%. No restart this run. Valorant still open.
 - promotion_log: r14 not promoted [mvgated] median 1.29 vs 1.35, within1 38.5 vs 38.6 (fails >= rule by 0.1), worse>0.3m none. My verdict_r14_vs_r11.py used r11 gated w1 36.9 (wrong baseline); the loop check is official. Best stays r11.
 - No re-placement, no site change. STATUS_3 pushed 920e4c1.
@@ -54,7 +58,3 @@
 ## 2026-12-13 16:38 - check-in: no new ID (113 handled); r14 fold 14/25
 - Training: v10_loop PID 7556 / trainer PID 8120 alive (since 16:31), GPU 100%, no restart this run. S39 epoch 14/40 (~27 s/epoch). ETA ~21:00-22:00; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 71d94c1.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-13 16:35 - check-in: no new ID (113 handled); PC was off 12 Dec 19:01 -> 13 Dec 15:32; r14 resumed, fold 14/25
-- The PC had a clean manual shutdown at 19:01 on 12 Dec (event 1074, winlogon; Valorant had been open since 15:02) and booted at 15:32 today. About 20.5 h of training lost. The watchdog restarted v10_loop at 16:31 (PID 7556, trainer 8120). S39 resumed from its checkpoint at epoch 8/40.
-- r14 S32_34 (6 blocks): median 1.96 vs 2.18 m with no move, within 2 m 50 vs 33% (red AUC 0.25, tiny sample). Same 11 colonies: r14 0.74 m / w1 ~64% vs r11 0.83 / 60.1%, r13 0.77 / 63.1%. ETA ~21:00-22:00; then r15 (gold v20).
