@@ -1,10 +1,10 @@
-NEEDS YOU: training keeps getting killed when Valorant starts or the PC is switched off (17:36 today: ~30 min lost; 12-13 Dec shutdown: ~20.5 h lost). Valorant is open now (since 21:20); training is still alive. Please leave the PC on overnight, and close Valorant when you are done if you can.
+﻿NEEDS YOU: training keeps getting killed when Valorant starts or the PC is switched off (17:36 today: ~30 min lost; 12-13 Dec shutdown: ~20.5 h lost). Valorant is open now (since 21:20); training is still alive. Please leave the PC on overnight, and close Valorant when you are done if you can.
 
-# Status 2026-12-14 01:06 IST
+# Status 2026-12-14 01:36 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 14852, since 18:05; r15 trainer PID 18956, since 22:24). GPU 100%. Restarts today (14 Dec): 0. (13 Dec: 2 - 16:31 after the shutdown; 18:05 after programs were stopped at 17:36.)
-- Round r15_r18_e40_red2_mv1_s6_g20 (r11 config + seed 6, gold v20 = + Sector 52): fold 7/27 (Sector 23), epoch 33/40, ~36 s/epoch. Sector 21 (97 blocks): median 1.12 m (no move 1.25), within 1 m 43.3% (no move 35.1%), bad blocks caught 70% (top 20%). Sector 22 (22 blocks): median 0.82 m (no move 1.09), within 1 m 59.1% (no move 40.9%). Sector 17: 1.11 m (no move 1.44), within 1 m 45.8%. Sector 15 Part I: 0.84 m (no move 0.98). Greenwood City: 1.02 m (no move 0.97). Rosewood City: 0.81 m (no move 0.67; r11 0.68) - worse there. Whole round ETA about 04:30-05:30 on 14 Dec.
+- Running: yes (v10_loop PID 14852, since 18:05; r15 trainer PID 18956, since 22:24). GPU 27% at check (between folds). Restarts today (14 Dec): 0. (13 Dec: 2 - 16:31 after the shutdown; 18:05 after programs were stopped at 17:36.)
+- Round r15_r18_e40_red2_mv1_s6_g20 (r11 config + seed 6, gold v20 = + Sector 52): fold 10/27 (Sector 27 & 28), epoch 4/40, ~35 s/epoch. Sector 23 (68 blocks): median 0.94 m (no move 0.78) - worse there; within 1 m 55.9% (no move 66.2%). Sector 23A (59 blocks): 0.74 m (no move 0.76), within 1 m 62.7% (no move 64.4%). Sector 21 (97 blocks): median 1.12 m (no move 1.25), within 1 m 43.3% (no move 35.1%), bad blocks caught 70% (top 20%). Sector 22 (22 blocks): median 0.82 m (no move 1.09), within 1 m 59.1% (no move 40.9%). Sector 17: 1.11 m (no move 1.44), within 1 m 45.8%. Sector 15 Part I: 0.84 m (no move 0.98). Greenwood City: 1.02 m (no move 0.97). Rosewood City: 0.81 m (no move 0.67; r11 0.68) - worse there. Whole round ETA about 04:30-05:30 on 14 Dec.
 - r14 finished at 22:24 (all 25 folds + final model).
 - Last 5 rounds (median / within 1 m, move gate on / promoted): r11 1.35 m / 38.6% YES (10 Dec); r12 1.32 m / 33.8% no; r13 1.37 m / 37.2% no; r14 1.29 m / 38.5% NO (13 Dec 22:24).
 
@@ -18,5 +18,5 @@ NEEDS YOU: training keeps getting killed when Valorant starts or the PC is switc
 ## 3. GITHUB
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not run again (the PC changed no site files).
-- Pushed today (14 Dec): STATUS_3 only (00:08, 00:37, 01:06). 13 Dec: STATUS_3 only, every 30 min.
+- Pushed today (14 Dec): STATUS_3 only (00:08, 00:37, 01:06, 01:36). 13 Dec: STATUS_3 only, every 30 min.
 - Next push planned: no re-placement, because r14 was not promoted. The next chance is r15 (verdict ~05:00 on 14 Dec). STATUS_3 every 30 min.
