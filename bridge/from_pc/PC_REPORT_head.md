@@ -1,4 +1,8 @@
-﻿## 2026-12-14 04:06 - check-in: no new ID (113 handled); r15 fold 16/27
+﻿## 2026-12-14 04:36 - check-in: no new ID (113 handled); r15 fold 17/27
+- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 99%, no restart this run. Valorant still open (since 03:25), ~36 s/epoch.
+- r15 Sector 45 (97 blocks): mvgated 0.96 vs 1.38 m no move, within 1 m 50.5 vs 35.1 (better; red AUC 0.73). Sector 52 epoch 21/40. r15 so far (17 colonies, 947 blocks, block-weighted): 0.91 vs 0.98 m, within 1 m 53.4 vs 52.7. Round ETA ~09:00-10:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed fcd9b6b.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.## 2026-12-14 04:06 - check-in: no new ID (113 handled); r15 fold 16/27
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant still open (since 03:25), ~36 s/epoch.
 - r15 Sector 44 (15 blocks): mvgated 2.56 vs 0.00 m no move, within 1 m 0 vs 60 (worse; moved 100%). Sector 45 epoch 10/40. Fold count corrected: S45 = fold 16 (S44 was 15). r15 so far (16 colonies): 0.86 vs 0.97 m no move, within 1 m 58.8 vs 54.7. Round ETA now ~09:00-10:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 75e3da2.
@@ -54,7 +58,3 @@
 - Training: v10_loop PID 14852 alive (since 18:05); r14 final model done 22:24; r15_r18_e40_red2_mv1_s6_g20 (gold v20, seed 6) trainer PID 18956 started 22:24, fold 1 Greenwood City epoch 19/40, GPU 100%. No restart this run. Valorant still open.
 - promotion_log: r14 not promoted [mvgated] median 1.29 vs 1.35, within1 38.5 vs 38.6 (fails >= rule by 0.1), worse>0.3m none. My verdict_r14_vs_r11.py used r11 gated w1 36.9 (wrong baseline); the loop check is official. Best stays r11.
 - No re-placement, no site change. STATUS_3 pushed 920e4c1.
-- NEXT: follow r15 folds; r15 verdict ~04:30-05:30 14 Dec; if promoted, dry run then re-place + smoke test + push. Fix verdict script baseline to match the loop (use best.json numbers).
-## 2026-12-13 22:08 - check-in: no new ID (113 handled); r14 LOCO DONE, passes promotion vs r11; final model training
-- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant open (since 21:20). All 25 folds done 22:01; final all-colony model epoch 8/40 (~22:25), then r15 (gold v20).
-- Last fold Sushant Lok 1 (275 blocks): median 1.28 vs 1.82 m no move, within 1 m 38.6 vs 29.5 (red AUC 0.71). Round SUMMARY: within 1 m 43.7 -> 47.0 ungated (44.5 gated), within 2 m 73.0 -> 76.3, red recall@20 37.0.
