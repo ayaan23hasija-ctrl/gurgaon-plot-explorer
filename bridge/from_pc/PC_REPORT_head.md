@@ -1,4 +1,9 @@
-﻿## 2026-12-14 03:36 - check-in: no new ID (113 handled); r15 fold 16/27
+﻿## 2026-12-14 04:06 - check-in: no new ID (113 handled); r15 fold 16/27
+- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant still open (since 03:25), ~36 s/epoch.
+- r15 Sector 44 (15 blocks): mvgated 2.56 vs 0.00 m no move, within 1 m 0 vs 60 (worse; moved 100%). Sector 45 epoch 10/40. Fold count corrected: S45 = fold 16 (S44 was 15). r15 so far (16 colonies): 0.86 vs 0.97 m no move, within 1 m 58.8 vs 54.7. Round ETA now ~09:00-10:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 75e3da2.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
+## 2026-12-14 03:36 - check-in: no new ID (113 handled); r15 fold 16/27
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 99%, no restart this run. Valorant restarted 03:25; epochs slowed 26 s -> 37 s.
 - r15 Sector 40 (56 blocks): mvgated 0.71 vs 0.43 m no move, within 1 m 67.9 vs 80.4 (worse). Sector 42 (42 blocks): 1.26 vs 1.42 m, within 1 m 38.1 vs 38.1, within 2 m 76.2 vs 57.1 (better; red AUC 0.78). Sector 44 epoch 1/40. Round ETA ~05:00-06:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 65fc74e.
@@ -53,8 +58,3 @@
 ## 2026-12-13 22:08 - check-in: no new ID (113 handled); r14 LOCO DONE, passes promotion vs r11; final model training
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant open (since 21:20). All 25 folds done 22:01; final all-colony model epoch 8/40 (~22:25), then r15 (gold v20).
 - Last fold Sushant Lok 1 (275 blocks): median 1.28 vs 1.82 m no move, within 1 m 38.6 vs 29.5 (red AUC 0.71). Round SUMMARY: within 1 m 43.7 -> 47.0 ungated (44.5 gated), within 2 m 73.0 -> 76.3, red recall@20 37.0.
-- r14 verdict (tools\verdict_r14_vs_r11.py, 22 shared colonies): raw median 1.28 vs 1.35 m, within 1 m 40.5 vs 38.6, within 2 m 70.5 vs 70.2; gated 1.29 vs 1.35 m, 38.5 vs 36.9; no colony worse by > 0.3 m -> PROMOTE expected when the loop finishes the final model. Still worse than no move in S44 (3.31 vs 0.00 m), DLF 4/5, S39, S40.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 00363dc.
-- NEXT: confirm PROMOTED line in models_v10\promotion_log.txt; then re-placement DRY RUN (gated r14, unchecked/draft/GMDA-draft, not rough fill, per slug) before any site change; then re-place + smoke test + push.
-## 2026-12-13 21:36 - check-in: no new ID (113 handled); r14 fold 25/25
-- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 97%, no restart this run. Valorant restarted 21:20 (training survived).
