@@ -1,4 +1,12 @@
-﻿## 2026-12-13 16:35 - check-in: no new ID (113 handled); PC was off 12 Dec 19:01 -> 13 Dec 15:32; r14 resumed, fold 14/25
+﻿## 2026-12-13 17:08 - check-in: no new ID (113 handled); r14 fold 16/25
+- Training: v10_loop PID 7556 / trainer PID 8120 alive (since 16:31), GPU 100%, no restart this run. r14 S39: median 0.83 vs 0.58 m no move, within 1 m 67.7 vs 72.6 (worse; r13 0.78; red AUC 0.79). S40: median 0.65 vs 0.43 m, within 1 m 69.6 vs 80.4 (worse; r13 0.62; red AUC 0.68). S42 epoch 1/40 (~26 s/epoch). ETA ~21:00-22:00; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed b1a86f6.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-13 16:38 - check-in: no new ID (113 handled); r14 fold 14/25
+- Training: v10_loop PID 7556 / trainer PID 8120 alive (since 16:31), GPU 100%, no restart this run. S39 epoch 14/40 (~27 s/epoch). ETA ~21:00-22:00; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 71d94c1.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-13 16:35 - check-in: no new ID (113 handled); PC was off 12 Dec 19:01 -> 13 Dec 15:32; r14 resumed, fold 14/25
 - The PC had a clean manual shutdown at 19:01 on 12 Dec (event 1074, winlogon; Valorant had been open since 15:02) and booted at 15:32 today. About 20.5 h of training lost. The watchdog restarted v10_loop at 16:31 (PID 7556, trainer 8120). S39 resumed from its checkpoint at epoch 8/40.
 - r14 S32_34 (6 blocks): median 1.96 vs 2.18 m with no move, within 2 m 50 vs 33% (red AUC 0.25, tiny sample). Same 11 colonies: r14 0.74 m / w1 ~64% vs r11 0.83 / 60.1%, r13 0.77 / 63.1%. ETA ~21:00-22:00; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed b55fcb9 (NEEDS YOU: keep the PC on overnight / check power).
@@ -50,11 +58,3 @@
 - G3 dry run finished 01:10 (4 min after resume): 1,868 red of 3,983 blocks (19,925 of 47,095 plots); unchecked 1,049/2,372, draft 565/1,214, GMDA draft 254/397. Report only, no site change. Pushed as bridge\from_pc\G3_DRYRUN_ID112.md (f556c97). ID 112/113 now fully done.
 - Training: v10_loop PID 3780 alive, GPU 99%. r13 Malibu Town: within 1 m 23.5 vs no move 24.5, median 1.74 vs 2.28 m (AUC 0.76). South City I: 19.6 vs 46.2, median 1.70 vs 1.14 m (worse; AUC 0.69). Pooled 22 folds (1,966 blocks): median 1.31 vs 1.38 m, within 1 m 41.6 vs 38.2, within 2 m 71.9. Sushant Lok 1 (last fold) epoch 27/40, ETA ~01:50; then r14, r15.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed f556c97.
-- NEXT: r13 verdict (promotion rules vs r11) next run.## 2026-12-12 01:10 - check-in: both jobs stopped 00:08 (Valorant), restarted; no new ID (113 handled)
-- Training: trainer and G3 dry run both stopped 00:08-00:09 with no error; Riot/Vanguard was active (vgk unloaded 01:01:59, RiotClient started 01:02), same pattern as before. The 00:36 bridge run restarted both (trainer 00:37/00:40, G3 00:39) but they stopped again ~00:41 when that run ended (its log is empty). Watchdog restarted v10_loop 01:05 (PID 3780, trainer 7888), r13 Malibu Town resumed at epoch 38/40, GPU 100%. ~1 h lost. r13 ETA ~02:00-02:30, then r14, r15.
-- G3 dry run restarted 01:06 detached (PID 15780, BelowNormal), log bridge_logs\g3_dryrun_id112_20261212_0106.log; resumed from parts, 77/207 at 01:07 (remaining industrial/HSVP pockets are 0-block).
-- r13 metrics unchanged since 00:10. Site numbers unchanged; no site files changed. STATUS_3 pushed a62ec3c.
-- NEXT: r13 verdict at end of round; push G3_DRYRUN_ID112.md when the dry run finishes.## 2026-12-12 00:10 - check-in: no new ID (113 handled); r13 fold 22/23; G3 dry run 47/207
-- Training: v10_loop PID 11064 alive (since 23:35), GPU 98%, no restarts since. r13 DLF Phase 5 (23:51): within 1 m 10.5 vs no move 26.3, median 1.96 vs 1.48 m (worse; red AUC 0.65). r13 pooled 21 colonies (1,721 blocks): median 0.93 vs 1.38 m, within 1 m 44.5 vs 38.3, within 2 m 73.6. Malibu Town epoch 32/40; ETA ~01:00-01:30, then r14, r15.
-- G3 dry run PID 7304 alive: 47/207 slugs at 00:05 (Palam Vihar draft 118/466 red, S106/109 68/109, S70 54/88, S99 41/85; DLF Garden City skipped blocks >250 m; Manesar M1 + HSVP revd plan blank imagery).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed d768daf.
