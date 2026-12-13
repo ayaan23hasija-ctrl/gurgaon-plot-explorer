@@ -1,4 +1,8 @@
-﻿## 2026-12-13 19:37 - check-in: no new ID (113 handled); r14 fold 21/25
+﻿## 2026-12-13 20:06 - check-in: no new ID (113 handled); r14 fold 21/25
+- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), no restart this run. Valorant still open (since 17:59).
+- r14 DLF Phase 2 (140 blocks): median 1.77 vs 2.34 m with no move, within 1 m 22.1 vs 17.1 (better; r11 1.88, r13 1.79; red AUC 0.79). DLF Phase 3 (242 blocks): median 2.73 vs 2.74 m, within 1 m 9.5 vs 11.2 (no gain, same as r11/r13; red AUC 0.50). On 21 colonies: r14 0.89 m / w1 46.6% / w2 75.3%. Same 17 folds: r11 1.03 / 43.0%. DLF Phase 4 epoch 7/40. ETA ~21:30-22:30; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed d73cc08.
+- NEXT: DLF 4-5 folds; r14 verdict (vs r11) at end of round.## 2026-12-13 19:37 - check-in: no new ID (113 handled); r14 fold 21/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 100%, no restart this run. Valorant still open (since 17:59).
 - r14 DLF Phase 1 (206 blocks): median 1.56 vs 1.95 m with no move, within 1 m 29.1 vs 16.5, within 2 m 69.9 vs 52.4 (better than no move; red AUC 0.73), but slightly worse than r11 1.50 / r13 1.49 on this colony. On 19 colonies: r14 0.84 m / w1 56.9% / w2 85.8% (no move 0.98 / 47.4%). DLF Phase 2 epoch 31/40. ETA ~21:30-22:30; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed f689fa0.
@@ -54,7 +58,3 @@
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 4dcf2fe.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
 ## 2026-12-12 15:36 - check-in: no new ID (113 handled); r14 fold 4/25
-- Training: v10_loop PID 16616 alive (since 15:01), trainer PID 18492 (since 15:11), GPU 99%, no restarts since 15:11. r14 S15I epoch 37/40 at 15:35. ETA ~21:30-22:30; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 8ebb599.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-12 15:20 - check-in: POWER LOSS 03:07 (PC off until 14:50); r14 resumed, fold 4/25 restarted
