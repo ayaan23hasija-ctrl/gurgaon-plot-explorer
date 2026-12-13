@@ -1,4 +1,8 @@
-﻿## 2026-12-13 18:40 - check-in: no new ID (113 handled); r14 fold 19/25
+﻿## 2026-12-13 19:08 - check-in: no new ID (113 handled); r14 fold 20/25
+- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant still open (since 17:59).
+- r14 S9A (58 blocks): median 0.53 vs 0.71 m with no move, within 1 m 74.1 vs 70.7, within 2 m 96.6 vs 93.1 (better; red AUC 0.81). On 18 colonies: r14 0.83 m / w1 62.6% / w2 89.1% (no move 0.97 / 53.7%). DLF Phase 1 epoch 17/40 (~33 s/epoch). ETA ~21:30-22:30; then r15 (gold v20).
+- Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy). Site numbers unchanged; no site files changed. STATUS_3 pushed 01b7d18.
+- NEXT: follow r14 folds (DLF next); r14 verdict (vs r11) at end of round.## 2026-12-13 18:40 - check-in: no new ID (113 handled); r14 fold 19/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 100%, no restart this run. Valorant still open (since 17:59).
 - r14 S44 (15 blocks): median 3.31 vs 0.00 m with no move, within 1 m 6.7 vs 60.0 (much worse: moved 100% of blocks; red AUC 0.66). S45 (97 blocks): median 0.84 vs 1.38 m, within 1 m 59.8 vs 35.1 (better; r13 0.89, r11 0.87). On 17 colonies: r14 0.83 m / w1 61.9% / w2 88.6%. S9A epoch 4/40. ETA ~21:30-22:30; then r15 (gold v20).
 - Note: status3_id83.py prints only the first 6000 chars; read coverage\status3_numbers.json for the full numbers. Site numbers unchanged; no site files changed. STATUS_3 pushed 5f5e9e2.
@@ -54,7 +58,3 @@
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 705f7fa.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at the end of the round.
 ## 2026-12-12 03:07 - check-in: no new ID (113 handled); r14 fold 4/25
-- Training: v10_loop PID 3780 alive (since 01:05), trainer PID 7820 (since 01:59), GPU 97%, no restarts since 01:05. r14 Sector 10A: within 1 m 81.5 vs no move 53.1, median 0.61 vs 0.98 m (better; red AUC 0.41). S15I epoch 34/40. ETA ~08:30-09:00; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 21ef01e.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.## 2026-12-12 02:37 - check-in: no new ID (113 handled); r14 fold 3/25
-- Training: v10_loop PID 3780 alive (since 01:05), trainer PID 7820 (since 01:59), GPU 100%, no restarts since 01:05. r14 Greenwood City: within 1 m 57.6 vs no move 50.8, median 0.85 vs 0.97 m (better). Raheja Woods: 68.8 vs 71.4, median 0.71 vs 0.67 m (slightly worse; red AUC 0.87). S10A epoch 4/40. ~17 min/fold -> ETA ~08:30-09:00; then r15 (gold v20).
