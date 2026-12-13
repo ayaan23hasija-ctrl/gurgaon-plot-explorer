@@ -1,11 +1,11 @@
-﻿NEEDS YOU: power-offs keep costing training time. 12 Dec 03:07 was an unclean power loss (PC off until 14:50). 12 Dec 19:01 was a normal manual shutdown (Valorant was open), and the PC stayed off until 13 Dec 15:32, which cost about 20.5 h. Please leave the PC on overnight, and check the power supply/UPS.
+﻿NEEDS YOU: training keeps getting killed when Valorant starts or the PC is switched off. Today at 17:36 all background programs (trainer, Google Drive, Razer) were stopped together, right before Valorant started (17:58). The watchdog restarted training at 18:05, so about 30 min were lost. Earlier: the PC was shut down at 19:01 on 12 Dec and stayed off until 15:32 today (about 20.5 h lost). Please leave the PC on overnight, and if you can, close Valorant when you are done.
 
-# Status 2026-12-13 17:08 IST
+# Status 2026-12-13 18:10 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 7556, trainer PID 8120), restarted by the watchdog at 16:31. GPU 100%, still alive at 17:08. Restarts today (13 Dec): 1. The PC was shut down normally at 19:01 on 12 Dec and booted at 15:32 today. The S39 fold resumed from its checkpoint at epoch 8/40.
-- Round r14_r18_e40_red2_mv1_s5_g18 (r11 config + seed 5, gold v18): 15/25 folds done. Fold 16 (Sector 42) is at epoch 1/40 (~26 s/epoch). ETA for the whole round: ~21:00-22:00 today if the PC stays on. Then r15 (gold v20 = + Sector 52).
-- New folds: Sector 39 median 0.83 m after vs 0.58 m with no move (worse; r13 had 0.78). Sector 40 median 0.65 m vs 0.43 m with no move (worse; r13 had 0.62). Both colonies were already close before any move, so the model's moves hurt there. On the 11 colonies shared with r11, r14 was 0.74 m / within 1 m ~64% vs r11 0.83 m / 60.1%. The hard DLF colonies come later, so this is not a verdict yet.
+- Running: yes (v10_loop PID 14852, trainer PID 17544), restarted by the watchdog at 18:05. GPU 100%. Restarts today (13 Dec): 2 (16:31 after the shutdown; 18:05 after programs were stopped at 17:36, around the Valorant start). Fold S44 resumed from its checkpoint at epoch 29/40.
+- Round r14_r18_e40_red2_mv1_s5_g18 (r11 config + seed 5, gold v18): 16/25 folds done. Fold 17 (Sector 44) is at epoch 29/40 (~27 s/epoch). ETA for the whole round: ~21:30-22:30 today if the PC stays on. Then r15 (gold v20 = + Sector 52).
+- New fold: Sector 42 median 1.13 m after vs 1.42 m with no move, within 1 m 42.9% vs 38.1%, within 2 m 78.6% vs 57.1% (better; red AUC 0.76). On the 15 colonies done so far, r14 is 0.74 m / within 1 m 63.1% / within 2 m 89.5% (r13 on its 14 shared colonies: 0.77 m / 62.4%; r11 on 12: 0.83 m / 59.1%). The hard DLF colonies come later, so this is not a verdict yet.
 - Last 5 rounds (median / within 1 m / promoted): r10 1.42 m / 32.3% no; r11 1.35 m / 38.6% YES (10 Dec 20:22); r12 1.32 m / 34.7% no; r13 1.37 m / 40.8% no; r14 running.
 
 ## 2. ACCURACY
@@ -18,4 +18,4 @@
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not re-run (no PC site changes).
 - Pushed today (13 Dec): STATUS_3 only, every 30 min (PC was off 19:01 yesterday to 15:32 today).
-- Next push planned: STATUS_3 every 30 min. r14 verdict ~21:00-22:00.
+- Next push planned: STATUS_3 every 30 min. r14 verdict ~21:30-22:30.
