@@ -1,4 +1,9 @@
-﻿## 2026-12-13 17:08 - check-in: no new ID (113 handled); r14 fold 16/25
+﻿## 2026-12-13 18:10 - check-in: no new ID (113 handled); r14 fold 17/25; trainer stopped 17:36, watchdog restarted 18:05
+- Training: v10_loop PID 7556 / trainer 8120 stopped ~17:36 during S44 epoch 29 (Google Drive and Razer services were stopped at the same time; Valorant/vgk started 17:37-17:59). The watchdog restarted it at 18:05 (PID 14852, trainer 17544) and S44 resumed at epoch 29. GPU 100%. ~30 min lost.
+- r14 S42: median 1.13 vs 1.42 m with no move, within 1 m 42.9 vs 38.1, within 2 m 78.6 vs 57.1 (better; red AUC 0.76). On the 15 colonies so far, r14 is 0.74 m / w1 63.1% (r13 0.77 / 62.4% on 14; r11 0.83 / 59.1% on 12). ETA ~21:30-22:30; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 1795752 (NEEDS YOU: Valorant / power-offs kill training).
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-13 17:08 - check-in: no new ID (113 handled); r14 fold 16/25
 - Training: v10_loop PID 7556 / trainer PID 8120 alive (since 16:31), GPU 100%, no restart this run. r14 S39: median 0.83 vs 0.58 m no move, within 1 m 67.7 vs 72.6 (worse; r13 0.78; red AUC 0.79). S40: median 0.65 vs 0.43 m, within 1 m 69.6 vs 80.4 (worse; r13 0.62; red AUC 0.68). S42 epoch 1/40 (~26 s/epoch). ETA ~21:00-22:00; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed b1a86f6.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
@@ -53,8 +58,3 @@
 ## 2026-12-12 02:10 - check-in: r13 FINISHED, NOT PROMOTED; r14 started 01:59
 - r13 done 01:59. Not promoted (head-gated, 22 colonies shared with r11): median 1.37 vs r11 1.35 m, within 1 m 37.2 vs 38.6% (no move 34.9); no colony worse by >0.3 m. Sushant Lok 1 (last fold): within 1 m 34.9 vs no move 29.5, median 1.37 vs 1.82 m (better; red AUC 0.71). All 24 colonies: median 1.37 vs 1.44 m, within 1 m 40.8 vs 37.1, within 2 m 71.2.
 - Training: v10_loop PID 3780 alive, trainer PID 7820 on r14_r18_e40_red2_mv1_s5_g18 (gold v18, 25 folds), GWC epoch 14/40 at 02:06, GPU 99%. ETA ~07:00-08:00; then r15 (gold v20). r11 stays best.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 22096c5.
-- NEXT: follow r14 folds; r14 verdict at end of round.## 2026-12-12 01:40 - check-in: G3 dry run (ID 112 step 2) DONE and pushed; r13 on last fold
-- G3 dry run finished 01:10 (4 min after resume): 1,868 red of 3,983 blocks (19,925 of 47,095 plots); unchecked 1,049/2,372, draft 565/1,214, GMDA draft 254/397. Report only, no site change. Pushed as bridge\from_pc\G3_DRYRUN_ID112.md (f556c97). ID 112/113 now fully done.
-- Training: v10_loop PID 3780 alive, GPU 99%. r13 Malibu Town: within 1 m 23.5 vs no move 24.5, median 1.74 vs 2.28 m (AUC 0.76). South City I: 19.6 vs 46.2, median 1.70 vs 1.14 m (worse; AUC 0.69). Pooled 22 folds (1,966 blocks): median 1.31 vs 1.38 m, within 1 m 41.6 vs 38.2, within 2 m 71.9. Sushant Lok 1 (last fold) epoch 27/40, ETA ~01:50; then r14, r15.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed f556c97.
