@@ -1,4 +1,9 @@
-﻿## 2026-12-13 18:10 - check-in: no new ID (113 handled); r14 fold 17/25; trainer stopped 17:36, watchdog restarted 18:05
+﻿## 2026-12-13 18:40 - check-in: no new ID (113 handled); r14 fold 19/25
+- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 100%, no restart this run. Valorant still open (since 17:59).
+- r14 S44 (15 blocks): median 3.31 vs 0.00 m with no move, within 1 m 6.7 vs 60.0 (much worse: moved 100% of blocks; red AUC 0.66). S45 (97 blocks): median 0.84 vs 1.38 m, within 1 m 59.8 vs 35.1 (better; r13 0.89, r11 0.87). On 17 colonies: r14 0.83 m / w1 61.9% / w2 88.6%. S9A epoch 4/40. ETA ~21:30-22:30; then r15 (gold v20).
+- Note: status3_id83.py prints only the first 6000 chars; read coverage\status3_numbers.json for the full numbers. Site numbers unchanged; no site files changed. STATUS_3 pushed 5f5e9e2.
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-13 18:10 - check-in: no new ID (113 handled); r14 fold 17/25; trainer stopped 17:36, watchdog restarted 18:05
 - Training: v10_loop PID 7556 / trainer 8120 stopped ~17:36 during S44 epoch 29 (Google Drive and Razer services were stopped at the same time; Valorant/vgk started 17:37-17:59). The watchdog restarted it at 18:05 (PID 14852, trainer 17544) and S44 resumed at epoch 29. GPU 100%. ~30 min lost.
 - r14 S42: median 1.13 vs 1.42 m with no move, within 1 m 42.9 vs 38.1, within 2 m 78.6 vs 57.1 (better; red AUC 0.76). On the 15 colonies so far, r14 is 0.74 m / w1 63.1% (r13 0.77 / 62.4% on 14; r11 0.83 / 59.1% on 12). ETA ~21:30-22:30; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 1795752 (NEEDS YOU: Valorant / power-offs kill training).
@@ -53,8 +58,3 @@
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 21ef01e.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.## 2026-12-12 02:37 - check-in: no new ID (113 handled); r14 fold 3/25
 - Training: v10_loop PID 3780 alive (since 01:05), trainer PID 7820 (since 01:59), GPU 100%, no restarts since 01:05. r14 Greenwood City: within 1 m 57.6 vs no move 50.8, median 0.85 vs 0.97 m (better). Raheja Woods: 68.8 vs 71.4, median 0.71 vs 0.67 m (slightly worse; red AUC 0.87). S10A epoch 4/40. ~17 min/fold -> ETA ~08:30-09:00; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed e6b8563.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-12 02:10 - check-in: r13 FINISHED, NOT PROMOTED; r14 started 01:59
-- r13 done 01:59. Not promoted (head-gated, 22 colonies shared with r11): median 1.37 vs r11 1.35 m, within 1 m 37.2 vs 38.6% (no move 34.9); no colony worse by >0.3 m. Sushant Lok 1 (last fold): within 1 m 34.9 vs no move 29.5, median 1.37 vs 1.82 m (better; red AUC 0.71). All 24 colonies: median 1.37 vs 1.44 m, within 1 m 40.8 vs 37.1, within 2 m 71.2.
-- Training: v10_loop PID 3780 alive, trainer PID 7820 on r14_r18_e40_red2_mv1_s5_g18 (gold v18, 25 folds), GWC epoch 14/40 at 02:06, GPU 99%. ETA ~07:00-08:00; then r15 (gold v20). r11 stays best.
