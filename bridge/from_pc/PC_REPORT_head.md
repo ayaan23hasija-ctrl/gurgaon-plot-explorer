@@ -1,4 +1,9 @@
-﻿## 2026-12-13 22:08 - check-in: no new ID (113 handled); r14 LOCO DONE, passes promotion vs r11; final model training
+﻿## 2026-12-13 22:38 - check-in: no new ID (113 handled); r14 NOT PROMOTED; r15 started
+- Training: v10_loop PID 14852 alive (since 18:05); r14 final model done 22:24; r15_r18_e40_red2_mv1_s6_g20 (gold v20, seed 6) trainer PID 18956 started 22:24, fold 1 Greenwood City epoch 19/40, GPU 100%. No restart this run. Valorant still open.
+- promotion_log: r14 not promoted [mvgated] median 1.29 vs 1.35, within1 38.5 vs 38.6 (fails >= rule by 0.1), worse>0.3m none. My verdict_r14_vs_r11.py used r11 gated w1 36.9 (wrong baseline); the loop check is official. Best stays r11.
+- No re-placement, no site change. STATUS_3 pushed 920e4c1.
+- NEXT: follow r15 folds; r15 verdict ~04:30-05:30 14 Dec; if promoted, dry run then re-place + smoke test + push. Fix verdict script baseline to match the loop (use best.json numbers).
+## 2026-12-13 22:08 - check-in: no new ID (113 handled); r14 LOCO DONE, passes promotion vs r11; final model training
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant open (since 21:20). All 25 folds done 22:01; final all-colony model epoch 8/40 (~22:25), then r15 (gold v20).
 - Last fold Sushant Lok 1 (275 blocks): median 1.28 vs 1.82 m no move, within 1 m 38.6 vs 29.5 (red AUC 0.71). Round SUMMARY: within 1 m 43.7 -> 47.0 ungated (44.5 gated), within 2 m 73.0 -> 76.3, red recall@20 37.0.
 - r14 verdict (tools\verdict_r14_vs_r11.py, 22 shared colonies): raw median 1.28 vs 1.35 m, within 1 m 40.5 vs 38.6, within 2 m 70.5 vs 70.2; gated 1.29 vs 1.35 m, 38.5 vs 36.9; no colony worse by > 0.3 m -> PROMOTE expected when the loop finishes the final model. Still worse than no move in S44 (3.31 vs 0.00 m), DLF 4/5, S39, S40.
@@ -53,8 +58,3 @@
 ## 2026-12-13 16:35 - check-in: no new ID (113 handled); PC was off 12 Dec 19:01 -> 13 Dec 15:32; r14 resumed, fold 14/25
 - The PC had a clean manual shutdown at 19:01 on 12 Dec (event 1074, winlogon; Valorant had been open since 15:02) and booted at 15:32 today. About 20.5 h of training lost. The watchdog restarted v10_loop at 16:31 (PID 7556, trainer 8120). S39 resumed from its checkpoint at epoch 8/40.
 - r14 S32_34 (6 blocks): median 1.96 vs 2.18 m with no move, within 2 m 50 vs 33% (red AUC 0.25, tiny sample). Same 11 colonies: r14 0.74 m / w1 ~64% vs r11 0.83 / 60.1%, r13 0.77 / 63.1%. ETA ~21:00-22:00; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed b55fcb9 (NEEDS YOU: keep the PC on overnight / check power).
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-12 18:38 - check-in: no new ID (113 handled); r14 fold 13/25
-- Training: v10_loop PID 18208 / trainer PID 15624 alive (since 17:05), GPU 99%, no restart this run. r14 S31_32A: within 1 m 65.4 vs no move 46.2, median 0.70 vs 1.02 m (better; red AUC 0.62). Same 11 colonies: r14 median 0.74 / w1 64.0% vs r11 0.83 / 60.1%, r13 0.77 / 63.1%. S32_34 epoch 14/40 (~48 s/epoch). ETA ~22:30-23:30; then r15 (gold v20). Valorant still open since 15:02.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 6a51137.
