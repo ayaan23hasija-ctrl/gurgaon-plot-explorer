@@ -1,4 +1,8 @@
-﻿## 2026-12-13 23:08 - check-in: no new ID (113 handled); r15 fold 2/27
+﻿## 2026-12-13 23:38 - check-in: no new ID (113 handled); r15 fold 3/27
+- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 99%, no restart this run. Valorant open (since 21:20).
+- r15 Rosewood City (77 blocks): mvgated median 0.81 vs 0.67 m no move, within 1 m 62.3 vs 71.4 (worse; r11 0.68, r14 0.67; red AUC 0.81). Sector 10A epoch 39/40. Round ETA ~05:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 973aa85. Note: plain `python` lacks numpy; use venv\Scripts\python.exe for status3_id83.py.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.## 2026-12-13 23:08 - check-in: no new ID (113 handled); r15 fold 2/27
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant open (since 21:20).
 - r15 Greenwood City (59 blocks): mvgated median 1.02 vs 0.97 m no move, within 1 m 45.8 vs 50.8 (slightly worse; r11 was 1.31; red AUC 0.64). Rosewood City epoch 28/40 (~37 s/epoch). Round ETA ~05:00-06:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 46bb85b.
@@ -54,7 +58,3 @@
 ## 2026-12-13 17:08 - check-in: no new ID (113 handled); r14 fold 16/25
 - Training: v10_loop PID 7556 / trainer PID 8120 alive (since 16:31), GPU 100%, no restart this run. r14 S39: median 0.83 vs 0.58 m no move, within 1 m 67.7 vs 72.6 (worse; r13 0.78; red AUC 0.79). S40: median 0.65 vs 0.43 m, within 1 m 69.6 vs 80.4 (worse; r13 0.62; red AUC 0.68). S42 epoch 1/40 (~26 s/epoch). ETA ~21:00-22:00; then r15 (gold v20).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed b1a86f6.
-- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
-## 2026-12-13 16:38 - check-in: no new ID (113 handled); r14 fold 14/25
-- Training: v10_loop PID 7556 / trainer PID 8120 alive (since 16:31), GPU 100%, no restart this run. S39 epoch 14/40 (~27 s/epoch). ETA ~21:00-22:00; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 71d94c1.
