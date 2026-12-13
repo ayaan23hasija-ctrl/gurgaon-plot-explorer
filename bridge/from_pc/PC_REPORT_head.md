@@ -1,4 +1,9 @@
-﻿## 2026-12-14 02:36 - check-in: no new ID (113 handled); r15 fold 12/27
+﻿## 2026-12-14 03:06 - check-in: no new ID (113 handled); r15 fold 14/27
+- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run.
+- r15 Sector 32-33-34 (6 blocks): mvgated 1.95 vs 2.18 m no move, within 1 m 0. Sector 39 (62 blocks): 0.82 vs 0.58 m no move, within 1 m 58.1 vs 72.6 (worse; red AUC 0.79). Sector 40 epoch 19/40. Round ETA ~05:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 5df1e1f.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
+## 2026-12-14 02:36 - check-in: no new ID (113 handled); r15 fold 12/27
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run.
 - r15 Sector 31-32A (52 blocks): mvgated median 0.91 vs 1.02 m no move, within 1 m 59.6 vs 46.2 (better; red AUC 0.66). Sector 32-33-34 epoch 32/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 7afb880.
@@ -53,8 +58,3 @@
 - NEXT: r14 verdict (vs r11) next run; if promoted, re-place unchecked/draft colonies + smoke test + push.
 ## 2026-12-13 21:06 - check-in: no new ID (113 handled); r14 fold 24/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 49% at check, no restart this run. Valorant still open (since 17:59).
-- r14 DLF Phase 5 (38 blocks): median 1.91 vs 1.48 m with no move, within 1 m 15.8 vs 26.3 (worse; moved 97%; red AUC 0.70). On 23 colonies: r14 1.09 m / w1 44.6% / w2 73.6% (no move 1.38 / 38.3%). Same 19 folds: r14 1.10 vs r11 1.14 m, none worse by >0.3 m; same 21: r14 1.06 vs r13 1.07. Malibu Town epoch 22/40. ETA ~22:00-22:45; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 7bab7c0.
-- NEXT: last fold; r14 verdict (vs r11) at end of round.
-## 2026-12-13 20:36 - check-in: no new ID (113 handled); r14 fold 23/25
-- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 99%, no restart this run. Valorant still open (since 17:59).
