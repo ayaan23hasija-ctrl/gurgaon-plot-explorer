@@ -1,4 +1,9 @@
-﻿## 2026-12-14 03:06 - check-in: no new ID (113 handled); r15 fold 14/27
+﻿## 2026-12-14 03:36 - check-in: no new ID (113 handled); r15 fold 16/27
+- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 99%, no restart this run. Valorant restarted 03:25; epochs slowed 26 s -> 37 s.
+- r15 Sector 40 (56 blocks): mvgated 0.71 vs 0.43 m no move, within 1 m 67.9 vs 80.4 (worse). Sector 42 (42 blocks): 1.26 vs 1.42 m, within 1 m 38.1 vs 38.1, within 2 m 76.2 vs 57.1 (better; red AUC 0.78). Sector 44 epoch 1/40. Round ETA ~05:00-06:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 65fc74e.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
+## 2026-12-14 03:06 - check-in: no new ID (113 handled); r15 fold 14/27
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run.
 - r15 Sector 32-33-34 (6 blocks): mvgated 1.95 vs 2.18 m no move, within 1 m 0. Sector 39 (62 blocks): 0.82 vs 0.58 m no move, within 1 m 58.1 vs 72.6 (worse; red AUC 0.79). Sector 40 epoch 19/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 5df1e1f.
@@ -53,8 +58,3 @@
 - NEXT: confirm PROMOTED line in models_v10\promotion_log.txt; then re-placement DRY RUN (gated r14, unchecked/draft/GMDA-draft, not rough fill, per slug) before any site change; then re-place + smoke test + push.
 ## 2026-12-13 21:36 - check-in: no new ID (113 handled); r14 fold 25/25
 - Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 97%, no restart this run. Valorant restarted 21:20 (training survived).
-- r14 Malibu Town (102 blocks): median 1.70 vs 2.28 m with no move, within 2 m 54.9 vs 42.2 (better), within 1 m 22.6 vs 24.5 (r11 1.88, r13 1.74; red AUC 0.73). On 24 colonies: r14 1.09 m / w1 43.4% / w2 72.6% (no move 1.42 / 37.6%); no colony worse than r11 by >0.3 m. South City 1 (last fold) epoch 34/40; round ends ~21:45; then r15 (gold v20).
-- Site numbers unchanged; no site files changed. STATUS_3 pushed ed7299d.
-- NEXT: r14 verdict (vs r11) next run; if promoted, re-place unchecked/draft colonies + smoke test + push.
-## 2026-12-13 21:06 - check-in: no new ID (113 handled); r14 fold 24/25
-- Training: v10_loop PID 14852 / trainer 17544 alive (since 18:05), GPU 49% at check, no restart this run. Valorant still open (since 17:59).
