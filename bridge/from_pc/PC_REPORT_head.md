@@ -1,4 +1,9 @@
-﻿## 2026-12-12 18:38 - check-in: no new ID (113 handled); r14 fold 13/25
+﻿## 2026-12-13 16:35 - check-in: no new ID (113 handled); PC was off 12 Dec 19:01 -> 13 Dec 15:32; r14 resumed, fold 14/25
+- The PC had a clean manual shutdown at 19:01 on 12 Dec (event 1074, winlogon; Valorant had been open since 15:02) and booted at 15:32 today. About 20.5 h of training lost. The watchdog restarted v10_loop at 16:31 (PID 7556, trainer 8120). S39 resumed from its checkpoint at epoch 8/40.
+- r14 S32_34 (6 blocks): median 1.96 vs 2.18 m with no move, within 2 m 50 vs 33% (red AUC 0.25, tiny sample). Same 11 colonies: r14 0.74 m / w1 ~64% vs r11 0.83 / 60.1%, r13 0.77 / 63.1%. ETA ~21:00-22:00; then r15 (gold v20).
+- Site numbers unchanged; no site files changed. STATUS_3 pushed b55fcb9 (NEEDS YOU: keep the PC on overnight / check power).
+- NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
+## 2026-12-12 18:38 - check-in: no new ID (113 handled); r14 fold 13/25
 - Training: v10_loop PID 18208 / trainer PID 15624 alive (since 17:05), GPU 99%, no restart this run. r14 S31_32A: within 1 m 65.4 vs no move 46.2, median 0.70 vs 1.02 m (better; red AUC 0.62). Same 11 colonies: r14 median 0.74 / w1 64.0% vs r11 0.83 / 60.1%, r13 0.77 / 63.1%. S32_34 epoch 14/40 (~48 s/epoch). ETA ~22:30-23:30; then r15 (gold v20). Valorant still open since 15:02.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 6a51137.
 - NEXT: follow r14 folds; r14 verdict (vs r11) at end of round.
@@ -53,8 +58,3 @@
 - Training: v10_loop PID 11064 alive (since 23:35), GPU 98%, no restarts since. r13 DLF Phase 5 (23:51): within 1 m 10.5 vs no move 26.3, median 1.96 vs 1.48 m (worse; red AUC 0.65). r13 pooled 21 colonies (1,721 blocks): median 0.93 vs 1.38 m, within 1 m 44.5 vs 38.3, within 2 m 73.6. Malibu Town epoch 32/40; ETA ~01:00-01:30, then r14, r15.
 - G3 dry run PID 7304 alive: 47/207 slugs at 00:05 (Palam Vihar draft 118/466 red, S106/109 68/109, S70 54/88, S99 41/85; DLF Garden City skipped blocks >250 m; Manesar M1 + HSVP revd plan blank imagery).
 - Site numbers unchanged; no site files changed. STATUS_3 pushed d768daf.
-- NEXT: r13 verdict at end of round; push G3_DRYRUN_ID112.md when the dry run finishes.
-## 2026-12-11 23:45 - check-in: trainer died 23:10 (restarted), G3 dry run restarted detached
-- Training: the trainer stopped at 23:10:12 with no error, the same second the 23:05 bridge session exited (likely killed with that session's process tree). Watchdog restarted v10_loop 23:35 (PID 11064); r13 DLF Phase 5 resumed from epoch 7 (~25 min lost). GPU 99%. r13 DLF Phase 4 (23:06): within 1 m 25.2 vs no move 29.7, median 1.86 vs 1.83 m (worse; red AUC 0.65). ETA ~02:00-03:00; then r14, r15.
-- ID 112 step 2 G3 dry run: the 23:05 session's run was cut off after 2 slugs (GMDA draft S52: 24/24 red; S10: 1/44 red). Restarted 23:45 detached with Start-Process (PID 7304, BelowNormal, CPU only, r11 head, thr logit 1.1), log bridge_logs\g3_dryrun_id112_20261211_2345.log; 207 slugs (130 GMDA draft, 40 unchecked, 37 draft; 64 rough-fill slugs excluded). A WMI-launched attempt at 23:40 got a Ctrl+C right away.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed b722514.
