@@ -1,23 +1,23 @@
-﻿NEEDS YOU: training keeps getting killed when Valorant starts or the PC is switched off (17:36 13 Dec: ~30 min lost; 12-13 Dec shutdown: ~20.5 h lost). Valorant was started again at 03:25 and is still open; training is alive but epochs slowed from ~26 s to ~37 s. Please leave the PC on, and close Valorant when you are done if you can.
+﻿NEEDS YOU: the PC was switched off again at 04:46 today (a normal shutdown, 6 minutes after Valorant closed) and was off until 15:07. About 11 h of training were lost. It is the third shutdown in 3 days. Please leave the PC on overnight, or tell me if these shutdowns are planned.
 
-# Status 2026-12-14 04:36 IST
+# Status 2026-12-14 15:55 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 14852, since 18:05 13 Dec; r15 trainer PID 18956, since 22:24). GPU 100% at check. Restarts today (14 Dec): 0. (13 Dec: 2 - 16:31 after the shutdown; 18:05 after programs were stopped at 17:36.)
-- Round r15_r18_e40_red2_mv1_s6_g20 (r11 config + seed 6, gold v20 = + Sector 52): fold 17/27 (Sector 52), epoch 21/40, ~36 s/epoch.
-- Newest fold result: Sector 45 (97 blocks): median 0.96 m (no move 1.38), within 1 m 50.5% (no move 35.1%), within 2 m 90.7% (no move 84.5%) - better; bad blocks caught 40% (top 20%).
-- r15 so far (17 colonies, 947 blocks, move gate on, block-weighted): median 0.91 m (no move 0.98), within 1 m 53.4% (no move 52.7%), within 2 m 87.6% (no move 85.7%), bad blocks caught 43% (top 20%). Worse than no move in: Sector 44, 39, 40, 23, Rosewood City, Greenwood City (Sector 27 & 28 equal).
-- Whole round ETA now about 09:00-10:00 on 14 Dec (10 folds + final model left; slower while Valorant runs).
-- Last 5 rounds (median / within 1 m, move gate on / promoted): r11 1.35 m / 38.6% YES (10 Dec); r12 1.32 m / 33.8% no; r13 1.37 m / 37.2% no; r14 1.29 m / 38.5% NO (13 Dec 22:24); r15 running.
+- Running: yes (v10_loop PID 16804, trainer PID 15644, since 15:46 today). The GPU was at 0% while the model loaded, and training then resumed. Restarts today: 1. The PC was switched off at 04:46 (normal Windows shutdown, event 1074) and came back on at 15:07. The watchdog restarted training at 15:46, and Sector 55-56 resumed at epoch 3/40.
+- Round r15_r18_e40_red2_mv1_s6_g20 (r11 config + seed 6, gold v20 = + Sector 52): fold 18/27 (Sector 55-56), epoch 3/40, ~27 s/epoch.
+- Newest fold result: Sector 52 (50 blocks): median 0.97 m (no move 0.00), within 1 m 52% (no move 88%). This is worse than no move: the model moved 82% of blocks that were mostly already right. Bad blocks caught: 60% (top 20%).
+- r15 so far (18 colonies, 997 blocks, move gate on, block-weighted): median 0.94 m (no move 0.98), within 1 m 53.4% (no move 54.5%), within 2 m 87.6% (no move 86.0%), bad blocks caught 44% (top 20%).
+- Whole round ETA about 19:30-20:30 today (9 folds + final model left).
+- Last 5 rounds (median / within 1 m, move gate on / promoted): r11 1.35 m / 38.6% YES (10 Dec); r12 1.32 m / 33.8% no; r13 1.37 m / 37.2% no; r14 1.29 m / 38.5% no (13 Dec 22:24); r15 running.
 
 ## 2. ACCURACY
 - Best model: still r11 (promoted 10 Dec 20:22). Median error 1.35 m, within 1 m 38.6%, within 2 m 70.2%, bad blocks caught 31% (top 20%). Counts right: not measured (the model only moves blocks).
-- Change vs previous best: none yet. r14 missed promotion only on "within 1 m higher or equal" (38.5% vs 38.6%). r15 cannot be judged until all folds finish (the remaining DLF phases and South City 1 are the hard colonies, so its part-round numbers above will get worse).
+- Change vs previous best: none yet. r15 cannot be judged until all folds finish. The folds still to run (DLF phases, South City 1, Malibu Town) are the hard ones, so the r15 numbers will get worse.
 - Site plots: checked 28,685, unchecked 34,010, draft 60,895 (incl. rough fill), GMDA draft 3,202 (total 126,792). Plots with a number: 58,782 of 126,792. Areas with outlines: 62 of 346.
-- Honest note: numbers come only from gold colonies (leave-one-out). The model still makes some colonies worse than no move (Sector 44, 39, 40, DLF Phase 4 and 5). Colonies with no gold nearby and empty plots are not measured.
+- Honest note: these numbers come only from gold colonies (leave-one-out). The model still makes some colonies worse than not moving anything (Sector 52, 44, 39, 40, DLF Phase 4 and 5). Colonies with no gold nearby and empty plots are not measured.
 
 ## 3. GITHUB
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not run again (the PC changed no site files).
-- Pushed today (14 Dec): STATUS_3 only (00:08 to 04:36, every 30 min).
-- Next push planned: re-placement only if r15 is PROMOTED (verdict about 09:00-10:00). STATUS_3 every 30 min.
+- Pushed today (14 Dec): STATUS_3 only (00:08 to 04:36, then this run).
+- Next push planned: re-placement only if r15 is PROMOTED (verdict about 19:30-20:30). STATUS_3 every 30 min.
