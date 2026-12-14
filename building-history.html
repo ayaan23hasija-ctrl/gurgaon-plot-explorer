@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gurgaon · Plot explorer</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+html,body{height:100%;margin:0}
+body{font:13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2328}
+#map{position:absolute;inset:0;background:#222}
+.panel{position:absolute;z-index:1000;top:12px;left:44px;width:190px;max-height:calc(100% - 24px);overflow:auto;background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.25);padding:12px 12px 10px}
+.panel.min .body{display:none}
+.hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.hd h1{font-size:15px;margin:0;font-weight:700}
+.hd button{width:26px;height:26px;border:0;border-radius:6px;background:#eee;font-size:18px;line-height:1;cursor:pointer}
+select,input[type=text]{width:100%;box-sizing:border-box;height:32px;margin:0 0 8px;padding:0 8px;border:1px solid #c9ccd1;border-radius:6px;font:inherit;background:#fff}
+.sz{border-top:1px solid #e5e7eb;margin-top:6px;padding-top:10px}
+.szh{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}.szh b{font-size:13px}.szh select{width:72px;margin:0}
+.lbl{font-size:11px;color:#57606a;margin-top:6px}
+input[type=range]{width:100%;margin:2px 0;accent-color:#1f6feb}
+.btn{border:1px solid #d0d7de;background:#f6f8fa;border-radius:6px;padding:4px 8px;font:inherit;cursor:pointer;margin-top:6px}
+details{border-top:1px solid #e5e7eb;margin-top:10px;padding-top:8px}summary{cursor:pointer}
+details label{display:flex;gap:6px;align-items:center;margin:6px 0}
+.cnt{font-size:11px;color:#57606a;margin-top:8px}
+.note{font-size:11px;color:#57606a;margin-top:4px}
+.load{position:absolute;z-index:1001;left:50%;top:12px;transform:translateX(-50%);background:#fff;padding:6px 12px;border-radius:16px;box-shadow:0 1px 6px rgba(0,0,0,.25);display:none}
+.leaflet-popup-content{font:13px/1.45 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;min-width:190px}
+.pp h3{margin:0 0 6px;font-size:15px}.pp table{border-collapse:collapse;width:100%}.pp td{padding:2px 0;vertical-align:top}.pp td:last-child{text-align:right;padding-left:10px}
+.pp .n{color:#6e7781;font-size:11px;margin-top:6px}
+@media(max-width:600px){.panel{left:10px;top:auto;bottom:10px;width:calc(100% - 44px);max-height:55%}}
+.comlbl{background:rgba(110,30,150,.9)!important}.arealbl{background:rgba(31,111,235,.95)!important;font-size:12px!important}
+.leg{font-size:11px;color:#57606a;margin:-2px 0 8px;display:none}.leg i{display:inline-block;width:10px;height:10px;border:2px solid;border-radius:2px;margin:0 3px -2px 6px}.leg i:first-child{margin-left:0}
+.aptlbl{background:rgba(0,40,140,.85);color:#fff;border-radius:3px;font-size:11px;font-weight:600;padding:1px 5px;white-space:nowrap;transform:translate(-50%,-50%);width:auto!important;height:auto!important;pointer-events:none}
+.seg{display:flex;margin:0 0 8px;border:1px solid #c9ccd1;border-radius:6px;overflow:hidden}.seg button{flex:1;border:0;background:#fff;padding:6px 0;font:inherit;cursor:pointer}.seg button.on{background:#1f6feb;color:#fff}
+.chips2{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 8px}.chips2 button{border:1px solid #c9ccd1;background:#fff;border-radius:12px;padding:3px 8px;font:12px inherit;cursor:pointer}.chips2 button.on{background:#e7f0ff;border-color:#1f6feb;color:#0a4dbd}
+.albl{background:rgba(0,70,200,.85);color:#fff;border-radius:3px;font-size:11px;font-weight:600;padding:1px 6px;white-space:nowrap;transform:translate(-50%,-50%);width:auto!important;height:auto!important;pointer-events:none}.albl.acom{background:rgba(120,40,160,.85)}
+.rlbl{color:#fff;font:800 14px/1.1 system-ui,-apple-system,sans-serif;letter-spacing:.2px;text-shadow:0 0 2px #000,0 0 4px #000,0 1px 3px #000;white-space:nowrap;pointer-events:none}
+.pu{font:inherit;font-size:12px;border:1px solid #ccc;border-radius:6px;padding:1px 2px;margin-left:4px;background:#fff}
+.arin{display:flex;gap:6px;align-items:center;margin:6px 0}.arin input{width:100%;min-width:0;padding:7px 8px;border:1px solid #ccc;border-radius:8px;font:inherit}.arin span{color:#666;font-size:12px}
+.roadsref{filter:grayscale(1) brightness(1.15) contrast(.9)}
+
+/* Explorer visual refresh — no changes to map data or application logic. */
+:root{--ink:#18283b;--muted:#64748b;--line:#e1e7ef;--accent:#235ed8;--soft:#f5f7fb}
+body{font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink)}
+.panel{box-sizing:border-box;left:56px;top:16px;width:304px;max-height:calc(100% - 42px);padding:16px;background:#fff;border:1px solid rgba(24,40,59,.12);border-radius:16px;box-shadow:0 10px 36px rgba(10,23,40,.24);scrollbar-width:thin;overscroll-behavior:contain}
+.hd{gap:10px;align-items:center;margin:0 0 16px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-mark{display:grid;place-items:center;width:38px;height:38px;flex:none;border-radius:11px;background:var(--accent);color:white}
+.brand h2{font-size:17px!important;line-height:1.2;letter-spacing:-.45px;font-weight:750!important}
+.brand small{display:block;margin-top:3px;color:var(--muted);font-size:10px;letter-spacing:.025em}
+.hd button{flex:none;width:32px;height:32px;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:9px;font-size:21px}
+.panel.min .hd{margin-bottom:0}
+select,input[type=text]{height:41px;border-color:var(--line);border-radius:9px;padding:0 10px;margin-bottom:10px;font-size:13px;color:var(--ink)}
+#q{padding-left:36px;background:#f6f8fb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%2364748b' stroke-width='1.7' stroke-linecap='round' viewBox='0 0 24 24'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m16 16 4 4'/%3E%3C/svg%3E") no-repeat 10px center}
+#q::placeholder{color:#65758a}
+.section-label{display:block;margin:12px 0 6px;font-size:10px;font-weight:750;color:var(--muted);letter-spacing:.09em;text-transform:uppercase}
+.seg{padding:3px;gap:3px;border-color:var(--line);border-radius:10px;background:var(--soft);margin-bottom:10px}
+.seg button{background:transparent;padding:9px 2px;border-radius:7px;font-size:12px;font-weight:650;color:var(--muted)}
+.seg button.on{background:var(--accent);color:#fff;box-shadow:0 2px 5px #235ed82b}
+.chips2{gap:6px;margin:8px 0 11px}.chips2 button{font-family:inherit;font-size:12px;padding:6px 10px;border-color:var(--line);border-radius:20px;color:var(--ink)}.chips2 button.on{background:#eaf1ff;border-color:#acc5fa;color:#2054b9}
+.sz{margin-top:8px;padding-top:13px;border-color:var(--line)}.szh b{font-size:13px}.szh select{width:83px;height:33px;font-size:12px}
+.arin{gap:8px}.arin input{box-sizing:border-box;height:39px;border-color:var(--line);color:var(--ink);background:white;font-size:13px}
+.lbl,.note{color:var(--muted);font-size:11px}.btn{padding:7px 11px;background:var(--soft);border-color:var(--line);border-radius:8px;color:var(--ink);font-weight:600}
+details{border-color:var(--line);padding-top:12px;margin-top:12px}summary{font-weight:650;font-size:13px}details label{gap:8px;margin:9px 0;font-size:12px}details input{accent-color:var(--accent);width:15px;height:15px}
+.cnt{margin-top:13px;padding:10px 11px;background:#eff5ff;border:1px solid #e0eaff;border-radius:9px;font-size:12px;font-weight:650;color:#2556b2}
+.map-key{display:flex;gap:5px 11px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:10px;line-height:1.4}
+.map-key span{display:inline-flex;align-items:center;gap:5px}.map-key i{width:9px;height:9px;border:1.5px solid;border-radius:2px}.map-key .plot{border-color:#8796a4}.map-key .soc{border-color:#2f7bff}.map-key .commercial{border-color:#a56ad1}.map-key .unchecked{border-color:#ff6b6b}
+.load{top:16px;max-width:calc(100% - 28px);box-sizing:border-box;text-align:center;font-size:12px;font-weight:600;border:1px solid var(--line);padding:9px 14px}
+.leaflet-bar{border:0!important;box-shadow:0 3px 14px #0003!important;border-radius:9px!important;overflow:hidden}.leaflet-bar a{width:32px!important;height:34px!important;line-height:34px!important;color:var(--ink)}
+.leaflet-popup-content-wrapper{border-radius:15px;box-shadow:0 8px 28px #0003}.leaflet-popup-content{margin:17px 19px;min-width:205px;max-width:calc(100vw - 90px);color:var(--ink)}.pp h3{font-size:17px;line-height:1.3;margin:0 0 10px;padding-right:8px}.pp td{padding:6px 0;border-bottom:1px solid #edf1f3}.pp td:first-child{color:var(--muted)}.pp td:last-child{font-weight:600}.pp .n{font-size:11px;line-height:1.5}.pp .pu{height:auto;width:auto;margin:0 0 0 3px;padding:2px;font-size:12px}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:700px){.panel{left:10px;right:10px;top:auto;bottom:calc(22px + env(safe-area-inset-bottom,0px));width:auto;max-height:55%;max-height:55dvh;padding:12px;border-radius:15px}.hd{margin-bottom:10px}.brand-mark{width:32px;height:32px}.brand h2{font-size:15px!important}.brand small{font-size:10px}.section-label{margin-top:8px}.load{top:12px;left:50px;transform:none;max-width:calc(100% - 62px)}.leaflet-popup-content{min-width:170px}#q,.arin input,select{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+
+/* Map-first explorer v3 */
+.panel{width:310px}.brand small{letter-spacing:.1em}
+.search-wrap{display:flex;gap:6px;align-items:stretch}.search-wrap #q{min-width:0;flex:1}.search-wrap button{height:41px;margin:0;border:0;border-radius:9px;background:var(--accent);color:white;padding:0 12px;font-weight:650;cursor:pointer}
+.quick-actions{display:flex;gap:7px;margin-top:10px}.quick-actions button{flex:1;margin:0;white-space:nowrap}
+.mapbar{position:absolute;top:16px;right:16px;z-index:1000;display:flex;gap:5px;padding:5px;border:1px solid var(--line);border-radius:12px;background:white;box-shadow:0 4px 18px #0003}
+.mapbar button{border:0;background:white;border-radius:8px;font:inherit;font-size:12px;font-weight:650;padding:10px 13px;color:var(--ink);cursor:pointer}.mapbar button.on{background:#eaf1ff;color:var(--accent)}
+.mapbar button:hover,.quick-actions button:hover{background:#eaf1ff}
+.adv-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px}.adv-grid label{display:block;margin:0;color:var(--muted);font-size:11px}.adv-grid select{margin:4px 0 0;height:36px}
+.adv-grid input[type=number]{box-sizing:border-box;width:100%;height:36px;border:1px solid var(--line);border-radius:9px;padding:0 8px;font:inherit;margin:4px 0 0}
+.adv-checks{display:flex;flex-wrap:wrap;gap:3px 12px}.adv-checks label{margin:8px 0 0}
+.drawer{box-sizing:border-box;position:absolute;z-index:1002;right:16px;top:76px;width:340px;max-height:calc(100% - 108px);overflow:auto;background:white;border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:0 8px 35px #0004;overscroll-behavior:contain}
+.drawer[hidden]{display:none}.drawer-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.drawer-head h2{font-size:18px;margin:0;letter-spacing:-.5px}.drawer-head button{border:1px solid var(--line);border-radius:8px;background:var(--soft);padding:5px 10px;cursor:pointer;font-size:17px}
+.drawer h3{font-size:19px;margin:0 0 4px;line-height:1.25;letter-spacing:-.45px}.drawer .sub{color:var(--muted);font-size:12px;margin-bottom:12px}
+.fact-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}.fact{border:1px solid var(--line);border-radius:10px;padding:10px;min-width:0}.fact small{display:block;color:var(--muted);font-size:11px}.fact strong{display:block;font-size:15px;overflow-wrap:anywhere;margin-top:3px}
+.profile-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.profile-actions button,.saved-row button{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:8px;background:var(--soft);padding:8px 10px;cursor:pointer;font-weight:650;color:var(--ink)}.profile-actions button.primary{background:var(--accent);color:white;border-color:var(--accent)}
+.saved-row{border-top:1px solid var(--line);padding:12px 0}.saved-row strong{display:block}.saved-row small{color:var(--muted)}.saved-row button{margin-top:8px;margin-right:4px}
+.drawer table{border-collapse:collapse;width:100%;font-size:12px;table-layout:fixed}.drawer th,.drawer td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.pp .profile-actions{margin-top:8px}.pp .profile-actions button{font-size:12px;padding:7px 9px}.map-light .rlbl{color:#2a3646;text-shadow:0 0 3px white,0 0 3px white}
+#drawhint{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:1000;background:#18283b;color:white;padding:10px 15px;border-radius:10px;max-width:80%;text-align:center;box-shadow:0 4px 20px #0003}#drawhint[hidden]{display:none}
+@media(max-width:700px){.mapbar{top:10px;right:10px;padding:4px;gap:2px}.mapbar button{padding:9px 9px}.drawer{top:auto;left:10px;right:10px;bottom:calc(22px + env(safe-area-inset-bottom,0px));width:auto;max-height:68dvh;padding:15px}.panel{max-height:42dvh}.panel.min{max-height:unset}#drawhint{bottom:calc(45dvh + 35px);width:75%}.load{top:60px;left:10px;max-width:calc(100% - 20px)}.adv-grid select,.adv-grid input[type=number]{font-size:16px}}
+
+/* Historical building intelligence */
+.age-highlight{border:1px solid #bfdbfe;border-radius:9px;background:#eff6ff;padding:10px;margin:5px 0 9px}.age-highlight small{display:block;color:#475569;font-size:11px}.age-highlight strong{font-size:18px;display:block;color:#1e3a8a;margin:2px 0}.age-highlight .n{margin:2px 0}.age-quick{margin:10px 0;border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--soft)}.age-quick button{margin:0;width:100%;text-align:left}.age-quick small{display:block;margin-top:4px;color:var(--muted);font-size:11px}
+.age-legend{display:grid;gap:5px;margin-top:9px;font-size:11px;color:var(--muted)}.age-legend[hidden]{display:none}.age-legend span{display:flex;align-items:center;gap:7px}.age-legend i{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.age-history{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.age-history h4{margin:0 0 9px;font-size:14px}.age-year{display:grid;grid-template-columns:42px 1fr 65px;gap:8px;align-items:center;font-size:11px;margin:5px 0}.age-track{height:7px;border-radius:4px;background:#e5e7eb;overflow:hidden}.age-track i{display:block;height:100%;background:#487ecb;border-radius:4px}.age-year span:last-child{text-align:right;color:var(--muted)}
+</style></head><body>
+<div id="map"></div>
+<div class="load" id="load"></div>
+<div class="panel" id="panel">
+  <div class="hd panel-header"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2V5Zm6-2v16m6-14v16"/></svg></span><div><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon Plot Explorer</h2><small>PROPERTY MAP · GURUGRAM</small></div></div><button id="min" aria-label="Collapse panel">−</button></div>
+  <div class="body panel-body">
+    <div class="search-wrap"><input type="text" id="q" placeholder="Area, society or plot number" aria-label="Search" list="sugg"><button id="searchgo" type="button">Search</button></div><datalist id="sugg"></datalist>
+    <span class="section-label">Property category</span><div class="seg" id="seg"><button data-k="all" class="on">All</button><button data-k="res">Residential</button><button data-k="com">Commercial</button></div>
+    <div class="chips2" id="rchips" style="display:none"><button data-r="apt" class="on">Apartment</button><button data-r="plot" class="on">Plot</button><button data-r="villa" class="on">Villa</button><button data-r="bf" class="on">Builder floor</button><button data-r="house" class="on">House</button></div>
+    <label class="section-label" for="area">Explore an area</label><select id="area" class="area-filter" aria-label="Area"></select>
+    <div class="leg" id="leg"><i style="border-color:#1f6feb"></i>Area <i style="border-color:#005aff;background:rgba(0,90,255,.3)"></i>Societies / group housing <i style="border-color:#a020f0;background:rgba(160,32,240,.3)"></i>Commercial <i style="border-color:#ff6b6b"></i>Not checked yet <i style="border-color:#ff9f1a;border-style:dashed"></i>Colony outline <span id="aptn"></span></div>
+    <select id="ptype" aria-label="Plot type" style="display:none"><option value="">All plot types</option></select>
+    <div class="sz">
+      <div class="szh"><b>Area</b><select id="unit" aria-label="Unit"><option value="m2">sq m</option><option value="sqft">sq ft</option><option value="sqyd">sq yd</option></select></div>
+      <div class="arin"><input type="number" id="rmin" min="0" placeholder="Min" aria-label="Minimum area"><span>to</span><input type="number" id="rmax" min="0" placeholder="Max" aria-label="Maximum area"></div>
+      <div id="szlbl" class="lbl">All sizes</div>
+      <button class="btn" id="rst">Clear</button>
+    </div>
+    <details id="adv"><summary>More property filters</summary><div class="adv-grid"><label>Facing<select id="facingfilter"><option value="">Any direction</option><option>North</option><option>North-East</option><option>East</option><option>South-East</option><option>South</option><option>South-West</option><option>West</option><option>North-West</option><option>Unknown</option></select></label><label>Min. road width (m)<input id="roadfilter" type="number" min="0" placeholder="Any"></label><label>Mapping status<select id="qualityfilter"><option value="">Any</option><option value="checked">Not flagged</option><option value="unchecked">Needs checking</option></select></label><label>Plot type<select id="plotfilter"><option value="">All types</option></select></label></div><div class="adv-checks"><label><input id="cornerfilter" type="checkbox"> Corner only</label><label><input id="parkfilter" type="checkbox"> Park-facing only</label></div><div class="note">Filters use available plot records and local road geometry; unknown values do not match specific filters.</div><button class="btn" id="clearfilters">Reset filters</button></details>
+    <div class="age-quick"><button class="btn" id="agequick">Building age map</button><small id="agequickstatus">Loading historical records…</small></div><details id="buildingtools"><summary>Building age &amp; history</summary>
+<label><input id="agemap" type="checkbox"> Colour plots by building history</label>
+<label for="agefilter">Historical construction category</label><select id="agefilter"><option value="">All properties</option><option value="old">2016 or earlier</option><option value="new">2017–2023 detection period</option><option value="vacant">Potentially vacant in 2023</option><option value="change">Possible redevelopment</option><option value="unknown">Unknown / unavailable</option></select>
+<div id="agelegend" class="age-legend" hidden><span><i style="background:#2563eb"></i>2016 or earlier</span><span><i style="background:#16a34a"></i>2017–2023 detection period</span><span><i style="background:#d97706"></i>Potentially vacant in 2023</span><span><i style="background:#9333ea"></i>Possible redevelopment</span><span><i style="background:#94a3b8"></i>Unknown</span></div>
+<div class="note" id="ageload">Loading historical building data…</div><div class="note">Google Open Buildings Temporal, 2016–2023. Colours show the main detection category; the redevelopment filter also includes older and newer plots with a change flag. Estimates require visual verification; not current building ages or vacancy.</div></details>
+<div class="quick-actions"><button class="btn" id="opensaved">♡ Saved <span id="savedcount">0</span></button><button class="btn" id="opencompare">Compare <span id="comparecount">0</span></button></div>
+    <details><summary>Map tools &amp; settings</summary>
+      <input type="checkbox" id="apt" style="display:none">
+      <label><input type="checkbox" id="fill"> Plot fill</label>
+      <label><input type="checkbox" id="lbls"> Place names</label><label><input type="checkbox" id="neat" checked> Neat plot outlines</label><script>/* neat toggle */(function(){const c=document.getElementById('neat');if(!c)return;try{if(localStorage.getItem('neat')==='0')c.checked=false}catch(e){}c.onchange=()=>{try{localStorage.setItem('neat',c.checked?'1':'0')}catch(e){}location.reload()}})();</script>
+      <label><input type="checkbox" id="roadsref" checked> Roads &amp; street names</label>
+      <label><input type="checkbox" id="osmsoc" checked> Societies (OpenStreetMap)</label>
+      <label><input type="checkbox" id="ddpsec" checked> Sector outlines (DDP 2031, approx.)</label>
+      <label><input type="checkbox" id="ddpvil" checked> Villages (DDP 2031, approx.)</label>
+            <button class="btn" id="loc">Find my location</button>
+      <div class="note">Boundaries are approximate.</div>
+    </details>
+    <div class="cnt" id="cnt">Loading…</div><div class="map-key" aria-label="Map legend"><span><i class="plot"></i>Plots</span><span><i class="soc"></i>Societies</span><span><i class="commercial"></i>Commercial</span><span><i class="unchecked"></i>Not checked</span></div>
+  </div>
+</div>
+<div class="mapbar" aria-label="Map controls"><button id="satmode" class="on" aria-pressed="true">Satellite</button><button id="streetmode" aria-pressed="false">Map</button><button id="drawmode" aria-pressed="false">Draw area</button><button id="cleardraw" hidden>Clear area</button></div>
+<div id="drawhint" role="status" hidden></div><aside class="drawer" id="drawer" hidden aria-label="Property details"><div class="drawer-head"><h2 id="drawertitle">Property details</h2><button id="closedrawer" aria-label="Close details">×</button></div><div id="drawerbody"></div></aside>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-polishedData.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase2Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase3Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase4Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase5Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-sl1Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-sc1Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-mtData.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-jatinData.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-sector57Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-sector17Data.js"></script>
+<script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-sector22Data.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+let ageData=new Map(),ageByPosition=new Map(),ageByPlotId=new Map(),ageLoaded=false,ageFailed=false;
+const ageColors={old:'#2563eb',new:'#16a34a',vacant:'#d97706',change:'#9333ea',unknown:'#94a3b8'};
+function ageForId(id){if(!id)return null;const parts=id.split('|');return ageData.get(id)||(parts[1]?ageByPlotId.get(parts[0]+'|'+parts[1]):null)||ageByPosition.get(parts[0]+'|'+parts[parts.length-1])||null}
+function ageFor(p){return p&&p._area&&p._c?ageForId(propertyRecordId(p,p._area)):null}
+function ageCategory(r){if(!r)return 'unknown';if(r.status==='vacant')return 'vacant';if(r.status==='old')return 'old';if(r.status==='new')return 'new';if(r.change)return 'change';return 'unknown'}
+function ageLabel(r){if(!r)return !ageLoaded&&!ageFailed?'Loading…':'Unknown';if(r.status==='vacant')return 'Potentially vacant in 2023';if(r.first===2016)return '2016 or earlier';if(r.start!=null&&r.end!=null)return r.start+'–'+r.end;if(r.first)return 'Detected by '+r.first+' (age unresolved)';return 'Unknown'}
+function agePass(p){const f=$('agefilter').value;if(!f)return true;const r=ageFor(p);return f==='change'?!!r?.change:ageCategory(r)===f}
+function ageStyle(p){if(!$('agemap').checked||p.L!=='plots')return {};const c=ageColors[ageCategory(ageFor(p))];return {color:c,fillColor:c,opacity:.95,fillOpacity:.32,weight:1.4}}
+function ageHistoryHtml(id){const r=ageForId(id);if(!r)return '<div class="age-history"><h4>Building history</h4><div class="note">No historical estimate available for this property.</div></div>';
+return '<div class="age-history"><h4>Building history · 2016–2023</h4><div class="fact-grid"><div class="fact"><small>Historical construction category</small><strong>'+esc(ageLabel(r))+'</strong></div><div class="fact"><small>Estimated height in 2023</small><strong>'+esc(r.height==null?'Unknown':r.height+' m')+'</strong></div></div>'+(r.change?'<div class="note">Possible redevelopment / height change; not confirmed.</div>':'')+'<div class="note">Annual building detection coverage (not a probability)</div>'+Array.from({length:8},(_,i)=>{const v=r.annual?.[i];return '<div class="age-year"><span>'+(2016+i)+'</span><div class="age-track"><i style="width:'+((v==null?0:v)*100).toFixed(1)+'%"></i></div><span>'+(v==null?'Unknown':Math.round(v*100)+'%')+'</span></div>'}).join('')+'<div class="note">Google Research Open Buildings 2.5D Temporal v1 (CC BY 4.0); Copernicus Sentinel-2. Current building age and conditions after 2023 are unverified.</div></div>'}
+async function loadAgeData(){const urls=['building_age/public/history.json?v=fe89cb9','https://raw.githubusercontent.com/ayaan23hasija-ctrl/gurgaon-plot-explorer/fe89cb9c0d9c8c3e840f4285c3f8a078795af6af/building_age/public/history.json'];for(const url of urls){try{const res=await fetch(url);if(!res.ok)continue;const d=await res.json();if(!Array.isArray(d.records)||!d.records.length)continue;for(const r of d.records){ageData.set(r.id,r);const a=r.id.split('|'),k=a[0]+'|'+a[a.length-1],pid=a[0]+'|'+a[1];if(ageByPosition.has(k))ageByPosition.set(k,null);else ageByPosition.set(k,r);if(a[1]){if(ageByPlotId.has(pid))ageByPlotId.set(pid,null);else ageByPlotId.set(pid,r)}}ageLoaded=true;$('ageload').textContent=ageData.size.toLocaleString('en-IN')+' analysed plot records · 2016–2023';$('agequickstatus').textContent=ageData.size.toLocaleString('en-IN')+' historical records loaded';refresh();if(!$('drawer').hidden)renderDrawer();refreshOpenAgePopup();return}catch(e){console.warn('Building history unavailable',e)}}ageFailed=true;$('ageload').textContent='Building-history file unavailable; no ages inferred.';$('agequickstatus').textContent='Historical data unavailable';refreshOpenAgePopup()}
+function refreshOpenAgePopup(){const l=map._popup?._source;if(l?._p?.L==='plots'&&l.isPopupOpen())l.setPopupContent(()=>popup(l._p,l._p._area))}
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});
+const rend=L.canvas({padding:.4,tolerance:2});
+const map=L.map('map',{preferCanvas:true,renderer:rend,zoomControl:true}).setView([28.45,77.05],13);
+const satellite=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers | Facing road data: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'}).addTo(map);
+let lightMap=false;
+const streetTiles=L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{maxZoom:20,maxNativeZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'});
+const roadsRef=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,opacity:0.45,className:'roadsref',attribution:'Roads &copy; Esri'}).addTo(map);
+const labels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19});
+
+const U={sqft:10.7639,m2:1,sqyd:1.19599},UN={sqft:'sq ft',m2:'sq m',sqyd:'sq yd'};
+// ---------- areas ----------
+const NAME={'4':'DLF Phase 4','sc1':'South City I','mt':'Malibu Town','sector23':'Sector 23','sector45':'Sector 45','sector46':'Sector 46','sector27':'Sector 27','sector28':'Sector 28','sector4':'Sector 4','sector9a':'Sector 9A','sector57':'Sector 57','sector17':'Sector 17','sector22':'Sector 22'};
+const nice=a=>NAME[a]||String(a).replace(/^sector\s*/i,'Sector ').replace(/\b\w/g,c=>c.toUpperCase());
+const AREAS={};   // name -> {feats:[], file?, bbox?}
+const norm=(p,src)=>({L:String(p.layer||'plots').toLowerCase(),cat:String(p.category||p.site_type||p.kind||'').toLowerCase(),nm:p.name||p.label||'',n:p.plot_number??p.plot_no??p.dlf_plot_no??p.n??'',t:p.plot_type??p.standard_type??p.t??'',b:p.block??p.b??'',sb:p.sl_block??p.pocket??p.block_name??p.sb??'',sec:p.sector??p.sec??'',str:p.street??'',hn2:p.house_no??'',rw:p.width_m??p.road_width_m??p.width??'',a:+(p.area_sqm??p.area_sqm_official??p.area_sqm_dlf??p.a??p.area_sqm_polygon??p.m??0)||0,
+  dims:p.dims_m??(p.fr&&p.dp?p.fr+' × '+p.dp+' m':''),c:p.corner_plot===true||p.corner_plot==='yes'||p.c===1,pk:p.park_facing===true||p.park_facing==='yes'||p.pk===1,w:p.front_road_width_m??p.w??'',rn:p.front_road_name??p.rn??'',f:p.facing??p.f??'',mt:p.dist_metro_m??p.mt??'',st:p.nearest_station??p.st??'',ov:p.ov===1,dr:p.r===1||p.r==='1',pid:p.plot_id??''});
+const DS=[['polishedData','DLF Phase 1'],['phase2Data','DLF Phase 2'],['phase3Data','DLF Phase 3'],['phase4Data','DLF Phase 4'],['phase5Data','DLF Phase 5'],['sl1Data','Sushant Lok I'],['sc1Data','South City I'],['mtData','Malibu Town'],['jatinData',''],['sector57Data','Sector 57'],['sector17Data','Sector 17'],['sector22Data','Sector 22']];
+for(const [v,def] of DS){let fc;try{fc=eval(v)}catch(e){continue}if(!fc||!fc.features)continue;const seen=new Set();
+  for(const f of fc.features){try{if(!f||!f.geometry)continue;const pr=f.properties||{};const nm=def&&v!=='jatinData'?def:nice(pr.area_name||pr.phase||def||'Other');
+    const id=nm+'|'+(pr.plot_id??pr.fid??'')+'|'+(pr.plot_number??pr.plot_no??'')+'|'+JSON.stringify(f.geometry.coordinates).slice(0,60);if(pr.plot_id!=null||pr.fid!=null){if(seen.has(id))continue;seen.add(id)}
+    (AREAS[nm]||(AREAS[nm]={feats:[]})).feats.push({g:f.geometry,p:norm(pr)})}catch(e){}}}
+const SKIP=new Set(['sector_4_checked','sector_9a_checked','sector_17_checked','sector_22_checked','sector_27_28_checked','sector_45_checked']);
+const CLEAN=s=>s.replace(/ Full$/,'');
+let types=new Set();
+const layers={};let shown=[];
+function addFeat(lst,f){lst.push(f);if(f.p.t)types.add(f.p.t)}
+const LST={roads:{color:'#000',weight:0,opacity:0,fill:false},road_areas:{color:'#9aa4b2',weight:.5,opacity:.6,fill:true,fillColor:'#9aa4b2',fillOpacity:.25},apartments:{color:'#2f7bff',weight:2,fill:true,fillColor:'#2f7bff',fillOpacity:.08},removed_plots:null,outline:{color:'#ff9f1a',weight:2,opacity:.95,dashArray:'6 4',fill:true,fillColor:'#ff9f1a',fillOpacity:.05}};
+const CCOL={commercial:'#bf9cff',apartments:'#2f7bff',education:'#ffbc69',health:'#55ded0',green:'#69d17b',worship:'#f2b4dc',other:'#e7c994'};
+function siteCat(c){c=c||'';return /comm|shop|market|sco|office|hotel|petrol|fuel|mall|booth/.test(c)?'commercial':/group housing|apartment|gh\b|flat/.test(c)?'apartments':/school|college|educ/.test(c)?'education':/health|hospital|dispens|clinic/.test(c)?'health':/park|green|open|play/.test(c)?'green':/temple|mosque|church|gurudwara|worship|relig/.test(c)?'worship':'other'}
+function siteStyle(c){const k=siteCat(c);if(k!=='commercial'&&k!=='apartments')return {color:'#ffffff',weight:1,opacity:.9,fill:true,fillColor:'#ffffff',fillOpacity:0};const col=CCOL[k];return {color:col,weight:2,opacity:1,fill:true,fillColor:col,fillOpacity:.08}}
+const CATNAME={commercial:'Commercial',apartments:'Group housing / apartments',education:'School',health:'Health centre / dispensary',worship:'Religious site',green:'Park',other:'Site'};
+
+// neat outlines for schools/health/worship sites: replace a jagged shape by its minimum rotated rectangle when it is box-like
+function mrrGeom(g){try{const ring=(g.type==='Polygon'?g.coordinates[0]:g.type==='MultiPolygon'&&g.coordinates.length===1?g.coordinates[0][0]:null);if(!ring||ring.length<6)return g;
+  const lat0=ring[0][1],kx=Math.cos(lat0*Math.PI/180);const P=ring.map(p=>[p[0]*kx,p[1]]);let A=0;for(let i=0;i<P.length-1;i++)A+=P[i][0]*P[i+1][1]-P[i+1][0]*P[i][1];A=Math.abs(A)/2;
+  const H=hullOf(P);if(H.length<3)return g;let best=null;
+  for(let i=0;i<H.length;i++){const a=H[i],b=H[(i+1)%H.length];const L=Math.hypot(b[0]-a[0],b[1]-a[1]);if(!L)continue;const ux=(b[0]-a[0])/L,uy=(b[1]-a[1])/L;let mn1=1e18,mx1=-1e18,mn2=1e18,mx2=-1e18;
+    for(const p of H){const s=p[0]*ux+p[1]*uy,t=-p[0]*uy+p[1]*ux;mn1=Math.min(mn1,s);mx1=Math.max(mx1,s);mn2=Math.min(mn2,t);mx2=Math.max(mx2,t)}
+    const ar=(mx1-mn1)*(mx2-mn2);if(!best||ar<best.ar)best={ar,ux,uy,mn1,mx1,mn2,mx2}}
+  if(!best||A/best.ar<0.72)return g;const {ux,uy,mn1,mx1,mn2,mx2}=best;const pt=(s,t)=>[(s*ux-t*uy)/kx,s*uy+t*ux];
+  return {type:'Polygon',coordinates:[[pt(mn1,mn2),pt(mx1,mn2),pt(mx1,mx2),pt(mn1,mx2),pt(mn1,mn2)]]}}catch(e){return g}}
+
+// 8 Dec: neat plot outlines (display only, data unchanged): box-like plots drawn as clean rectangles, turned to the colony's main street angles (within 8 deg)
+function rectInfo(g){try{const ring=(g.type==='Polygon'?g.coordinates[0]:g.type==='MultiPolygon'&&g.coordinates.length===1?g.coordinates[0][0]:null);if(!ring||ring.length<5)return null;
+  const lat0=ring[0][1],kx=Math.cos(lat0*Math.PI/180)*111320,ky=110540;const P=ring.map(p=>[p[0]*kx,p[1]*ky]);let A=0;for(let i=0;i<P.length-1;i++)A+=P[i][0]*P[i+1][1]-P[i+1][0]*P[i][1];A=Math.abs(A)/2;
+  const H=hullOf(P);if(H.length<3)return null;let best=null;
+  for(let i=0;i<H.length;i++){const a=H[i],b=H[(i+1)%H.length];const L=Math.hypot(b[0]-a[0],b[1]-a[1]);if(!L)continue;const ux=(b[0]-a[0])/L,uy=(b[1]-a[1])/L;let mn1=1e18,mx1=-1e18,mn2=1e18,mx2=-1e18;
+    for(const p of H){const s=p[0]*ux+p[1]*uy,t=-p[0]*uy+p[1]*ux;mn1=Math.min(mn1,s);mx1=Math.max(mx1,s);mn2=Math.min(mn2,t);mx2=Math.max(mx2,t)}
+    const ar=(mx1-mn1)*(mx2-mn2);if(!best||ar<best.ar)best={ar,ux,uy,mn1,mx1,mn2,mx2}}
+  if(!best||A/best.ar<0.8)return null;const {ux,uy,mn1,mx1,mn2,mx2}=best;const cs=(mn1+mx1)/2,ct=(mn2+mx2)/2;
+  return {cx:(cs*ux-ct*uy),cy:(cs*uy+ct*ux),w:mx1-mn1,h:mx2-mn2,ang:((Math.atan2(uy,ux)*180/Math.PI)%90+90)%90,raw:Math.atan2(uy,ux)*180/Math.PI,kx,ky}}catch(e){return null}}
+function anglePeaks(infos){const H=new Array(90).fill(0);for(const r of infos)if(r)H[Math.round(r.ang)%90]+=r.w*r.h;const S=H.map((v,i)=>H[(i+89)%90]+v+H[(i+1)%90]);const pk=[];
+  for(let i=0;i<90;i++){if(S[i]>0&&S[i]>=S[(i+89)%90]&&S[i]>=S[(i+1)%90]&&S[i]>0.04*S.reduce((a,b)=>a+b,0))pk.push(i)}return pk}
+function neatGeom(r,pk){if(!r)return null;let a=r.raw,bd=99;for(const p of pk){const d=((p-r.ang+45)%90+90)%90-45;if(Math.abs(d)<Math.abs(bd))bd=d}if(Math.abs(bd)<=8)a=r.raw+bd;
+  const t=a*Math.PI/180,ux=Math.cos(t),uy=Math.sin(t);const pt=(s,q)=>[(r.cx+s*ux-q*uy)/r.kx,(r.cy+s*uy+q*ux)/r.ky];const w=r.w/2,h=r.h/2;
+  return {type:'Polygon',coordinates:[[pt(-w,-h),pt(w,-h),pt(w,h),pt(-w,h),pt(-w,-h)]]}}
+function cleanSiteName(nm,cat){nm=String(nm||'').trim();if(!nm)return '';if(siteCat(cat+' '+nm)==='commercial')return nm.length<=40?nm:'';
+  const w=nm.split(/\s+/);if(nm.length>32||w.length>5||/\d/.test(nm)||/\b[A-Z]\.[A-Z]\.?/.test(nm)||/(\b\w+\b).*\b\1\b/i.test(nm))return '';return nm}
+function sitePopup(p,name){const k=siteCat(p.cat+' '+p.nm);const t=CATNAME[k]||'Site';const nm=cleanSiteName(p.nm,p.cat);return '<div class="pp"><h3>'+esc(nm&&nm.toLowerCase()!==t.toLowerCase()?nm:t)+'</h3><table><tr><td>Type</td><td>'+esc(t)+'</td></tr><tr><td>Area</td><td>'+esc(name)+'</td></tr></table></div>'}
+const style=(ft)=>{const pl=ft&&ft.properties&&ft.properties.L;if(pl&&pl!=='plots'){const s=pl==='sites'?siteStyle(ft.properties.cat||''):LST[pl];if(s)return Object.assign({renderer:rend},s)}const o=ft&&ft.properties&&ft.properties.ov;const d=!o&&ft&&ft.properties&&ft.properties.dr;const c=o?'#ff3b30':(d?'#ff6b6b':(lightMap?'#345d80':'#ffffff'));return {color:c,weight:o?1.6:1,opacity:.95,fill:$('fill').checked,fillColor:c,fillOpacity:o?.3:(d?.12:.18),renderer:rend}};
+function areaCell(a){const id='ar'+Math.random().toString(36).slice(2,8);const cur=window._pu||'m2';
+  return '<span id="'+id+'v">'+fmt(+(a*U[cur]).toFixed(1))+'</span> <select class="pu" onchange="window._pu=this.value;document.getElementById(\''+id+'v\').textContent=fmt(+('+a+'*U[this.value]).toFixed(1))">'+
+   ['m2','sqft','sqyd'].map(k=>'<option value="'+k+'"'+(k===cur?' selected':'')+'>'+UN[k]+'</option>').join('')+'</select>'}
+window.U=U;window.fmt=fmt;
+function nearRoad(c,area,filt){const lg=layers[area];if(!lg||!c)return null;let best=1e18,bp=null,br=null;const kx=Math.cos(c.lat*Math.PI/180);
+  lg.eachLayer(l=>{if(!l._p||l._p.L!=='roads'||!l.getLatLngs)return;if(filt&&!filt(l._p))return;let pts=l.getLatLngs();const lines=Array.isArray(pts[0])?pts:[pts];
+    for(const ln of lines)for(let i=0;i<ln.length-1;i++){const a=ln[i],b=ln[i+1];const ax=(a.lng-c.lng)*kx,ay=a.lat-c.lat,bx=(b.lng-c.lng)*kx,by=b.lat-c.lat;const dx=bx-ax,dy=by-ay;const L2=dx*dx+dy*dy||1e-18;let t=-(ax*dx+ay*dy)/L2;t=Math.max(0,Math.min(1,t));const px=ax+t*dx,py=ay+t*dy;const d=px*px+py*py;if(d<best){best=d;bp=[px,py];br=l._p}}});
+  return bp?{d:Math.sqrt(best)*111000,v:bp,r:br}:null}
+const streetKey=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+function frontageEstimate(p, segments) {
+  if(!p._c)return null;
+  const c=p._c,kx=Math.cos(c.lat*Math.PI/180)*111320,ky=110540;
+  const ring=(p._ring||[]).map(q=>[(q[0]-c.lng)*kx,(q[1]-c.lat)*ky]);
+  const dirs=['North','North-East','East','South-East','South','South-West','West','North-West'];
+  const key=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+  const names=[p.rn,p.str].map(key).filter(Boolean);
+  const cand=[];
+  for(const seg of segments){
+    const [a,b,r,source]=seg;
+    if(Math.min(a[0],b[0])>c.lng+150/kx||Math.max(a[0],b[0])<c.lng-150/kx||Math.min(a[1],b[1])>c.lat+150/ky||Math.max(a[1],b[1])<c.lat-150/ky)continue;
+    const ax=(a[0]-c.lng)*kx,ay=(a[1]-c.lat)*ky,bx=(b[0]-c.lng)*kx,by=(b[1]-c.lat)*ky,dx=bx-ax,dy=by-ay;
+    const l2=dx*dx+dy*dy;if(l2<0.01)continue;
+    const t=Math.max(0,Math.min(1,-(ax*dx+ay*dy)/l2)),x=ax+t*dx,y=ay+t*dy,d=Math.hypot(x,y);
+    if(d<1||d>150)continue;
+    const ux=x/d,uy=y/d,extent=ring.length?Math.max(0,...ring.map(q=>q[0]*ux+q[1]*uy)):0;
+    const width=parseFloat(r.rw||r.w)||0;
+    const gap=d-extent-width/2;
+    if(gap>38||gap< -Math.max(4,width/2)||(!ring.length&&d>60))continue;
+    const angle=(Math.atan2(x,y)*180/Math.PI+360)%360;
+    const named=names.includes(key(r.nm));
+    const score=Math.max(0,gap)+Math.max(0,-gap)*1.5+d*.12+(named?-8:0)+(source==='OpenStreetMap' ? 2:0);
+    cand.push({angle,dir:dirs[Math.round(angle/45)%8],gap,d,score,r,source,named});
+  }
+  if(!cand.length)return null;
+  cand.sort((a,b)=>a.score-b.score);
+  const best=cand[0];
+  const diff=(a,b)=>Math.abs((a-b+540)%360-180);
+  const other=cand.find(q=>diff(q.angle,best.angle)>=50&&q.score<=best.score+10&&q.dir!==best.dir);
+  return {dir:best.dir,bearing:Math.round(best.angle)%360,source:best.source,road:best.r,alternate:other?.dir||'',confidence:other||p.c?'Ambiguous frontage':p.dr||p.ov||best.gap>12?'Low':'Moderate'};
+}
+const facingRoadCache=new WeakMap();
+function facingRoads(A){
+  if(!A||!A.feats)return [];
+  const old=facingRoadCache.get(A);if(old&&old.n===A.feats.length)return old.segs;
+  const segs=[];
+  for(const f of A.feats){if(f.p.L!=='roads')continue;
+    const g=f.g;if(!g)continue;const lines=g.type==='LineString'?[g.coordinates]:g.type==='MultiLineString'?g.coordinates:[];
+    for(const line of lines)for(let i=1;i<line.length;i++)segs.push([line[i-1],line[i],f.p,'Mapped road']);
+  }
+  facingRoadCache.set(A,{n:A.feats.length,segs});return segs;
+}
+function facingOf(p,area){
+  const rec=String(p.f||'').trim().toLowerCase().replace(/[^a-z]/g,'');
+  const recorded={n:'North',north:'North',ne:'North-East',northeast:'North-East',e:'East',east:'East',se:'South-East',southeast:'South-East',s:'South',south:'South',sw:'South-West',southwest:'South-West',w:'West',west:'West',nw:'North-West',northwest:'North-West'};
+  if(recorded[rec])return {dir:recorded[rec],source:'Existing property record',confidence:'Not independently verified'};
+  const local=AREAS[area]?frontageEstimate(p,localFacingSegments(AREAS[area],p._c)):null;
+  if(local){p._road=local.road;return local}
+  if(p._c){const nearby=[];const c=p._c;
+    for(const nm in AREAS){if(nm===area)continue;const A=AREAS[nm];if(!A.feats.length)continue;
+      const b=bbOf(nm);if(!b||c.lng<b[0]-.0016||c.lng>b[2]+.0016||c.lat<b[1]-.0016||c.lat>b[3]+.0016)continue;
+      nearby.push(...facingRoads(A));
+    }
+    const other=frontageEstimate(p,nearby);if(other){p._road=other.road;return other}
+  }
+  const osm=frontageEstimate(p,p._osmFacingRoads||[]);if(osm){p._road=osm.road;return osm}
+  return {dir:'Unknown',source:p._facingPending?'Checking nearby roads…':p._osmFacingRoads?'No reliable road frontage found':p._facingFailed?'Road lookup unavailable':'No nearby mapped road',confidence:'Needs verification'};
+}
+const osmFacingCache=new Map();let osmFacingQueue=Promise.resolve();
+function fetchFacingRoads(c){
+  const step=.003,y=Math.floor(c.lat/step)*step,x=Math.floor(c.lng/step)*step,k=y.toFixed(3)+','+x.toFixed(3);
+  if(osmFacingCache.has(k))return osmFacingCache.get(k);
+  const job=async()=>{
+    const box=[y-.0015,x-.0015,y+step+.0015,x+step+.0015].map(n=>n.toFixed(6)).join(',');
+    const query='[out:json][timeout:15];way["highway"~"^(residential|living_street|unclassified|tertiary|secondary|primary|service)$"]('+box+');out geom;';
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
+    try{const r=await fetch('https://overpass-api.de/api/interpreter?data='+encodeURIComponent(query),{signal:controller.signal});if(!r.ok)throw Error('Road lookup '+r.status);
+      const data=await r.json(),segs=[];
+      for(const w of data.elements||[]){if(w.tags?.service==='parking_aisle'||w.tags?.access==='no')continue;const g=w.geometry||[];const road={nm:w.tags?.name||'',rw:w.tags?.width||''};
+        for(let i=1;i<g.length;i++)segs.push([[g[i-1].lon,g[i-1].lat],[g[i].lon,g[i].lat],road,'OpenStreetMap']);}
+      return segs;
+    }finally{clearTimeout(timer)}
+  };
+  const req=osmFacingQueue.then(job);osmFacingQueue=req.catch(()=>{});osmFacingCache.set(k,req);
+  req.catch(()=>{osmFacingCache.delete(k)});return req;
+}
+map.on('popupopen',e=>{
+  const l=e.popup._source,p=l&&l._p;if(!p||p.L!=='plots'||!p._c||!p._area)return;
+  if(facingOf(p,p._area).dir!=='Unknown'||p._osmFacingRoads||p._facingPending)return;
+  p._facingPending=true;
+  if(l.isPopupOpen())l.setPopupContent(()=>popup(p,p._area));
+  fetchFacingRoads(p._c).then(segs=>{p._osmFacingRoads=segs;p._facingFailed=false}).catch(()=>{p._facingFailed=true}).finally(()=>{
+    p._facingPending=false;if(l.isPopupOpen())l.setPopupContent(()=>popup(p,p._area));
+  });
+});
+function addrOf(p,area){const blk=String(p.sb||'').trim();const no=String(p.n||'').trim();let hn=no?((blk&&!no.toUpperCase().startsWith(blk.toUpperCase())?blk+'-':'')+no):'';if(p.str)return [String(p.str).toUpperCase()+'/'+(p.hn2||no),area,'Gurgaon'].join(', ');const rn=p._road&&String(p._road.nm||'').trim();const B=String(p.sb||p.b||'').trim();if(no&&rn&&/^[A-Z]{1,2}\d?\s*-\s*\d+$/i.test(rn)&&B&&rn.toUpperCase().startsWith(B.toUpperCase()))hn=rn.toUpperCase().replace(/\s/g,'')+'/'+no;
+  const sec=String(p.sec||'').trim();const parts=[hn,area];if(sec&&!/sector/i.test(area))parts.push('Sector '+sec);parts.push('Gurgaon');return parts.filter(Boolean).join(', ')}
+function popup(p,area){const u=$('unit').value;const fc=facingOf(p,area);
+  const rows=[['Block',p.sb||(String(p.b).match(/^[A-Z]{1,3}\d?$/i)?p.b:'')],['Plot type',p.t],['Area',p.a?'@@AREA@@':''],['Dimensions',p.dims],['Height in 2023',ageFor(p)?.height!=null?ageFor(p).height+' m':''],['Redevelopment',ageFor(p)?.change?'Possible, unverified':''],['Facing',fc.dir],['Bearing',fc.bearing==null?'':fc.bearing+'°'],['Facing source',fc.source],['Confidence',fc.confidence],['Other possible frontage',fc.alternate],['Corner plot',p.c?'Yes':''],['Park facing',p.pk?'Yes':''],['Road width',p.w?p.w+' m'+(p.rn?' · '+p.rn:''):(p._road&&p._road.rw?(+p._road.rw).toFixed(0)+' m'+(p._road.nm&&!/^\d/.test(p._road.nm)?' · '+p._road.nm:''):'')],['Metro',p.mt?fmt(Math.round(p.mt))+' m'+(p.st?' · '+p.st:''):'']].filter(r=>r[1]);
+  return '<div class="pp"><h3>'+esc(addrOf(p,area))+'</h3><div class="age-highlight"><small>Building age / estimated construction</small><strong>'+esc(ageLabel(ageFor(p)))+'</strong><div class="n">Historical satellite data through 2023 · current structure unverified</div></div><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+(r[1]==='@@AREA@@'?areaCell(p.a):esc(r[1]))+'</td></tr>').join('')+'</table><div class="n">'+(p.ov?'<b style="color:#d70015">Overlaps another colony\'s plot - being checked.</b><br>':'')+(p.dr&&!p.ov?'<b style="color:#d70015">Not checked yet - position may be off.</b><br>':'')+'Facing describes plot frontage, not a verified house entrance. Boundaries are approximate.</div><div class="profile-actions"><button type="button" class="primary" data-profile="details">View details</button><button type="button" data-profile="save">Save</button><button type="button" data-profile="compare">Compare</button></div></div>'}
+function layerFor(name){if(layers[name])return layers[name];
+  const A=AREAS[name];const lg=L.layerGroup();
+  const NT=!document.getElementById('neat')||document.getElementById('neat').checked;if(NT&&!A._pk){for(const f of A.feats)if(f.p.L==='plots')f._ri=rectInfo(f.g);A._pk=anglePeaks(A.feats.filter(f=>f.p.L==='plots').map(f=>f._ri))}const ordered=A.feats.filter(f=>f.p.L!=='plots').concat(A.feats.filter(f=>f.p.L==='plots'));for(const f of ordered){if(f.p.L==='removed_plots'||f.p.L==='road_areas')continue;if(f.p.L==='sites'&&siteCat(f.p.cat+' '+f.p.nm)==='other')continue;if(f.p.L==='plots'&&/sub.?station|electric|water works|sewage|stp\b|disposal|ess\b|utility|tube ?well|ugt|oht|pump/i.test(f.p.t+' '+f.p.nm))continue;if((f.p.L==='sites'||f.p.L==='apartments'||f.p.L==='plots')&&/park|green belt|^green$|open space|playground/.test((f.p.cat+' '+(f.p.L!=='plots'?f.p.nm:'')+' '+(f.p.L==='plots'?f.p.t:'')).toLowerCase()))continue;const isR=f.p.L==='roads';const sk=f.p.L==='sites'?siteCat(f.p.cat+' '+f.p.nm):'';const gg=(sk&&sk!=='commercial'&&sk!=='apartments')?(f._mrr||(f._mrr=mrrGeom(f.g))):(NT&&f.p.L==='plots'&&f._ri?(f._nt||(f._nt=neatGeom(f._ri,A._pk))):f.g);const l=L.geoJSON({type:'Feature',geometry:gg,properties:{ov:f.p.ov?1:0,dr:f.p.dr?1:0,L:f.p.L,cat:f.p.cat}},{style,interactive:!isR}).getLayers()[0];l._p=f.p;if(isR){lg.addLayer(l);continue}if(f.p.L==='plots'){try{const raw=f.g.type==='Polygon'?f.g.coordinates:f.g.type==='MultiPolygon'?f.g.coordinates.reduce((best,q)=>q[0].length>best[0].length?q:best,f.g.coordinates[0]):null;f.p._ring=raw?raw[0]:[];f.p._c=f.p._ring.length?L.latLngBounds(f.p._ring.map(q=>[q[1],q[0]])).getCenter():l.getBounds().getCenter();f.p._area=name}catch(e){}}l.bindPopup(()=>f.p.L==='plots'?popup(f.p,name):(f.p.L==='sites'?sitePopup(f.p,name):'<div class="pp"><h3>'+esc(f.p.nm||f.p.cat||f.p.L)+'</h3><div class="n">'+esc(name)+'</div></div>'));l.on('click',()=>{if(shown.length>1&&hlNames[0]!==name)highlight([name])});lg.addLayer(l)}
+  return layers[name]=lg}
+const loadEl=$('load');const busy=t=>{loadEl.textContent=t;loadEl.style.display=t?'block':'none'};
+async function ensure(name){const A=AREAS[name];if(A.file&&!A.loaded){busy('Loading '+name+'…');const g=await fetch(A.file).then(r=>r.json());A.feats=[];g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}));A.loaded=true;busy('');fillTypes()}
+  if(A.xf&&!A.xloaded){A.xloaded=true;for(const u of A.xf){try{const g=await fetch(u).then(r=>r.json());g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}))}catch(e){}}delete layers[name]}}
+function fillTypes(){const sel=$('ptype'),cur=sel.value;sel.innerHTML='<option value="">All plot types</option>'+[...types].sort((a,b)=>String(a).localeCompare(b,undefined,{numeric:true})).map(t=>'<option>'+esc(t)+'</option>').join('');sel.value=cur;const v=$('plotfilter').value;$('plotfilter').innerHTML=sel.innerHTML;$('plotfilter').value=v}
+// ---------- size filter ----------
+let maxA=1;
+function sizeVals(){const u=U[$('unit').value];const a=$('rmin').value,b=$('rmax').value;const lo=a===''?0:+a/u,hi=b===''?Infinity:+b/u;return [lo,hi,u]}
+const sizeAll=()=>$('rmin').value===''&&$('rmax').value==='';
+function sizeLabel(){const u=U[$('unit').value];const un=UN[$('unit').value];$('szlbl').textContent=sizeAll()?'All sizes · up to '+fmt(maxA*u)+' '+un:'Showing '+($('rmin').value||0)+' – '+($('rmax').value||'any')+' '+un}
+function passes(p){
+ if(!agePass(p))return false;
+ const t=$('plotfilter').value||$('ptype').value;if(t&&p.t!==t)return false;
+ const [lo,hi]=sizeVals();if(!sizeAll()&&(!p.a||p.a<lo||p.a>hi))return false;
+ if($('cornerfilter').checked&&!p.c)return false;if($('parkfilter').checked&&!p.pk)return false;
+ const quality=$('qualityfilter').value;if(quality==='checked'&&(p.dr||p.ov)||quality==='unchecked'&&!p.dr&&!p.ov)return false;
+ if(drawnBounds&&(!p._c||!drawnBounds.contains(p._c)))return false;
+ const face=$('facingfilter').value,road=+$('roadfilter').value;
+ if(face||road){
+   const rec=String(p.f||'').trim().toLowerCase().replace(/[^a-z]/g,'');
+   const recorded={n:'North',north:'North',ne:'North-East',northeast:'North-East',e:'East',east:'East',se:'South-East',southeast:'South-East',s:'South',south:'South',sw:'South-West',southwest:'South-West',w:'West',west:'West',nw:'North-West',northwest:'North-West'};
+   const A=AREAS[p._area];
+   if((face&&!recorded[rec]||road&&!p.w)&&A&&p._filterRoadVersion!==A.feats.length){p._filterRoadVersion=A.feats.length;p._filterFace=frontageEstimate(p,localFacingSegments(A,p._c))}
+   const f=recorded[rec]||p._filterFace?.dir||'Unknown';
+   if(face&&f!==face)return false;
+   if(road&&!(parseFloat(p.w||p._filterFace?.road?.rw)>=road))return false;
+ }
+ return true
+}
+const roadGridCache=new WeakMap();
+function localFacingSegments(A,c){
+ if(!c)return [];let grid=roadGridCache.get(A);const step=.002;
+ if(!grid||grid.n!==A.feats.length){const cells=new Map();for(const seg of facingRoads(A)){const [a,b]=seg;for(let x=Math.floor(Math.min(a[0],b[0])/step);x<=Math.floor(Math.max(a[0],b[0])/step);x++)for(let y=Math.floor(Math.min(a[1],b[1])/step);y<=Math.floor(Math.max(a[1],b[1])/step);y++){const k=x+','+y;if(!cells.has(k))cells.set(k,[]);cells.get(k).push(seg)}}grid={n:A.feats.length,cells};roadGridCache.set(A,grid)}
+ const x=Math.floor(c.lng/step),y=Math.floor(c.lat/step),out=new Set();for(let i=x-1;i<=x+1;i++)for(let j=y-1;j<=y+1;j++)for(const seg of grid.cells.get(i+','+j)||[])out.add(seg);return [...out];
+}
+let tmr=0;function refresh(){clearTimeout(tmr);tmr=setTimeout(()=>{let n=0;for(const nm of shown){layers[nm].eachLayer(l=>{if(l._p&&l._p.L==='plots'&&visible(l._p)&&passes(l._p))n++})}try{applyKind()}catch(e){}$('cnt').textContent=fmt(n)+' matching mapped plots';sizeLabel()},60)}
+async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown=[];if(sel!=='__all'){for(const nm of Object.keys(layers))if(nm!==sel&&map.hasLayer(layers[nm]))map.removeLayer(layers[nm]);AUTO.clear()}
+  const names=sel==='__all'?Object.keys(AREAS):[sel];let i=0;
+  if(sel==='__all'){ // 9 Dec: fast open - fetch in parallel, nearest to the view first, draw each as it arrives
+    const ALLB=L.latLngBounds([]);for(const nm of names){const bb=bbOf(nm);if(bb)ALLB.extend([[bb[1],bb[0]],[bb[3],bb[2]]])}
+    if(!window._allFitted&&ALLB.isValid()){map.fitBounds(ALLB,{padding:[20,20]});window._allFitted=1}
+    const c=map.getCenter();const q=names.map(nm=>{const bb=bbOf(nm);return [bb?Math.hypot((bb[0]+bb[2])/2-c.lng,(bb[1]+bb[3])/2-c.lat):9,nm]}).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+    let done=0,k=0;const tok=window._allTok=(window._allTok||0)+1;
+    const worker=async()=>{while(k<q.length){const nm=q[k++];try{await ensure(nm)}catch(e){}if(window._allTok!==tok||$('area').value!=='__all')return;
+      if(!shown.includes(nm)){layerFor(nm).addTo(map);shown.push(nm)}done++;if(done%40===0||done===q.length){busy(done<q.length?('Loading areas '+done+' of '+q.length+'…'):'');refresh()}}};
+    await Promise.all(Array.from({length:8},worker));busy('');
+  } else {
+  for(const nm of names){i++;await ensure(nm);layerFor(nm).addTo(map);shown.push(nm)}busy('');}
+  maxA=1;for(const nm of shown)for(const f of AREAS[nm].feats)if(f.p.a>maxA&&f.p.a<20000)maxA=f.p.a;
+  if(sel!=='__all'){const b=L.latLngBounds([]);for(const nm of shown)layers[nm].eachLayer(l=>b.extend(l.getBounds()));if(b.isValid())map.fitBounds(b,{padding:[20,20]})}
+  refresh();highlight(sel==='__all'?[]:[sel]);try{history.replaceState(null,'','#'+encodeURIComponent(sel))}catch(e){}
+  drawBoundary(sel)}
+// ID 67: exact area boundary (GMDA licence parcels) for the selected area; nothing when the area has none
+let BND=null,bndLayer=null;
+async function drawBoundary(sel){try{if(bndLayer){map.removeLayer(bndLayer);bndLayer=null}if(sel==='__all')return;
+  if(!BND)BND=await fetch('boundaries.json').then(r=>r.ok?r.json():{}).catch(()=>({}));const g=BND[sel];if(!g)return;
+  bndLayer=L.geoJSON({type:'Feature',geometry:g,properties:{}},{style:()=>({color:'#ff9f1a',weight:2.5,dashArray:'8 6',fill:false}),interactive:false}).addTo(map)}catch(e){}}
+function plotSearch(){const v=$('q').value.trim().toLowerCase();if(!v)return;const k=v.replace(/[^a-z0-9]/g,'');let hit=null;
+  for(const nm of shown){layers[nm].eachLayer(l=>{if(hit)return;const n=String(l._p.n).toLowerCase();if(n===v||n.replace(/[^a-z0-9]/g,'')===k)hit=l})}
+  if(!hit){busy('No plot '+v+' in this area');setTimeout(()=>busy(''),1800);return}
+  map.fitBounds(hit.getBounds(),{maxZoom:19});hit.setStyle({color:'#ffd400',weight:3});hit.openPopup()}
+
+// ---------- apartments (from the old ChatGPT site data: 2,143 societies, 272 boundaries, 111 OSM candidates) ----------
+const APT=L.layerGroup().addTo(map);const HL=L.layerGroup().addTo(map);let hlNames=[];const aptIdx=[];const nrm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const aptStyle={color:'#2f7bff',weight:2,fillColor:'#2f7bff',fillOpacity:.15};
+const money=v=>v>=1e7?(v/1e7).toFixed(2).replace(/\.?0+$/,'')+' Cr':v>=1e5?(v/1e5).toFixed(0)+' L':fmt(v);
+function aptPopup(s){const rows=[['Type',s.kind2],['Developer',s.developer],['Locality',s.locality],['Status',s.status],['Possession',s.possession],['Units',s.units],['Towers',s.towers],['Land',s.acres?s.acres+' acres':''],['Price',s.price_min?('₹'+money(s.price_min)+(s.price_max?' – ₹'+money(s.price_max):'')):''],['Rate',s.psf_now?'₹'+fmt(s.psf_now)+'/sq ft':''],['Configs',s.config_text],['RERA',s.rera_id]].filter(r=>r[1]);
+  return '<div class="pp"><h3>'+esc(s.name)+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('')+'</table></div>'}
+function haOK(g,ac){try{let r=g.type==='Polygon'?g.coordinates[0]:g.coordinates[0][0];let a=0;for(let i=0;i<r.length-1;i++)a+=r[i][0]*r[i+1][1]-r[i+1][0]*r[i][1];a=Math.abs(a)/2*111320*111320*Math.cos(r[0][1]*Math.PI/180);return a<(ac?Math.max(ac*4047*1.6,20000):60000)}catch(e){return false}}
+const COMM=/\b(mall|plaza|market|sco|commercial|business|office|offices|tech ?park|cyber|hotel|retail|square|arcade|complex|it park|trade|centre|center|hub|shops?)\b/i;
+function addApt(s,geo){return; /* 5 Dec: user - no unverified boundaries or dots; societies come back only when outlines are verified from brochures */let l,drawn=!!geo;const com=COMM.test((s.name||'')+' '+(s.config_text||''))&&!/apartment|residen|home|floors|villa/i.test(s.config_text||'');s.kind2=com?'Commercial':'Apartment / group housing';if(geo){const col=com?'#8e44ad':'#005aff';l=L.geoJSON({type:'Feature',geometry:geo,properties:{}},{style:()=>({color:col,weight:2,fill:true,fillOpacity:0})}).getLayers()[0];0}else{l=L.circleMarker([s.lat,s.lng],{radius:5,color:'#005aff',weight:2,fillOpacity:0})}
+  l.bindPopup(()=>aptPopup(s));if(drawn)APT.addLayer(l);const c=l.getBounds?l.getBounds().getCenter():l.getLatLng();aptIdx.push({geo,com,s,k:nrm(s.name),n:s.name,l,c});}
+fetch('apartments.json').then(r=>r.json()).then(D=>{
+  for(const c of (D.candidates||[])){if(!c.g)continue;const com=COMM.test(c.name||'');const col=com?'#bf9cff':'#2f7bff';const s={name:c.name,developer:c.developer,kind2:com?'Commercial':'Apartment / group housing'};
+   const l=L.geoJSON({type:'Feature',geometry:c.g,properties:{}},{style:()=>({color:col,weight:2,fill:true,fillColor:col,fillOpacity:.12})}).getLayers()[0];l.bindPopup(()=>aptPopup(s));l.bindTooltip(esc(c.name),{sticky:true});l.on('click',()=>{if(window._aptAct&&window._aptAct!==l)window._aptAct.setStyle({color:window._aptAct._col,weight:2,fillOpacity:.12});l.setStyle({color:'#ffe078',weight:3,fillOpacity:.16});window._aptAct=l});l._col=col;APT.addLayer(l);
+   aptIdx.push({geo:c.g,com,s,k:nrm(c.name),n:c.name,l,c:l.getBounds().getCenter()})}const B={};for(const b of D.boundaries)(B[b.sid]=B[b.sid]||[]).push(b);const seen=new Set();
+  for(const s of D.societies){const bs=B[s.id];if(bs&&bs.length){const main=bs.find(b=>/site|main|boundary/i.test(b.role||''))||bs[0];addApt(s,haOK(main.g,s.acres)?main.g:null)}else addApt(s,null);seen.add(nrm(s.name))}
+
+  fillSugg();if(hlNames.length)highlight(hlNames)}).catch(()=>{$('aptn').textContent='(societies not loaded)'});
+const LBL=L.layerGroup().addTo(map);function zoomLbl(){return;const b=map.getBounds();let n=0;for(const a of aptIdx){if(!b.contains(a.c))continue;if(++n>250)break;LBL.addLayer(L.marker(a.c,{interactive:false,icon:L.divIcon({className:'aptlbl',html:esc(a.n),iconSize:null})}))}}map.on('moveend',zoomLbl);
+$('apt').onchange=e=>{e.target.checked?APT.addTo(map):map.removeLayer(APT);zoomLbl()};
+function fillSugg(){const ar=Object.keys(AREAS).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}));const o=[...ar,...aptIdx.map(a=>a.n).sort()];$('sugg').innerHTML=[...new Set(o)].map(n=>'<option value="'+esc(n)+'">').join('')}
+
+function hullOf(pts){pts=pts.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);if(pts.length<3)return pts;const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);const lo=[],up=[];
+  for(const p of pts){while(lo.length>=2&&cr(lo[lo.length-2],lo[lo.length-1],p)<=0)lo.pop();lo.push(p)}
+  for(let i=pts.length-1;i>=0;i--){const p=pts[i];while(up.length>=2&&cr(up[up.length-2],up[up.length-1],p)<=0)up.pop();up.push(p)}up.pop();lo.pop();return lo.concat(up)}
+function inPoly(pt,poly){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const a=poly[i],b=poly[j];if((a[1]>pt[1])!==(b[1]>pt[1])&&pt[0]<(b[0]-a[0])*(pt[1]-a[1])/(b[1]-a[1])+a[0])c=!c}return c}
+function areaHull(nm){const A=AREAS[nm];if(A.hull)return A.hull;const pts=[];const walk=c=>{if(typeof c[0]==='number')pts.push([c[0],c[1]]);else c.forEach(walk)};for(const f of A.feats)try{walk(f.g.coordinates)}catch(e){}return A.hull=hullOf(pts)}
+function drawApt(a){const col=a.com?'#bf9cff':'#2f7bff';let l;
+  if(a.geo)l=L.geoJSON({type:'Feature',geometry:a.geo,properties:{}},{style:()=>({color:col,weight:3,fill:true,fillColor:col,fillOpacity:0})}).getLayers()[0];
+  else return null;
+  l.bindPopup(()=>aptPopup(a.s));HL.addLayer(l);return l}
+function highlight(names){HL.clearLayers();hlNames=names;let ns=0,nc=0;
+  for(const nm of names){const h=areaHull(nm);if(h.length<3)continue;const ll=h.map(p=>[p[1],p[0]]);
+    
+    for(const a of aptIdx){const c=a.c.lat!=null?[a.c.lng,a.c.lat]:null;if(c&&inPoly(c,h)){drawApt(a);a.com?nc++:ns++}}}
+  $('leg').style.display='none';$('aptn').textContent=''}
+
+const akey=s=>{s=' '+String(s||'').toLowerCase().replace(/[()]/g,' ').replace(/[-_,\/]/g,' ')+' ';s=s.replace(/ iii /g,' 3 ').replace(/ ii /g,' 2 ').replace(/ i /g,' 1 ').replace(/ iv /g,' 4 ').replace(/ v /g,' 5 ');
+  s=s.replace(/ (phase|ph|the|full|part) /g,' ').replace(/ (sector|sec) /g,' s ');return s.replace(/[^a-z0-9]/g,'')};
+const ainit=s=>{const w=String(s||'').toLowerCase().replace(/\(.*?\)/g,'').split(/[\s-]+/).filter(Boolean);return w.map(x=>/^\d+$/.test(x)?x:x==='i'?'1':x==='ii'?'2':x==='iii'?'3':x[0]).join('')};
+function areaKeys(){if(areaKeys.c&&areaKeys.n===Object.keys(AREAS).length)return areaKeys.c;const m=new Map();for(const nm of Object.keys(AREAS)){const ai=/^sector/i.test(nm)||!/\d/.test(ainit(nm))?'':ainit(nm);for(const k of [akey(nm),nrm(nm),ai]){if(k&&k.length>=2&&!m.has(k))m.set(k,nm)}}areaKeys.n=Object.keys(AREAS).length;return areaKeys.c=m}
+async function smartSearch(v){const toks=v.trim().split(/[\s,]+/).filter(Boolean);const K=areaKeys();let best=null;
+  for(let i=0;i<toks.length;i++)for(let j=i+1;j<=toks.length;j++){const span=toks.slice(i,j).join(' ');const k=akey(span);const nm=K.get(k)||K.get(nrm(span));if(nm&&(!best||span.length>best.len))best={i,j,nm,len:span.length}}
+  if(!best)return false;const ar=best.nm;let rest=toks.slice(0,best.i).concat(toks.slice(best.j)).join(' ').replace(/\b(house|plot|no\.?|h\.?\s?no\.?|number|#)\b/gi,' ').trim();
+  if(!rest){$('area').value=ar;await show(ar);return true}
+  $('area').value=ar;await show(ar);const lg=layers[ar];if(!lg)return false;
+  const q=rest.toLowerCase().replace(/\s+/g,' ').trim();const qk=q.replace(/[^a-z0-9]/g,'');
+  const mm=q.match(/^([a-z]{1,2}\d?)\s*[-\/ ]?\s*(\d+[a-z]?)$/)||q.match(/^(\d+[a-z]?)\s*[-\/ ]?\s*([a-z]{1,2}\d?)$/);
+  const st=q.match(/^([a-z]{1,2}\d?)\s*-?\s*(\d+)\s*[\/ ]\s*(\d+[a-z]?)$/);
+  if(st){const sk=st[1]+st[2],num2=st[3];const cands=[];lg.eachLayer(l=>{const p=l._p;if(!p||p.L!=='plots')return;if(p.str&&streetKey(p.str)===sk&&String(p.hn2||p.n).toLowerCase().replace(/[^a-z0-9]/g,'')===num2){cands.unshift(l);l._exact=1;return}if(String(p.n).toLowerCase().replace(/[^a-z0-9]/g,'')!==num2)return;const B=String(p.sb||p.b||'').toLowerCase();if(B&&!B.startsWith(st[1][0]))return;cands.push(l)});
+    let sc=cands.map(l=>{if(l._exact)return [0,l];const r=nearRoad(l._p._c||l.getBounds().getCenter(),ar,rp=>streetKey(rp.nm)===sk);return [r?r.d:1e9,l]}).sort((a,b)=>a[0]-b[0]);
+    if(sc.length&&sc[0][0]<70){const l=sc[0][1];const go=()=>map.fitBounds(l.getBounds(),{maxZoom:19,padding:[60,60],animate:false});go();setTimeout(go,700);l.setStyle({color:'#ffd400',weight:3.5});setTimeout(()=>l.openPopup(),1000);return true}
+    busy('No house '+rest+' found in '+ar+(cands.length?' (road '+st[1].toUpperCase()+'-'+st[2]+' not found near any plot '+num2+')':''));setTimeout(()=>busy(''),4000);return true}
+  let blk='',num=qk;if(mm){if(/^\d/.test(mm[1])){num=mm[1];blk=mm[2]}else{blk=mm[1];num=mm[2]}}
+  const exact=[],byNum=[];lg.eachLayer(l=>{const p=l._p;if(!p||p.L!=='plots')return;const n=String(p.n).toLowerCase(),nk=n.replace(/[^a-z0-9]/g,'');const bs=[p.sb,p.b].map(x=>String(x||'').toLowerCase().replace(/[^a-z0-9]/g,''));
+    if(nk===qk||bs.some(b=>b&&(b+nk===qk||nk+b===qk)))exact.push(l);else if(nk===num){if(!blk||bs.some(b=>b===blk||b.endsWith(blk)))byNum.push(l)}});
+  let hits=exact.length?exact:byNum;if(!hits.length&&blk){lg.eachLayer(l=>{const p=l._p;if(p&&p.L==='plots'&&String(p.n).toLowerCase().replace(/[^a-z0-9]/g,'')===num)hits.push(l)})}
+  if(!hits.length){busy('No house '+rest+' found in '+ar);setTimeout(()=>busy(''),3000);return true}
+  const fg=L.featureGroup(hits);const go=()=>map.fitBounds(fg.getBounds(),{maxZoom:19,padding:[60,60],animate:false});go();setTimeout(go,700);hits.forEach(l=>{l.setStyle({color:'#ffd400',weight:3.5});l.bringToFront&&l.bringToFront()});
+  if(hits.length===1)setTimeout(()=>hits[0].openPopup(),1000);else{busy(hits.length+' houses numbered '+rest+' in '+ar+' (blocks: '+[...new Set(hits.map(l=>l._p.sb||l._p.b||'?'))].join(', ')+') - add the block, e.g. '+(hits[0]._p.sb||hits[0]._p.b||'A')+'-'+num);setTimeout(()=>busy(''),7000)}
+  return true}
+async function search(){try{return await search0()}catch(e){busy('')}}
+async function search0(){const v=$('q').value.trim();if(!v)return;const k=nrm(v);
+  // smart search: area name anywhere + house number in any order ("A-1082 Sushant Lok 1", "sushant lok 1 a 1082", "dlf 1 c-12", "sector 45 1234")
+  {const r=await smartSearch(v);if(r)return}
+
+  const ar=Object.keys(AREAS).find(n=>nrm(n)===k);if(ar){$('area').value=ar;await show(ar);return}
+  let a=aptIdx.find(x=>x.k===k)||aptIdx.find(x=>x.k.startsWith(k))||(k.length>=3&&aptIdx.find(x=>x.k.includes(k)));
+  if(a){HL.clearLayers();hlNames=[];const hl=drawApt(a);$('leg').style.display='block';$('aptn').textContent='';const b=hl.getBounds?hl.getBounds():null;if(b)map.fitBounds(b,{maxZoom:17});else map.setView(hl.getLatLng(),17);setTimeout(()=>hl.openPopup(),300);return}
+  const ar2=Object.keys(AREAS).find(n=>k.length>=3&&nrm(n).includes(k));if(ar2){$('area').value=ar2;await show(ar2);return}
+  plotSearch()}
+
+const AUTO=new Set();
+function bbOf(nm){const A=AREAS[nm];if(A.bb)return A.bb;if(A.bbox)return A.bb=A.bbox;if(A.feats&&A.feats.length){const h=areaHull(nm);if(h.length){const xs=h.map(p=>p[0]),ys=h.map(p=>p[1]);return A.bb=[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)]}}return null}
+let autoBusy=false;
+async function autoShow(){if(autoBusy)return;autoBusy=true;try{const z=map.getZoom();
+ if($('area').value&&$('area').value!=='__all'){for(const nm of AUTO){if(!shown.includes(nm))map.removeLayer(layers[nm])}AUTO.clear();return}
+ if(z<14){for(const nm of AUTO){if(!shown.includes(nm))map.removeLayer(layers[nm])}AUTO.clear();return}
+ const v=map.getBounds(),c=map.getCenter();const cand=[];for(const nm in AREAS){if(AUTO.has(nm)||shown.includes(nm))continue;const b=bbOf(nm);if(!b)continue;
+  if(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth())continue;cand.push([Math.hypot((b[0]+b[2])/2-c.lng,(b[1]+b[3])/2-c.lat),nm])}
+ cand.sort((x,y)=>x[0]-y[0]);
+ for(const [,nm] of cand.slice(0,6)){if($('area').value&&$('area').value!=='__all')break;try{await ensure(nm)}catch(e){continue}if($('area').value&&$('area').value!=='__all')break;await new Promise(r=>setTimeout(r,0));layerFor(nm).addTo(map);AUTO.add(nm)}try{applyKind()}catch(e){}
+ for(const nm of [...AUTO]){const b=bbOf(nm);if(b&&(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth())&&!shown.includes(nm)){map.removeLayer(layers[nm]);AUTO.delete(nm)}}}finally{autoBusy=false}}
+map.on('moveend',autoShow);
+
+// ---------- Residential / Commercial filter ----------
+let KIND='all';const RON=new Set(['apt','plot','villa','bf','house']);
+function isCom(p){return p.L==='sites'&&siteCat(p.cat)==='commercial'}
+function visible(p){if(p.L==='plots'){if(KIND==='com')return false;if(KIND==='res'){const v=/villa/i.test(p.t||'');return v?RON.has('villa'):(RON.has('plot')||RON.has('bf')||RON.has('house'))}return true}
+ if(p.L==='apartments')return KIND!=='com'&&(KIND==='all'||RON.has('apt'));
+ if(p.L==='sites')return KIND==='all'||(KIND==='com'?isCom(p):!isCom(p));return KIND==='all'}
+function applyKind(){for(const nm in layers){layers[nm].eachLayer(l=>{const p=l._p;if(!p)return;const ok=visible(p)&&(p.L!=='plots'||passes(p))&&(!drawnBounds||p.L==='roads'||(l.getBounds&&drawnBounds.intersects(l.getBounds())));l.setStyle(ok?{...style({properties:{ov:p.ov?1:0,dr:p.dr?1:0,L:p.L,cat:p.cat}}),...ageStyle(p)}:{opacity:0,fillOpacity:0});l.options.interactive=ok&&p.L!=='roads'})}
+ APT.eachLayer(l=>{const a=aptIdx.find(x=>x.l===l);if(!a)return;const ok=(KIND==='all'||(KIND==='com'?a.com:(!a.com&&RON.has('apt'))))&&(!drawnBounds||drawnBounds.contains(a.c));ok?l.setStyle({opacity:1,fillOpacity:.12}):l.setStyle({opacity:0,fillOpacity:0});l.options.interactive=ok})}
+document.querySelectorAll('#seg button').forEach(b=>b.onclick=()=>{KIND=b.dataset.k;document.querySelectorAll('#seg button').forEach(x=>x.classList.toggle('on',x===b));$('rchips').style.display=KIND==='res'?'flex':'none';refresh()});
+document.querySelectorAll('#rchips button').forEach(b=>b.onclick=()=>{const r=b.dataset.r;RON.has(r)?RON.delete(r):RON.add(r);b.classList.toggle('on',RON.has(r));refresh()});
+
+
+// apartment labels: "Apartment" at sector zoom (15-16), the name when zoomed further (17+)
+const ALBL=L.layerGroup().addTo(map);
+function aptLabels(){ALBL.clearLayers();const z=map.getZoom();if(z<15||!map.hasLayer(APT))return;const b=map.getBounds();let n=0;
+ for(const a of aptIdx){if(!a.c||!b.contains(a.c))continue;if(++n>200)break;if(typeof KIND!=='undefined'&&KIND==='com'&&!a.com)continue;if(typeof KIND!=='undefined'&&KIND==='res'&&a.com)continue;
+  const t=z>=17?a.n:(a.com?'Commercial':'Apartment');ALBL.addLayer(L.marker(a.c,{interactive:false,icon:L.divIcon({className:'albl'+(a.com?' acom':''),html:esc(t),iconSize:null})}))}}
+const _aptLabels=aptLabels;aptLabels=function(){_aptLabels();const z=map.getZoom();if(z<17)return;const b=map.getBounds();let n=0;
+ for(const nm in layers){if(!map.hasLayer(layers[nm]))continue;layers[nm].eachLayer(l=>{const p=l._p;if(!p||p.L!=='sites'||!isCom(p)||n>200)return;const c=l.getBounds?l.getBounds().getCenter():null;if(!c||!b.contains(c))return;n++;
+  ALBL.addLayer(L.marker(c,{interactive:false,icon:L.divIcon({className:'albl acom',html:esc(p.nm||'Commercial'),iconSize:null})}))})}};
+/* 5 Dec 12:55 user: no label boxes - names only on hover/click like the ChatGPT site */
+
+// keep the map fast and clickable: only areas near the screen stay on the map (others are re-added when you pan back)
+function cull(){const v=map.getBounds().pad(0.3);for(const nm of Object.keys(layers)){const lg=layers[nm];const want=shown.includes(nm)||AUTO.has(nm);if(!want)continue;const b=bbOf(nm);
+  const inView=!b||!(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth());
+  if(inView&&!map.hasLayer(lg))lg.addTo(map);else if(!inView&&map.hasLayer(lg))map.removeLayer(lg)}}
+map.on('moveend',()=>{try{cull()}catch(e){}});
+
+// road names along the roads (zoom 16+)
+const RL=L.layerGroup().addTo(map);
+function roadLabels(){RL.clearLayers();if(map.getZoom()<16)return;const v=map.getBounds();const placed=[];let n=0;
+  for(const nm of Object.keys(layers)){const lg=layers[nm];if(!map.hasLayer(lg))continue;
+    lg.eachLayer(l=>{if(n>160||!l._p||l._p.L!=='roads'||!l.getLatLngs)return;const name=String(l._p.nm||'').trim();if(!name||/^\d+(\.\d+)?$/.test(name))return;
+      let pts=l.getLatLngs();while(pts.length&&Array.isArray(pts[0]))pts=pts.reduce((a,b)=>a.length>b.length?a:b);if(pts.length<2)return;
+      let best=null,bl=0;for(let i=0;i<pts.length-1;i++){const p1=map.latLngToContainerPoint(pts[i]),p2=map.latLngToContainerPoint(pts[i+1]);const d=p1.distanceTo(p2);if(d>bl){bl=d;best=[pts[i],pts[i+1],p1,p2]}}
+      if(!best||bl<name.length*6)return;const mid=L.latLng((best[0].lat+best[1].lat)/2,(best[0].lng+best[1].lng)/2);if(!v.contains(mid))return;
+      const mp=map.latLngToContainerPoint(mid);if(placed.some(q=>q.n===name?q.p.distanceTo(mp)<260:q.p.distanceTo(mp)<40))return;placed.push({n:name,p:mp});
+      let a=Math.atan2(best[3].y-best[2].y,best[3].x-best[2].x)*180/Math.PI;if(a>90)a-=180;if(a<-90)a+=180;
+      RL.addLayer(L.marker(mid,{interactive:false,icon:L.divIcon({className:'',iconSize:[0,0],html:'<div class="rlbl" style="transform:translate(-50%,-50%) rotate('+a.toFixed(1)+'deg)">'+esc(name)+'</div>'})}));n++})}}
+map.on('moveend',()=>{try{roadLabels()}catch(e){}});
+
+let drawnBounds=null,drawLayer=null,drawStart=null,drawActive=false;
+function setBase(isLight){lightMap=isLight;document.body.classList.toggle('map-light',isLight);if(isLight){map.removeLayer(satellite);map.removeLayer(roadsRef);streetTiles.addTo(map)}else{map.removeLayer(streetTiles);satellite.addTo(map);if($('roadsref').checked)roadsRef.addTo(map)}for(const id of ['satmode','streetmode']){const active=id===(isLight?'streetmode':'satmode');$(id).classList.toggle('on',active);$(id).setAttribute('aria-pressed',String(active))}refresh()}
+$('satmode').onclick=()=>setBase(false);$('streetmode').onclick=()=>setBase(true);
+$('roadsref').onchange=e=>{if(e.target.checked&&!lightMap)roadsRef.addTo(map);else map.removeLayer(roadsRef)};
+function drawState(on){drawActive=on;drawStart=null;$('drawmode').classList.toggle('on',on);$('drawmode').setAttribute('aria-pressed',String(on));$('drawhint').hidden=!on;$('drawhint').textContent='Click two opposite corners on the map to search a rectangle.';map.getContainer().style.cursor=on?'crosshair':'';if(on&&matchMedia('(max-width:700px)').matches){$('panel').classList.add('min');$('min').textContent='+'}}
+$('drawmode').onclick=()=>drawState(!drawActive);
+$('cleardraw').onclick=()=>{drawState(false);drawnBounds=null;if(drawLayer)map.removeLayer(drawLayer);drawLayer=null;$('cleardraw').hidden=true;refresh()};
+map.on('click',e=>{if(!drawActive)return;map.closePopup();if(!drawStart){drawStart=e.latlng;$('drawhint').textContent='Choose the opposite corner.';return}drawnBounds=L.latLngBounds(drawStart,e.latlng);if(drawLayer)map.removeLayer(drawLayer);drawLayer=L.rectangle(drawnBounds,{color:'#2d74ed',weight:2,dashArray:'6 4',fillOpacity:.03,interactive:false}).addTo(map);drawState(false);$('cleardraw').hidden=false;refresh()});
+$('agequick').onclick=()=>{$('buildingtools').open=true;$('agemap').checked=!$('agemap').checked;$('agemap').onchange()};$('agemap').onchange=()=>{$('agelegend').hidden=!$('agemap').checked;$('agequick').textContent=$('agemap').checked?'Building age map: ON':'Building age map';refresh()};$('agefilter').onchange=refresh;
+['facingfilter','roadfilter','qualityfilter','plotfilter','cornerfilter','parkfilter'].forEach(id=>$(id).addEventListener('change',refresh));
+$('clearfilters').onclick=()=>{for(const id of ['facingfilter','roadfilter','qualityfilter','plotfilter','ptype','rmin','rmax','agefilter'])$(id).value='';for(const id of ['cornerfilter','parkfilter'])$(id).checked=false;refresh()};
+$('searchgo').onclick=()=>search();
+function readSaved(k){try{const v=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(v)?v:[]}catch(e){return []}}
+let saved=readSaved('gpe:saved:v1'),compared=readSaved('gpe:compare:v1').slice(0,3),drawerMode='',activeProfile=null;
+function persist(){try{localStorage.setItem('gpe:saved:v1',JSON.stringify(saved));localStorage.setItem('gpe:compare:v1',JSON.stringify(compared))}catch(e){}$('savedcount').textContent=saved.length;$('comparecount').textContent=compared.length}
+function propertyRecord(p,area){const f=facingOf(p,area),c=p._c;return {id:area+'|'+String(p.pid||'')+'|'+(c?c.lat.toFixed(6)+','+c.lng.toFixed(6):String(p.n)),area,title:addrOf(p,area),lat:c?.lat,lng:c?.lng,size:p.a||0,facing:f.dir,bearing:f.bearing,source:f.source,confidence:f.confidence,road:p.w||p._road?.rw||'',corner:!!p.c,park:!!p.pk,metro:p.mt||'',type:p.t||'Mapped plot',flag:p.dr||p.ov?'Needs checking':'Not flagged'}}
+function shareURL(r){const u=new URL(location.href);u.searchParams.set('property',r.id);u.searchParams.set('area',r.area);u.hash=encodeURIComponent(r.area);return u.href}
+function profileHtml(r){const cells=[['Plot area',r.size?fmt(r.size*U.sqyd)+' sq yd':'Unknown'],['Facing',r.facing||'Unknown'],['Bearing',r.bearing==null?'Unknown':r.bearing+'°'],['Road width',r.road?r.road+' m':'Unknown'],['Corner plot',r.corner?'Recorded yes':'Not recorded'],['Park-facing',r.park?'Recorded yes':'Not recorded'],['Metro distance',r.metro?fmt(r.metro)+' m':'Unknown'],['Mapping status',r.flag]];
+return '<h3>'+esc(r.title)+'</h3><div class="sub">'+esc(r.type)+' · Property profile</div><div class="fact-grid">'+cells.map(([k,v])=>'<div class="fact"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join('')+'</div>'+ageHistoryHtml(r.id)+'<div class="note">Facing: '+esc(r.source)+' · '+esc(r.confidence)+'. Plot frontage is not a verified entrance. No valuation or sale status available.</div><div class="profile-actions"><button class="primary" data-act="save">'+(saved.some(x=>x.id===r.id)?'Remove saved':'♡ Save property')+'</button><button data-act="compare">'+(compared.some(x=>x.id===r.id)?'Remove comparison':'Add to compare')+'</button><button data-act="share">Copy property link</button><button data-act="locate">Show on map</button></div>'}
+function openDrawer(mode,r){drawerMode=mode;if(r)activeProfile=r;$('drawer').hidden=false;$('drawertitle').textContent=mode==='saved'?'Saved properties':mode==='compare'?'Compare properties':'Property details';renderDrawer()}
+function renderDrawer(){if(drawerMode==='profile'&&activeProfile){$('drawerbody').innerHTML=profileHtml(activeProfile);return}
+ const list=drawerMode==='saved'?saved:compared;if(!list.length){$('drawerbody').innerHTML='<div class="note">Select a plot on the map to '+(drawerMode==='saved'?'save it for later.':'compare up to three properties.')+'</div>';return}
+ if(drawerMode==='compare'){const rows=[['Area',r=>r.size?fmt(r.size*U.sqyd)+' sq yd':'Unknown'],['Facing',r=>r.facing],['Road width',r=>r.road?r.road+' m':'Unknown'],['Corner',r=>r.corner?'Yes':'Not recorded'],['Park facing',r=>r.park?'Yes':'Not recorded'],['Historical construction',r=>ageLabel(ageForId(r.id))],['Height in 2023',r=>{const a=ageForId(r.id);return a?.height==null?'Unknown':a.height+' m'}],['Mapping status',r=>r.flag]];$('drawerbody').innerHTML='<table><thead><tr><th>Property</th>'+list.map(r=>'<th>'+esc(r.title)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([k,f])=>'<tr><th>'+esc(k)+'</th>'+list.map(r=>'<td>'+esc(f(r)||'Unknown')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'+list.map((r,i)=>'<div class="saved-row"><button data-index="'+i+'" data-act="view">View '+(i+1)+'</button><button data-index="'+i+'" data-act="remove">Remove</button></div>').join('');return}
+ $('drawerbody').innerHTML=list.map((r,i)=>'<div class="saved-row"><strong>'+esc(r.title)+'</strong><small>'+esc(r.facing)+' · '+(r.size?fmt(r.size*U.sqyd)+' sq yd':'Area unknown')+'</small><div><button data-index="'+i+'" data-act="view">View details</button><button data-index="'+i+'" data-act="remove">Remove</button></div></div>').join('')}
+function toggleRecord(r,which){let list=which==='save'?saved:compared;const i=list.findIndex(x=>x.id===r.id);if(i>=0)list.splice(i,1);else{if(which==='compare'&&list.length>=3){busy('Compare up to 3 properties. Remove one first.');setTimeout(()=>busy(''),3000);return}list.push(r)}persist();if(!$('drawer').hidden)renderDrawer()}
+async function locateRecord(r){if(!AREAS[r.area]){busy('Property area is unavailable');return}$('area').value=r.area;await show(r.area);let hit=null;layers[r.area]?.eachLayer(l=>{if(l._p?.L==='plots'&&l._p._c&&propertyRecordId(l._p,r.area)===r.id)hit=l});if(!hit){busy('Property could not be matched in the current dataset');setTimeout(()=>busy(''),3500);return}map.fitBounds(hit.getBounds(),{maxZoom:19,padding:[45,45]});hit.openPopup()}
+function propertyRecordId(p,area){const c=p._c;return area+'|'+String(p.pid||'')+'|'+(c?c.lat.toFixed(6)+','+c.lng.toFixed(6):String(p.n))}
+$('opensaved').onclick=()=>openDrawer('saved');$('opencompare').onclick=()=>openDrawer('compare');$('closedrawer').onclick=()=>{$('drawer').hidden=true};
+$('drawerbody').onclick=async e=>{const b=e.target.closest('button[data-act]');if(!b)return;const action=b.dataset.act;if(drawerMode!=='profile'){const list=drawerMode==='saved'?saved:compared,r=list[+b.dataset.index];if(!r)return;if(action==='view')openDrawer('profile',r);if(action==='remove'){list.splice(+b.dataset.index,1);persist();renderDrawer()}return}const r=activeProfile;if(!r)return;if(action==='save'||action==='compare')toggleRecord(r,action);if(action==='share'){const url=shareURL(r);try{await navigator.clipboard.writeText(url);b.textContent='Link copied'}catch(e){window.prompt('Copy property link',url)}}if(action==='locate')await locateRecord(r)};
+map.on('popupopen',e=>{const l=e.popup._source,p=l?._p;if(!p||p.L!=='plots'||!p._area)return;const root=e.popup.getElement();if(!root)return;root.onclick=ev=>{const b=ev.target.closest('[data-profile]');if(!b)return;ev.preventDefault();ev.stopPropagation();const r=propertyRecord(p,p._area);if(b.dataset.profile==='details'){openDrawer('profile',r)}else{toggleRecord(r,b.dataset.profile);b.textContent=(b.dataset.profile==='save'?saved:compared).some(x=>x.id===r.id)?'Added ✓':b.dataset.profile==='save'?'Save':'Compare'}}});
+persist();loadAgeData();
+
+// ---------- wiring ----------
+$('min').onclick=()=>{const p=$('panel');p.classList.toggle('min');$('min').textContent=p.classList.contains('min')?'+':'−'};
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')search()});$('q').addEventListener('change',search);
+['ptype','unit','rmin','rmax','fill'].forEach(id=>$(id).addEventListener('input',()=>refresh()));
+$('rst').onclick=()=>{$('rmin').value='';$('rmax').value='';refresh()};
+$('lbls').onchange=e=>e.target.checked?labels.addTo(map):map.removeLayer(labels);
+$('loc').onclick=()=>{map.locate({setView:true,maxZoom:17});map.once('locationfound',e=>L.circleMarker(e.latlng,{radius:7,color:'#1f6feb',fillOpacity:.8}).addTo(map));map.once('locationerror',()=>{busy('Location not available');setTimeout(()=>busy(''),1800)})};
+$('area').onchange=e=>show(e.target.value);
+window.map=map;document.getElementById('panel').addEventListener('change',e=>{if(e.target.tagName==='SELECT'&&[...e.target.options].some(o=>/^plots$/i.test(o.textContent.trim())))setTimeout(()=>window.render(),0)});window.style=window.style||(()=>({color:'#fff',weight:1}));
+window.render=function(){const ms=[...document.querySelectorAll('.panel-body select')].find(x=>[...x.options].some(o=>/apartment/i.test(o.textContent))&&[...x.options].some(o=>/^plots$/i.test(o.textContent.trim())));
+  const m=ms?ms.value.toLowerCase():'plots';const showPlots=!/^apartments?$/.test(m.trim())&&!(ms&&/^apartments?$/i.test(ms.options[ms.selectedIndex].textContent.trim()));
+  for(const nm of shown){const lg=layers[nm];if(showPlots&&!map.hasLayer(lg))lg.addTo(map);if(!showPlots&&map.hasLayer(lg))map.removeLayer(lg)}};
+
+/* PC ID 81: DLF street + house_no (A-29/20) keyed by plot_id */
+fetch('dlf_streets.json').then(r=>r.ok?r.json():{}).then(S=>{for(const nm in AREAS)for(const f of AREAS[nm].feats){const s=f.p.pid&&S[f.p.pid];if(s){f.p.str=s[0];f.p.hn2=s[1];if(f.p.n===''||f.p.n==null)f.p.n=s[1];if(s[2])f.p.ns=s[2]}}}).catch(()=>{}).then(()=>fetch('index.json')).then(r=>r.json()).then(ix=>{
+  for(const c of ix){if(SKIP.has(c.slug)||c.extra)continue;const nm=CLEAN(c.name);if(AREAS[nm])continue;AREAS[nm]={feats:[],file:c.slug+'.json',bbox:c.bbox}}
+  /* PC ID 72/73: extra layer files (roads, sites, apartments) for areas whose plots come from elsewhere */
+  for(const c of ix){if(!c.extra)continue;const nm=CLEAN(c.name);const A=AREAS[nm]||(AREAS[nm]={feats:[],bbox:c.bbox});(A.xf=A.xf||[]).push(c.slug+'.json')}
+}).catch(()=>{}).finally(()=>{
+  for(const nm in AREAS)for(const f of AREAS[nm].feats)if(f.p.t)types.add(f.p.t);fillTypes();
+  const TOP=['DLF Phase 1','DLF Phase 2','DLF Phase 3','DLF Phase 4','DLF Phase 5','Sushant Lok I','South City I','Malibu Town'];
+  const ord=n=>{const i=TOP.indexOf(n);if(i>=0)return 'a'+i;if(/^Sector/.test(n)){const d=n.match(/(\d+)/);return 'b'+String(d?d[1]:0).padStart(4,'0')+n}return 'c'+n};
+  const names=Object.keys(AREAS).sort((a,b)=>ord(a)<ord(b)?-1:ord(a)>ord(b)?1:0);
+  setTimeout(()=>{try{fillSugg()}catch(e){}},0);$('area').innerHTML='<option value="__all">All areas</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');
+  let h='';try{h=decodeURIComponent((location.hash||'').slice(1))}catch(e){}const params=new URLSearchParams(location.search),pid=params.get('property'),pa=params.get('area');const start=pid&&AREAS[pa]?pa:(AREAS[h]||h==='__all')?h:'__all';$('area').value=start;if(pid&&AREAS[pa])locateRecord({id:pid,area:pa}).catch(()=>busy('Property link unavailable'));else show(start);
+});
+}
+</script>
+<script>
+/* 6 Dec: sector outlines + village abadis from the Gurgaon-Manesar DDP 2031 drawing (approximate, about 100-150 m) */
+(function(){try{map.createPane('ddp');map.getPane('ddp').style.zIndex=390;
+const SEC=L.layerGroup(),VIL=L.layerGroup();const st={checked:'checked',unchecked:'placed, not checked',draft:'draft','apartments only':'apartments only','not started':'not on the map yet'};
+fetch('ddp_sectors.json').then(r=>r.json()).then(g=>{L.geoJSON(g,{pane:'ddp',style:()=>({color:'#ffffff',weight:1.3,opacity:.75,dashArray:'6 5',fill:false}),onEachFeature:(f,l)=>{const p=f.properties;l.bindTooltip('Sector '+p.s+(p.n?' &middot; '+p.n.toLocaleString('en-IN')+' plots':'')+' &middot; '+(st[p.st]||p.st)+'<br><small>Outline from DDP 2031, approximate</small>',{sticky:true})}}).addTo(SEC)}).catch(()=>{});
+fetch('ddp_villages.json').then(r=>r.json()).then(g=>{g.features=g.features.filter(f=>f.geometry.type!=='Point');L.geoJSON(g,{pane:'ddp',style:()=>({color:'#e8c07a',weight:1.4,opacity:.9,dashArray:'3 3',fill:true,fillOpacity:.04}),onEachFeature:(f,l)=>l.bindTooltip('Village: '+f.properties.v+'<br><small>Abadi from DDP 2031, approximate</small>',{sticky:true})}).addTo(VIL)}).catch(()=>{});
+SEC.addTo(map);VIL.addTo(map);
+document.getElementById('ddpsec').onchange=e=>e.target.checked?SEC.addTo(map):map.removeLayer(SEC);
+document.getElementById('ddpvil').onchange=e=>e.target.checked?VIL.addTo(map):map.removeLayer(VIL);
+}catch(e){console.warn('ddp layer',e)}})();
+</script>
+
+<script>
+/* 8 Dec: named housing societies from OpenStreetMap (outlines as mapped there; not verified) */
+(function(){try{const SOC=L.layerGroup();fetch('osm_societies.json').then(r=>r.json()).then(g=>{L.geoJSON(g,{style:()=>({color:'#2f6fe4',weight:1.6,opacity:.9,fill:true,fillOpacity:.04}),onEachFeature:(f,l)=>l.bindTooltip(f.properties.name+'<br><small>Society outline from OpenStreetMap</small>',{sticky:true})}).addTo(SOC)}).catch(()=>{});
+SOC.addTo(map);document.getElementById('osmsoc').onchange=e=>e.target.checked?SOC.addTo(map):map.removeLayer(SOC)}catch(e){console.warn('osm soc',e)}})();
+</script>
+</body></html>
