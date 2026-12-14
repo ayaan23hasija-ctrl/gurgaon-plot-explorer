@@ -1,0 +1,25 @@
+name: Building age pilot
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/building-age-pilot.yml'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy rasterio shapely pyproj requests s2sphere
+      - run: python -m py_compile building_age/pilot.py
+      - run: python building_age/pilot.py --limit 100
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dlf-phase1-building-age-pilot
+          path: building_age/output/
+          if-no-files-found: error
