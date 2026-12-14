@@ -1,0 +1,19 @@
+name: Sushant Lok I plot 1082 lookup
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/plot-1082-lookup.yml'
+permissions:
+  contents: read
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy rasterio shapely pyproj requests s2sphere
+      - run: python building_age/lookup_1082.py
