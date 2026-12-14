@@ -70,13 +70,35 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 @media(max-width:700px){.panel{left:10px;right:10px;top:auto;bottom:calc(22px + env(safe-area-inset-bottom,0px));width:auto;max-height:55%;max-height:55dvh;padding:12px;border-radius:15px}.hd{margin-bottom:10px}.brand-mark{width:32px;height:32px}.brand h2{font-size:15px!important}.brand small{font-size:10px}.section-label{margin-top:8px}.load{top:12px;left:50px;transform:none;max-width:calc(100% - 62px)}.leaflet-popup-content{min-width:170px}#q,.arin input,select{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
+
+/* Map-first explorer v3 */
+.panel{width:310px}.brand small{letter-spacing:.1em}
+.search-wrap{display:flex;gap:6px;align-items:stretch}.search-wrap #q{min-width:0;flex:1}.search-wrap button{height:41px;margin:0;border:0;border-radius:9px;background:var(--accent);color:white;padding:0 12px;font-weight:650;cursor:pointer}
+.quick-actions{display:flex;gap:7px;margin-top:10px}.quick-actions button{flex:1;margin:0;white-space:nowrap}
+.mapbar{position:absolute;top:16px;right:16px;z-index:1000;display:flex;gap:5px;padding:5px;border:1px solid var(--line);border-radius:12px;background:white;box-shadow:0 4px 18px #0003}
+.mapbar button{border:0;background:white;border-radius:8px;font:inherit;font-size:12px;font-weight:650;padding:10px 13px;color:var(--ink);cursor:pointer}.mapbar button.on{background:#eaf1ff;color:var(--accent)}
+.mapbar button:hover,.quick-actions button:hover{background:#eaf1ff}
+.adv-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px}.adv-grid label{display:block;margin:0;color:var(--muted);font-size:11px}.adv-grid select{margin:4px 0 0;height:36px}
+.adv-grid input[type=number]{box-sizing:border-box;width:100%;height:36px;border:1px solid var(--line);border-radius:9px;padding:0 8px;font:inherit;margin:4px 0 0}
+.adv-checks{display:flex;flex-wrap:wrap;gap:3px 12px}.adv-checks label{margin:8px 0 0}
+.drawer{box-sizing:border-box;position:absolute;z-index:1002;right:16px;top:76px;width:340px;max-height:calc(100% - 108px);overflow:auto;background:white;border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:0 8px 35px #0004;overscroll-behavior:contain}
+.drawer[hidden]{display:none}.drawer-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.drawer-head h2{font-size:18px;margin:0;letter-spacing:-.5px}.drawer-head button{border:1px solid var(--line);border-radius:8px;background:var(--soft);padding:5px 10px;cursor:pointer;font-size:17px}
+.drawer h3{font-size:19px;margin:0 0 4px;line-height:1.25;letter-spacing:-.45px}.drawer .sub{color:var(--muted);font-size:12px;margin-bottom:12px}
+.fact-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}.fact{border:1px solid var(--line);border-radius:10px;padding:10px;min-width:0}.fact small{display:block;color:var(--muted);font-size:11px}.fact strong{display:block;font-size:15px;overflow-wrap:anywhere;margin-top:3px}
+.profile-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.profile-actions button,.saved-row button{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:8px;background:var(--soft);padding:8px 10px;cursor:pointer;font-weight:650;color:var(--ink)}.profile-actions button.primary{background:var(--accent);color:white;border-color:var(--accent)}
+.saved-row{border-top:1px solid var(--line);padding:12px 0}.saved-row strong{display:block}.saved-row small{color:var(--muted)}.saved-row button{margin-top:8px;margin-right:4px}
+.drawer table{border-collapse:collapse;width:100%;font-size:12px;table-layout:fixed}.drawer th,.drawer td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.pp .profile-actions{margin-top:8px}.pp .profile-actions button{font-size:12px;padding:7px 9px}.map-light .rlbl{color:#2a3646;text-shadow:0 0 3px white,0 0 3px white}
+#drawhint{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:1000;background:#18283b;color:white;padding:10px 15px;border-radius:10px;max-width:80%;text-align:center;box-shadow:0 4px 20px #0003}#drawhint[hidden]{display:none}
+@media(max-width:700px){.mapbar{top:10px;right:10px;padding:4px;gap:2px}.mapbar button{padding:9px 9px}.drawer{top:auto;left:10px;right:10px;bottom:calc(22px + env(safe-area-inset-bottom,0px));width:auto;max-height:68dvh;padding:15px}.panel{max-height:42dvh}.panel.min{max-height:unset}#drawhint{bottom:calc(45dvh + 35px);width:75%}.load{top:60px;left:10px;max-width:calc(100% - 20px)}.adv-grid select,.adv-grid input[type=number]{font-size:16px}}
+
 </style></head><body>
 <div id="map"></div>
 <div class="load" id="load"></div>
 <div class="panel" id="panel">
   <div class="hd panel-header"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2V5Zm6-2v16m6-14v16"/></svg></span><div><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon Plot Explorer</h2><small>PROPERTY MAP · GURUGRAM</small></div></div><button id="min" aria-label="Collapse panel">−</button></div>
   <div class="body panel-body">
-    <input type="text" id="q" placeholder="Area, society or plot number" aria-label="Search"><datalist id="sugg"></datalist>
+    <div class="search-wrap"><input type="text" id="q" placeholder="Area, society or plot number" aria-label="Search" list="sugg"><button id="searchgo" type="button">Search</button></div><datalist id="sugg"></datalist>
     <span class="section-label">Property category</span><div class="seg" id="seg"><button data-k="all" class="on">All</button><button data-k="res">Residential</button><button data-k="com">Commercial</button></div>
     <div class="chips2" id="rchips" style="display:none"><button data-r="apt" class="on">Apartment</button><button data-r="plot" class="on">Plot</button><button data-r="villa" class="on">Villa</button><button data-r="bf" class="on">Builder floor</button><button data-r="house" class="on">House</button></div>
     <label class="section-label" for="area">Explore an area</label><select id="area" class="area-filter" aria-label="Area"></select>
@@ -88,6 +110,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
       <div id="szlbl" class="lbl">All sizes</div>
       <button class="btn" id="rst">Clear</button>
     </div>
+    <details id="adv"><summary>More property filters</summary><div class="adv-grid"><label>Facing<select id="facingfilter"><option value="">Any direction</option><option>North</option><option>North-East</option><option>East</option><option>South-East</option><option>South</option><option>South-West</option><option>West</option><option>North-West</option><option>Unknown</option></select></label><label>Min. road width (m)<input id="roadfilter" type="number" min="0" placeholder="Any"></label><label>Mapping status<select id="qualityfilter"><option value="">Any</option><option value="checked">Not flagged</option><option value="unchecked">Needs checking</option></select></label><label>Plot type<select id="plotfilter"><option value="">All types</option></select></label></div><div class="adv-checks"><label><input id="cornerfilter" type="checkbox"> Corner only</label><label><input id="parkfilter" type="checkbox"> Park-facing only</label></div><div class="note">Filters use available plot records and local road geometry; unknown values do not match specific filters.</div><button class="btn" id="clearfilters">Reset filters</button></details>
+    <div class="quick-actions"><button class="btn" id="opensaved">♡ Saved <span id="savedcount">0</span></button><button class="btn" id="opencompare">Compare <span id="comparecount">0</span></button></div>
     <details><summary>Map tools &amp; settings</summary>
       <input type="checkbox" id="apt" style="display:none">
       <label><input type="checkbox" id="fill"> Plot fill</label>
@@ -102,6 +126,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
     <div class="cnt" id="cnt">Loading…</div><div class="map-key" aria-label="Map legend"><span><i class="plot"></i>Plots</span><span><i class="soc"></i>Societies</span><span><i class="commercial"></i>Commercial</span><span><i class="unchecked"></i>Not checked</span></div>
   </div>
 </div>
+<div class="mapbar" aria-label="Map controls"><button id="satmode" class="on" aria-pressed="true">Satellite</button><button id="streetmode" aria-pressed="false">Map</button><button id="drawmode" aria-pressed="false">Draw area</button><button id="cleardraw" hidden>Clear area</button></div>
+<div id="drawhint" role="status" hidden></div><aside class="drawer" id="drawer" hidden aria-label="Property details"><div class="drawer-head"><h2 id="drawertitle">Property details</h2><button id="closedrawer" aria-label="Close details">×</button></div><div id="drawerbody"></div></aside>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-polishedData.js"></script>
 <script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase2Data.js"></script>
@@ -122,7 +148,9 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});
 const rend=L.canvas({padding:.4,tolerance:2});
 const map=L.map('map',{preferCanvas:true,renderer:rend,zoomControl:true}).setView([28.45,77.05],13);
-L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers | Facing road data: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'}).addTo(map);
+const satellite=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers | Facing road data: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'}).addTo(map);
+let lightMap=false;
+const streetTiles=L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{maxZoom:20,maxNativeZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'});
 const roadsRef=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,opacity:0.45,className:'roadsref',attribution:'Roads &copy; Esri'}).addTo(map);
 const labels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19});
 
@@ -176,7 +204,7 @@ function neatGeom(r,pk){if(!r)return null;let a=r.raw,bd=99;for(const p of pk){c
 function cleanSiteName(nm,cat){nm=String(nm||'').trim();if(!nm)return '';if(siteCat(cat+' '+nm)==='commercial')return nm.length<=40?nm:'';
   const w=nm.split(/\s+/);if(nm.length>32||w.length>5||/\d/.test(nm)||/\b[A-Z]\.[A-Z]\.?/.test(nm)||/(\b\w+\b).*\b\1\b/i.test(nm))return '';return nm}
 function sitePopup(p,name){const k=siteCat(p.cat+' '+p.nm);const t=CATNAME[k]||'Site';const nm=cleanSiteName(p.nm,p.cat);return '<div class="pp"><h3>'+esc(nm&&nm.toLowerCase()!==t.toLowerCase()?nm:t)+'</h3><table><tr><td>Type</td><td>'+esc(t)+'</td></tr><tr><td>Area</td><td>'+esc(name)+'</td></tr></table></div>'}
-const style=(ft)=>{const pl=ft&&ft.properties&&ft.properties.L;if(pl&&pl!=='plots'){const s=pl==='sites'?siteStyle(ft.properties.cat||''):LST[pl];if(s)return Object.assign({renderer:rend},s)}const o=ft&&ft.properties&&ft.properties.ov;const d=!o&&ft&&ft.properties&&ft.properties.dr;const c=o?'#ff3b30':(d?'#ff6b6b':'#ffffff');return {color:c,weight:o?1.6:1,opacity:.95,fill:$('fill').checked,fillColor:c,fillOpacity:o?.3:(d?.12:.18),renderer:rend}};
+const style=(ft)=>{const pl=ft&&ft.properties&&ft.properties.L;if(pl&&pl!=='plots'){const s=pl==='sites'?siteStyle(ft.properties.cat||''):LST[pl];if(s)return Object.assign({renderer:rend},s)}const o=ft&&ft.properties&&ft.properties.ov;const d=!o&&ft&&ft.properties&&ft.properties.dr;const c=o?'#ff3b30':(d?'#ff6b6b':(lightMap?'#345d80':'#ffffff'));return {color:c,weight:o?1.6:1,opacity:.95,fill:$('fill').checked,fillColor:c,fillOpacity:o?.3:(d?.12:.18),renderer:rend}};
 function areaCell(a){const id='ar'+Math.random().toString(36).slice(2,8);const cur=window._pu||'m2';
   return '<span id="'+id+'v">'+fmt(+(a*U[cur]).toFixed(1))+'</span> <select class="pu" onchange="window._pu=this.value;document.getElementById(\''+id+'v\').textContent=fmt(+('+a+'*U[this.value]).toFixed(1))">'+
    ['m2','sqft','sqyd'].map(k=>'<option value="'+k+'"'+(k===cur?' selected':'')+'>'+UN[k]+'</option>').join('')+'</select>'}
@@ -232,7 +260,7 @@ function facingOf(p,area){
   const rec=String(p.f||'').trim().toLowerCase().replace(/[^a-z]/g,'');
   const recorded={n:'North',north:'North',ne:'North-East',northeast:'North-East',e:'East',east:'East',se:'South-East',southeast:'South-East',s:'South',south:'South',sw:'South-West',southwest:'South-West',w:'West',west:'West',nw:'North-West',northwest:'North-West'};
   if(recorded[rec])return {dir:recorded[rec],source:'Existing property record',confidence:'Not independently verified'};
-  const local=frontageEstimate(p,facingRoads(AREAS[area]));
+  const local=AREAS[area]?frontageEstimate(p,localFacingSegments(AREAS[area],p._c)):null;
   if(local){p._road=local.road;return local}
   if(p._c){const nearby=[];const c=p._c;
     for(const nm in AREAS){if(nm===area)continue;const A=AREAS[nm];if(!A.feats.length)continue;
@@ -275,7 +303,7 @@ function addrOf(p,area){const blk=String(p.sb||'').trim();const no=String(p.n||'
   const sec=String(p.sec||'').trim();const parts=[hn,area];if(sec&&!/sector/i.test(area))parts.push('Sector '+sec);parts.push('Gurgaon');return parts.filter(Boolean).join(', ')}
 function popup(p,area){const u=$('unit').value;const fc=facingOf(p,area);
   const rows=[['Block',p.sb||(String(p.b).match(/^[A-Z]{1,3}\d?$/i)?p.b:'')],['Plot type',p.t],['Area',p.a?'@@AREA@@':''],['Dimensions',p.dims],['Facing',fc.dir],['Bearing',fc.bearing==null?'':fc.bearing+'°'],['Facing source',fc.source],['Confidence',fc.confidence],['Other possible frontage',fc.alternate],['Corner plot',p.c?'Yes':''],['Park facing',p.pk?'Yes':''],['Road width',p.w?p.w+' m'+(p.rn?' · '+p.rn:''):(p._road&&p._road.rw?(+p._road.rw).toFixed(0)+' m'+(p._road.nm&&!/^\d/.test(p._road.nm)?' · '+p._road.nm:''):'')],['Metro',p.mt?fmt(Math.round(p.mt))+' m'+(p.st?' · '+p.st:''):'']].filter(r=>r[1]);
-  return '<div class="pp"><h3>'+esc(addrOf(p,area))+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+(r[1]==='@@AREA@@'?areaCell(p.a):esc(r[1]))+'</td></tr>').join('')+'</table><div class="n">'+(p.ov?'<b style="color:#d70015">Overlaps another colony\'s plot - being checked.</b><br>':'')+(p.dr&&!p.ov?'<b style="color:#d70015">Not checked yet - position may be off.</b><br>':'')+'Facing describes plot frontage, not a verified house entrance. Boundaries are approximate.</div></div>'}
+  return '<div class="pp"><h3>'+esc(addrOf(p,area))+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+(r[1]==='@@AREA@@'?areaCell(p.a):esc(r[1]))+'</td></tr>').join('')+'</table><div class="n">'+(p.ov?'<b style="color:#d70015">Overlaps another colony\'s plot - being checked.</b><br>':'')+(p.dr&&!p.ov?'<b style="color:#d70015">Not checked yet - position may be off.</b><br>':'')+'Facing describes plot frontage, not a verified house entrance. Boundaries are approximate.</div><div class="profile-actions"><button type="button" class="primary" data-profile="details">View details</button><button type="button" data-profile="save">Save</button><button type="button" data-profile="compare">Compare</button></div></div>'}
 function layerFor(name){if(layers[name])return layers[name];
   const A=AREAS[name];const lg=L.layerGroup();
   const NT=!document.getElementById('neat')||document.getElementById('neat').checked;if(NT&&!A._pk){for(const f of A.feats)if(f.p.L==='plots')f._ri=rectInfo(f.g);A._pk=anglePeaks(A.feats.filter(f=>f.p.L==='plots').map(f=>f._ri))}const ordered=A.feats.filter(f=>f.p.L!=='plots').concat(A.feats.filter(f=>f.p.L==='plots'));for(const f of ordered){if(f.p.L==='removed_plots'||f.p.L==='road_areas')continue;if(f.p.L==='sites'&&siteCat(f.p.cat+' '+f.p.nm)==='other')continue;if(f.p.L==='plots'&&/sub.?station|electric|water works|sewage|stp\b|disposal|ess\b|utility|tube ?well|ugt|oht|pump/i.test(f.p.t+' '+f.p.nm))continue;if((f.p.L==='sites'||f.p.L==='apartments'||f.p.L==='plots')&&/park|green belt|^green$|open space|playground/.test((f.p.cat+' '+(f.p.L!=='plots'?f.p.nm:'')+' '+(f.p.L==='plots'?f.p.t:'')).toLowerCase()))continue;const isR=f.p.L==='roads';const sk=f.p.L==='sites'?siteCat(f.p.cat+' '+f.p.nm):'';const gg=(sk&&sk!=='commercial'&&sk!=='apartments')?(f._mrr||(f._mrr=mrrGeom(f.g))):(NT&&f.p.L==='plots'&&f._ri?(f._nt||(f._nt=neatGeom(f._ri,A._pk))):f.g);const l=L.geoJSON({type:'Feature',geometry:gg,properties:{ov:f.p.ov?1:0,dr:f.p.dr?1:0,L:f.p.L,cat:f.p.cat}},{style,interactive:!isR}).getLayers()[0];l._p=f.p;if(isR){lg.addLayer(l);continue}if(f.p.L==='plots'){try{const raw=f.g.type==='Polygon'?f.g.coordinates:f.g.type==='MultiPolygon'?f.g.coordinates.reduce((best,q)=>q[0].length>best[0].length?q:best,f.g.coordinates[0]):null;f.p._ring=raw?raw[0]:[];f.p._c=f.p._ring.length?L.latLngBounds(f.p._ring.map(q=>[q[1],q[0]])).getCenter():l.getBounds().getCenter();f.p._area=name}catch(e){}}l.bindPopup(()=>f.p.L==='plots'?popup(f.p,name):(f.p.L==='sites'?sitePopup(f.p,name):'<div class="pp"><h3>'+esc(f.p.nm||f.p.cat||f.p.L)+'</h3><div class="n">'+esc(name)+'</div></div>'));l.on('click',()=>{if(shown.length>1&&hlNames[0]!==name)highlight([name])});lg.addLayer(l)}
@@ -283,14 +311,37 @@ function layerFor(name){if(layers[name])return layers[name];
 const loadEl=$('load');const busy=t=>{loadEl.textContent=t;loadEl.style.display=t?'block':'none'};
 async function ensure(name){const A=AREAS[name];if(A.file&&!A.loaded){busy('Loading '+name+'…');const g=await fetch(A.file).then(r=>r.json());A.feats=[];g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}));A.loaded=true;busy('');fillTypes()}
   if(A.xf&&!A.xloaded){A.xloaded=true;for(const u of A.xf){try{const g=await fetch(u).then(r=>r.json());g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}))}catch(e){}}delete layers[name]}}
-function fillTypes(){const sel=$('ptype'),cur=sel.value;sel.innerHTML='<option value="">All plot types</option>'+[...types].sort((a,b)=>String(a).localeCompare(b,undefined,{numeric:true})).map(t=>'<option>'+esc(t)+'</option>').join('');sel.value=cur}
+function fillTypes(){const sel=$('ptype'),cur=sel.value;sel.innerHTML='<option value="">All plot types</option>'+[...types].sort((a,b)=>String(a).localeCompare(b,undefined,{numeric:true})).map(t=>'<option>'+esc(t)+'</option>').join('');sel.value=cur;const v=$('plotfilter').value;$('plotfilter').innerHTML=sel.innerHTML;$('plotfilter').value=v}
 // ---------- size filter ----------
 let maxA=1;
 function sizeVals(){const u=U[$('unit').value];const a=$('rmin').value,b=$('rmax').value;const lo=a===''?0:+a/u,hi=b===''?Infinity:+b/u;return [lo,hi,u]}
 const sizeAll=()=>$('rmin').value===''&&$('rmax').value==='';
 function sizeLabel(){const u=U[$('unit').value];const un=UN[$('unit').value];$('szlbl').textContent=sizeAll()?'All sizes · up to '+fmt(maxA*u)+' '+un:'Showing '+($('rmin').value||0)+' – '+($('rmax').value||'any')+' '+un}
-function passes(p){const t=$('ptype').value;if(t&&p.t!==t)return false;const [lo,hi]=sizeVals();if(!sizeAll()){if(!p.a||p.a<lo||p.a>hi)return false}return true}
-let tmr=0;function refresh(){clearTimeout(tmr);tmr=setTimeout(()=>{let n=0;for(const nm of shown){layers[nm].eachLayer(l=>{if(l._p&&l._p.L==='plots'&&passes(l._p))n++})}try{applyKind()}catch(e){}$('cnt').textContent=fmt(n)+' plot outlines';sizeLabel()},60)}
+function passes(p){
+ const t=$('plotfilter').value||$('ptype').value;if(t&&p.t!==t)return false;
+ const [lo,hi]=sizeVals();if(!sizeAll()&&(!p.a||p.a<lo||p.a>hi))return false;
+ if($('cornerfilter').checked&&!p.c)return false;if($('parkfilter').checked&&!p.pk)return false;
+ const quality=$('qualityfilter').value;if(quality==='checked'&&(p.dr||p.ov)||quality==='unchecked'&&!p.dr&&!p.ov)return false;
+ if(drawnBounds&&(!p._c||!drawnBounds.contains(p._c)))return false;
+ const face=$('facingfilter').value,road=+$('roadfilter').value;
+ if(face||road){
+   const rec=String(p.f||'').trim().toLowerCase().replace(/[^a-z]/g,'');
+   const recorded={n:'North',north:'North',ne:'North-East',northeast:'North-East',e:'East',east:'East',se:'South-East',southeast:'South-East',s:'South',south:'South',sw:'South-West',southwest:'South-West',w:'West',west:'West',nw:'North-West',northwest:'North-West'};
+   const A=AREAS[p._area];
+   if((face&&!recorded[rec]||road&&!p.w)&&A&&p._filterRoadVersion!==A.feats.length){p._filterRoadVersion=A.feats.length;p._filterFace=frontageEstimate(p,localFacingSegments(A,p._c))}
+   const f=recorded[rec]||p._filterFace?.dir||'Unknown';
+   if(face&&f!==face)return false;
+   if(road&&!(parseFloat(p.w||p._filterFace?.road?.rw)>=road))return false;
+ }
+ return true
+}
+const roadGridCache=new WeakMap();
+function localFacingSegments(A,c){
+ if(!c)return [];let grid=roadGridCache.get(A);const step=.002;
+ if(!grid||grid.n!==A.feats.length){const cells=new Map();for(const seg of facingRoads(A)){const [a,b]=seg;for(let x=Math.floor(Math.min(a[0],b[0])/step);x<=Math.floor(Math.max(a[0],b[0])/step);x++)for(let y=Math.floor(Math.min(a[1],b[1])/step);y<=Math.floor(Math.max(a[1],b[1])/step);y++){const k=x+','+y;if(!cells.has(k))cells.set(k,[]);cells.get(k).push(seg)}}grid={n:A.feats.length,cells};roadGridCache.set(A,grid)}
+ const x=Math.floor(c.lng/step),y=Math.floor(c.lat/step),out=new Set();for(let i=x-1;i<=x+1;i++)for(let j=y-1;j<=y+1;j++)for(const seg of grid.cells.get(i+','+j)||[])out.add(seg);return [...out];
+}
+let tmr=0;function refresh(){clearTimeout(tmr);tmr=setTimeout(()=>{let n=0;for(const nm of shown){layers[nm].eachLayer(l=>{if(l._p&&l._p.L==='plots'&&visible(l._p)&&passes(l._p))n++})}try{applyKind()}catch(e){}$('cnt').textContent=fmt(n)+' matching mapped plots';sizeLabel()},60)}
 async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown=[];if(sel!=='__all'){for(const nm of Object.keys(layers))if(nm!==sel&&map.hasLayer(layers[nm]))map.removeLayer(layers[nm]);AUTO.clear()}
   const names=sel==='__all'?Object.keys(AREAS):[sel];let i=0;
   if(sel==='__all'){ // 9 Dec: fast open - fetch in parallel, nearest to the view first, draw each as it arrives
@@ -407,10 +458,10 @@ function isCom(p){return p.L==='sites'&&siteCat(p.cat)==='commercial'}
 function visible(p){if(p.L==='plots'){if(KIND==='com')return false;if(KIND==='res'){const v=/villa/i.test(p.t||'');return v?RON.has('villa'):(RON.has('plot')||RON.has('bf')||RON.has('house'))}return true}
  if(p.L==='apartments')return KIND!=='com'&&(KIND==='all'||RON.has('apt'));
  if(p.L==='sites')return KIND==='all'||(KIND==='com'?isCom(p):!isCom(p));return KIND==='all'}
-function applyKind(){for(const nm in layers){layers[nm].eachLayer(l=>{const p=l._p;if(!p)return;const ok=visible(p)&&(p.L!=='plots'||passes(p));l.setStyle(ok?style({properties:{ov:p.ov?1:0,dr:p.dr?1:0,L:p.L,cat:p.cat}}):{opacity:0,fillOpacity:0});l.options.interactive=ok})}
- APT.eachLayer(l=>{const a=aptIdx.find(x=>x.l===l);if(!a)return;const ok=KIND==='all'||(KIND==='com'?a.com:(!a.com&&RON.has('apt')));ok?l.setStyle({opacity:1}):l.setStyle({opacity:0});l.options.interactive=ok})}
-document.querySelectorAll('#seg button').forEach(b=>b.onclick=()=>{KIND=b.dataset.k;document.querySelectorAll('#seg button').forEach(x=>x.classList.toggle('on',x===b));$('rchips').style.display=KIND==='res'?'flex':'none';applyKind()});
-document.querySelectorAll('#rchips button').forEach(b=>b.onclick=()=>{const r=b.dataset.r;RON.has(r)?RON.delete(r):RON.add(r);b.classList.toggle('on',RON.has(r));applyKind()});
+function applyKind(){for(const nm in layers){layers[nm].eachLayer(l=>{const p=l._p;if(!p)return;const ok=visible(p)&&(p.L!=='plots'||passes(p))&&(!drawnBounds||p.L==='roads'||(l.getBounds&&drawnBounds.intersects(l.getBounds())));l.setStyle(ok?style({properties:{ov:p.ov?1:0,dr:p.dr?1:0,L:p.L,cat:p.cat}}):{opacity:0,fillOpacity:0});l.options.interactive=ok&&p.L!=='roads'})}
+ APT.eachLayer(l=>{const a=aptIdx.find(x=>x.l===l);if(!a)return;const ok=(KIND==='all'||(KIND==='com'?a.com:(!a.com&&RON.has('apt'))))&&(!drawnBounds||drawnBounds.contains(a.c));ok?l.setStyle({opacity:1,fillOpacity:.12}):l.setStyle({opacity:0,fillOpacity:0});l.options.interactive=ok})}
+document.querySelectorAll('#seg button').forEach(b=>b.onclick=()=>{KIND=b.dataset.k;document.querySelectorAll('#seg button').forEach(x=>x.classList.toggle('on',x===b));$('rchips').style.display=KIND==='res'?'flex':'none';refresh()});
+document.querySelectorAll('#rchips button').forEach(b=>b.onclick=()=>{const r=b.dataset.r;RON.has(r)?RON.delete(r):RON.add(r);b.classList.toggle('on',RON.has(r));refresh()});
 
 
 // apartment labels: "Apartment" at sector zoom (15-16), the name when zoomed further (17+)
@@ -441,6 +492,38 @@ function roadLabels(){RL.clearLayers();if(map.getZoom()<16)return;const v=map.ge
       let a=Math.atan2(best[3].y-best[2].y,best[3].x-best[2].x)*180/Math.PI;if(a>90)a-=180;if(a<-90)a+=180;
       RL.addLayer(L.marker(mid,{interactive:false,icon:L.divIcon({className:'',iconSize:[0,0],html:'<div class="rlbl" style="transform:translate(-50%,-50%) rotate('+a.toFixed(1)+'deg)">'+esc(name)+'</div>'})}));n++})}}
 map.on('moveend',()=>{try{roadLabels()}catch(e){}});
+
+let drawnBounds=null,drawLayer=null,drawStart=null,drawActive=false;
+function setBase(isLight){lightMap=isLight;document.body.classList.toggle('map-light',isLight);if(isLight){map.removeLayer(satellite);map.removeLayer(roadsRef);streetTiles.addTo(map)}else{map.removeLayer(streetTiles);satellite.addTo(map);if($('roadsref').checked)roadsRef.addTo(map)}for(const id of ['satmode','streetmode']){const active=id===(isLight?'streetmode':'satmode');$(id).classList.toggle('on',active);$(id).setAttribute('aria-pressed',String(active))}refresh()}
+$('satmode').onclick=()=>setBase(false);$('streetmode').onclick=()=>setBase(true);
+$('roadsref').onchange=e=>{if(e.target.checked&&!lightMap)roadsRef.addTo(map);else map.removeLayer(roadsRef)};
+function drawState(on){drawActive=on;drawStart=null;$('drawmode').classList.toggle('on',on);$('drawmode').setAttribute('aria-pressed',String(on));$('drawhint').hidden=!on;$('drawhint').textContent='Click two opposite corners on the map to search a rectangle.';map.getContainer().style.cursor=on?'crosshair':'';if(on&&matchMedia('(max-width:700px)').matches){$('panel').classList.add('min');$('min').textContent='+'}}
+$('drawmode').onclick=()=>drawState(!drawActive);
+$('cleardraw').onclick=()=>{drawState(false);drawnBounds=null;if(drawLayer)map.removeLayer(drawLayer);drawLayer=null;$('cleardraw').hidden=true;refresh()};
+map.on('click',e=>{if(!drawActive)return;map.closePopup();if(!drawStart){drawStart=e.latlng;$('drawhint').textContent='Choose the opposite corner.';return}drawnBounds=L.latLngBounds(drawStart,e.latlng);if(drawLayer)map.removeLayer(drawLayer);drawLayer=L.rectangle(drawnBounds,{color:'#2d74ed',weight:2,dashArray:'6 4',fillOpacity:.03,interactive:false}).addTo(map);drawState(false);$('cleardraw').hidden=false;refresh()});
+['facingfilter','roadfilter','qualityfilter','plotfilter','cornerfilter','parkfilter'].forEach(id=>$(id).addEventListener('change',refresh));
+$('clearfilters').onclick=()=>{for(const id of ['facingfilter','roadfilter','qualityfilter','plotfilter','ptype','rmin','rmax'])$(id).value='';for(const id of ['cornerfilter','parkfilter'])$(id).checked=false;refresh()};
+$('searchgo').onclick=()=>search();
+function readSaved(k){try{const v=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(v)?v:[]}catch(e){return []}}
+let saved=readSaved('gpe:saved:v1'),compared=readSaved('gpe:compare:v1').slice(0,3),drawerMode='',activeProfile=null;
+function persist(){try{localStorage.setItem('gpe:saved:v1',JSON.stringify(saved));localStorage.setItem('gpe:compare:v1',JSON.stringify(compared))}catch(e){}$('savedcount').textContent=saved.length;$('comparecount').textContent=compared.length}
+function propertyRecord(p,area){const f=facingOf(p,area),c=p._c;return {id:area+'|'+String(p.pid||'')+'|'+(c?c.lat.toFixed(6)+','+c.lng.toFixed(6):String(p.n)),area,title:addrOf(p,area),lat:c?.lat,lng:c?.lng,size:p.a||0,facing:f.dir,bearing:f.bearing,source:f.source,confidence:f.confidence,road:p.w||p._road?.rw||'',corner:!!p.c,park:!!p.pk,metro:p.mt||'',type:p.t||'Mapped plot',flag:p.dr||p.ov?'Needs checking':'Not flagged'}}
+function shareURL(r){const u=new URL(location.href);u.searchParams.set('property',r.id);u.searchParams.set('area',r.area);u.hash=encodeURIComponent(r.area);return u.href}
+function profileHtml(r){const cells=[['Plot area',r.size?fmt(r.size*U.sqyd)+' sq yd':'Unknown'],['Facing',r.facing||'Unknown'],['Bearing',r.bearing==null?'Unknown':r.bearing+'°'],['Road width',r.road?r.road+' m':'Unknown'],['Corner plot',r.corner?'Recorded yes':'Not recorded'],['Park-facing',r.park?'Recorded yes':'Not recorded'],['Metro distance',r.metro?fmt(r.metro)+' m':'Unknown'],['Mapping status',r.flag]];
+return '<h3>'+esc(r.title)+'</h3><div class="sub">'+esc(r.type)+' · Property profile</div><div class="fact-grid">'+cells.map(([k,v])=>'<div class="fact"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join('')+'</div><div class="note">Facing: '+esc(r.source)+' · '+esc(r.confidence)+'. Plot frontage is not a verified entrance. No valuation or sale status available.</div><div class="profile-actions"><button class="primary" data-act="save">'+(saved.some(x=>x.id===r.id)?'Remove saved':'♡ Save property')+'</button><button data-act="compare">'+(compared.some(x=>x.id===r.id)?'Remove comparison':'Add to compare')+'</button><button data-act="share">Copy property link</button><button data-act="locate">Show on map</button></div>'}
+function openDrawer(mode,r){drawerMode=mode;if(r)activeProfile=r;$('drawer').hidden=false;$('drawertitle').textContent=mode==='saved'?'Saved properties':mode==='compare'?'Compare properties':'Property details';renderDrawer()}
+function renderDrawer(){if(drawerMode==='profile'&&activeProfile){$('drawerbody').innerHTML=profileHtml(activeProfile);return}
+ const list=drawerMode==='saved'?saved:compared;if(!list.length){$('drawerbody').innerHTML='<div class="note">Select a plot on the map to '+(drawerMode==='saved'?'save it for later.':'compare up to three properties.')+'</div>';return}
+ if(drawerMode==='compare'){const rows=[['Area',r=>r.size?fmt(r.size*U.sqyd)+' sq yd':'Unknown'],['Facing',r=>r.facing],['Road width',r=>r.road?r.road+' m':'Unknown'],['Corner',r=>r.corner?'Yes':'Not recorded'],['Park facing',r=>r.park?'Yes':'Not recorded'],['Mapping status',r=>r.flag]];$('drawerbody').innerHTML='<table><thead><tr><th>Property</th>'+list.map(r=>'<th>'+esc(r.title)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([k,f])=>'<tr><th>'+esc(k)+'</th>'+list.map(r=>'<td>'+esc(f(r)||'Unknown')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'+list.map((r,i)=>'<div class="saved-row"><button data-index="'+i+'" data-act="view">View '+(i+1)+'</button><button data-index="'+i+'" data-act="remove">Remove</button></div>').join('');return}
+ $('drawerbody').innerHTML=list.map((r,i)=>'<div class="saved-row"><strong>'+esc(r.title)+'</strong><small>'+esc(r.facing)+' · '+(r.size?fmt(r.size*U.sqyd)+' sq yd':'Area unknown')+'</small><div><button data-index="'+i+'" data-act="view">View details</button><button data-index="'+i+'" data-act="remove">Remove</button></div></div>').join('')}
+function toggleRecord(r,which){let list=which==='save'?saved:compared;const i=list.findIndex(x=>x.id===r.id);if(i>=0)list.splice(i,1);else{if(which==='compare'&&list.length>=3){busy('Compare up to 3 properties. Remove one first.');setTimeout(()=>busy(''),3000);return}list.push(r)}persist();if(!$('drawer').hidden)renderDrawer()}
+async function locateRecord(r){if(!AREAS[r.area]){busy('Property area is unavailable');return}$('area').value=r.area;await show(r.area);let hit=null;layers[r.area]?.eachLayer(l=>{if(l._p?.L==='plots'&&l._p._c&&propertyRecordId(l._p,r.area)===r.id)hit=l});if(!hit){busy('Property could not be matched in the current dataset');setTimeout(()=>busy(''),3500);return}map.fitBounds(hit.getBounds(),{maxZoom:19,padding:[45,45]});hit.openPopup()}
+function propertyRecordId(p,area){const c=p._c;return area+'|'+String(p.pid||'')+'|'+(c?c.lat.toFixed(6)+','+c.lng.toFixed(6):String(p.n))}
+$('opensaved').onclick=()=>openDrawer('saved');$('opencompare').onclick=()=>openDrawer('compare');$('closedrawer').onclick=()=>{$('drawer').hidden=true};
+$('drawerbody').onclick=async e=>{const b=e.target.closest('button[data-act]');if(!b)return;const action=b.dataset.act;if(drawerMode!=='profile'){const list=drawerMode==='saved'?saved:compared,r=list[+b.dataset.index];if(!r)return;if(action==='view')openDrawer('profile',r);if(action==='remove'){list.splice(+b.dataset.index,1);persist();renderDrawer()}return}const r=activeProfile;if(!r)return;if(action==='save'||action==='compare')toggleRecord(r,action);if(action==='share'){const url=shareURL(r);try{await navigator.clipboard.writeText(url);b.textContent='Link copied'}catch(e){window.prompt('Copy property link',url)}}if(action==='locate')await locateRecord(r)};
+map.on('popupopen',e=>{const l=e.popup._source,p=l?._p;if(!p||p.L!=='plots'||!p._area)return;const root=e.popup.getElement();if(!root)return;root.onclick=ev=>{const b=ev.target.closest('[data-profile]');if(!b)return;ev.preventDefault();ev.stopPropagation();const r=propertyRecord(p,p._area);if(b.dataset.profile==='details'){openDrawer('profile',r)}else{toggleRecord(r,b.dataset.profile);b.textContent=(b.dataset.profile==='save'?saved:compared).some(x=>x.id===r.id)?'Added ✓':b.dataset.profile==='save'?'Save':'Compare'}}});
+persist();
+
 // ---------- wiring ----------
 $('min').onclick=()=>{const p=$('panel');p.classList.toggle('min');$('min').textContent=p.classList.contains('min')?'+':'−'};
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')search()});$('q').addEventListener('change',search);
@@ -465,7 +548,7 @@ fetch('dlf_streets.json').then(r=>r.ok?r.json():{}).then(S=>{for(const nm in ARE
   const ord=n=>{const i=TOP.indexOf(n);if(i>=0)return 'a'+i;if(/^Sector/.test(n)){const d=n.match(/(\d+)/);return 'b'+String(d?d[1]:0).padStart(4,'0')+n}return 'c'+n};
   const names=Object.keys(AREAS).sort((a,b)=>ord(a)<ord(b)?-1:ord(a)>ord(b)?1:0);
   setTimeout(()=>{try{fillSugg()}catch(e){}},0);$('area').innerHTML='<option value="__all">All areas</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');
-  const h=decodeURIComponent((location.hash||'').slice(1));const start=(AREAS[h]||h==='__all')?h:'__all';$('area').value=start;show(start);
+  let h='';try{h=decodeURIComponent((location.hash||'').slice(1))}catch(e){}const params=new URLSearchParams(location.search),pid=params.get('property'),pa=params.get('area');const start=pid&&AREAS[pa]?pa:(AREAS[h]||h==='__all')?h:'__all';$('area').value=start;if(pid&&AREAS[pa])locateRecord({id:pid,area:pa}).catch(()=>busy('Property link unavailable'));else show(start);
 });
 }
 </script>
@@ -480,7 +563,7 @@ document.getElementById('ddpsec').onchange=e=>e.target.checked?SEC.addTo(map):ma
 document.getElementById('ddpvil').onchange=e=>e.target.checked?VIL.addTo(map):map.removeLayer(VIL);
 }catch(e){console.warn('ddp layer',e)}})();
 </script>
-<script>try{document.getElementById('roadsref').onchange=e=>e.target.checked?roadsRef.addTo(map):map.removeLayer(roadsRef)}catch(e){console.warn(e)}</script>
+
 <script>
 /* 8 Dec: named housing societies from OpenStreetMap (outlines as mapped there; not verified) */
 (function(){try{const SOC=L.layerGroup();fetch('osm_societies.json').then(r=>r.json()).then(g=>{L.geoJSON(g,{style:()=>({color:'#2f6fe4',weight:1.6,opacity:.9,fill:true,fillOpacity:.04}),onEachFeature:(f,l)=>l.bindTooltip(f.properties.name+'<br><small>Society outline from OpenStreetMap</small>',{sticky:true})}).addTo(SOC)}).catch(()=>{});
