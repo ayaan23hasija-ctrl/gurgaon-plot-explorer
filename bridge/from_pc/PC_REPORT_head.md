@@ -1,4 +1,9 @@
-﻿## 2026-12-14 17:40 - check-in: no new ID (113 handled); r15 fold 21/27
+﻿## 2026-12-14 18:06 - check-in: no new ID (113 handled); r15 fold 22/27
+- Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 99%, no restart this run. Valorant still open, ~35 s/epoch.
+- r15 DLF Phase 2 (140 blocks, 79 bad): mvgated 1.79 vs 2.34 m no move, within 1 m 20.0 vs 17.1, within 2 m 55.7 vs 43.6 (better; red AUC 0.77). DLF Phase 3 epoch 26/40. r15 so far (22 colonies, 1,434 blocks): ~0.93 vs 1.02 m, within 1 m 46.2 vs 44.8, within 2 m 80.3 vs 75.5. Round ETA ~20:30-21:30 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 808820b (NEEDS YOU kept).
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
+## 2026-12-14 17:40 - check-in: no new ID (113 handled); r15 fold 21/27
 - Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 99%, no restart this run. Valorant still open, ~40 s/epoch.
 - r15 DLF Phase 1 (206 blocks, 98 bad): mvgated 1.53 vs 1.95 m no move, within 1 m 30.1 vs 16.5, within 2 m 69.9 vs 52.4 (better). DLF Phase 2 epoch 17/40. r15 so far (21 colonies, 1,294 blocks): ~0.96 vs 0.98 m, within 1 m 49.1 vs 47.8, within 2 m 83.0 vs 78.9. Round ETA ~20:30-21:30 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed c70a9d6 (NEEDS YOU kept). Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy).
@@ -53,8 +58,3 @@
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 27% at check (fold switch), no restart this run. Valorant open (since 21:20).
 - r15 Sector 23 (68 blocks): mvgated median 0.94 vs 0.78 m no move, within 1 m 55.9 vs 66.2 (worse; red AUC low). Sector 23A (59 blocks): 0.74 vs 0.76 m, within 1 m 62.7 vs 64.4 (red AUC 0.54). Sector 27 & 28 epoch 4/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 094d813.
-- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
-## 2026-12-14 01:06 - check-in: no new ID (113 handled); r15 fold 7/27
-- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 14% at check (between batches), no restart this run. Valorant open (since 21:20).
-- r15 Sector 21 (97 blocks): mvgated median 1.12 vs 1.25 m no move, within 1 m 43.3 vs 35.1 (better; red AUC 0.90). Sector 22 (22 blocks): 0.82 vs 1.09 m, within 1 m 59.1 vs 40.9. Sector 23 epoch 33/40. Round ETA ~05:00 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 9703d67.
