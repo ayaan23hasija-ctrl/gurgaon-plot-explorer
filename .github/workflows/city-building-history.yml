@@ -1,0 +1,71 @@
+name: Citywide building history and potential vacancy
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/city-building-history.yml'
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy rasterio shapely pyproj requests s2sphere
+      - id: plan
+        run: python building_age/city.py plan
+  scan:
+    needs: plan
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy rasterio shapely pyproj requests s2sphere
+      - run: python -m py_compile building_age/city.py
+      - env:
+          GROUP_ID: ${{ matrix.id }}
+          GROUP_ITEMS: ${{ matrix.items }}
+        run: python building_age/city.py run --id "$GROUP_ID" --items "$GROUP_ITEMS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: city-history-${{ matrix.id }}
+          path: city-output/
+          if-no-files-found: error
+  publish:
+    if: ${{ always() && needs.plan.result == 'success' }}
+    needs: [plan, scan]
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy rasterio shapely pyproj requests s2sphere
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: city-history-*
+          path: city-downloaded
+      - run: python building_age/city.py publish
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add building_age/city
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish citywide historical building detection shards"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
