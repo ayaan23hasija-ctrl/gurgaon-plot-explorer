@@ -1,4 +1,9 @@
-﻿## 2026-12-14 21:08 - check-in: no new ID (113 handled); r15 NOT promoted; r11_s1 re-seed running, r16 (gold v20) queued
+﻿## 2026-12-14 21:40 - check-in: no new ID (113 handled); r11_s1 fold 3/21
+- Training: v10_loop PID 6108 / trainer 21056 alive, GPU 100%, ~31 s/epoch, no restart this run. Valorant no longer running.
+- r11_s1 folds done: GWC mvgated 1.05 vs 0.97 m no move (within 1 m 47.5 vs 50.8); RWC 0.83 vs 0.67 m (62.3 vs 71.4). S10A epoch 23/40. Verdict ETA ~01:00-02:00 15 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 5ae26bf (NEEDS YOU kept).
+- NEXT: r11_s1 verdict from promotion_log; r16 (gold v20) starts after; re-place only if PROMOTED.
+## 2026-12-14 21:08 - check-in: no new ID (113 handled); r15 NOT promoted; r11_s1 re-seed running, r16 (gold v20) queued
 - r15 verdict (promotion_log 20:39): not promoted. Median 1.35 vs 1.35 m (r11), within 1 m 36.6 vs 38.6, worse>0.3m none (22 colonies). Best stays r11. No re-placement, no site push.
 - Training: v10_loop PID 6108 alive (since 16:35); the queue was empty, so the loop auto-started the best re-seed r11_r18_e40_red2_mv1_g15_s1 (trainer PID 21056, 20:40, gold v15, 21 folds), RWC epoch 8/40, GPU 99%, ~32 s/epoch. ETA ~01:00-02:00 15 Dec. Valorant still open.
 - Queued r16_r18_e40_red2_mv1_s7_g20 in v10\queue_extra.txt (r11 config, seed 7, latest gold v20) so the next round uses the newest gold.
@@ -53,8 +58,3 @@
 - The PC had a clean manual shutdown at 04:46 (event 1074, winlogon). Valorant/vgk had closed at 04:40. It booted at 15:07, so about 11 h of training were lost. At 15:46 the watchdog restarted v10_loop (PID 16804, trainer 15644), and Sector 55-56 resumed from its checkpoint at epoch 3/40 (~27 s/epoch).
 - r15 Sector 52 (50 blocks, finished 04:44): mvgated 0.97 vs 0.00 m no move, within 1 m 52 vs 88. This is worse than no move (82% of blocks moved; red AUC 0.80). r15 so far (18 colonies, 997 blocks): 0.94 vs 0.98 m, within 1 m 53.4 vs 54.5, within 2 m 87.6 vs 86.0. Round ETA ~19:30-20:30 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 6c5800c, with NEEDS YOU about the shutdowns.
-- NEXT: follow r15 folds; get the verdict from promotion_log; re-place only if PROMOTED.## 2026-12-14 04:36 - check-in: no new ID (113 handled); r15 fold 17/27
-- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 99%, no restart this run. Valorant still open (since 03:25), ~36 s/epoch.
-- r15 Sector 45 (97 blocks): mvgated 0.96 vs 1.38 m no move, within 1 m 50.5 vs 35.1 (better; red AUC 0.73). Sector 52 epoch 21/40. r15 so far (17 colonies, 947 blocks, block-weighted): 0.91 vs 0.98 m, within 1 m 53.4 vs 52.7. Round ETA ~09:00-10:00 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed fcd9b6b.
-- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.## 2026-12-14 04:06 - check-in: no new ID (113 handled); r15 fold 16/27
