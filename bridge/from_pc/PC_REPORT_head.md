@@ -1,4 +1,8 @@
-﻿## 2026-12-15 01:08 - check-in: no new ID (113 handled); r16 fold 3/27
+﻿## 2026-12-15 01:36 - check-in: no new ID (113 handled); r16 fold 5/27
+- Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 100%, ~29 s/epoch, no restart this run. Valorant open.
+- r16 Sector 10A (81 blocks, 5 bad): mvgated 0.89 vs 0.98 m no move, within 1 m 64.2 vs 53.1, within 2 m 93.8 vs 93.8 (better). Sector 15 Part I (31 blocks, 0 bad): 0.72 vs 0.98 m, within 1 m 71.0 vs 58.1 (better). Round ETA ~02:00-04:00 16 Dec.
+- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 252a05d (NEEDS YOU kept).
+- NEXT: follow r16 folds; re-place only if PROMOTED.## 2026-12-15 01:08 - check-in: no new ID (113 handled); r16 fold 3/27
 - Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 99%, ~28-38 s/epoch, no restart this run. Valorant open.
 - r16 fold 2 Rosewood City (77 blocks, 5 bad): mvgated 0.79 vs 0.67 m no move, within 1 m 62.3 vs 71.4 (worse), within 2 m 92.2 vs 93.5 (red AUC 0.84). Sector 10A epoch 17/40. Round ETA ~02:00-04:00 16 Dec.
 - Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 6d622c9 (NEEDS YOU kept).
@@ -54,7 +58,3 @@
 - r15 DLF Phase 1 (206 blocks, 98 bad): mvgated 1.53 vs 1.95 m no move, within 1 m 30.1 vs 16.5, within 2 m 69.9 vs 52.4 (better). DLF Phase 2 epoch 17/40. r15 so far (21 colonies, 1,294 blocks): ~0.96 vs 0.98 m, within 1 m 49.1 vs 47.8, within 2 m 83.0 vs 78.9. Round ETA ~20:30-21:30 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed c70a9d6 (NEEDS YOU kept). Note: status3_id83.py needs venv\Scripts\python.exe (system python has no numpy).
 - NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
-## 2026-12-14 17:08 - check-in: no new ID (113 handled); r15 fold 20/27
-- Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 99%, no restart this run. Valorant still open, ~38 s/epoch.
-- r15 Sector 9A (58 blocks): mvgated 0.64 vs 0.71 m no move, within 1 m 69.0 vs 70.7, within 2 m 96.6 vs 93.1 (red AUC 0.80). DLF Phase 1 epoch 11/40. r15 so far (20 colonies, 1,088 blocks): 0.91 vs 0.97 m, within 1 m 52.7 vs 53.8, within 2 m 85.5 vs 83.9. Round ETA ~20:30-21:30 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 5a82b9a (NEEDS YOU kept). Note: status3_id83.py stdout is cut at 6000 chars; read coverage\status3_numbers.json instead.
