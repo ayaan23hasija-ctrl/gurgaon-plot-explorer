@@ -1,1 +1,1 @@
-﻿2026-12-14T20:37:00+05:30 | v10_loop r15 final model epoch 32/40 (all LOCO folds done), verdict ~20:45-21:00 | NEEDS YOU: PC off 04:46-15:07 and training died 16:07 as Valorant started; please leave PC on / avoid Valorant during training
+﻿2026-12-14T21:08:55+05:30 | v10_loop r11_s1 re-seed fold 2/21 (RWC ep 8/40), r15 not promoted, r16 g20 queued | NEEDS YOU: PC shut down 04:46-15:07 and training died at Valorant start 16:07; keep PC on

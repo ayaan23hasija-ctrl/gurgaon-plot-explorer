@@ -1,4 +1,9 @@
-﻿## 2026-12-14 20:36 - check-in: no new ID (113 handled); r15 all folds done, final model 32/40
+﻿## 2026-12-14 21:08 - check-in: no new ID (113 handled); r15 NOT promoted; r11_s1 re-seed running, r16 (gold v20) queued
+- r15 verdict (promotion_log 20:39): not promoted. Median 1.35 vs 1.35 m (r11), within 1 m 36.6 vs 38.6, worse>0.3m none (22 colonies). Best stays r11. No re-placement, no site push.
+- Training: v10_loop PID 6108 alive (since 16:35); the queue was empty, so the loop auto-started the best re-seed r11_r18_e40_red2_mv1_g15_s1 (trainer PID 21056, 20:40, gold v15, 21 folds), RWC epoch 8/40, GPU 99%, ~32 s/epoch. ETA ~01:00-02:00 15 Dec. Valorant still open.
+- Queued r16_r18_e40_red2_mv1_s7_g20 in v10\queue_extra.txt (r11 config, seed 7, latest gold v20) so the next round uses the newest gold.
+- Site numbers unchanged. STATUS_3 pushed 6faf0ec (NEEDS YOU kept).
+- NEXT: r11_s1 verdict ~01:00-02:00; then r16 starts automatically; re-place only if PROMOTED.## 2026-12-14 20:36 - check-in: no new ID (113 handled); r15 all folds done, final model 32/40
 - Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 99%, no restart this run. Valorant still open, ~39 s/epoch.
 - r15 Sushant Lok I (275 blocks, 122 bad): mvgated 1.35 vs 1.82 m no move, within 1 m 34.9 vs 29.5, within 2 m 67.3 vs 55.6 (better; red AUC 0.70). r15 all folds (status3 json, 28 colonies, 2,345 blocks): 1.39 vs 1.44 m, within 1 m 39.7 vs 37.7, within 2 m 70.4 vs 65.3. Final ALL model epoch 32/40; verdict ~20:45-21:00.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed d69435d (NEEDS YOU kept).
@@ -53,8 +58,3 @@
 - r15 Sector 45 (97 blocks): mvgated 0.96 vs 1.38 m no move, within 1 m 50.5 vs 35.1 (better; red AUC 0.73). Sector 52 epoch 21/40. r15 so far (17 colonies, 947 blocks, block-weighted): 0.91 vs 0.98 m, within 1 m 53.4 vs 52.7. Round ETA ~09:00-10:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed fcd9b6b.
 - NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.## 2026-12-14 04:06 - check-in: no new ID (113 handled); r15 fold 16/27
-- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant still open (since 03:25), ~36 s/epoch.
-- r15 Sector 44 (15 blocks): mvgated 2.56 vs 0.00 m no move, within 1 m 0 vs 60 (worse; moved 100%). Sector 45 epoch 10/40. Fold count corrected: S45 = fold 16 (S44 was 15). r15 so far (16 colonies): 0.86 vs 0.97 m no move, within 1 m 58.8 vs 54.7. Round ETA now ~09:00-10:00 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 75e3da2.
-- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
-## 2026-12-14 03:36 - check-in: no new ID (113 handled); r15 fold 16/27
