@@ -1,4 +1,8 @@
-﻿## 2026-12-15 00:36 - check-in: no new ID (113 handled); r16 fold 2/27
+﻿## 2026-12-15 01:08 - check-in: no new ID (113 handled); r16 fold 3/27
+- Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 99%, ~28-38 s/epoch, no restart this run. Valorant open.
+- r16 fold 2 Rosewood City (77 blocks, 5 bad): mvgated 0.79 vs 0.67 m no move, within 1 m 62.3 vs 71.4 (worse), within 2 m 92.2 vs 93.5 (red AUC 0.84). Sector 10A epoch 17/40. Round ETA ~02:00-04:00 16 Dec.
+- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 6d622c9 (NEEDS YOU kept).
+- NEXT: follow r16 folds; re-place only if PROMOTED.## 2026-12-15 00:36 - check-in: no new ID (113 handled); r16 fold 2/27
 - Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 100%, ~37 s/epoch, no restart this run. Valorant open.
 - r16 fold 1 Greenwood City (59 blocks, 8 bad): mvgated 0.97 vs 0.97 m no move, within 1 m 52.5 vs 50.8, within 2 m 91.5 vs 86.4 (red AUC 0.65). Rosewood City epoch 6/40. Round ETA ~02:00-04:00 16 Dec.
 - Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 2ae1a0f (NEEDS YOU kept).
@@ -54,7 +58,3 @@
 - Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 99%, no restart this run. Valorant still open, ~38 s/epoch.
 - r15 Sector 9A (58 blocks): mvgated 0.64 vs 0.71 m no move, within 1 m 69.0 vs 70.7, within 2 m 96.6 vs 93.1 (red AUC 0.80). DLF Phase 1 epoch 11/40. r15 so far (20 colonies, 1,088 blocks): 0.91 vs 0.97 m, within 1 m 52.7 vs 53.8, within 2 m 85.5 vs 83.9. Round ETA ~20:30-21:30 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 5a82b9a (NEEDS YOU kept). Note: status3_id83.py stdout is cut at 6000 chars; read coverage\status3_numbers.json instead.
-- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
-## 2026-12-14 16:38 - check-in: no new ID (113 handled); training died 16:07, watchdog restarted 16:35
-- Training stopped at 16:07 (S9A epoch 6/40), 1 minute before Valorant started (16:08; PC not rebooted, boot 15:07). This is the known Valorant problem. At 16:35 the watchdog restarted v10_loop (PID 6108, trainer 8040), and S9A resumed from epoch 6. GPU 99%. About 30 min lost.
-- r15 numbers unchanged (19 colonies, 1,030 blocks): mvgated 0.94 vs 0.98 m no move, within 1 m 51.7 vs 52.8, within 2 m 84.9 vs 83.4. Round ETA now ~20:00-21:00 14 Dec.
