@@ -1,4 +1,8 @@
-﻿## 2026-12-14 15:55 - check-in: PC was OFF 04:46-15:07; training resumed, r15 fold 18/27
+﻿## 2026-12-14 16:06 - check-in: no new ID (113 handled); r15 fold 19/27
+- Training: v10_loop PID 16804 / trainer 15644 alive (since 15:46), GPU 42% at check (fold switch), no restart this run. ~26 s/epoch.
+- r15 Sector 55-56 (33 blocks, 31 bad): mvgated 10.62 vs 11.05 m no move, within 1 m 3 vs 3 (GMDA ~11 m off, beyond the model; red AUC 0.87). Sector 9A epoch 2/40. r15 so far (19 colonies, 1,030 blocks): 0.94 vs 0.98 m, within 1 m 51.7 vs 52.8, within 2 m 84.9 vs 83.4. Round ETA ~19:30-20:30 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed bdbf3fc (NEEDS YOU about shutdowns kept).
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.## 2026-12-14 15:55 - check-in: PC was OFF 04:46-15:07; training resumed, r15 fold 18/27
 - The PC had a clean manual shutdown at 04:46 (event 1074, winlogon). Valorant/vgk had closed at 04:40. It booted at 15:07, so about 11 h of training were lost. At 15:46 the watchdog restarted v10_loop (PID 16804, trainer 15644), and Sector 55-56 resumed from its checkpoint at epoch 3/40 (~27 s/epoch).
 - r15 Sector 52 (50 blocks, finished 04:44): mvgated 0.97 vs 0.00 m no move, within 1 m 52 vs 88. This is worse than no move (82% of blocks moved; red AUC 0.80). r15 so far (18 colonies, 997 blocks): 0.94 vs 0.98 m, within 1 m 53.4 vs 54.5, within 2 m 87.6 vs 86.0. Round ETA ~19:30-20:30 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 6c5800c, with NEEDS YOU about the shutdowns.
@@ -54,7 +58,3 @@
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 99%, no restart this run. Valorant open (since 21:20).
 - r15 Rosewood City (77 blocks): mvgated median 0.81 vs 0.67 m no move, within 1 m 62.3 vs 71.4 (worse; r11 0.68, r14 0.67; red AUC 0.81). Sector 10A epoch 39/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 973aa85. Note: plain `python` lacks numpy; use venv\Scripts\python.exe for status3_id83.py.
-- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.## 2026-12-13 23:08 - check-in: no new ID (113 handled); r15 fold 2/27
-- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant open (since 21:20).
-- r15 Greenwood City (59 blocks): mvgated median 1.02 vs 0.97 m no move, within 1 m 45.8 vs 50.8 (slightly worse; r11 was 1.31; red AUC 0.64). Rosewood City epoch 28/40 (~37 s/epoch). Round ETA ~05:00-06:00 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 46bb85b.
