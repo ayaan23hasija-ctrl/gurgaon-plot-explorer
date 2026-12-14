@@ -1,1 +1,1 @@
-﻿2026-12-14T04:37:00+05:30 | v10_loop r15_r18_e40_red2_mv1_s6_g20 fold 17/27 (S52) epoch 21/40, ETA ~09:00-10:00 | OK
+﻿2026-12-14T15:56:00+05:30 | v10_loop r15 fold 18/27 (S55_56 epoch 3/40), resumed 15:46 after PC was off 04:46-15:07; ETA ~20:00 | NEEDS YOU: PC switched off overnight again (~11 h training lost); please leave it on

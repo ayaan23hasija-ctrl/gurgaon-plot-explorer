@@ -1,4 +1,8 @@
-﻿## 2026-12-14 04:36 - check-in: no new ID (113 handled); r15 fold 17/27
+﻿## 2026-12-14 15:55 - check-in: PC was OFF 04:46-15:07; training resumed, r15 fold 18/27
+- The PC had a clean manual shutdown at 04:46 (event 1074, winlogon). Valorant/vgk had closed at 04:40. It booted at 15:07, so about 11 h of training were lost. At 15:46 the watchdog restarted v10_loop (PID 16804, trainer 15644), and Sector 55-56 resumed from its checkpoint at epoch 3/40 (~27 s/epoch).
+- r15 Sector 52 (50 blocks, finished 04:44): mvgated 0.97 vs 0.00 m no move, within 1 m 52 vs 88. This is worse than no move (82% of blocks moved; red AUC 0.80). r15 so far (18 colonies, 997 blocks): 0.94 vs 0.98 m, within 1 m 53.4 vs 54.5, within 2 m 87.6 vs 86.0. Round ETA ~19:30-20:30 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 6c5800c, with NEEDS YOU about the shutdowns.
+- NEXT: follow r15 folds; get the verdict from promotion_log; re-place only if PROMOTED.## 2026-12-14 04:36 - check-in: no new ID (113 handled); r15 fold 17/27
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 99%, no restart this run. Valorant still open (since 03:25), ~36 s/epoch.
 - r15 Sector 45 (97 blocks): mvgated 0.96 vs 1.38 m no move, within 1 m 50.5 vs 35.1 (better; red AUC 0.73). Sector 52 epoch 21/40. r15 so far (17 colonies, 947 blocks, block-weighted): 0.91 vs 0.98 m, within 1 m 53.4 vs 52.7. Round ETA ~09:00-10:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed fcd9b6b.
@@ -54,7 +58,3 @@
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant open (since 21:20).
 - r15 Greenwood City (59 blocks): mvgated median 1.02 vs 0.97 m no move, within 1 m 45.8 vs 50.8 (slightly worse; r11 was 1.31; red AUC 0.64). Rosewood City epoch 28/40 (~37 s/epoch). Round ETA ~05:00-06:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 46bb85b.
-- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.## 2026-12-13 22:38 - check-in: no new ID (113 handled); r14 NOT PROMOTED; r15 started
-- Training: v10_loop PID 14852 alive (since 18:05); r14 final model done 22:24; r15_r18_e40_red2_mv1_s6_g20 (gold v20, seed 6) trainer PID 18956 started 22:24, fold 1 Greenwood City epoch 19/40, GPU 100%. No restart this run. Valorant still open.
-- promotion_log: r14 not promoted [mvgated] median 1.29 vs 1.35, within1 38.5 vs 38.6 (fails >= rule by 0.1), worse>0.3m none. My verdict_r14_vs_r11.py used r11 gated w1 36.9 (wrong baseline); the loop check is official. Best stays r11.
-- No re-placement, no site change. STATUS_3 pushed 920e4c1.
