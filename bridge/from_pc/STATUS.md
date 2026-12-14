@@ -1,1 +1,1 @@
-﻿2026-12-14T16:06:42+05:30 | v10_loop r15 fold 19/27 (Sector 9A) epoch 2/40, round ETA ~19:30-20:30 | NEEDS YOU: PC shut down 04:46-15:07 (3rd in 3 days), please leave it on
+﻿2026-12-14T16:36:49+05:30 | v10_loop r15 fold 19/27 (S9A) epoch ~6/40, restarted 16:35 after 16:07 stop, ETA ~20:00-21:00 | NEEDS YOU: PC shut down 04:46-15:07 and training died at 16:07 when Valorant started; please leave the PC on overnight and avoid Valorant during training

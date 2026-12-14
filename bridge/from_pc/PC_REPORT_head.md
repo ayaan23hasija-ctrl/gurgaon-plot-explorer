@@ -1,4 +1,8 @@
-﻿## 2026-12-14 16:06 - check-in: no new ID (113 handled); r15 fold 19/27
+﻿## 2026-12-14 16:38 - check-in: no new ID (113 handled); training died 16:07, watchdog restarted 16:35
+- Training stopped at 16:07 (S9A epoch 6/40), 1 minute before Valorant started (16:08; PC not rebooted, boot 15:07). This is the known Valorant problem. At 16:35 the watchdog restarted v10_loop (PID 6108, trainer 8040), and S9A resumed from epoch 6. GPU 99%. About 30 min lost.
+- r15 numbers unchanged (19 colonies, 1,030 blocks): mvgated 0.94 vs 0.98 m no move, within 1 m 51.7 vs 52.8, within 2 m 84.9 vs 83.4. Round ETA now ~20:00-21:00 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 459c5fc (NEEDS YOU now covers the shutdown and the Valorant stop).
+- NEXT: follow r15 folds; get the verdict from promotion_log; re-place only if PROMOTED.## 2026-12-14 16:06 - check-in: no new ID (113 handled); r15 fold 19/27
 - Training: v10_loop PID 16804 / trainer 15644 alive (since 15:46), GPU 42% at check (fold switch), no restart this run. ~26 s/epoch.
 - r15 Sector 55-56 (33 blocks, 31 bad): mvgated 10.62 vs 11.05 m no move, within 1 m 3 vs 3 (GMDA ~11 m off, beyond the model; red AUC 0.87). Sector 9A epoch 2/40. r15 so far (19 colonies, 1,030 blocks): 0.94 vs 0.98 m, within 1 m 51.7 vs 52.8, within 2 m 84.9 vs 83.4. Round ETA ~19:30-20:30 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed bdbf3fc (NEEDS YOU about shutdowns kept).
@@ -54,7 +58,3 @@
 - r15 Sector 10A done 23:36; Sector 15 Part I (31 blocks): mvgated median 0.84 vs 0.98 m no move, within 1 m 61.3 vs 58.1 (better). Sector 17 epoch 9/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 2c6d312.
 - NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
-## 2026-12-13 23:38 - check-in: no new ID (113 handled); r15 fold 3/27
-- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 99%, no restart this run. Valorant open (since 21:20).
-- r15 Rosewood City (77 blocks): mvgated median 0.81 vs 0.67 m no move, within 1 m 62.3 vs 71.4 (worse; r11 0.68, r14 0.67; red AUC 0.81). Sector 10A epoch 39/40. Round ETA ~05:00 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 973aa85. Note: plain `python` lacks numpy; use venv\Scripts\python.exe for status3_id83.py.
