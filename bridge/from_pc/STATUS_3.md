@@ -1,11 +1,11 @@
-﻿NEEDS YOU: training stopped 3 times on 14 Dec. The PC was switched off 04:46-15:07, training died at 16:07 as Valorant started, and the PC was powered off again at 21:47 (Windows "power off" by the user session) and came back at 23:33. Please leave the PC on overnight, or tell me if these stops are planned.
+NEEDS YOU: training stopped 3 times on 14 Dec. The PC was switched off 04:46-15:07, training died at 16:07 as Valorant started, and the PC was powered off again at 21:47 (Windows "power off" by the user session) and came back at 23:33. Please leave the PC on overnight, or tell me if these stops are planned.
 
-# Status 2026-12-15 02:06 IST
+# Status 2026-12-15 02:36 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 9904, trainer PID 5528, since 00:05 today). Restarts today: 1 (00:05, by the watchdog after the 21:47 power-off). GPU 79-100%, ~38 s/epoch. Valorant is open, so there is a risk of another stop.
-- Now running: r16 = r11 config, seed 7, latest gold v20. Fold 6/27 (Sector 21-22), epoch 11/40 (folds 1-5 done). ETA about 02:00-04:00 16 Dec.
-- r16 folds done (move gate on, vs no move): Greenwood City 0.97 vs 0.97 m; Rosewood City 0.79 vs 0.67 m (worse); Sector 10A 0.89 vs 0.98 m (better); Sector 15 Part I 0.72 vs 0.98 m (better); Sector 17 (72 blocks, 20 bad) 1.07 vs 1.44 m, within 1 m 44.4 vs 30.6%, within 2 m 90.3 vs 72.2% (better), bad blocks caught 50% (top 20%).
+- Running: yes (v10_loop PID 9904, trainer PID 5528, since 00:05 today). Restarts today: 1 (00:05, by the watchdog after the 21:47 power-off). GPU 100%, ~37 s/epoch. Valorant is open, so there is a risk of another stop.
+- Now running: r16 = r11 config, seed 7, latest gold v20. Fold 7/27 (Sector 23), epoch 20/40 (folds 1-6 done). ETA about 02:00-04:00 16 Dec.
+- r16 folds done (move gate on, vs no move): Greenwood City 0.97 vs 0.97 m; Rosewood City 0.79 vs 0.67 m (worse); Sector 10A 0.89 vs 0.98 m (better); Sector 15 Part I 0.72 vs 0.98 m (better); Sector 17 (72 blocks, 20 bad) 1.07 vs 1.44 m, within 1 m 44.4 vs 30.6%, within 2 m 90.3 vs 72.2% (better), bad blocks caught 50% (top 20%); Sector 21 (97 blocks, 20 bad) 1.19 vs 1.25 m, within 1 m 42.3 vs 35.1% (better); Sector 22 (22 blocks) 0.80 vs 1.09 m, within 1 m 59.1 vs 40.9% (better).
 - Last 5 rounds (median / within 1 m, move gate on / promoted): r12 1.32 m / 33.8% no; r13 1.37 m / 37.2% no; r14 1.29 m / 38.5% no; r15 1.35 m / 36.6% no (14 Dec 20:39); best is still r11 1.35 m / 38.6% (YES, 10 Dec).
 
 ## 2. ACCURACY
@@ -17,5 +17,5 @@
 ## 3. GITHUB
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not run again (no model promoted, no site files changed).
-- Pushed today (15 Dec): STATUS_3 only (00:08, 00:36, 01:08, 01:36, 02:06).
+- Pushed today (15 Dec): STATUS_3 only (00:08, 00:36, 01:08, 01:36, 02:06, 02:36).
 - Next push planned: STATUS_3 every 30 min. Site re-placement only when a round is PROMOTED (next verdict: r16, about 16 Dec early morning).
