@@ -1,4 +1,9 @@
-﻿## 2026-12-14 19:08 - check-in: no new ID (113 handled); r15 fold 25/27
+﻿## 2026-12-14 19:36 - check-in: no new ID (113 handled); r15 fold 26/27
+- Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 100%, no restart this run. Valorant still open, ~36 s/epoch.
+- r15 Malibu Town (102 blocks, 59 bad): mvgated 1.88 vs 2.28 m no move, within 1 m 24.5 vs 24.5, within 2 m 52.9 vs 42.2 (better; red AUC 0.72). South City I epoch 13/40. r15 so far (status3 json, 26 colonies, 1,927 blocks): 1.06 vs 1.42 m, within 1 m 41.5 vs 38.3, within 2 m 71.5 vs 66.8. Round ETA ~20:30-21:30 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed ea9819d (NEEDS YOU kept).
+- NEXT: follow last fold + final model; verdict from promotion_log; re-place only if PROMOTED.
+## 2026-12-14 19:08 - check-in: no new ID (113 handled); r15 fold 25/27
 - Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 100%, no restart this run. Valorant still open, ~34 s/epoch.
 - r15 DLF Phase 4 (111 blocks, 52 bad): mvgated 1.78 vs 1.83 m no move, within 1 m 28.8 vs 29.7, within 2 m 57.7 vs 53.2 (about no-move; red AUC 0.64). DLF Phase 5 (38 blocks, 14 bad): 1.96 vs 1.48 m, within 1 m 15.8 vs 26.3 (worse; moved 97%). Malibu Town epoch 2/40. r15 so far (status3 json, 25 colonies, 1,825 blocks): 1.01 vs 1.38 m, within 1 m 42.4 vs 39.1, within 2 m 72.4 vs 68.2. Round ETA ~20:30-21:30 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 35234db (NEEDS YOU kept).
@@ -52,9 +57,4 @@
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run.
 - r15 Sector 32-33-34 (6 blocks): mvgated 1.95 vs 2.18 m no move, within 1 m 0. Sector 39 (62 blocks): 0.82 vs 0.58 m no move, within 1 m 58.1 vs 72.6 (worse; red AUC 0.79). Sector 40 epoch 19/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 5df1e1f.
-- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
-## 2026-12-14 02:36 - check-in: no new ID (113 handled); r15 fold 12/27
-- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run.
-- r15 Sector 31-32A (52 blocks): mvgated median 0.91 vs 1.02 m no move, within 1 m 59.6 vs 46.2 (better; red AUC 0.66). Sector 32-33-34 epoch 32/40. Round ETA ~05:00 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 7afb880.
 - NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
