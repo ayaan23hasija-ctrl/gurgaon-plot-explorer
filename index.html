@@ -36,16 +36,50 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
 .pu{font:inherit;font-size:12px;border:1px solid #ccc;border-radius:6px;padding:1px 2px;margin-left:4px;background:#fff}
 .arin{display:flex;gap:6px;align-items:center;margin:6px 0}.arin input{width:100%;min-width:0;padding:7px 8px;border:1px solid #ccc;border-radius:8px;font:inherit}.arin span{color:#666;font-size:12px}
 .roadsref{filter:grayscale(1) brightness(1.15) contrast(.9)}
+
+/* Explorer visual refresh — no changes to map data or application logic. */
+:root{--ink:#18283b;--muted:#64748b;--line:#e1e7ef;--accent:#235ed8;--soft:#f5f7fb}
+body{font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink)}
+.panel{box-sizing:border-box;left:56px;top:16px;width:304px;max-height:calc(100% - 42px);padding:16px;background:#fff;border:1px solid rgba(24,40,59,.12);border-radius:16px;box-shadow:0 10px 36px rgba(10,23,40,.24);scrollbar-width:thin;overscroll-behavior:contain}
+.hd{gap:10px;align-items:center;margin:0 0 16px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-mark{display:grid;place-items:center;width:38px;height:38px;flex:none;border-radius:11px;background:var(--accent);color:white}
+.brand h2{font-size:17px!important;line-height:1.2;letter-spacing:-.45px;font-weight:750!important}
+.brand small{display:block;margin-top:3px;color:var(--muted);font-size:10px;letter-spacing:.025em}
+.hd button{flex:none;width:32px;height:32px;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:9px;font-size:21px}
+.panel.min .hd{margin-bottom:0}
+select,input[type=text]{height:41px;border-color:var(--line);border-radius:9px;padding:0 10px;margin-bottom:10px;font-size:13px;color:var(--ink)}
+#q{padding-left:36px;background:#f6f8fb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%2364748b' stroke-width='1.7' stroke-linecap='round' viewBox='0 0 24 24'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='m16 16 4 4'/%3E%3C/svg%3E") no-repeat 10px center}
+#q::placeholder{color:#65758a}
+.section-label{display:block;margin:12px 0 6px;font-size:10px;font-weight:750;color:var(--muted);letter-spacing:.09em;text-transform:uppercase}
+.seg{padding:3px;gap:3px;border-color:var(--line);border-radius:10px;background:var(--soft);margin-bottom:10px}
+.seg button{background:transparent;padding:9px 2px;border-radius:7px;font-size:12px;font-weight:650;color:var(--muted)}
+.seg button.on{background:var(--accent);color:#fff;box-shadow:0 2px 5px #235ed82b}
+.chips2{gap:6px;margin:8px 0 11px}.chips2 button{font-family:inherit;font-size:12px;padding:6px 10px;border-color:var(--line);border-radius:20px;color:var(--ink)}.chips2 button.on{background:#eaf1ff;border-color:#acc5fa;color:#2054b9}
+.sz{margin-top:8px;padding-top:13px;border-color:var(--line)}.szh b{font-size:13px}.szh select{width:83px;height:33px;font-size:12px}
+.arin{gap:8px}.arin input{box-sizing:border-box;height:39px;border-color:var(--line);color:var(--ink);background:white;font-size:13px}
+.lbl,.note{color:var(--muted);font-size:11px}.btn{padding:7px 11px;background:var(--soft);border-color:var(--line);border-radius:8px;color:var(--ink);font-weight:600}
+details{border-color:var(--line);padding-top:12px;margin-top:12px}summary{font-weight:650;font-size:13px}details label{gap:8px;margin:9px 0;font-size:12px}details input{accent-color:var(--accent);width:15px;height:15px}
+.cnt{margin-top:13px;padding:10px 11px;background:#eff5ff;border:1px solid #e0eaff;border-radius:9px;font-size:12px;font-weight:650;color:#2556b2}
+.map-key{display:flex;gap:5px 11px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:10px;line-height:1.4}
+.map-key span{display:inline-flex;align-items:center;gap:5px}.map-key i{width:9px;height:9px;border:1.5px solid;border-radius:2px}.map-key .plot{border-color:#8796a4}.map-key .soc{border-color:#2f7bff}.map-key .commercial{border-color:#a56ad1}.map-key .unchecked{border-color:#ff6b6b}
+.load{top:16px;max-width:calc(100% - 28px);box-sizing:border-box;text-align:center;font-size:12px;font-weight:600;border:1px solid var(--line);padding:9px 14px}
+.leaflet-bar{border:0!important;box-shadow:0 3px 14px #0003!important;border-radius:9px!important;overflow:hidden}.leaflet-bar a{width:32px!important;height:34px!important;line-height:34px!important;color:var(--ink)}
+.leaflet-popup-content-wrapper{border-radius:15px;box-shadow:0 8px 28px #0003}.leaflet-popup-content{margin:17px 19px;min-width:205px;max-width:calc(100vw - 90px);color:var(--ink)}.pp h3{font-size:17px;line-height:1.3;margin:0 0 10px;padding-right:8px}.pp td{padding:6px 0;border-bottom:1px solid #edf1f3}.pp td:first-child{color:var(--muted)}.pp td:last-child{font-weight:600}.pp .n{font-size:11px;line-height:1.5}.pp .pu{height:auto;width:auto;margin:0 0 0 3px;padding:2px;font-size:12px}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:700px){.panel{left:10px;right:10px;top:auto;bottom:calc(22px + env(safe-area-inset-bottom,0px));width:auto;max-height:55%;max-height:55dvh;padding:12px;border-radius:15px}.hd{margin-bottom:10px}.brand-mark{width:32px;height:32px}.brand h2{font-size:15px!important}.brand small{font-size:10px}.section-label{margin-top:8px}.load{top:12px;left:50px;transform:none;max-width:calc(100% - 62px)}.leaflet-popup-content{min-width:170px}#q,.arin input,select{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
 </style></head><body>
 <div id="map"></div>
 <div class="load" id="load"></div>
 <div class="panel" id="panel">
-  <div class="hd panel-header"><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon properties</h2><button id="min" aria-label="Collapse panel">−</button></div>
+  <div class="hd panel-header"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2V5Zm6-2v16m6-14v16"/></svg></span><div><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon Plot Explorer</h2><small>PROPERTY MAP · GURUGRAM</small></div></div><button id="min" aria-label="Collapse panel">−</button></div>
   <div class="body panel-body">
-    <input type="text" id="q" placeholder="Search area (sector, colony), society or plot no." aria-label="Search"><datalist id="sugg"></datalist>
-    <div class="seg" id="seg"><button data-k="all" class="on">All</button><button data-k="res">Residential</button><button data-k="com">Commercial</button></div>
+    <input type="text" id="q" placeholder="Area, society or plot number" aria-label="Search"><datalist id="sugg"></datalist>
+    <span class="section-label">Property category</span><div class="seg" id="seg"><button data-k="all" class="on">All</button><button data-k="res">Residential</button><button data-k="com">Commercial</button></div>
     <div class="chips2" id="rchips" style="display:none"><button data-r="apt" class="on">Apartment</button><button data-r="plot" class="on">Plot</button><button data-r="villa" class="on">Villa</button><button data-r="bf" class="on">Builder floor</button><button data-r="house" class="on">House</button></div>
-    <select id="area" class="area-filter" aria-label="Area"></select>
+    <label class="section-label" for="area">Explore an area</label><select id="area" class="area-filter" aria-label="Area"></select>
     <div class="leg" id="leg"><i style="border-color:#1f6feb"></i>Area <i style="border-color:#005aff;background:rgba(0,90,255,.3)"></i>Societies / group housing <i style="border-color:#a020f0;background:rgba(160,32,240,.3)"></i>Commercial <i style="border-color:#ff6b6b"></i>Not checked yet <i style="border-color:#ff9f1a;border-style:dashed"></i>Colony outline <span id="aptn"></span></div>
     <select id="ptype" aria-label="Plot type" style="display:none"><option value="">All plot types</option></select>
     <div class="sz">
@@ -65,7 +99,7 @@ details label{display:flex;gap:6px;align-items:center;margin:6px 0}
             <button class="btn" id="loc">Find my location</button>
       <div class="note">Boundaries are approximate.</div>
     </details>
-    <div class="cnt" id="cnt">Loading…</div>
+    <div class="cnt" id="cnt">Loading…</div><div class="map-key" aria-label="Map legend"><span><i class="plot"></i>Plots</span><span><i class="soc"></i>Societies</span><span><i class="commercial"></i>Commercial</span><span><i class="unchecked"></i>Not checked</span></div>
   </div>
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
