@@ -1,11 +1,11 @@
 ﻿NEEDS YOU: training stopped 3 times on 14 Dec. The PC was switched off 04:46-15:07, training died at 16:07 as Valorant started, and the PC was powered off again at 21:47 (Windows "power off" by the user session) and came back at 23:33. Please leave the PC on overnight, or tell me if these stops are planned.
 
-# Status 2026-12-15 01:36 IST
+# Status 2026-12-15 02:06 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 9904, trainer PID 5528, since 00:05 today). Restarts today: 1 (00:05, by the watchdog after the 21:47 power-off). GPU 100%, ~29 s/epoch. Valorant is open, so there is a risk of another stop.
-- Now running: r16 = r11 config, seed 7, latest gold v20. Fold 5/27 starting (folds 1-4 done). ETA about 02:00-04:00 16 Dec.
-- r16 folds done (move gate on, vs no move): Greenwood City 0.97 vs 0.97 m, within 1 m 52.5 vs 50.8%; Rosewood City 0.79 vs 0.67 m, within 1 m 62.3 vs 71.4% (worse), within 2 m 92.2 vs 93.5%, bad blocks caught 60% (top 20%); Sector 10A 0.89 vs 0.98 m, within 1 m 64.2 vs 53.1% (better); Sector 15 Part I 0.72 vs 0.98 m, within 1 m 71.0 vs 58.1% (better, no bad blocks).
+- Running: yes (v10_loop PID 9904, trainer PID 5528, since 00:05 today). Restarts today: 1 (00:05, by the watchdog after the 21:47 power-off). GPU 79-100%, ~38 s/epoch. Valorant is open, so there is a risk of another stop.
+- Now running: r16 = r11 config, seed 7, latest gold v20. Fold 6/27 (Sector 21-22), epoch 11/40 (folds 1-5 done). ETA about 02:00-04:00 16 Dec.
+- r16 folds done (move gate on, vs no move): Greenwood City 0.97 vs 0.97 m; Rosewood City 0.79 vs 0.67 m (worse); Sector 10A 0.89 vs 0.98 m (better); Sector 15 Part I 0.72 vs 0.98 m (better); Sector 17 (72 blocks, 20 bad) 1.07 vs 1.44 m, within 1 m 44.4 vs 30.6%, within 2 m 90.3 vs 72.2% (better), bad blocks caught 50% (top 20%).
 - Last 5 rounds (median / within 1 m, move gate on / promoted): r12 1.32 m / 33.8% no; r13 1.37 m / 37.2% no; r14 1.29 m / 38.5% no; r15 1.35 m / 36.6% no (14 Dec 20:39); best is still r11 1.35 m / 38.6% (YES, 10 Dec).
 
 ## 2. ACCURACY
@@ -17,5 +17,5 @@
 ## 3. GITHUB
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not run again (no model promoted, no site files changed).
-- Pushed today (15 Dec): STATUS_3 only (00:08, 00:36, 01:08, 01:36).
+- Pushed today (15 Dec): STATUS_3 only (00:08, 00:36, 01:08, 01:36, 02:06).
 - Next push planned: STATUS_3 every 30 min. Site re-placement only when a round is PROMOTED (next verdict: r16, about 16 Dec early morning).
