@@ -1,4 +1,9 @@
-﻿## 2026-12-14 16:38 - check-in: no new ID (113 handled); training died 16:07, watchdog restarted 16:35
+﻿## 2026-12-14 17:08 - check-in: no new ID (113 handled); r15 fold 20/27
+- Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 99%, no restart this run. Valorant still open, ~38 s/epoch.
+- r15 Sector 9A (58 blocks): mvgated 0.64 vs 0.71 m no move, within 1 m 69.0 vs 70.7, within 2 m 96.6 vs 93.1 (red AUC 0.80). DLF Phase 1 epoch 11/40. r15 so far (20 colonies, 1,088 blocks): 0.91 vs 0.97 m, within 1 m 52.7 vs 53.8, within 2 m 85.5 vs 83.9. Round ETA ~20:30-21:30 14 Dec.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed 5a82b9a (NEEDS YOU kept). Note: status3_id83.py stdout is cut at 6000 chars; read coverage\status3_numbers.json instead.
+- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
+## 2026-12-14 16:38 - check-in: no new ID (113 handled); training died 16:07, watchdog restarted 16:35
 - Training stopped at 16:07 (S9A epoch 6/40), 1 minute before Valorant started (16:08; PC not rebooted, boot 15:07). This is the known Valorant problem. At 16:35 the watchdog restarted v10_loop (PID 6108, trainer 8040), and S9A resumed from epoch 6. GPU 99%. About 30 min lost.
 - r15 numbers unchanged (19 colonies, 1,030 blocks): mvgated 0.94 vs 0.98 m no move, within 1 m 51.7 vs 52.8, within 2 m 84.9 vs 83.4. Round ETA now ~20:00-21:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 459c5fc (NEEDS YOU now covers the shutdown and the Valorant stop).
@@ -52,9 +57,4 @@
 - Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant open (since 21:20).
 - r15 Sector 17 (72 blocks): mvgated median 1.11 vs 1.44 m no move, within 1 m 45.8 vs 30.6, within 2 m 90.3 (better; r11 1.48; red AUC 0.85). Sector 21-22 epoch 21/40. Round ETA ~05:00 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed a35cbd4.
-- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
-## 2026-12-14 00:08 - check-in: no new ID (113 handled); r15 fold 5/27
-- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 100%, no restart this run. Valorant open (since 21:20).
-- r15 Sector 10A done 23:36; Sector 15 Part I (31 blocks): mvgated median 0.84 vs 0.98 m no move, within 1 m 61.3 vs 58.1 (better). Sector 17 epoch 9/40. Round ETA ~05:00 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 2c6d312.
 - NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
