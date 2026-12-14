@@ -122,7 +122,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});
 const rend=L.canvas({padding:.4,tolerance:2});
 const map=L.map('map',{preferCanvas:true,renderer:rend,zoomControl:true}).setView([28.45,77.05],13);
-L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers'}).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers | Facing road data: &copy; OpenStreetMap contributors'}).addTo(map);
 const roadsRef=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,opacity:0.45,className:'roadsref',attribution:'Roads &copy; Esri'}).addTo(map);
 const labels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19});
 
@@ -186,18 +186,99 @@ function nearRoad(c,area,filt){const lg=layers[area];if(!lg||!c)return null;let 
     for(const ln of lines)for(let i=0;i<ln.length-1;i++){const a=ln[i],b=ln[i+1];const ax=(a.lng-c.lng)*kx,ay=a.lat-c.lat,bx=(b.lng-c.lng)*kx,by=b.lat-c.lat;const dx=bx-ax,dy=by-ay;const L2=dx*dx+dy*dy||1e-18;let t=-(ax*dx+ay*dy)/L2;t=Math.max(0,Math.min(1,t));const px=ax+t*dx,py=ay+t*dy;const d=px*px+py*py;if(d<best){best=d;bp=[px,py];br=l._p}}});
   return bp?{d:Math.sqrt(best)*111000,v:bp,r:br}:null}
 const streetKey=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
-function facingOf(p,area){if(p.f)return p.f;const lg=layers[area];if(!lg||!p._c)return '';let best=1e18,bp=null,br=null;const c=p._c;const kx=Math.cos(c.lat*Math.PI/180);
-  lg.eachLayer(l=>{if(!l._p||l._p.L!=='roads'||!l.getLatLngs)return;let pts=l.getLatLngs();const lines=Array.isArray(pts[0])?pts:[pts];
-    for(const ln of lines)for(let i=0;i<ln.length-1;i++){const a=ln[i],b=ln[i+1];const ax=(a.lng-c.lng)*kx,ay=a.lat-c.lat,bx=(b.lng-c.lng)*kx,by=b.lat-c.lat;const dx=bx-ax,dy=by-ay;const L2=dx*dx+dy*dy||1e-18;let t=-(ax*dx+ay*dy)/L2;t=Math.max(0,Math.min(1,t));const px=ax+t*dx,py=ay+t*dy;const d=px*px+py*py;if(d<best){best=d;bp=[px,py];br=l._p}}});
-  p._road=null;if(!bp||Math.sqrt(best)*111000>60)return '';p._road=br;const ang=(Math.atan2(bp[0],bp[1])*180/Math.PI+360)%360;return ['North','North-East','East','South-East','South','South-West','West','North-West'][Math.round(ang/45)%8]}
+function frontageEstimate(p, segments) {
+  if(!p._c)return null;
+  const c=p._c,kx=Math.cos(c.lat*Math.PI/180)*111320,ky=110540;
+  const ring=(p._ring||[]).map(q=>[(q[0]-c.lng)*kx,(q[1]-c.lat)*ky]);
+  const dirs=['North','North-East','East','South-East','South','South-West','West','North-West'];
+  const key=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+  const names=[p.rn,p.str].map(key).filter(Boolean);
+  const cand=[];
+  for(const seg of segments){
+    const [a,b,r,source]=seg;
+    if(Math.min(a[0],b[0])>c.lng+150/kx||Math.max(a[0],b[0])<c.lng-150/kx||Math.min(a[1],b[1])>c.lat+150/ky||Math.max(a[1],b[1])<c.lat-150/ky)continue;
+    const ax=(a[0]-c.lng)*kx,ay=(a[1]-c.lat)*ky,bx=(b[0]-c.lng)*kx,by=(b[1]-c.lat)*ky,dx=bx-ax,dy=by-ay;
+    const l2=dx*dx+dy*dy;if(l2<0.01)continue;
+    const t=Math.max(0,Math.min(1,-(ax*dx+ay*dy)/l2)),x=ax+t*dx,y=ay+t*dy,d=Math.hypot(x,y);
+    if(d<1||d>150)continue;
+    const ux=x/d,uy=y/d,extent=ring.length?Math.max(0,...ring.map(q=>q[0]*ux+q[1]*uy)):0;
+    const width=parseFloat(r.rw||r.w)||0;
+    const gap=d-extent-width/2;
+    if(gap>38||gap< -Math.max(4,width/2)||(!ring.length&&d>60))continue;
+    const angle=(Math.atan2(x,y)*180/Math.PI+360)%360;
+    const named=names.includes(key(r.nm));
+    const score=Math.max(0,gap)+Math.max(0,-gap)*1.5+d*.12+(named?-8:0)+(source==='OpenStreetMap' ? 2:0);
+    cand.push({angle,dir:dirs[Math.round(angle/45)%8],gap,d,score,r,source,named});
+  }
+  if(!cand.length)return null;
+  cand.sort((a,b)=>a.score-b.score);
+  const best=cand[0];
+  const diff=(a,b)=>Math.abs((a-b+540)%360-180);
+  const other=cand.find(q=>diff(q.angle,best.angle)>=50&&q.score<=best.score+10&&q.dir!==best.dir);
+  return {dir:best.dir,bearing:Math.round(best.angle)%360,source:best.source,road:best.r,alternate:other?.dir||'',confidence:other||p.c?'Ambiguous frontage':p.dr||p.ov||best.gap>12?'Low':'Moderate'};
+}
+const facingRoadCache=new WeakMap();
+function facingRoads(A){
+  if(!A||!A.feats)return [];
+  const old=facingRoadCache.get(A);if(old&&old.n===A.feats.length)return old.segs;
+  const segs=[];
+  for(const f of A.feats){if(f.p.L!=='roads')continue;
+    const g=f.g;if(!g)continue;const lines=g.type==='LineString'?[g.coordinates]:g.type==='MultiLineString'?g.coordinates:[];
+    for(const line of lines)for(let i=1;i<line.length;i++)segs.push([line[i-1],line[i],f.p,'Mapped road']);
+  }
+  facingRoadCache.set(A,{n:A.feats.length,segs});return segs;
+}
+function facingOf(p,area){
+  const rec=String(p.f||'').trim().toLowerCase().replace(/[^a-z]/g,'');
+  const recorded={n:'North',north:'North',ne:'North-East',northeast:'North-East',e:'East',east:'East',se:'South-East',southeast:'South-East',s:'South',south:'South',sw:'South-West',southwest:'South-West',w:'West',west:'West',nw:'North-West',northwest:'North-West'};
+  if(recorded[rec])return {dir:recorded[rec],source:'Existing property record',confidence:'Not independently verified'};
+  const local=frontageEstimate(p,facingRoads(AREAS[area]));
+  if(local){p._road=local.road;return local}
+  if(p._c){const nearby=[];const c=p._c;
+    for(const nm in AREAS){if(nm===area)continue;const A=AREAS[nm];if(!A.feats.length)continue;
+      const b=bbOf(nm);if(!b||c.lng<b[0]-.0016||c.lng>b[2]+.0016||c.lat<b[1]-.0016||c.lat>b[3]+.0016)continue;
+      nearby.push(...facingRoads(A));
+    }
+    const other=frontageEstimate(p,nearby);if(other){p._road=other.road;return other}
+  }
+  const osm=frontageEstimate(p,p._osmFacingRoads||[]);if(osm){p._road=osm.road;return osm}
+  return {dir:'Unknown',source:p._facingPending?'Checking nearby roads…':p._osmFacingRoads?'No reliable road frontage found':p._facingFailed?'Road lookup unavailable':'No nearby mapped road',confidence:'Needs verification'};
+}
+const osmFacingCache=new Map();let osmFacingQueue=Promise.resolve();
+function fetchFacingRoads(c){
+  const step=.003,y=Math.floor(c.lat/step)*step,x=Math.floor(c.lng/step)*step,k=y.toFixed(3)+','+x.toFixed(3);
+  if(osmFacingCache.has(k))return osmFacingCache.get(k);
+  const job=async()=>{
+    const box=[y-.0015,x-.0015,y+step+.0015,x+step+.0015].map(n=>n.toFixed(6)).join(',');
+    const query='[out:json][timeout:15];way["highway"~"^(residential|living_street|unclassified|tertiary|secondary|primary|service)$"]('+box+');out geom;';
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
+    try{const r=await fetch('https://overpass-api.de/api/interpreter?data='+encodeURIComponent(query),{signal:controller.signal});if(!r.ok)throw Error('Road lookup '+r.status);
+      const data=await r.json(),segs=[];
+      for(const w of data.elements||[]){if(w.tags?.service==='parking_aisle'||w.tags?.access==='no')continue;const g=w.geometry||[];const road={nm:w.tags?.name||'',rw:w.tags?.width||''};
+        for(let i=1;i<g.length;i++)segs.push([[g[i-1].lon,g[i-1].lat],[g[i].lon,g[i].lat],road,'OpenStreetMap']);}
+      return segs;
+    }finally{clearTimeout(timer)}
+  };
+  const req=osmFacingQueue.then(job);osmFacingQueue=req.catch(()=>{});osmFacingCache.set(k,req);
+  req.catch(()=>{osmFacingCache.delete(k)});return req;
+}
+map.on('popupopen',e=>{
+  const l=e.popup._source,p=l&&l._p;if(!p||p.L!=='plots'||!p._c||!p._area)return;
+  if(facingOf(p,p._area).dir!=='Unknown'||p._osmFacingRoads||p._facingPending)return;
+  p._facingPending=true;
+  if(l.isPopupOpen())l.setPopupContent(popup(p,p._area));
+  fetchFacingRoads(p._c).then(segs=>{p._osmFacingRoads=segs;p._facingFailed=false}).catch(()=>{p._facingFailed=true}).finally(()=>{
+    p._facingPending=false;if(l.isPopupOpen())l.setPopupContent(popup(p,p._area));
+  });
+});
 function addrOf(p,area){const blk=String(p.sb||'').trim();const no=String(p.n||'').trim();let hn=no?((blk&&!no.toUpperCase().startsWith(blk.toUpperCase())?blk+'-':'')+no):'';if(p.str)return [String(p.str).toUpperCase()+'/'+(p.hn2||no),area,'Gurgaon'].join(', ');const rn=p._road&&String(p._road.nm||'').trim();const B=String(p.sb||p.b||'').trim();if(no&&rn&&/^[A-Z]{1,2}\d?\s*-\s*\d+$/i.test(rn)&&B&&rn.toUpperCase().startsWith(B.toUpperCase()))hn=rn.toUpperCase().replace(/\s/g,'')+'/'+no;
   const sec=String(p.sec||'').trim();const parts=[hn,area];if(sec&&!/sector/i.test(area))parts.push('Sector '+sec);parts.push('Gurgaon');return parts.filter(Boolean).join(', ')}
 function popup(p,area){const u=$('unit').value;const fc=facingOf(p,area);
-  const rows=[['Block',p.sb||(String(p.b).match(/^[A-Z]{1,3}\d?$/i)?p.b:'')],['Plot type',p.t],['Area',p.a?'@@AREA@@':''],['Dimensions',p.dims],['Facing',fc],['Corner plot',p.c?'Yes':''],['Park facing',p.pk?'Yes':''],['Road width',p.w?p.w+' m'+(p.rn?' · '+p.rn:''):(p._road&&p._road.rw?(+p._road.rw).toFixed(0)+' m'+(p._road.nm&&!/^\d/.test(p._road.nm)?' · '+p._road.nm:''):'')],['Metro',p.mt?fmt(Math.round(p.mt))+' m'+(p.st?' · '+p.st:''):'']].filter(r=>r[1]);
-  return '<div class="pp"><h3>'+esc(addrOf(p,area))+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+(r[1]==='@@AREA@@'?areaCell(p.a):esc(r[1]))+'</td></tr>').join('')+'</table><div class="n">'+(p.ov?'<b style="color:#d70015">Overlaps another colony\'s plot - being checked.</b><br>':'')+(p.dr&&!p.ov?'<b style="color:#d70015">Not checked yet - position may be off.</b><br>':'')+'Boundaries are approximate.</div></div>'}
+  const rows=[['Block',p.sb||(String(p.b).match(/^[A-Z]{1,3}\d?$/i)?p.b:'')],['Plot type',p.t],['Area',p.a?'@@AREA@@':''],['Dimensions',p.dims],['Facing',fc.dir],['Bearing',fc.bearing==null?'':fc.bearing+'°'],['Facing source',fc.source],['Confidence',fc.confidence],['Other possible frontage',fc.alternate],['Corner plot',p.c?'Yes':''],['Park facing',p.pk?'Yes':''],['Road width',p.w?p.w+' m'+(p.rn?' · '+p.rn:''):(p._road&&p._road.rw?(+p._road.rw).toFixed(0)+' m'+(p._road.nm&&!/^\d/.test(p._road.nm)?' · '+p._road.nm:''):'')],['Metro',p.mt?fmt(Math.round(p.mt))+' m'+(p.st?' · '+p.st:''):'']].filter(r=>r[1]);
+  return '<div class="pp"><h3>'+esc(addrOf(p,area))+'</h3><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+(r[1]==='@@AREA@@'?areaCell(p.a):esc(r[1]))+'</td></tr>').join('')+'</table><div class="n">'+(p.ov?'<b style="color:#d70015">Overlaps another colony\'s plot - being checked.</b><br>':'')+(p.dr&&!p.ov?'<b style="color:#d70015">Not checked yet - position may be off.</b><br>':'')+'Facing describes plot frontage, not a verified house entrance. Boundaries are approximate.</div></div>'}
 function layerFor(name){if(layers[name])return layers[name];
   const A=AREAS[name];const lg=L.layerGroup();
-  const NT=!document.getElementById('neat')||document.getElementById('neat').checked;if(NT&&!A._pk){for(const f of A.feats)if(f.p.L==='plots')f._ri=rectInfo(f.g);A._pk=anglePeaks(A.feats.filter(f=>f.p.L==='plots').map(f=>f._ri))}const ordered=A.feats.filter(f=>f.p.L!=='plots').concat(A.feats.filter(f=>f.p.L==='plots'));for(const f of ordered){if(f.p.L==='removed_plots'||f.p.L==='road_areas')continue;if(f.p.L==='sites'&&siteCat(f.p.cat+' '+f.p.nm)==='other')continue;if(f.p.L==='plots'&&/sub.?station|electric|water works|sewage|stp\b|disposal|ess\b|utility|tube ?well|ugt|oht|pump/i.test(f.p.t+' '+f.p.nm))continue;if((f.p.L==='sites'||f.p.L==='apartments'||f.p.L==='plots')&&/park|green belt|^green$|open space|playground/.test((f.p.cat+' '+(f.p.L!=='plots'?f.p.nm:'')+' '+(f.p.L==='plots'?f.p.t:'')).toLowerCase()))continue;const isR=f.p.L==='roads';const sk=f.p.L==='sites'?siteCat(f.p.cat+' '+f.p.nm):'';const gg=(sk&&sk!=='commercial'&&sk!=='apartments')?(f._mrr||(f._mrr=mrrGeom(f.g))):(NT&&f.p.L==='plots'&&f._ri?(f._nt||(f._nt=neatGeom(f._ri,A._pk))):f.g);const l=L.geoJSON({type:'Feature',geometry:gg,properties:{ov:f.p.ov?1:0,dr:f.p.dr?1:0,L:f.p.L,cat:f.p.cat}},{style,interactive:!isR}).getLayers()[0];l._p=f.p;if(isR){lg.addLayer(l);continue}if(f.p.L==='plots'){try{f.p._c=l.getBounds().getCenter()}catch(e){}}l.bindPopup(()=>f.p.L==='plots'?popup(f.p,name):(f.p.L==='sites'?sitePopup(f.p,name):'<div class="pp"><h3>'+esc(f.p.nm||f.p.cat||f.p.L)+'</h3><div class="n">'+esc(name)+'</div></div>'));l.on('click',()=>{if(shown.length>1&&hlNames[0]!==name)highlight([name])});lg.addLayer(l)}
+  const NT=!document.getElementById('neat')||document.getElementById('neat').checked;if(NT&&!A._pk){for(const f of A.feats)if(f.p.L==='plots')f._ri=rectInfo(f.g);A._pk=anglePeaks(A.feats.filter(f=>f.p.L==='plots').map(f=>f._ri))}const ordered=A.feats.filter(f=>f.p.L!=='plots').concat(A.feats.filter(f=>f.p.L==='plots'));for(const f of ordered){if(f.p.L==='removed_plots'||f.p.L==='road_areas')continue;if(f.p.L==='sites'&&siteCat(f.p.cat+' '+f.p.nm)==='other')continue;if(f.p.L==='plots'&&/sub.?station|electric|water works|sewage|stp\b|disposal|ess\b|utility|tube ?well|ugt|oht|pump/i.test(f.p.t+' '+f.p.nm))continue;if((f.p.L==='sites'||f.p.L==='apartments'||f.p.L==='plots')&&/park|green belt|^green$|open space|playground/.test((f.p.cat+' '+(f.p.L!=='plots'?f.p.nm:'')+' '+(f.p.L==='plots'?f.p.t:'')).toLowerCase()))continue;const isR=f.p.L==='roads';const sk=f.p.L==='sites'?siteCat(f.p.cat+' '+f.p.nm):'';const gg=(sk&&sk!=='commercial'&&sk!=='apartments')?(f._mrr||(f._mrr=mrrGeom(f.g))):(NT&&f.p.L==='plots'&&f._ri?(f._nt||(f._nt=neatGeom(f._ri,A._pk))):f.g);const l=L.geoJSON({type:'Feature',geometry:gg,properties:{ov:f.p.ov?1:0,dr:f.p.dr?1:0,L:f.p.L,cat:f.p.cat}},{style,interactive:!isR}).getLayers()[0];l._p=f.p;if(isR){lg.addLayer(l);continue}if(f.p.L==='plots'){try{const raw=f.g.type==='Polygon'?f.g.coordinates:f.g.type==='MultiPolygon'?f.g.coordinates.reduce((best,q)=>q[0].length>best[0].length?q:best,f.g.coordinates[0]):null;f.p._ring=raw?raw[0]:[];f.p._c=raw?L.geoJSON({type:'Feature',geometry:{type:'Polygon',coordinates:raw},properties:{}}).getBounds().getCenter():l.getBounds().getCenter();f.p._area=name}catch(e){}}l.bindPopup(()=>f.p.L==='plots'?popup(f.p,name):(f.p.L==='sites'?sitePopup(f.p,name):'<div class="pp"><h3>'+esc(f.p.nm||f.p.cat||f.p.L)+'</h3><div class="n">'+esc(name)+'</div></div>'));l.on('click',()=>{if(shown.length>1&&hlNames[0]!==name)highlight([name])});lg.addLayer(l)}
   return layers[name]=lg}
 const loadEl=$('load');const busy=t=>{loadEl.textContent=t;loadEl.style.display=t?'block':'none'};
 async function ensure(name){const A=AREAS[name];if(A.file&&!A.loaded){busy('Loading '+name+'…');const g=await fetch(A.file).then(r=>r.json());A.feats=[];g.features.forEach(f=>addFeat(A.feats,{g:f.geometry,p:norm(f.properties)}));A.loaded=true;busy('');fillTypes()}
