@@ -1,4 +1,9 @@
-﻿## 2026-12-14 20:06 - check-in: no new ID (113 handled); r15 fold 27/27 (last)
+﻿## 2026-12-14 20:36 - check-in: no new ID (113 handled); r15 all folds done, final model 32/40
+- Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 99%, no restart this run. Valorant still open, ~39 s/epoch.
+- r15 Sushant Lok I (275 blocks, 122 bad): mvgated 1.35 vs 1.82 m no move, within 1 m 34.9 vs 29.5, within 2 m 67.3 vs 55.6 (better; red AUC 0.70). r15 all folds (status3 json, 28 colonies, 2,345 blocks): 1.39 vs 1.44 m, within 1 m 39.7 vs 37.7, within 2 m 70.4 vs 65.3. Final ALL model epoch 32/40; verdict ~20:45-21:00.
+- Site numbers unchanged; no site files changed. STATUS_3 pushed d69435d (NEEDS YOU kept).
+- NEXT: read r15 verdict in promotion_log; re-place + smoke test + push only if PROMOTED.
+## 2026-12-14 20:06 - check-in: no new ID (113 handled); r15 fold 27/27 (last)
 - Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 99%, no restart this run. Valorant still open, ~35 s/epoch.
 - r15 South City I (143 blocks, 52 bad): mvgated 1.74 vs 1.14 m no move, within 1 m 24.5 vs 46.2, within 2 m 62.2 vs 63.6 (worse; moved 90%; red AUC 0.71). Sushant Lok I epoch 24/40. r15 so far (status3 json, 27 colonies, 2,070 blocks): 1.55 vs 1.38 m, within 1 m 40.2 vs 38.8, within 2 m 70.8 vs 66.6. Round ETA ~20:30-21:30 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 66551ce (NEEDS YOU kept).
@@ -53,8 +58,3 @@
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 75e3da2.
 - NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
 ## 2026-12-14 03:36 - check-in: no new ID (113 handled); r15 fold 16/27
-- Training: v10_loop PID 14852 / trainer 18956 alive, GPU 99%, no restart this run. Valorant restarted 03:25; epochs slowed 26 s -> 37 s.
-- r15 Sector 40 (56 blocks): mvgated 0.71 vs 0.43 m no move, within 1 m 67.9 vs 80.4 (worse). Sector 42 (42 blocks): 1.26 vs 1.42 m, within 1 m 38.1 vs 38.1, within 2 m 76.2 vs 57.1 (better; red AUC 0.78). Sector 44 epoch 1/40. Round ETA ~05:00-06:00 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 65fc74e.
-- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
-## 2026-12-14 03:06 - check-in: no new ID (113 handled); r15 fold 14/27
