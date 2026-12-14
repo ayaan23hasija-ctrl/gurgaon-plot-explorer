@@ -1,0 +1,42 @@
+name: Neighbourhood building history batch
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/building-age-batch.yml'
+permissions:
+  contents: read
+jobs:
+  batch:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - area: Sushant Lok I
+            slug: sushant-lok-i
+          - area: DLF Phase 1
+            slug: dlf-phase-1
+          - area: DLF Phase 2
+            slug: dlf-phase-2
+          - area: DLF Phase 3
+            slug: dlf-phase-3
+          - area: DLF Phase 4
+            slug: dlf-phase-4
+          - area: DLF Phase 5
+            slug: dlf-phase-5
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy rasterio shapely pyproj requests s2sphere
+      - run: python -m py_compile building_age/batch.py
+      - run: python building_age/batch.py --area "${{ matrix.area }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: building-history-${{ matrix.slug }}
+          path: building_age/batch_output/
+          if-no-files-found: error
