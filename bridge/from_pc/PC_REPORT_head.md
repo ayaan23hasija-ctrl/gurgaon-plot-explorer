@@ -1,4 +1,13 @@
-﻿## 2026-12-15 22:08 - check-in: no new ID (113 handled); r16 fold 11/27
+﻿## 2026-12-15 23:08 - check-in: no new ID (113 handled); r16 fold 15/27
+- Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 100%, ~26 s/epoch, no restart this run. S42 epoch 32/40.
+- r16 Sector 40 (56 blocks, 2 bad): mvgated 0.70 vs 0.43 m no move, within 1 m 69.6 vs 80.4 (worse), within 2 m 100 vs 96.4 (red AUC 0.76). Round ETA ~06:00-08:00 16 Dec.
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed e2c3af5 (NEEDS YOU kept: power-offs).
+- NEXT: follow r16 folds; re-place only if PROMOTED.## 2026-12-15 22:38 - check-in: no new ID (113 handled); r16 fold 14/27
+- Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 87%, ~26 s/epoch, no restart this run. S40 epoch 4/40.
+- r16 Sector 32-34 (6 blocks, 4 bad): mvgated 1.88 vs 2.18 m no move (better). Sector 39 (62 blocks, 5 bad): 0.91 vs 0.58 m, within 1 m 51.6 vs 72.6 (worse; red AUC 0.81). Round ETA ~06:00-08:00 16 Dec.
+- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 91525d6 (NEEDS YOU kept: power-offs).
+- NEXT: follow r16 folds; re-place only if PROMOTED.
+## 2026-12-15 22:08 - check-in: no new ID (113 handled); r16 fold 11/27
 - Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 99%, ~27 s/epoch, no restart this run.
 - r16 Sector 27-28 (51 blocks, 3 bad): mvgated 0.80 vs 0.82 m no move, within 1 m 64.7 vs 62.7 (better; red AUC 0.78). Sector 31-32A (52 blocks, 8 bad): 0.81 vs 1.02 m, within 1 m 57.7 vs 46.2 (better). Sector 32-34 epoch 19/40. Round ETA ~06:00-08:00 16 Dec.
 - Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 243f147 (NEEDS YOU kept: power-offs).
@@ -49,12 +58,3 @@
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 5ae26bf (NEEDS YOU kept).
 - NEXT: r11_s1 verdict from promotion_log; r16 (gold v20) starts after; re-place only if PROMOTED.
 ## 2026-12-14 21:08 - check-in: no new ID (113 handled); r15 NOT promoted; r11_s1 re-seed running, r16 (gold v20) queued
-- r15 verdict (promotion_log 20:39): not promoted. Median 1.35 vs 1.35 m (r11), within 1 m 36.6 vs 38.6, worse>0.3m none (22 colonies). Best stays r11. No re-placement, no site push.
-- Training: v10_loop PID 6108 alive (since 16:35); the queue was empty, so the loop auto-started the best re-seed r11_r18_e40_red2_mv1_g15_s1 (trainer PID 21056, 20:40, gold v15, 21 folds), RWC epoch 8/40, GPU 99%, ~32 s/epoch. ETA ~01:00-02:00 15 Dec. Valorant still open.
-- Queued r16_r18_e40_red2_mv1_s7_g20 in v10\queue_extra.txt (r11 config, seed 7, latest gold v20) so the next round uses the newest gold.
-- Site numbers unchanged. STATUS_3 pushed 6faf0ec (NEEDS YOU kept).
-- NEXT: r11_s1 verdict ~01:00-02:00; then r16 starts automatically; re-place only if PROMOTED.## 2026-12-14 20:36 - check-in: no new ID (113 handled); r15 all folds done, final model 32/40
-- Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 99%, no restart this run. Valorant still open, ~39 s/epoch.
-- r15 Sushant Lok I (275 blocks, 122 bad): mvgated 1.35 vs 1.82 m no move, within 1 m 34.9 vs 29.5, within 2 m 67.3 vs 55.6 (better; red AUC 0.70). r15 all folds (status3 json, 28 colonies, 2,345 blocks): 1.39 vs 1.44 m, within 1 m 39.7 vs 37.7, within 2 m 70.4 vs 65.3. Final ALL model epoch 32/40; verdict ~20:45-21:00.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed d69435d (NEEDS YOU kept).
-- NEXT: read r15 verdict in promotion_log; re-place + smoke test + push only if PROMOTED.
