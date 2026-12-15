@@ -1,4 +1,9 @@
-﻿## 2026-12-16 01:08 - check-in: no new ID (113 handled); r16 fold 20/27
+﻿## 2026-12-16 01:36 - check-in: no new ID (113 handled); r16 fold 21/27
+- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 99%, ~35 s/epoch (Valorant open), no restart this run. DLF Phase 2 epoch 11/40.
+- r16 DLF Phase 1 (206 blocks, 98 bad): mvgated 1.55 vs 1.95 m no move, within 1 m 31.6 vs 16.5, within 2 m 66.0 vs 52.4 (better; red AUC 0.72). Round ETA ~04:30-06:30 16 Dec.
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 2d8f62d (NEEDS YOU kept: power-offs).
+- NEXT: follow r16 folds; re-place only if PROMOTED.
+## 2026-12-16 01:08 - check-in: no new ID (113 handled); r16 fold 20/27
 - Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 46%, ~30-38 s/epoch (Valorant open), no restart this run. Fold 20/27 just started.
 - r16 Sector 55-56 (33 blocks, 31 bad): mvgated 10.61 vs 11.05 m no move (GMDA ~11 m off, not fixable). Sector 9A (58 blocks, 4 bad): 0.63 vs 0.71 m, within 1 m 67.2 vs 70.7 (worse), within 2 m 94.8 vs 93.1 (red AUC 0.81). Round ETA ~04:30-06:30 16 Dec.
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 1e9d106 (NEEDS YOU kept: power-offs).
@@ -53,8 +58,3 @@
 - NEXT: follow r16 folds; re-place only if PROMOTED.
 ## 2026-12-15 02:06 - check-in: no new ID (113 handled); r16 fold 6/27
 - Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 79%, ~38 s/epoch, no restart this run. Valorant open.
-- r16 Sector 17 (72 blocks, 20 bad): mvgated 1.07 vs 1.44 m no move, within 1 m 44.4 vs 30.6, within 2 m 90.3 vs 72.2 (better; red AUC 0.88). Sector 21-22 epoch 11/40. Round ETA ~02:00-04:00 16 Dec.
-- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed dc0b0c1 (NEEDS YOU kept).
-- NEXT: follow r16 folds; re-place only if PROMOTED.## 2026-12-15 01:36 - check-in: no new ID (113 handled); r16 fold 5/27
-- Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 100%, ~29 s/epoch, no restart this run. Valorant open.
-- r16 Sector 10A (81 blocks, 5 bad): mvgated 0.89 vs 0.98 m no move, within 1 m 64.2 vs 53.1, within 2 m 93.8 vs 93.8 (better). Sector 15 Part I (31 blocks, 0 bad): 0.72 vs 0.98 m, within 1 m 71.0 vs 58.1 (better). Round ETA ~02:00-04:00 16 Dec.
