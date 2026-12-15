@@ -1,12 +1,12 @@
-NEEDS YOU: the PC was powered off on 15 Dec at 03:30 (Windows "power off", 1074) and stayed off until 21:18. That was the 3rd power-off in 2 days, and training lost ~18 h. Please leave the PC on overnight, or tell me if these stops are planned.
+﻿NEEDS YOU: the PC was powered off on 15 Dec at 03:30 (Windows "power off", 1074) and stayed off until 21:18. That was the 3rd power-off in 2 days, and training lost ~18 h. Please leave the PC on overnight, or tell me if these stops are planned.
 
-# Status 2026-12-16 00:06 IST
+# Status 2026-12-16 00:37 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 15196, trainer PID 18292, since 23:35 on 15 Dec). GPU 100%, ~38 s/epoch (Valorant is open). Restarts today (16 Dec): 0. Last restart 23:35 on 15 Dec, after the loop stopped while Valorant was running.
-- Now running: r16 = r11 config, seed 7, latest gold v20 (28 colonies, 2,345 blocks). Fold 19/27 (Sector 52), epoch 19/40 (folds 1-18 done). ETA about 06:00-08:00 16 Dec if the PC stays on.
-- New r16 fold result: Sector 45 (97 blocks, 15 bad): with the move gate 1.09 m vs 1.38 m with no move (better), within 1 m 48.5 vs 35.1% (better).
-- Earlier r16 folds (move gate on, vs no move): better in 12 colonies (Sector 10A, 15 Part I, 17, 21, 22, 23A, 27-28, 31-32A, 32-34, 42, 45, Greenwood City equal); worse in Rosewood City, Sector 23, 39, 40 and 44 (Sector 44: 2.53 vs 0.00 m, it moved every block of a well-placed colony).
+- Running: yes (v10_loop PID 15196, trainer PID 18292, since 23:35 on 15 Dec). GPU 79%, ~39 s/epoch (Valorant is open). Restarts today (16 Dec): 0. Last restart 23:35 on 15 Dec, after the loop stopped while Valorant was running.
+- Now running: r16 = r11 config, seed 7, latest gold v20 (28 colonies, 2,345 blocks). Fold 18/27 (Sector 55-56), epoch 30/40 (folds 1-17 done; earlier fold numbers were off by one). ETA about 05:00-07:00 16 Dec if the PC stays on.
+- New r16 fold result: Sector 52 (50 blocks, 5 bad): with the move gate 0.96 m vs 0.00 m with no move (worse), within 1 m 54.0 vs 88.0% (worse; it moved 78% of a well-placed colony). Bad blocks caught: AUC 0.80.
+- Earlier r16 folds (move gate on, vs no move): better in 12 colonies (Sector 10A, 15 Part I, 17, 21, 22, 23A, 27-28, 31-32A, 32-34, 42, 45, Greenwood City equal); worse in Rosewood City, Sector 23, 39, 40, 44 and 52 (Sector 44: 2.53 vs 0.00 m, it moved every block of a well-placed colony).
 - Last 5 rounds (median / within 1 m, move gate on / promoted): r12 1.32 m / 33.8% no; r13 1.37 m / 37.2% no; r14 1.29 m / 38.5% no; r15 1.35 m / 36.6% no (14 Dec 20:39); best is still r11 1.35 m / 38.6% (YES, 10 Dec).
 
 ## 2. ACCURACY
@@ -18,5 +18,5 @@ NEEDS YOU: the PC was powered off on 15 Dec at 03:30 (Windows "power off", 1074)
 ## 3. GITHUB
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not run again (no model promoted, no site files changed).
-- Pushed today (16 Dec): STATUS_3 only (00:06).
+- Pushed today (16 Dec): STATUS_3 only (00:06, 00:37).
 - Next push planned: STATUS_3 every 30 min. Site re-placement only if r16 is PROMOTED (verdict about 16 Dec morning).
