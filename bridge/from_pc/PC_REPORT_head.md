@@ -1,4 +1,10 @@
-﻿## 2026-12-16 02:06 - check-in: no new ID (113 handled); r16 fold 22/27 done
+﻿## 2026-12-16 02:37 - check-in: no new ID (113 handled); r16 fold 24/27
+- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 47%, ~27 s/epoch, no restart this run. DLF Phase 5 epoch 29/40.
+- r16 DLF Phase 4 (111 blocks, 52 bad): mvgated 1.77 vs 1.83 m no move, within 1 m 24.3 vs 29.7 (worse), within 2 m 57.7 vs 53.2 (better; red AUC 0.67). Round ETA ~04:00-05:00 16 Dec.
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed e751814 (NEEDS YOU kept: power-offs).
+- Note: a first edit attempt wrote the same STATUS text changes into the older copy C:\plan2map_gpu\STATUS_3.md (relative .NET path); the repo file was then fixed with an absolute path.
+- NEXT: follow r16 folds; re-place only if PROMOTED.
+## 2026-12-16 02:06 - check-in: no new ID (113 handled); r16 fold 22/27 done
 - Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), ~24 s/epoch, no restart this run. Folds 1-22 done.
 - r16 DLF Phase 2 (140 blocks, 79 bad): mvgated 1.74 vs 2.34 m no move, within 1 m 20.7 vs 17.1, within 2 m 57.9 vs 43.6 (better; red AUC 0.78). DLF Phase 3 (242 blocks, 162 bad): 2.68 vs 2.74 m, within 1 m 9.5 vs 11.2 (worse; red AUC 0.53). Round ETA ~04:00-06:00 16 Dec.
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 83d251d (NEEDS YOU kept: power-offs).
@@ -52,9 +58,3 @@
 - Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 762f79c (NEEDS YOU: 3rd power-off in 2 days).
 - NEXT: follow r16 folds; re-place only if PROMOTED.
 ## 2026-12-15 03:06 - check-in: no new ID (113 handled); r16 fold 8/27
-- Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 99%, ~37 s/epoch, no restart this run. Valorant open.
-- r16 Sector 23 (68 blocks, 7 bad): mvgated 0.85 vs 0.78 m no move, within 1 m 57.4 vs 66.2 (worse; red AUC 0.78). Sector 23A epoch 29/40. Round ETA ~02:00-04:00 16 Dec.
-- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed ed96f96 (NEEDS YOU kept).
-- NEXT: follow r16 folds; re-place only if PROMOTED.
-## 2026-12-15 02:36 - check-in: no new ID (113 handled); r16 fold 7/27
-- Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 100%, ~37 s/epoch, no restart this run.
