@@ -1,10 +1,10 @@
 NEEDS YOU: the PC was powered off again at 03:30 today (Windows "power off", 1074) and stayed off until 21:18. That is the 3rd power-off in 2 days, and training lost ~18 h. Please leave the PC on overnight, or tell me if these stops are planned.
 
-# Status 2026-12-15 21:36 IST
+# Status 2026-12-15 21:37 IST
 
 ## 1. TRAINING
 - Running: yes (v10_loop PID 16304, trainer PID 10676, since 21:26 today). Restarts today: 2 (00:05 after the 21:47 power-off; 21:26 after the 03:30 power-off, both by the watchdog). It picked up from its checkpoint, so no folds were lost.
-- Now running: r16 = r11 config, seed 7, latest gold v20 (28 colonies, 2,345 blocks). Fold 9/27 (Sector 27-28), resumed at epoch 28/40 (folds 1-8 done). ETA about 06:00-08:00 16 Dec if the PC stays on.
+- Now running: r16 = r11 config, seed 7, latest gold v20 (28 colonies, 2,345 blocks). Fold 9/27 (Sector 27-28), resumed at epoch 28/40, now 31/40, GPU 100%, ~27 s/epoch (folds 1-8 done). ETA about 06:00-08:00 16 Dec if the PC stays on.
 - r16 folds done (move gate on, vs no move): Greenwood City 0.97 vs 0.97 m; Rosewood City 0.79 vs 0.67 m (worse); Sector 10A 0.89 vs 0.98 m (better); Sector 15 Part I 0.72 vs 0.98 m (better); Sector 17 1.07 vs 1.44 m (better); Sector 21 1.19 vs 1.25 m (better); Sector 22 0.80 vs 1.09 m (better); Sector 23 0.85 vs 0.78 m (worse); Sector 23A (59 blocks, 7 bad) 0.72 vs 0.76 m, within 1 m 67.8 vs 64.4% (better), but within 2 m 83.1 vs 88.1% and bad blocks caught only 29% (AUC 0.49).
 - Last 5 rounds (median / within 1 m, move gate on / promoted): r12 1.32 m / 33.8% no; r13 1.37 m / 37.2% no; r14 1.29 m / 38.5% no; r15 1.35 m / 36.6% no (14 Dec 20:39); best is still r11 1.35 m / 38.6% (YES, 10 Dec).
 
@@ -17,5 +17,5 @@ NEEDS YOU: the PC was powered off again at 03:30 today (Windows "power off", 107
 ## 3. GITHUB
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not run again (no model promoted, no site files changed).
-- Pushed today (15 Dec): STATUS_3 only (00:08-03:06 every 30 min, then 21:36 after the power-off).
+- Pushed today (15 Dec): STATUS_3 only (00:08-03:06 every 30 min, then 21:36 and 21:37 after the power-off).
 - Next push planned: STATUS_3 every 30 min. Site re-placement only if r16 is PROMOTED (verdict about 16 Dec morning).
