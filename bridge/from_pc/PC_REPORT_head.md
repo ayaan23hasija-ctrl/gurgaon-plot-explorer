@@ -1,4 +1,9 @@
-﻿## 2026-12-15 23:38 - check-in: no new ID (113 handled); loop stopped ~23:32 (Valorant running), watchdog restarted 23:35; r16 fold 17/27
+﻿## 2026-12-16 00:06 - check-in: no new ID (113 handled); r16 fold 19/27
+- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 100%, ~38 s/epoch (Valorant open), no restart this run. S52 epoch 19/40.
+- r16 Sector 45 (97 blocks, 15 bad): mvgated 1.09 vs 1.38 m no move, within 1 m 48.5 vs 35.1 (better; red AUC 0.73). Round ETA ~06:00-08:00 16 Dec.
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed c075a3c (NEEDS YOU kept: power-offs).
+- NEXT: follow r16 folds; re-place only if PROMOTED.
+## 2026-12-15 23:38 - check-in: no new ID (113 handled); loop stopped ~23:32 (Valorant running), watchdog restarted 23:35; r16 fold 17/27
 - Training: v10_loop stopped between 23:31 and 23:35 with no error in log or event log; Valorant was running (same pattern as before). Watchdog restarted 23:35 (v10_loop PID 15196, trainer 18292); S45 resumed at epoch 10/40 from checkpoint, no folds lost. GPU 81%.
 - r16 Sector 42 (42 blocks, 18 bad): mvgated 1.17 vs 1.42 m no move (better), within 1 m 35.7 vs 38.1. Sector 44 (15 blocks, 5 bad): 2.53 vs 0.00 m, within 1 m 13.3 vs 60.0 (much worse, moved 100%; red AUC 0.60). Round ETA ~06:00-08:00 16 Dec.
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 48380ac (NEEDS YOU kept: power-offs).
@@ -53,8 +58,3 @@
 - r16 fold 1 Greenwood City (59 blocks, 8 bad): mvgated 0.97 vs 0.97 m no move, within 1 m 52.5 vs 50.8, within 2 m 91.5 vs 86.4 (red AUC 0.65). Rosewood City epoch 6/40. Round ETA ~02:00-04:00 16 Dec.
 - Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 2ae1a0f (NEEDS YOU kept).
 - NEXT: follow r16 folds; re-place only if PROMOTED.
-## 2026-12-15 00:08 - check-in: no new ID (113 handled); PC powered off 21:47, watchdog restarted 00:05, r16 started
-- Training died 21:46 (r11_s1 fold 4/21, S15I epoch 4): Windows power-off event 1074 at 21:47 (user session), boot 23:33. Valorant open again since 23:42. Watchdog restarted v10_loop 00:05 (PID 9904, trainer 5528); it took the queued r16_r18_e40_red2_mv1_s7_g20 (gold v20). r11_s1 dropped (filler re-seed). Its 3 folds: GWC 1.05 vs 0.97, RWC 0.83 vs 0.67, S10A 0.79 vs 0.98 m (within 1 m 70.4 vs 53.1).
-- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 03bceb4 (NEEDS YOU kept: power-offs).
-- NEXT: follow r16 folds (ETA ~16 Dec early morning); re-place only if PROMOTED.
-## 2026-12-14 21:40 - check-in: no new ID (113 handled); r11_s1 fold 3/21
