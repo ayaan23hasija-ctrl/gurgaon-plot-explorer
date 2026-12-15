@@ -1,4 +1,9 @@
-﻿## 2026-12-15 23:08 - check-in: no new ID (113 handled); r16 fold 15/27
+﻿## 2026-12-15 23:38 - check-in: no new ID (113 handled); loop stopped ~23:32 (Valorant running), watchdog restarted 23:35; r16 fold 17/27
+- Training: v10_loop stopped between 23:31 and 23:35 with no error in log or event log; Valorant was running (same pattern as before). Watchdog restarted 23:35 (v10_loop PID 15196, trainer 18292); S45 resumed at epoch 10/40 from checkpoint, no folds lost. GPU 81%.
+- r16 Sector 42 (42 blocks, 18 bad): mvgated 1.17 vs 1.42 m no move (better), within 1 m 35.7 vs 38.1. Sector 44 (15 blocks, 5 bad): 2.53 vs 0.00 m, within 1 m 13.3 vs 60.0 (much worse, moved 100%; red AUC 0.60). Round ETA ~06:00-08:00 16 Dec.
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 48380ac (NEEDS YOU kept: power-offs).
+- NEXT: follow r16 folds; re-place only if PROMOTED.
+## 2026-12-15 23:08 - check-in: no new ID (113 handled); r16 fold 15/27
 - Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 100%, ~26 s/epoch, no restart this run. S42 epoch 32/40.
 - r16 Sector 40 (56 blocks, 2 bad): mvgated 0.70 vs 0.43 m no move, within 1 m 69.6 vs 80.4 (worse), within 2 m 100 vs 96.4 (red AUC 0.76). Round ETA ~06:00-08:00 16 Dec.
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed e2c3af5 (NEEDS YOU kept: power-offs).
@@ -53,8 +58,3 @@
 - Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 03bceb4 (NEEDS YOU kept: power-offs).
 - NEXT: follow r16 folds (ETA ~16 Dec early morning); re-place only if PROMOTED.
 ## 2026-12-14 21:40 - check-in: no new ID (113 handled); r11_s1 fold 3/21
-- Training: v10_loop PID 6108 / trainer 21056 alive, GPU 100%, ~31 s/epoch, no restart this run. Valorant no longer running.
-- r11_s1 folds done: GWC mvgated 1.05 vs 0.97 m no move (within 1 m 47.5 vs 50.8); RWC 0.83 vs 0.67 m (62.3 vs 71.4). S10A epoch 23/40. Verdict ETA ~01:00-02:00 15 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 5ae26bf (NEEDS YOU kept).
-- NEXT: r11_s1 verdict from promotion_log; r16 (gold v20) starts after; re-place only if PROMOTED.
-## 2026-12-14 21:08 - check-in: no new ID (113 handled); r15 NOT promoted; r11_s1 re-seed running, r16 (gold v20) queued
