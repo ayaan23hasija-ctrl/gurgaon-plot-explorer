@@ -1,4 +1,9 @@
-﻿## 2026-12-15 03:06 - check-in: no new ID (113 handled); r16 fold 8/27
+﻿## 2026-12-15 21:36 - check-in: no new ID (113 handled); PC powered off 03:30-21:18, watchdog restarted 21:26, r16 resumed
+- Training died 03:30 (r16 fold 9/27 S27_28 epoch 28/40): Windows power-off event 1074 at 03:30, boot 21:18. Watchdog restarted v10_loop 21:26 (PID 16304, trainer 10676); trainer resumed S27_28 at epoch 28 from checkpoint; no folds lost.
+- r16 Sector 23A (59 blocks, 7 bad): mvgated 0.72 vs 0.76 m no move, within 1 m 67.8 vs 64.4 (better), within 2 m 83.1 vs 88.1 (worse), red AUC 0.49. Round ETA ~06:00-08:00 16 Dec if PC stays on.
+- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 762f79c (NEEDS YOU: 3rd power-off in 2 days).
+- NEXT: follow r16 folds; re-place only if PROMOTED.
+## 2026-12-15 03:06 - check-in: no new ID (113 handled); r16 fold 8/27
 - Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 99%, ~37 s/epoch, no restart this run. Valorant open.
 - r16 Sector 23 (68 blocks, 7 bad): mvgated 0.85 vs 0.78 m no move, within 1 m 57.4 vs 66.2 (worse; red AUC 0.78). Sector 23A epoch 29/40. Round ETA ~02:00-04:00 16 Dec.
 - Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed ed96f96 (NEEDS YOU kept).
@@ -53,8 +58,3 @@
 - r15 Malibu Town (102 blocks, 59 bad): mvgated 1.88 vs 2.28 m no move, within 1 m 24.5 vs 24.5, within 2 m 52.9 vs 42.2 (better; red AUC 0.72). South City I epoch 13/40. r15 so far (status3 json, 26 colonies, 1,927 blocks): 1.06 vs 1.42 m, within 1 m 41.5 vs 38.3, within 2 m 71.5 vs 66.8. Round ETA ~20:30-21:30 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed ea9819d (NEEDS YOU kept).
 - NEXT: follow last fold + final model; verdict from promotion_log; re-place only if PROMOTED.
-## 2026-12-14 19:08 - check-in: no new ID (113 handled); r15 fold 25/27
-- Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 100%, no restart this run. Valorant still open, ~34 s/epoch.
-- r15 DLF Phase 4 (111 blocks, 52 bad): mvgated 1.78 vs 1.83 m no move, within 1 m 28.8 vs 29.7, within 2 m 57.7 vs 53.2 (about no-move; red AUC 0.64). DLF Phase 5 (38 blocks, 14 bad): 1.96 vs 1.48 m, within 1 m 15.8 vs 26.3 (worse; moved 97%). Malibu Town epoch 2/40. r15 so far (status3 json, 25 colonies, 1,825 blocks): 1.01 vs 1.38 m, within 1 m 42.4 vs 39.1, within 2 m 72.4 vs 68.2. Round ETA ~20:30-21:30 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 35234db (NEEDS YOU kept).
-- NEXT: follow r15 folds; verdict from promotion_log; re-place only if PROMOTED.
