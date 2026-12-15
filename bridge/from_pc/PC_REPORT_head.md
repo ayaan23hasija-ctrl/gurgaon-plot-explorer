@@ -1,4 +1,14 @@
-﻿## 2026-12-16 00:06 - check-in: no new ID (113 handled); r16 fold 19/27
+﻿## 2026-12-16 01:08 - check-in: no new ID (113 handled); r16 fold 20/27
+- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 46%, ~30-38 s/epoch (Valorant open), no restart this run. Fold 20/27 just started.
+- r16 Sector 55-56 (33 blocks, 31 bad): mvgated 10.61 vs 11.05 m no move (GMDA ~11 m off, not fixable). Sector 9A (58 blocks, 4 bad): 0.63 vs 0.71 m, within 1 m 67.2 vs 70.7 (worse), within 2 m 94.8 vs 93.1 (red AUC 0.81). Round ETA ~04:30-06:30 16 Dec.
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 1e9d106 (NEEDS YOU kept: power-offs).
+- NEXT: follow r16 folds; re-place only if PROMOTED.
+## 2026-12-16 00:37 - check-in: no new ID (113 handled); r16 fold 18/27
+- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 79%, ~39 s/epoch (Valorant open), no restart this run. S55_56 epoch 30/40 (fold 18; previous entry's "19/27" was off by one).
+- r16 Sector 52 (50 blocks, 5 bad): mvgated 0.96 vs 0.00 m no move, within 1 m 54.0 vs 88.0 (worse, moved 78%; red AUC 0.80). Round ETA ~05:00-07:00 16 Dec.
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 59d1646 (NEEDS YOU kept: power-offs).
+- NEXT: follow r16 folds; re-place only if PROMOTED.
+## 2026-12-16 00:06 - check-in: no new ID (113 handled); r16 fold 19/27
 - Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 100%, ~38 s/epoch (Valorant open), no restart this run. S52 epoch 19/40.
 - r16 Sector 45 (97 blocks, 15 bad): mvgated 1.09 vs 1.38 m no move, within 1 m 48.5 vs 35.1 (better; red AUC 0.73). Round ETA ~06:00-08:00 16 Dec.
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed c075a3c (NEEDS YOU kept: power-offs).
@@ -48,13 +58,3 @@
 - NEXT: follow r16 folds; re-place only if PROMOTED.## 2026-12-15 01:36 - check-in: no new ID (113 handled); r16 fold 5/27
 - Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 100%, ~29 s/epoch, no restart this run. Valorant open.
 - r16 Sector 10A (81 blocks, 5 bad): mvgated 0.89 vs 0.98 m no move, within 1 m 64.2 vs 53.1, within 2 m 93.8 vs 93.8 (better). Sector 15 Part I (31 blocks, 0 bad): 0.72 vs 0.98 m, within 1 m 71.0 vs 58.1 (better). Round ETA ~02:00-04:00 16 Dec.
-- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 252a05d (NEEDS YOU kept).
-- NEXT: follow r16 folds; re-place only if PROMOTED.## 2026-12-15 01:08 - check-in: no new ID (113 handled); r16 fold 3/27
-- Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 99%, ~28-38 s/epoch, no restart this run. Valorant open.
-- r16 fold 2 Rosewood City (77 blocks, 5 bad): mvgated 0.79 vs 0.67 m no move, within 1 m 62.3 vs 71.4 (worse), within 2 m 92.2 vs 93.5 (red AUC 0.84). Sector 10A epoch 17/40. Round ETA ~02:00-04:00 16 Dec.
-- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 6d622c9 (NEEDS YOU kept).
-- NEXT: follow r16 folds; re-place only if PROMOTED.## 2026-12-15 00:36 - check-in: no new ID (113 handled); r16 fold 2/27
-- Training: v10_loop PID 9904 / trainer 5528 alive (since 00:05), GPU 100%, ~37 s/epoch, no restart this run. Valorant open.
-- r16 fold 1 Greenwood City (59 blocks, 8 bad): mvgated 0.97 vs 0.97 m no move, within 1 m 52.5 vs 50.8, within 2 m 91.5 vs 86.4 (red AUC 0.65). Rosewood City epoch 6/40. Round ETA ~02:00-04:00 16 Dec.
-- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 2ae1a0f (NEEDS YOU kept).
-- NEXT: follow r16 folds; re-place only if PROMOTED.
