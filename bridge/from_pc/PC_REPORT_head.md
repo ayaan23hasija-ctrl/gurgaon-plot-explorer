@@ -1,4 +1,9 @@
-﻿## 2026-12-15 21:37 - check-in: no new ID (113 handled); r16 fold 9/27
+﻿## 2026-12-15 22:08 - check-in: no new ID (113 handled); r16 fold 11/27
+- Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 99%, ~27 s/epoch, no restart this run.
+- r16 Sector 27-28 (51 blocks, 3 bad): mvgated 0.80 vs 0.82 m no move, within 1 m 64.7 vs 62.7 (better; red AUC 0.78). Sector 31-32A (52 blocks, 8 bad): 0.81 vs 1.02 m, within 1 m 57.7 vs 46.2 (better). Sector 32-34 epoch 19/40. Round ETA ~06:00-08:00 16 Dec.
+- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 243f147 (NEEDS YOU kept: power-offs).
+- NEXT: follow r16 folds; re-place only if PROMOTED.
+## 2026-12-15 21:37 - check-in: no new ID (113 handled); r16 fold 9/27
 - Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 100%, ~27 s/epoch, no restart this run. S27_28 epoch 31/40.
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed c05390d (NEEDS YOU kept: power-offs).
 - NEXT: follow r16 folds (ETA ~06:00-08:00 16 Dec); re-place only if PROMOTED.
@@ -53,8 +58,3 @@
 - r15 Sushant Lok I (275 blocks, 122 bad): mvgated 1.35 vs 1.82 m no move, within 1 m 34.9 vs 29.5, within 2 m 67.3 vs 55.6 (better; red AUC 0.70). r15 all folds (status3 json, 28 colonies, 2,345 blocks): 1.39 vs 1.44 m, within 1 m 39.7 vs 37.7, within 2 m 70.4 vs 65.3. Final ALL model epoch 32/40; verdict ~20:45-21:00.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed d69435d (NEEDS YOU kept).
 - NEXT: read r15 verdict in promotion_log; re-place + smoke test + push only if PROMOTED.
-## 2026-12-14 20:06 - check-in: no new ID (113 handled); r15 fold 27/27 (last)
-- Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 99%, no restart this run. Valorant still open, ~35 s/epoch.
-- r15 South City I (143 blocks, 52 bad): mvgated 1.74 vs 1.14 m no move, within 1 m 24.5 vs 46.2, within 2 m 62.2 vs 63.6 (worse; moved 90%; red AUC 0.71). Sushant Lok I epoch 24/40. r15 so far (status3 json, 27 colonies, 2,070 blocks): 1.55 vs 1.38 m, within 1 m 40.2 vs 38.8, within 2 m 70.8 vs 66.6. Round ETA ~20:30-21:30 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed 66551ce (NEEDS YOU kept).
-- NEXT: final model + verdict from promotion_log; re-place only if PROMOTED.## 2026-12-14 19:36 - check-in: no new ID (113 handled); r15 fold 26/27
