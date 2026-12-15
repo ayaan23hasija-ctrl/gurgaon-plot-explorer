@@ -1,4 +1,9 @@
-﻿## 2026-12-16 02:37 - check-in: no new ID (113 handled); r16 fold 24/27
+﻿## 2026-12-16 03:06 - check-in: no new ID (113 handled); r16 last fold 27/27
+- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 48%, ~25 s/epoch, no restart this run. South City I epoch 18/40 (last fold).
+- r16 DLF Phase 5 (38 blocks, 14 bad): mvgated 1.96 vs 1.48 m no move, within 1 m 15.8 vs 26.3 (worse, moved 100%; red AUC 0.66). Malibu Town (102 blocks, 59 bad): 1.72 vs 2.28 m, within 1 m 27.5 vs 24.5, within 2 m 55.9 vs 42.2 (better; red AUC 0.73). Round ends ~03:15.
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 5c32c47 (NEEDS YOU kept: power-offs).
+- NEXT: read r16 verdict in promotion_log; re-place + smoke test + push only if PROMOTED.
+## 2026-12-16 02:37 - check-in: no new ID (113 handled); r16 fold 24/27
 - Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 47%, ~27 s/epoch, no restart this run. DLF Phase 5 epoch 29/40.
 - r16 DLF Phase 4 (111 blocks, 52 bad): mvgated 1.77 vs 1.83 m no move, within 1 m 24.3 vs 29.7 (worse), within 2 m 57.7 vs 53.2 (better; red AUC 0.67). Round ETA ~04:00-05:00 16 Dec.
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed e751814 (NEEDS YOU kept: power-offs).
@@ -53,8 +58,3 @@
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed c05390d (NEEDS YOU kept: power-offs).
 - NEXT: follow r16 folds (ETA ~06:00-08:00 16 Dec); re-place only if PROMOTED.
 ## 2026-12-15 21:36 - check-in: no new ID (113 handled); PC powered off 03:30-21:18, watchdog restarted 21:26, r16 resumed
-- Training died 03:30 (r16 fold 9/27 S27_28 epoch 28/40): Windows power-off event 1074 at 03:30, boot 21:18. Watchdog restarted v10_loop 21:26 (PID 16304, trainer 10676); trainer resumed S27_28 at epoch 28 from checkpoint; no folds lost.
-- r16 Sector 23A (59 blocks, 7 bad): mvgated 0.72 vs 0.76 m no move, within 1 m 67.8 vs 64.4 (better), within 2 m 83.1 vs 88.1 (worse), red AUC 0.49. Round ETA ~06:00-08:00 16 Dec if PC stays on.
-- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 762f79c (NEEDS YOU: 3rd power-off in 2 days).
-- NEXT: follow r16 folds; re-place only if PROMOTED.
-## 2026-12-15 03:06 - check-in: no new ID (113 handled); r16 fold 8/27
