@@ -1,4 +1,8 @@
-﻿## 2026-12-15 21:36 - check-in: no new ID (113 handled); PC powered off 03:30-21:18, watchdog restarted 21:26, r16 resumed
+﻿## 2026-12-15 21:37 - check-in: no new ID (113 handled); r16 fold 9/27
+- Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 100%, ~27 s/epoch, no restart this run. S27_28 epoch 31/40.
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed c05390d (NEEDS YOU kept: power-offs).
+- NEXT: follow r16 folds (ETA ~06:00-08:00 16 Dec); re-place only if PROMOTED.
+## 2026-12-15 21:36 - check-in: no new ID (113 handled); PC powered off 03:30-21:18, watchdog restarted 21:26, r16 resumed
 - Training died 03:30 (r16 fold 9/27 S27_28 epoch 28/40): Windows power-off event 1074 at 03:30, boot 21:18. Watchdog restarted v10_loop 21:26 (PID 16304, trainer 10676); trainer resumed S27_28 at epoch 28 from checkpoint; no folds lost.
 - r16 Sector 23A (59 blocks, 7 bad): mvgated 0.72 vs 0.76 m no move, within 1 m 67.8 vs 64.4 (better), within 2 m 83.1 vs 88.1 (worse), red AUC 0.49. Round ETA ~06:00-08:00 16 Dec if PC stays on.
 - Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 762f79c (NEEDS YOU: 3rd power-off in 2 days).
@@ -54,7 +58,3 @@
 - r15 South City I (143 blocks, 52 bad): mvgated 1.74 vs 1.14 m no move, within 1 m 24.5 vs 46.2, within 2 m 62.2 vs 63.6 (worse; moved 90%; red AUC 0.71). Sushant Lok I epoch 24/40. r15 so far (status3 json, 27 colonies, 2,070 blocks): 1.55 vs 1.38 m, within 1 m 40.2 vs 38.8, within 2 m 70.8 vs 66.6. Round ETA ~20:30-21:30 14 Dec.
 - Site numbers unchanged; no site files changed. STATUS_3 pushed 66551ce (NEEDS YOU kept).
 - NEXT: final model + verdict from promotion_log; re-place only if PROMOTED.## 2026-12-14 19:36 - check-in: no new ID (113 handled); r15 fold 26/27
-- Training: v10_loop PID 6108 / trainer 8040 alive (since 16:35), GPU 100%, no restart this run. Valorant still open, ~36 s/epoch.
-- r15 Malibu Town (102 blocks, 59 bad): mvgated 1.88 vs 2.28 m no move, within 1 m 24.5 vs 24.5, within 2 m 52.9 vs 42.2 (better; red AUC 0.72). South City I epoch 13/40. r15 so far (status3 json, 26 colonies, 1,927 blocks): 1.06 vs 1.42 m, within 1 m 41.5 vs 38.3, within 2 m 71.5 vs 66.8. Round ETA ~20:30-21:30 14 Dec.
-- Site numbers unchanged; no site files changed. STATUS_3 pushed ea9819d (NEEDS YOU kept).
-- NEXT: follow last fold + final model; verdict from promotion_log; re-place only if PROMOTED.
