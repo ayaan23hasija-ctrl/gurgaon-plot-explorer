@@ -1,11 +1,12 @@
-﻿NEEDS YOU: the PC was powered off on 15 Dec at 03:30 (Windows "power off", 1074) and stayed off until 21:18. That was the 3rd power-off in 2 days, and training lost ~18 h. Please leave the PC on overnight, or tell me if these stops are planned.
+NEEDS YOU: the PC was powered off on 15 Dec at 03:30 (Windows "power off", 1074) and stayed off until 21:18. That was the 3rd power-off in 2 days, and training lost ~18 h. Please leave the PC on overnight, or tell me if these stops are planned.
 
-# Status 2026-12-16 02:06 IST
+# Status 2026-12-16 02:37 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 15196, trainer PID 18292, since 23:35 on 15 Dec). GPU 27% (between folds), ~24 s/epoch. Restarts today (16 Dec): 0. Last restart 23:35 on 15 Dec, after the loop stopped while Valorant was running.
-- Now running: r16 = r11 config, seed 7, latest gold v20 (28 colonies, 2,345 blocks). Folds 1-22 done; fold 23/27 starting. ETA about 04:00-06:00 16 Dec if the PC stays on.
+- Running: yes (v10_loop PID 15196, trainer PID 18292, since 23:35 on 15 Dec). GPU 47%, ~27 s/epoch. Restarts today (16 Dec): 0. Last restart 23:35 on 15 Dec, after the loop stopped while Valorant was running.
+- Now running: r16 = r11 config, seed 7, latest gold v20 (28 colonies, 2,345 blocks). Folds 1-23 done; fold 24/27 (DLF Phase 5) at epoch 29/40. ETA about 04:00-05:00 16 Dec if the PC stays on.
 - New r16 fold result (move gate on, vs no move):
+  - DLF Phase 4 (111 blocks, 52 bad): 1.77 m vs 1.83 m (about equal), within 1 m 24.3 vs 29.7% (worse), within 2 m 57.7 vs 53.2% (better). Bad blocks caught: AUC 0.67.
   - DLF Phase 2 (140 blocks, 79 bad): 1.74 m vs 2.34 m (better), within 1 m 20.7 vs 17.1%, within 2 m 57.9 vs 43.6% (better). Bad blocks caught: AUC 0.78.
   - DLF Phase 3 (242 blocks, 162 bad): 2.68 m vs 2.74 m (about equal), within 1 m 9.5 vs 11.2% (worse), within 2 m 33.5 vs 33.1%. Bad blocks caught: AUC 0.53 (chance).
   - DLF Phase 1 (206 blocks, 98 bad): 1.55 m vs 1.95 m (better), within 1 m 31.6 vs 16.5%, within 2 m 66.0 vs 52.4% (better). Bad blocks caught: AUC 0.72.
@@ -21,5 +22,5 @@
 ## 3. GITHUB
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not run again (no model promoted, no site files changed).
-- Pushed today (16 Dec): STATUS_3 only (00:06, 00:37, 01:08, 01:36, 02:06).
+- Pushed today (16 Dec): STATUS_3 only (00:06, 00:37, 01:08, 01:36, 02:06, 02:37).
 - Next push planned: STATUS_3 every 30 min. Site re-placement only if r16 is PROMOTED (verdict about 16 Dec morning).
