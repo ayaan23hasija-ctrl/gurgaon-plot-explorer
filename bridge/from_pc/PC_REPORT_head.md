@@ -1,4 +1,9 @@
-﻿## 2026-12-16 20:36 - check-in: no new ID (113 handled); r11 re-seed fold 16
+﻿## 2026-12-16 21:06 - check-in: no new ID (113 handled); r11 re-seed fold 17
+- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 58%, ~31 s/epoch, no restart this run. r11_..._g15_s1 fold 17 (dlf_phase4) epoch 39/40.
+- Re-seed DLF3 (242 blocks, 162 bad): mvgated 2.73 vs 2.74 m no move, within 1 m 11.2 vs 11.2 (same; red AUC 0.52).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 21:06); no site files changed. STATUS_3 pushed 42764ac (NEEDS YOU kept: night restart + logon).
+- NEXT: follow re-seed; re-place only if PROMOTED.
+## 2026-12-16 20:36 - check-in: no new ID (113 handled); r11 re-seed fold 16
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 99%, ~24 s/epoch, no restart this run. r11_..._g15_s1 fold 16 (dlf_phase3) epoch 19/40.
 - Re-seed DLF1 (206 blocks, 98 bad): mvgated 1.59 vs 1.95 m no move, within 1 m 27.7 vs 16.5 (better; AUC 0.70). DLF2 (140 blocks, 79 bad): 1.81 vs 2.34 m, 20.7 vs 17.1 (better; AUC 0.78).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 20:36); no site files changed. STATUS_3 pushed ce54a91 (NEEDS YOU kept: night restart + logon).
@@ -53,8 +58,3 @@
 - Best still r11 (no r16 line in promotion_log yet). Site numbers unchanged; no site files changed. STATUS_3 pushed a1c8c08 (NEEDS YOU updated: night restart + logon).
 - NEXT: read r16 verdict (~16:20); re-place + smoke test + push only if PROMOTED.## 2026-12-16 03:06 - check-in: no new ID (113 handled); r16 last fold 27/27
 - Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 48%, ~25 s/epoch, no restart this run. South City I epoch 18/40 (last fold).
-- r16 DLF Phase 5 (38 blocks, 14 bad): mvgated 1.96 vs 1.48 m no move, within 1 m 15.8 vs 26.3 (worse, moved 100%; red AUC 0.66). Malibu Town (102 blocks, 59 bad): 1.72 vs 2.28 m, within 1 m 27.5 vs 24.5, within 2 m 55.9 vs 42.2 (better; red AUC 0.73). Round ends ~03:15.
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 5c32c47 (NEEDS YOU kept: power-offs).
-- NEXT: read r16 verdict in promotion_log; re-place + smoke test + push only if PROMOTED.
-## 2026-12-16 02:37 - check-in: no new ID (113 handled); r16 fold 24/27
-- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 47%, ~27 s/epoch, no restart this run. DLF Phase 5 epoch 29/40.
