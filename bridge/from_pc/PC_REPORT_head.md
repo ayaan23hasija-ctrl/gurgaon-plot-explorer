@@ -1,4 +1,9 @@
-﻿## 2026-12-16 23:38 - check-in: no new ID (113 handled); power-off at 23:07, training restarted
+﻿## 2026-12-17 00:06 - check-in: no new ID (113 handled); r11 re-seed s2 fold 3
+- Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 100% sampled, ~35 s/epoch (Valorant still open), no restart this run. r11_..._g15_s2 fold 3/21 (S10A) epoch 5/40, ETA ~07:30.
+- Re-seed s2 GWC (59 blocks, 8 bad): mvgated 0.89 vs 0.97 m no move, within 1 m 55.9 vs 50.9 (better). RWC (77 blocks, 5 bad): 0.73 vs 0.67 m, 67.5 vs 71.4 (worse; red AUC 0.92).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 00:06); no site files changed. STATUS_3 pushed 24bef59 (NEEDS YOU kept: night power-offs).
+- NEXT: follow re-seed s2; re-place only if PROMOTED.
+## 2026-12-16 23:38 - check-in: no new ID (113 handled); power-off at 23:07, training restarted
 - PC powered off at 23:07 (event 1074, winlogon for SYSTEM, 0x500ff = power button or lock-screen Shut down; not Windows Update) and booted at 23:09. Watchdog restarted v10_loop at 23:35 (PID 16740, trainer 17076). Re-seed s2 fold 1 GWC resumed at epoch 36/40, no checkpoint corruption. About 30 min lost. Valorant is running since 23:22, so GPU is only ~20%.
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 23:38); no site files changed. STATUS_3 pushed 7d2823a (NEEDS YOU updated: night power-offs).
 - NEXT: watch for loop death while Valorant runs; follow re-seed s2 (ETA ~07:00 17 Dec); re-place only if PROMOTED.## 2026-12-16 23:06 - check-in: no new ID (113 handled); r11 re-seed s1 verdict, s2 started
@@ -53,8 +58,3 @@
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 63%, ~33 s/epoch, no restart this run. r11_..._g15_s1 fold 9 (S27_28) epoch 8/40.
 - Re-seed S23 (68 blocks, 7 bad): mvgated 0.94 vs 0.78 m no move, within 1 m 52.9 vs 66.2 (worse). S23A (59 blocks, 7 bad): 0.75 vs 0.76 m, within 1 m 64.4 vs 64.4 (same; red AUC 0.56).
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 2bba6a8 (NEEDS YOU kept: night restart + logon).
-- NEXT: follow re-seed; re-place only if PROMOTED.
-## 2026-12-16 17:36 - check-in: no new ID (113 handled); r11 re-seed fold 7
-- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 99%, ~34 s/epoch, no restart this run. r11_..._g15_s1 fold 7 (S23) epoch 33/40.
-- Re-seed S21 (97 blocks, 20 bad): mvgated 1.15 vs 1.25 m no move, within 1 m 46.4 vs 35.1; S22 (22 blocks): 0.74 vs 1.09 m, 54.5 vs 40.9 (both better).
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed f93f217 (NEEDS YOU kept: night restart + logon).

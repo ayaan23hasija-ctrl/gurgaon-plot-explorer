@@ -1,1 +1,1 @@
-﻿2026-12-16T23:38:00+05:30 | v10_loop r11 re-seed s2 fold 1/21 GWC ep 36/40 (restarted 23:35 after 23:07 power-off) | NEEDS YOU: PC powered off at night (23:07, 03:35); leave it on
+﻿2026-12-17T00:07:00+05:30 | v10_loop r11 re-seed s2 fold 3/21 (S10A) epoch 5/40, ETA ~07:30 | NEEDS YOU: night power-offs stop training (see STATUS_3)
