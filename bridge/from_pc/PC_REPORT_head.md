@@ -1,4 +1,9 @@
-﻿## 2026-12-16 20:06 - check-in: no new ID (113 handled); r11 re-seed fold 14
+﻿## 2026-12-16 20:36 - check-in: no new ID (113 handled); r11 re-seed fold 16
+- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 99%, ~24 s/epoch, no restart this run. r11_..._g15_s1 fold 16 (dlf_phase3) epoch 19/40.
+- Re-seed DLF1 (206 blocks, 98 bad): mvgated 1.59 vs 1.95 m no move, within 1 m 27.7 vs 16.5 (better; AUC 0.70). DLF2 (140 blocks, 79 bad): 1.81 vs 2.34 m, 20.7 vs 17.1 (better; AUC 0.78).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 20:36); no site files changed. STATUS_3 pushed ce54a91 (NEEDS YOU kept: night restart + logon).
+- NEXT: follow re-seed; re-place only if PROMOTED.
+## 2026-12-16 20:06 - check-in: no new ID (113 handled); r11 re-seed fold 14
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 96%, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 14 (dlf_phase1) epoch 34/40.
 - Re-seed S9A (58 blocks, 4 bad): mvgated 0.64 vs 0.71 m no move, within 1 m 69.0 vs 70.7 (about the same; red AUC 0.83).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 20:06); no site files changed. STATUS_3 pushed 1463209 (NEEDS YOU kept: night restart + logon).
@@ -53,8 +58,3 @@
 - NEXT: read r16 verdict in promotion_log; re-place + smoke test + push only if PROMOTED.
 ## 2026-12-16 02:37 - check-in: no new ID (113 handled); r16 fold 24/27
 - Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 47%, ~27 s/epoch, no restart this run. DLF Phase 5 epoch 29/40.
-- r16 DLF Phase 4 (111 blocks, 52 bad): mvgated 1.77 vs 1.83 m no move, within 1 m 24.3 vs 29.7 (worse), within 2 m 57.7 vs 53.2 (better; red AUC 0.67). Round ETA ~04:00-05:00 16 Dec.
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed e751814 (NEEDS YOU kept: power-offs).
-- Note: a first edit attempt wrote the same STATUS text changes into the older copy C:\plan2map_gpu\STATUS_3.md (relative .NET path); the repo file was then fixed with an absolute path.
-- NEXT: follow r16 folds; re-place only if PROMOTED.
-## 2026-12-16 02:06 - check-in: no new ID (113 handled); r16 fold 22/27 done
