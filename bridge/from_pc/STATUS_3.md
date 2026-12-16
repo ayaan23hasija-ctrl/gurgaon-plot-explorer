@@ -1,11 +1,11 @@
-﻿NEEDS YOU: the PC restarted at 03:35 on 16 Dec (started from Windows Settings, probably an update restart). Training did not restart until 15:56, after someone logged on, so ~12.5 h were lost. Please log on after restarts, or set Windows Update active hours / pause updates so it does not restart at night.
+NEEDS YOU: the PC restarted at 03:35 on 16 Dec (started from Windows Settings, probably an update restart). Training did not restart until 15:56, after someone logged on, so ~12.5 h were lost. Please log on after restarts, or set Windows Update active hours / pause updates so it does not restart at night.
 
-# Status 2026-12-16 20:06 IST
+# Status 2026-12-16 20:36 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 19096, since 15:56 on 16 Dec; trainer PID 3280 since 16:16). GPU 96%, ~30 s/epoch. Restarts today (16 Dec): 1 (watchdog at 15:56, after the 03:35 Windows restart).
+- Running: yes (v10_loop PID 19096, since 15:56 on 16 Dec; trainer PID 3280 since 16:16). GPU 99%, ~24 s/epoch. Restarts today (16 Dec): 1 (watchdog at 15:56, after the 03:35 Windows restart).
 - r16 finished at 16:16: NOT promoted (median 1.35 m vs 1.35 m, within 1 m 37.0% vs 38.6%, no colony worse by >0.3 m; 22 common colonies).
-- The queue is empty, so the loop is re-running the best config (r11, seed 1) to measure seed noise: r11_..._g15_s1, fold 14 (DLF Phase 1), epoch 34/40 at 20:06. New since last report: Sector 9A (median 0.64 m vs 0.71 m no move, within 1 m 69% vs 71%: about the same; bad-block AUC 0.83). Earlier: S42 mixed, S45 better, S31-32A better, S27-28 same, S17/S21/S22 better, S23 worse, S23A same. It uses r11's gold set (v15), not the newest (v20).
+- The queue is empty, so the loop is re-running the best config (r11, seed 1) to measure seed noise: r11_..._g15_s1, fold 16 (DLF Phase 3), epoch 19/40 at 20:36. New since last report: DLF Phase 1 (median 1.59 m vs 1.95 m no move, within 1 m 28% vs 17%: better; AUC 0.70) and DLF Phase 2 (1.81 m vs 2.34 m, within 1 m 21% vs 17%: better; AUC 0.78). Earlier: S9A same, S42 mixed, S45 better, S31-32A better, S27-28 same, S17/S21/S22 better, S23 worse, S23A same. It uses r11's gold set (v15), not the newest (v20).
 - Last 5 rounds (median / within 1 m, move gate on / promoted): r12 1.32 m / 33.8% no; r13 1.37 m / 37.2% no; r14 1.29 m / 38.5% no; r15 1.35 m / 36.6% no; r16 1.35 m / 37.0% no. Best is still r11 1.35 m / 38.6% (YES, 10 Dec).
 
 ## 2. ACCURACY
@@ -17,5 +17,5 @@
 ## 3. GITHUB
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not run again (no model promoted, no site files changed).
-- Pushed today (16 Dec): STATUS_3 only (00:06-03:06 every 30 min, 16:02, 16:06, 16:40, then every 30 min to 19:36).
-- Next push planned: STATUS_3 at the next run (~20:35). Site re-placement only if a round is PROMOTED.
+- Pushed today (16 Dec): STATUS_3 only (00:06-03:06 every 30 min, 16:02, 16:06, 16:40, then every 30 min to 20:36).
+- Next push planned: STATUS_3 at the next run (~21:05). Site re-placement only if a round is PROMOTED.
