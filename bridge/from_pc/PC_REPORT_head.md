@@ -1,4 +1,9 @@
-﻿## 2026-12-16 17:07 - check-in: no new ID (113 handled); r11 re-seed fold 6
+﻿## 2026-12-16 17:36 - check-in: no new ID (113 handled); r11 re-seed fold 7
+- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 99%, ~34 s/epoch, no restart this run. r11_..._g15_s1 fold 7 (S23) epoch 33/40.
+- Re-seed S21 (97 blocks, 20 bad): mvgated 1.15 vs 1.25 m no move, within 1 m 46.4 vs 35.1; S22 (22 blocks): 0.74 vs 1.09 m, 54.5 vs 40.9 (both better).
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed f93f217 (NEEDS YOU kept: night restart + logon).
+- NEXT: follow re-seed; re-place only if PROMOTED.
+## 2026-12-16 17:07 - check-in: no new ID (113 handled); r11 re-seed fold 6
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 100%, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 6 (S21_22) epoch 18/40.
 - Re-seed S17 (72 blocks, 20 bad): mvgated 1.07 vs 1.44 m no move, within 1 m 44.4 vs 30.6 (better; moved 97%).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 17:06); no site files changed. STATUS_3 pushed 2dc8ecc (NEEDS YOU kept: night restart + logon).
@@ -53,8 +58,3 @@
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed c075a3c (NEEDS YOU kept: power-offs).
 - NEXT: follow r16 folds; re-place only if PROMOTED.
 ## 2026-12-15 23:38 - check-in: no new ID (113 handled); loop stopped ~23:32 (Valorant running), watchdog restarted 23:35; r16 fold 17/27
-- Training: v10_loop stopped between 23:31 and 23:35 with no error in log or event log; Valorant was running (same pattern as before). Watchdog restarted 23:35 (v10_loop PID 15196, trainer 18292); S45 resumed at epoch 10/40 from checkpoint, no folds lost. GPU 81%.
-- r16 Sector 42 (42 blocks, 18 bad): mvgated 1.17 vs 1.42 m no move (better), within 1 m 35.7 vs 38.1. Sector 44 (15 blocks, 5 bad): 2.53 vs 0.00 m, within 1 m 13.3 vs 60.0 (much worse, moved 100%; red AUC 0.60). Round ETA ~06:00-08:00 16 Dec.
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 48380ac (NEEDS YOU kept: power-offs).
-- NEXT: follow r16 folds; re-place only if PROMOTED.
-## 2026-12-15 23:08 - check-in: no new ID (113 handled); r16 fold 15/27
