@@ -1,4 +1,9 @@
-﻿## 2026-12-16 19:06 - check-in: no new ID (113 handled); r11 re-seed fold 11
+﻿## 2026-12-16 19:36 - check-in: no new ID (113 handled); r11 re-seed fold 13
+- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 61%, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 13 (S9A) epoch 15/40.
+- Re-seed S42 (42 blocks, 18 bad): mvgated 1.22 vs 1.42 m no move, within 1 m 31.0 vs 38.1 (mixed; red AUC 0.74). S45 (97 blocks, 15 bad): 1.00 vs 1.38 m, within 1 m 50.5 vs 35.1 (better; AUC 0.73).
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 8b0fa0b (NEEDS YOU kept: night restart + logon).
+- NEXT: follow re-seed; re-place only if PROMOTED.
+## 2026-12-16 19:06 - check-in: no new ID (113 handled); r11 re-seed fold 11
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 100%, ~34 s/epoch, no restart this run. r11_..._g15_s1 fold 11 (S42) epoch 38/40.
 - Re-seed S31_32A (52 blocks, 8 bad): mvgated 0.82 vs 1.02 m no move, within 1 m 61.5 vs 46.2 (better; red AUC 0.62).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 19:06); no site files changed. STATUS_3 pushed b4f86dc (NEEDS YOU kept: night restart + logon).
@@ -53,8 +58,3 @@
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 83d251d (NEEDS YOU kept: power-offs).
 - NEXT: follow r16 folds; re-place only if PROMOTED.
 ## 2026-12-16 01:36 - check-in: no new ID (113 handled); r16 fold 21/27
-- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 99%, ~35 s/epoch (Valorant open), no restart this run. DLF Phase 2 epoch 11/40.
-- r16 DLF Phase 1 (206 blocks, 98 bad): mvgated 1.55 vs 1.95 m no move, within 1 m 31.6 vs 16.5, within 2 m 66.0 vs 52.4 (better; red AUC 0.72). Round ETA ~04:30-06:30 16 Dec.
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 2d8f62d (NEEDS YOU kept: power-offs).
-- NEXT: follow r16 folds; re-place only if PROMOTED.
-## 2026-12-16 01:08 - check-in: no new ID (113 handled); r16 fold 20/27
