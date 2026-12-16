@@ -1,4 +1,9 @@
-﻿## 2026-12-16 16:06 - check-in: no new ID (113 handled); r16 final model ep 21/40
+﻿## 2026-12-16 16:40 - check-in: no new ID (113 handled); r16 NOT promoted; r11 re-seed started
+- r16 verdict (16:16): not promoted - mvgated median 1.35 vs 1.35 m, within 1 m 37.0 vs 38.6%, worse>0.3m none (22 common colonies). Best stays r11. No re-placement, no site push.
+- Training: v10_loop PID 19096 alive (since 15:56). Queue empty, so the loop re-seeds best: r11_r18_e40_red2_mv1_g15_s1 (trainer PID 3280, resumed 14 Dec run), fold S17 ep 3/40 at 16:37; S15I done (mvgated 0.89 vs 0.98 m). Note it uses gold v15, not v20.
+- STATUS_3 pushed f3e80ce. Site numbers unchanged. Untracked file "113" in site_repo left alone.
+- NEXT: follow re-seed; consider adding a new config to v10\queue_extra.txt (gold v20) since 5 rounds failed to beat r11.
+## 2026-12-16 16:06 - check-in: no new ID (113 handled); r16 final model ep 21/40
 - Training: v10_loop PID 19096 / trainer 19248 alive (since 15:56), GPU 100%, ~31 s/epoch, no restart this run. Final model ends ~16:16, then verdict.
 - Best still r11 (no r16 line in promotion_log yet). Site numbers unchanged (last refresh 16:02); no site files changed. STATUS_3 pushed 4da0c66.
 - NEXT: read r16 verdict; re-place + smoke test + push only if PROMOTED.
@@ -53,8 +58,3 @@
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed e2c3af5 (NEEDS YOU kept: power-offs).
 - NEXT: follow r16 folds; re-place only if PROMOTED.## 2026-12-15 22:38 - check-in: no new ID (113 handled); r16 fold 14/27
 - Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 87%, ~26 s/epoch, no restart this run. S40 epoch 4/40.
-- r16 Sector 32-34 (6 blocks, 4 bad): mvgated 1.88 vs 2.18 m no move (better). Sector 39 (62 blocks, 5 bad): 0.91 vs 0.58 m, within 1 m 51.6 vs 72.6 (worse; red AUC 0.81). Round ETA ~06:00-08:00 16 Dec.
-- Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 91525d6 (NEEDS YOU kept: power-offs).
-- NEXT: follow r16 folds; re-place only if PROMOTED.
-## 2026-12-15 22:08 - check-in: no new ID (113 handled); r16 fold 11/27
-- Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 99%, ~27 s/epoch, no restart this run.
