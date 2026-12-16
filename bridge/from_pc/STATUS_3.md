@@ -1,11 +1,11 @@
 ﻿NEEDS YOU: the PC was powered off at 23:07 on 16 Dec (power button or "Shut down" on the lock screen, not Windows Update) and again at 03:35 earlier that day. Each one stops training until someone logs on. Please leave the PC on at night (sleep/shutdown off), or tell me if these power-offs are on purpose.
 
-# Status 2026-12-17 00:36 IST
+# Status 2026-12-17 01:06 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 16740 + trainer PID 17076, since 23:35 on 16 Dec), GPU 98% sampled. Valorant is still open, so epochs take about 43 s. Restarts today (17 Dec): 0.
-- Re-seed r11_..._g15_s2 (seed 2): folds GWC, RWC and S10A done. Fold 4 of 21 (S15I) is at epoch 15/40. The full run (21 folds + final model) should finish about 08:00 on 17 Dec. It uses r11's gold set (v15).
-- Fold results so far (move gate on vs no move): GWC 0.89 vs 0.97 m, within 1 m 55.9 vs 50.9%. RWC 0.73 vs 0.67 m, 67.5 vs 71.4%. S10A 0.84 vs 0.98 m, 64.2 vs 53.1%.
+- Running: yes (v10_loop PID 16740 + trainer PID 17076, since 23:35 on 16 Dec), GPU 100% sampled. Valorant is still open; epochs now take about 25 s. Restarts today (17 Dec): 0.
+- Re-seed r11_..._g15_s2 (seed 2): folds GWC, RWC, S10A and S15I done. Fold 5 of 21 (S17) is at epoch 24/40. The full run (21 folds + final model) should finish about 08:00 on 17 Dec. It uses r11's gold set (v15).
+- Fold results so far (move gate on vs no move): GWC 0.89 vs 0.97 m, within 1 m 55.9 vs 50.9%. RWC 0.73 vs 0.67 m, 67.5 vs 71.4%. S10A 0.84 vs 0.98 m, 64.2 vs 53.1%. S15I 0.93 vs 0.98 m, 54.8 vs 58.1%.
 - Last 5 rounds (median / within 1 m, move gate on / promoted): r14 1.29 m / 38.5% no; r15 1.35 m / 36.6% no; r16 1.35 m / 37.0% no; r11 re-seed s1 1.30 m / 36.5% no. Best is still r11 1.35 m / 38.6% (YES, 10 Dec).
 
 ## 2. ACCURACY
@@ -17,5 +17,5 @@
 ## 3. GITHUB
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not run again (no model promoted, no site files changed).
-- Pushed today (17 Dec): STATUS_3 only (00:06, 00:36).
-- Next push planned: STATUS_3 at the next run (~01:05). Site re-placement only if a round is PROMOTED.
+- Pushed today (17 Dec): STATUS_3 only (00:06, 00:36, 01:06).
+- Next push planned: STATUS_3 at the next run (~01:35). Site re-placement only if a round is PROMOTED.
