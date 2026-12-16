@@ -1,4 +1,9 @@
-﻿## 2026-12-17 00:06 - check-in: no new ID (113 handled); r11 re-seed s2 fold 3
+﻿## 2026-12-17 00:36 - check-in: no new ID (113 handled); r11 re-seed s2 fold 4
+- Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 98%, ~43 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 4/21 (S15I) epoch 15/40, ETA ~08:00.
+- Re-seed s2 S10A (81 blocks, 5 bad): mvgated 0.84 vs 0.98 m no move, within 1 m 64.2 vs 53.1 (better; red AUC 0.45 = chance).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 00:36); no site files changed. STATUS_3 pushed 538b745 (NEEDS YOU kept: night power-offs).
+- NEXT: follow re-seed s2; re-place only if PROMOTED.
+## 2026-12-17 00:06 - check-in: no new ID (113 handled); r11 re-seed s2 fold 3
 - Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 100% sampled, ~35 s/epoch (Valorant still open), no restart this run. r11_..._g15_s2 fold 3/21 (S10A) epoch 5/40, ETA ~07:30.
 - Re-seed s2 GWC (59 blocks, 8 bad): mvgated 0.89 vs 0.97 m no move, within 1 m 55.9 vs 50.9 (better). RWC (77 blocks, 5 bad): 0.73 vs 0.67 m, 67.5 vs 71.4 (worse; red AUC 0.92).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 00:06); no site files changed. STATUS_3 pushed 24bef59 (NEEDS YOU kept: night power-offs).
@@ -53,8 +58,3 @@
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 99%, ~33 s/epoch, no restart this run. r11_..._g15_s1 fold 10 (S31_32A) epoch 23/40.
 - Re-seed S27_28 (51 blocks, 3 bad): mvgated 0.82 vs 0.82 m no move, within 1 m 60.8 vs 62.8 (about the same; red AUC 0.88).
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed e1e3799 (NEEDS YOU kept: night restart + logon).
-- NEXT: follow re-seed; re-place only if PROMOTED.
-## 2026-12-16 18:06 - check-in: no new ID (113 handled); r11 re-seed fold 9
-- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 63%, ~33 s/epoch, no restart this run. r11_..._g15_s1 fold 9 (S27_28) epoch 8/40.
-- Re-seed S23 (68 blocks, 7 bad): mvgated 0.94 vs 0.78 m no move, within 1 m 52.9 vs 66.2 (worse). S23A (59 blocks, 7 bad): 0.75 vs 0.76 m, within 1 m 64.4 vs 64.4 (same; red AUC 0.56).
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 2bba6a8 (NEEDS YOU kept: night restart + logon).
