@@ -1,4 +1,8 @@
-﻿## 2026-12-16 21:06 - check-in: no new ID (113 handled); r11 re-seed fold 17
+﻿## 2026-12-16 21:36 - check-in: no new ID (113 handled); r11 re-seed fold 19
+- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 28% sampled, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 19 (malibu_town) epoch 17/40.
+- Re-seed DLF4 (111 blocks, 52 bad): mvgated 1.83 vs 1.83 m no move, within 1 m 23.4 vs 29.7 (worse; AUC 0.63). DLF5 (38 blocks, 14 bad): 1.95 vs 1.48 m, 13.2 vs 26.3 (worse; AUC 0.66).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 21:36); no site files changed. STATUS_3 pushed cf14fb5 (NEEDS YOU kept: night restart + logon).
+- NEXT: follow re-seed; re-place only if PROMOTED.## 2026-12-16 21:06 - check-in: no new ID (113 handled); r11 re-seed fold 17
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 58%, ~31 s/epoch, no restart this run. r11_..._g15_s1 fold 17 (dlf_phase4) epoch 39/40.
 - Re-seed DLF3 (242 blocks, 162 bad): mvgated 2.73 vs 2.74 m no move, within 1 m 11.2 vs 11.2 (same; red AUC 0.52).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 21:06); no site files changed. STATUS_3 pushed 42764ac (NEEDS YOU kept: night restart + logon).
@@ -54,7 +58,3 @@
 - NEXT: read r16 verdict; re-place + smoke test + push only if PROMOTED.
 ## 2026-12-16 16:02 - check-in: no new ID (113 handled); PC restarted 03:35, training resumed 15:56
 - Windows restart at 03:35 16 Dec (event 1074, SystemSettingsAdminFlows = Settings/Update restart). Booted 03:37, but the bridge/watchdog did not run until 15:53 (no logon?). About 12.5 h lost. Watchdog restarted v10_loop at 15:56 (PID 19096, trainer 19248); r16 final model resumed at epoch 10/40 from checkpoint, GPU ~100%.
-- r16 all 27 folds done 03:30. Last fold Sushant Lok I (275 blocks, 122 bad): mvgated 1.35 vs 1.82 m no move, within 1 m 33.5 vs 29.5 (better; red AUC 0.70). Overall mvgated median 1.59 m, within 1 m 42.5 (no move 43.9); the verdict compares common colonies.
-- Best still r11 (no r16 line in promotion_log yet). Site numbers unchanged; no site files changed. STATUS_3 pushed a1c8c08 (NEEDS YOU updated: night restart + logon).
-- NEXT: read r16 verdict (~16:20); re-place + smoke test + push only if PROMOTED.## 2026-12-16 03:06 - check-in: no new ID (113 handled); r16 last fold 27/27
-- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 48%, ~25 s/epoch, no restart this run. South City I epoch 18/40 (last fold).
