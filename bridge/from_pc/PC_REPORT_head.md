@@ -1,4 +1,9 @@
-﻿## 2026-12-16 19:36 - check-in: no new ID (113 handled); r11 re-seed fold 13
+﻿## 2026-12-16 20:06 - check-in: no new ID (113 handled); r11 re-seed fold 14
+- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 96%, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 14 (dlf_phase1) epoch 34/40.
+- Re-seed S9A (58 blocks, 4 bad): mvgated 0.64 vs 0.71 m no move, within 1 m 69.0 vs 70.7 (about the same; red AUC 0.83).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 20:06); no site files changed. STATUS_3 pushed 1463209 (NEEDS YOU kept: night restart + logon).
+- NEXT: follow re-seed; re-place only if PROMOTED.
+## 2026-12-16 19:36 - check-in: no new ID (113 handled); r11 re-seed fold 13
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 61%, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 13 (S9A) epoch 15/40.
 - Re-seed S42 (42 blocks, 18 bad): mvgated 1.22 vs 1.42 m no move, within 1 m 31.0 vs 38.1 (mixed; red AUC 0.74). S45 (97 blocks, 15 bad): 1.00 vs 1.38 m, within 1 m 50.5 vs 35.1 (better; AUC 0.73).
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 8b0fa0b (NEEDS YOU kept: night restart + logon).
@@ -53,8 +58,3 @@
 - Note: a first edit attempt wrote the same STATUS text changes into the older copy C:\plan2map_gpu\STATUS_3.md (relative .NET path); the repo file was then fixed with an absolute path.
 - NEXT: follow r16 folds; re-place only if PROMOTED.
 ## 2026-12-16 02:06 - check-in: no new ID (113 handled); r16 fold 22/27 done
-- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), ~24 s/epoch, no restart this run. Folds 1-22 done.
-- r16 DLF Phase 2 (140 blocks, 79 bad): mvgated 1.74 vs 2.34 m no move, within 1 m 20.7 vs 17.1, within 2 m 57.9 vs 43.6 (better; red AUC 0.78). DLF Phase 3 (242 blocks, 162 bad): 2.68 vs 2.74 m, within 1 m 9.5 vs 11.2 (worse; red AUC 0.53). Round ETA ~04:00-06:00 16 Dec.
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 83d251d (NEEDS YOU kept: power-offs).
-- NEXT: follow r16 folds; re-place only if PROMOTED.
-## 2026-12-16 01:36 - check-in: no new ID (113 handled); r16 fold 21/27
