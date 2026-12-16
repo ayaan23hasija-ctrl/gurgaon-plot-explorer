@@ -1,4 +1,7 @@
-﻿## 2026-12-16 23:06 - check-in: no new ID (113 handled); r11 re-seed s1 verdict, s2 started
+﻿## 2026-12-16 23:38 - check-in: no new ID (113 handled); power-off at 23:07, training restarted
+- PC powered off at 23:07 (event 1074, winlogon for SYSTEM, 0x500ff = power button or lock-screen Shut down; not Windows Update) and booted at 23:09. Watchdog restarted v10_loop at 23:35 (PID 16740, trainer 17076). Re-seed s2 fold 1 GWC resumed at epoch 36/40, no checkpoint corruption. About 30 min lost. Valorant is running since 23:22, so GPU is only ~20%.
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 23:38); no site files changed. STATUS_3 pushed 7d2823a (NEEDS YOU updated: night power-offs).
+- NEXT: watch for loop death while Valorant runs; follow re-seed s2 (ETA ~07:00 17 Dec); re-place only if PROMOTED.## 2026-12-16 23:06 - check-in: no new ID (113 handled); r11 re-seed s1 verdict, s2 started
 - Training: v10_loop PID 19096 alive (since 15:56); re-seed s1 trainer finished 22:46; loop auto-started r11_..._g15_s2 (trainer PID 20080, seed 2), fold 1 GWC epoch 33/40, GPU 99%, ~32 s/epoch, ETA ~06:30 17 Dec. No restart this run.
 - Re-seed s1 verdict: NOT promoted. mvgated median 1.30 vs 1.35 m, within 1 m 36.5 vs 38.6 (no move 34.9), worse>0.3m: none (22 colonies). Seed noise about 0.05 m / 2 points.
 - Best still r11. Site numbers unchanged (refreshed 23:06); no site files changed. STATUS_3 pushed 14f9fc8 (NEEDS YOU kept: night restart + logon).
@@ -55,6 +58,3 @@
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 99%, ~34 s/epoch, no restart this run. r11_..._g15_s1 fold 7 (S23) epoch 33/40.
 - Re-seed S21 (97 blocks, 20 bad): mvgated 1.15 vs 1.25 m no move, within 1 m 46.4 vs 35.1; S22 (22 blocks): 0.74 vs 1.09 m, 54.5 vs 40.9 (both better).
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed f93f217 (NEEDS YOU kept: night restart + logon).
-- NEXT: follow re-seed; re-place only if PROMOTED.
-## 2026-12-16 17:07 - check-in: no new ID (113 handled); r11 re-seed fold 6
-- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 100%, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 6 (S21_22) epoch 18/40.
