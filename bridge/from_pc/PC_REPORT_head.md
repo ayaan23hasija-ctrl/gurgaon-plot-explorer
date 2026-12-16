@@ -1,4 +1,9 @@
-﻿## 2026-12-16 16:40 - check-in: no new ID (113 handled); r16 NOT promoted; r11 re-seed started
+﻿## 2026-12-16 17:07 - check-in: no new ID (113 handled); r11 re-seed fold 6
+- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 100%, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 6 (S21_22) epoch 18/40.
+- Re-seed S17 (72 blocks, 20 bad): mvgated 1.07 vs 1.44 m no move, within 1 m 44.4 vs 30.6 (better; moved 97%).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 17:06); no site files changed. STATUS_3 pushed 2dc8ecc (NEEDS YOU kept: night restart + logon).
+- NEXT: follow re-seed; re-place only if PROMOTED.
+## 2026-12-16 16:40 - check-in: no new ID (113 handled); r16 NOT promoted; r11 re-seed started
 - r16 verdict (16:16): not promoted - mvgated median 1.35 vs 1.35 m, within 1 m 37.0 vs 38.6%, worse>0.3m none (22 common colonies). Best stays r11. No re-placement, no site push.
 - Training: v10_loop PID 19096 alive (since 15:56). Queue empty, so the loop re-seeds best: r11_r18_e40_red2_mv1_g15_s1 (trainer PID 3280, resumed 14 Dec run), fold S17 ep 3/40 at 16:37; S15I done (mvgated 0.89 vs 0.98 m). Note it uses gold v15, not v20.
 - STATUS_3 pushed f3e80ce. Site numbers unchanged. Untracked file "113" in site_repo left alone.
@@ -53,8 +58,3 @@
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 48380ac (NEEDS YOU kept: power-offs).
 - NEXT: follow r16 folds; re-place only if PROMOTED.
 ## 2026-12-15 23:08 - check-in: no new ID (113 handled); r16 fold 15/27
-- Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 100%, ~26 s/epoch, no restart this run. S42 epoch 32/40.
-- r16 Sector 40 (56 blocks, 2 bad): mvgated 0.70 vs 0.43 m no move, within 1 m 69.6 vs 80.4 (worse), within 2 m 100 vs 96.4 (red AUC 0.76). Round ETA ~06:00-08:00 16 Dec.
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed e2c3af5 (NEEDS YOU kept: power-offs).
-- NEXT: follow r16 folds; re-place only if PROMOTED.## 2026-12-15 22:38 - check-in: no new ID (113 handled); r16 fold 14/27
-- Training: v10_loop PID 16304 / trainer 10676 alive (since 21:26), GPU 87%, ~26 s/epoch, no restart this run. S40 epoch 4/40.
