@@ -1,4 +1,8 @@
-﻿## 2026-12-17 01:06 - check-in: no new ID (113 handled); r11 re-seed s2 fold 5
+﻿## 2026-12-17 01:36 - check-in: no new ID (113 handled); r11 re-seed s2 fold 7
+- Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 99%, ~43 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 7/21 (S23) epoch 6/40, ETA ~09:00.
+- Re-seed s2 S17 (72 blocks, 20 bad): mvgated 1.06 vs 1.44 m no move, within 1 m 45.8 vs 30.6 (better). S21 (97, 20 bad): 1.10 vs 1.25 m, 46.4 vs 35.1 (better; red AUC 0.90). S22 (22, 3 bad): 0.71 vs 1.09 m, 63.6 vs 40.9 (better).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 01:36); no site files changed. STATUS_3 pushed d8c4c46 (NEEDS YOU kept: night power-offs).
+- NEXT: follow re-seed s2; re-place only if PROMOTED.## 2026-12-17 01:06 - check-in: no new ID (113 handled); r11 re-seed s2 fold 5
 - Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 100%, ~25 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 5/21 (S17) epoch 24/40, ETA ~07:30-08:00.
 - Re-seed s2 S15I (31 blocks, 0 bad): mvgated 0.93 vs 0.98 m no move, within 1 m 54.8 vs 58.1 (mixed).
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 753f1ed (NEEDS YOU kept: night power-offs).
@@ -54,7 +58,3 @@
 - Re-seed S42 (42 blocks, 18 bad): mvgated 1.22 vs 1.42 m no move, within 1 m 31.0 vs 38.1 (mixed; red AUC 0.74). S45 (97 blocks, 15 bad): 1.00 vs 1.38 m, within 1 m 50.5 vs 35.1 (better; AUC 0.73).
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 8b0fa0b (NEEDS YOU kept: night restart + logon).
 - NEXT: follow re-seed; re-place only if PROMOTED.
-## 2026-12-16 19:06 - check-in: no new ID (113 handled); r11 re-seed fold 11
-- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 100%, ~34 s/epoch, no restart this run. r11_..._g15_s1 fold 11 (S42) epoch 38/40.
-- Re-seed S31_32A (52 blocks, 8 bad): mvgated 0.82 vs 1.02 m no move, within 1 m 61.5 vs 46.2 (better; red AUC 0.62).
-- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 19:06); no site files changed. STATUS_3 pushed b4f86dc (NEEDS YOU kept: night restart + logon).
