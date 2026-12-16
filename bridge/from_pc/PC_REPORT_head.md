@@ -1,4 +1,8 @@
-﻿## 2026-12-16 22:36 - check-in: no new ID (113 handled); r11 re-seed final model
+﻿## 2026-12-16 23:06 - check-in: no new ID (113 handled); r11 re-seed s1 verdict, s2 started
+- Training: v10_loop PID 19096 alive (since 15:56); re-seed s1 trainer finished 22:46; loop auto-started r11_..._g15_s2 (trainer PID 20080, seed 2), fold 1 GWC epoch 33/40, GPU 99%, ~32 s/epoch, ETA ~06:30 17 Dec. No restart this run.
+- Re-seed s1 verdict: NOT promoted. mvgated median 1.30 vs 1.35 m, within 1 m 36.5 vs 38.6 (no move 34.9), worse>0.3m: none (22 colonies). Seed noise about 0.05 m / 2 points.
+- Best still r11. Site numbers unchanged (refreshed 23:06); no site files changed. STATUS_3 pushed 14f9fc8 (NEEDS YOU kept: night restart + logon).
+- NEXT: follow re-seed s2; re-place only if PROMOTED.## 2026-12-16 22:36 - check-in: no new ID (113 handled); r11 re-seed final model
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 38% sampled, ~32 s/epoch, no restart this run. All re-seed folds done; final [ALL] model epoch 20/40, ETA ~22:46, then verdict.
 - Re-seed South City I (143 blocks, 52 bad): mvgated 1.78 vs 1.14 m no move, within 1 m 21.7 vs 46.2 (worse; AUC 0.68). Sushant Lok I (275 blocks, 122 bad): 1.30 vs 1.82 m, 35.6 vs 29.5 (better; AUC 0.72). Re-seed SUMMARY: mvgated median 1.24 m, within 1 m 43.3 (no move 42.0), within 2 m 77.9.
 - Best still r11. Site numbers unchanged (refreshed 22:36); no site files changed. STATUS_3 pushed c228fa5 (NEEDS YOU kept: night restart + logon).
@@ -54,7 +58,3 @@
 - NEXT: follow re-seed; re-place only if PROMOTED.
 ## 2026-12-16 17:07 - check-in: no new ID (113 handled); r11 re-seed fold 6
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 100%, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 6 (S21_22) epoch 18/40.
-- Re-seed S17 (72 blocks, 20 bad): mvgated 1.07 vs 1.44 m no move, within 1 m 44.4 vs 30.6 (better; moved 97%).
-- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 17:06); no site files changed. STATUS_3 pushed 2dc8ecc (NEEDS YOU kept: night restart + logon).
-- NEXT: follow re-seed; re-place only if PROMOTED.
-## 2026-12-16 16:40 - check-in: no new ID (113 handled); r16 NOT promoted; r11 re-seed started
