@@ -1,8 +1,14 @@
-﻿## 2026-12-16 22:06 - check-in: no new ID (113 handled); r11 re-seed fold 20
+﻿## 2026-12-16 22:36 - check-in: no new ID (113 handled); r11 re-seed final model
+- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 38% sampled, ~32 s/epoch, no restart this run. All re-seed folds done; final [ALL] model epoch 20/40, ETA ~22:46, then verdict.
+- Re-seed South City I (143 blocks, 52 bad): mvgated 1.78 vs 1.14 m no move, within 1 m 21.7 vs 46.2 (worse; AUC 0.68). Sushant Lok I (275 blocks, 122 bad): 1.30 vs 1.82 m, 35.6 vs 29.5 (better; AUC 0.72). Re-seed SUMMARY: mvgated median 1.24 m, within 1 m 43.3 (no move 42.0), within 2 m 77.9.
+- Best still r11. Site numbers unchanged (refreshed 22:36); no site files changed. STATUS_3 pushed c228fa5 (NEEDS YOU kept: night restart + logon).
+- NEXT: read re-seed verdict in promotion_log; re-place only if PROMOTED.
+## 2026-12-16 22:06 - check-in: no new ID (113 handled); r11 re-seed fold 20
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 100%, ~29 s/epoch, no restart this run. r11_..._g15_s1 fold 20 (south_city1) epoch 38/40.
 - Re-seed Malibu Town (102 blocks, 59 bad): mvgated 1.68 vs 2.28 m no move, within 1 m 21.6 vs 24.5, within 2 m 55.9 vs 42.2 (mixed; red AUC 0.73).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 22:06); no site files changed. STATUS_3 pushed 63b55d5 (NEEDS YOU kept: night restart + logon).
-- NEXT: follow re-seed; re-place only if PROMOTED.## 2026-12-16 21:36 - check-in: no new ID (113 handled); r11 re-seed fold 19
+- NEXT: follow re-seed; re-place only if PROMOTED.
+## 2026-12-16 21:36 - check-in: no new ID (113 handled); r11 re-seed fold 19
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 28% sampled, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 19 (malibu_town) epoch 17/40.
 - Re-seed DLF4 (111 blocks, 52 bad): mvgated 1.83 vs 1.83 m no move, within 1 m 23.4 vs 29.7 (worse; AUC 0.63). DLF5 (38 blocks, 14 bad): 1.95 vs 1.48 m, 13.2 vs 26.3 (worse; AUC 0.66).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 21:36); no site files changed. STATUS_3 pushed cf14fb5 (NEEDS YOU kept: night restart + logon).
@@ -52,9 +58,3 @@
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 17:06); no site files changed. STATUS_3 pushed 2dc8ecc (NEEDS YOU kept: night restart + logon).
 - NEXT: follow re-seed; re-place only if PROMOTED.
 ## 2026-12-16 16:40 - check-in: no new ID (113 handled); r16 NOT promoted; r11 re-seed started
-- r16 verdict (16:16): not promoted - mvgated median 1.35 vs 1.35 m, within 1 m 37.0 vs 38.6%, worse>0.3m none (22 common colonies). Best stays r11. No re-placement, no site push.
-- Training: v10_loop PID 19096 alive (since 15:56). Queue empty, so the loop re-seeds best: r11_r18_e40_red2_mv1_g15_s1 (trainer PID 3280, resumed 14 Dec run), fold S17 ep 3/40 at 16:37; S15I done (mvgated 0.89 vs 0.98 m). Note it uses gold v15, not v20.
-- STATUS_3 pushed f3e80ce. Site numbers unchanged. Untracked file "113" in site_repo left alone.
-- NEXT: follow re-seed; consider adding a new config to v10\queue_extra.txt (gold v20) since 5 rounds failed to beat r11.
-## 2026-12-16 16:06 - check-in: no new ID (113 handled); r16 final model ep 21/40
-- Training: v10_loop PID 19096 / trainer 19248 alive (since 15:56), GPU 100%, ~31 s/epoch, no restart this run. Final model ends ~16:16, then verdict.
