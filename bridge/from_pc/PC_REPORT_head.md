@@ -1,4 +1,9 @@
-﻿## 2026-12-16 17:36 - check-in: no new ID (113 handled); r11 re-seed fold 7
+﻿## 2026-12-16 18:06 - check-in: no new ID (113 handled); r11 re-seed fold 9
+- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 63%, ~33 s/epoch, no restart this run. r11_..._g15_s1 fold 9 (S27_28) epoch 8/40.
+- Re-seed S23 (68 blocks, 7 bad): mvgated 0.94 vs 0.78 m no move, within 1 m 52.9 vs 66.2 (worse). S23A (59 blocks, 7 bad): 0.75 vs 0.76 m, within 1 m 64.4 vs 64.4 (same; red AUC 0.56).
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 2bba6a8 (NEEDS YOU kept: night restart + logon).
+- NEXT: follow re-seed; re-place only if PROMOTED.
+## 2026-12-16 17:36 - check-in: no new ID (113 handled); r11 re-seed fold 7
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 99%, ~34 s/epoch, no restart this run. r11_..._g15_s1 fold 7 (S23) epoch 33/40.
 - Re-seed S21 (97 blocks, 20 bad): mvgated 1.15 vs 1.25 m no move, within 1 m 46.4 vs 35.1; S22 (22 blocks): 0.74 vs 1.09 m, 54.5 vs 40.9 (both better).
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed f93f217 (NEEDS YOU kept: night restart + logon).
@@ -53,8 +58,3 @@
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 59d1646 (NEEDS YOU kept: power-offs).
 - NEXT: follow r16 folds; re-place only if PROMOTED.
 ## 2026-12-16 00:06 - check-in: no new ID (113 handled); r16 fold 19/27
-- Training: v10_loop PID 15196 / trainer 18292 alive (since 23:35), GPU 100%, ~38 s/epoch (Valorant open), no restart this run. S52 epoch 19/40.
-- r16 Sector 45 (97 blocks, 15 bad): mvgated 1.09 vs 1.38 m no move, within 1 m 48.5 vs 35.1 (better; red AUC 0.73). Round ETA ~06:00-08:00 16 Dec.
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed c075a3c (NEEDS YOU kept: power-offs).
-- NEXT: follow r16 folds; re-place only if PROMOTED.
-## 2026-12-15 23:38 - check-in: no new ID (113 handled); loop stopped ~23:32 (Valorant running), watchdog restarted 23:35; r16 fold 17/27
