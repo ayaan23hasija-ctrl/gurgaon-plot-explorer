@@ -1,4 +1,8 @@
-﻿## 2026-12-16 21:36 - check-in: no new ID (113 handled); r11 re-seed fold 19
+﻿## 2026-12-16 22:06 - check-in: no new ID (113 handled); r11 re-seed fold 20
+- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 100%, ~29 s/epoch, no restart this run. r11_..._g15_s1 fold 20 (south_city1) epoch 38/40.
+- Re-seed Malibu Town (102 blocks, 59 bad): mvgated 1.68 vs 2.28 m no move, within 1 m 21.6 vs 24.5, within 2 m 55.9 vs 42.2 (mixed; red AUC 0.73).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 22:06); no site files changed. STATUS_3 pushed 63b55d5 (NEEDS YOU kept: night restart + logon).
+- NEXT: follow re-seed; re-place only if PROMOTED.## 2026-12-16 21:36 - check-in: no new ID (113 handled); r11 re-seed fold 19
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 28% sampled, ~30 s/epoch, no restart this run. r11_..._g15_s1 fold 19 (malibu_town) epoch 17/40.
 - Re-seed DLF4 (111 blocks, 52 bad): mvgated 1.83 vs 1.83 m no move, within 1 m 23.4 vs 29.7 (worse; AUC 0.63). DLF5 (38 blocks, 14 bad): 1.95 vs 1.48 m, 13.2 vs 26.3 (worse; AUC 0.66).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 21:36); no site files changed. STATUS_3 pushed cf14fb5 (NEEDS YOU kept: night restart + logon).
@@ -54,7 +58,3 @@
 - NEXT: follow re-seed; consider adding a new config to v10\queue_extra.txt (gold v20) since 5 rounds failed to beat r11.
 ## 2026-12-16 16:06 - check-in: no new ID (113 handled); r16 final model ep 21/40
 - Training: v10_loop PID 19096 / trainer 19248 alive (since 15:56), GPU 100%, ~31 s/epoch, no restart this run. Final model ends ~16:16, then verdict.
-- Best still r11 (no r16 line in promotion_log yet). Site numbers unchanged (last refresh 16:02); no site files changed. STATUS_3 pushed 4da0c66.
-- NEXT: read r16 verdict; re-place + smoke test + push only if PROMOTED.
-## 2026-12-16 16:02 - check-in: no new ID (113 handled); PC restarted 03:35, training resumed 15:56
-- Windows restart at 03:35 16 Dec (event 1074, SystemSettingsAdminFlows = Settings/Update restart). Booted 03:37, but the bridge/watchdog did not run until 15:53 (no logon?). About 12.5 h lost. Watchdog restarted v10_loop at 15:56 (PID 19096, trainer 19248); r16 final model resumed at epoch 10/40 from checkpoint, GPU ~100%.
