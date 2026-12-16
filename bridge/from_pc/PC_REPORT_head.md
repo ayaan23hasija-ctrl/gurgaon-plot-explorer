@@ -1,4 +1,9 @@
-﻿## 2026-12-17 02:36 - check-in: no new ID (113 handled); r11 re-seed s2 fold 9
+﻿## 2026-12-17 03:06 - check-in: no new ID (113 handled); r11 re-seed s2 fold 10
+- Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 99%, ~44 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 10/21 (S31_32A) epoch 16/40, ETA ~09:00.
+- Re-seed s2 S27_28 (51 blocks, 3 bad): mvgated 0.71 vs 0.82 m no move, within 1 m 68.6 vs 62.7 (better; red AUC 0.78).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 03:06); no site files changed. STATUS_3 pushed 242179c (NEEDS YOU kept: night power-offs).
+- NEXT: follow re-seed s2; re-place only if PROMOTED.
+## 2026-12-17 02:36 - check-in: no new ID (113 handled); r11 re-seed s2 fold 9
 - Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 99%, ~44 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 9/21 (S27_28) epoch 12/40, ETA ~09:00.
 - Re-seed s2 S23A (59 blocks, 7 bad): mvgated 0.87 vs 0.76 m no move, within 1 m 59.3 vs 64.4 (worse; red AUC 0.52 = chance).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 02:36); no site files changed. STATUS_3 pushed 5c39015 (NEEDS YOU kept: night power-offs).
@@ -52,9 +57,4 @@
 - Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 58%, ~31 s/epoch, no restart this run. r11_..._g15_s1 fold 17 (dlf_phase4) epoch 39/40.
 - Re-seed DLF3 (242 blocks, 162 bad): mvgated 2.73 vs 2.74 m no move, within 1 m 11.2 vs 11.2 (same; red AUC 0.52).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 21:06); no site files changed. STATUS_3 pushed 42764ac (NEEDS YOU kept: night restart + logon).
-- NEXT: follow re-seed; re-place only if PROMOTED.
-## 2026-12-16 20:36 - check-in: no new ID (113 handled); r11 re-seed fold 16
-- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 99%, ~24 s/epoch, no restart this run. r11_..._g15_s1 fold 16 (dlf_phase3) epoch 19/40.
-- Re-seed DLF1 (206 blocks, 98 bad): mvgated 1.59 vs 1.95 m no move, within 1 m 27.7 vs 16.5 (better; AUC 0.70). DLF2 (140 blocks, 79 bad): 1.81 vs 2.34 m, 20.7 vs 17.1 (better; AUC 0.78).
-- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 20:36); no site files changed. STATUS_3 pushed ce54a91 (NEEDS YOU kept: night restart + logon).
 - NEXT: follow re-seed; re-place only if PROMOTED.
