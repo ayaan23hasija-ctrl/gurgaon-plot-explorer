@@ -1,4 +1,9 @@
-﻿## 2026-12-17 20:08 - check-in: no new ID (113 handled); r11 re-seed s2 NOT promoted, s3 started
+﻿## 2026-12-17 20:38 - check-in: no new ID (113 handled); r11 re-seed s3 fold 2
+- Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), GPU 100%, ~24 s/epoch (Valorant open), no restart this run. r11_..._g15_s3 fold 2/21 (RWC) epoch 25/40, ETA ~03:00-07:00 18 Dec.
+- Re-seed s3 GWC (59 blocks, 8 bad): mvgated 0.94 vs 0.97 m no move, within 1 m 55.9 vs 50.8 (better; red AUC 0.62).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 20:38); no site files changed. STATUS_3 pushed e2a0eb0 (NEEDS YOU kept: night power-offs).
+- NEXT: follow re-seed s3; re-place only if PROMOTED.
+## 2026-12-17 20:08 - check-in: no new ID (113 handled); r11 re-seed s2 NOT promoted, s3 started
 - Training: v10_loop PID 16476 alive (since 16:20), no restart this run. Re-seed s2 finished 20:03: not promoted [mvgated] median 1.40 vs 1.35 m, within 1 m 36.3 vs 38.6% (no move 34.9), worse>0.3 m: none.
 - Queue empty -> the loop started r11_r18_e40_red2_mv1_g15_s3 (seed 3) itself, trainer PID 8056, fold 1/21 GWC ep 1/40 at 20:06, ~40-49 s/epoch (Valorant open). ETA ~06:00-08:00 18 Dec. Log bridge_logs\v10_r11_r18_e40_red2_mv1_g15_s3.log.
 - Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 2ceaa33 (NEEDS YOU kept: night power-offs).
@@ -53,8 +58,3 @@
 ## 2026-12-17 00:36 - check-in: no new ID (113 handled); r11 re-seed s2 fold 4
 - Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 98%, ~43 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 4/21 (S15I) epoch 15/40, ETA ~08:00.
 - Re-seed s2 S10A (81 blocks, 5 bad): mvgated 0.84 vs 0.98 m no move, within 1 m 64.2 vs 53.1 (better; red AUC 0.45 = chance).
-- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 00:36); no site files changed. STATUS_3 pushed 538b745 (NEEDS YOU kept: night power-offs).
-- NEXT: follow re-seed s2; re-place only if PROMOTED.
-## 2026-12-17 00:06 - check-in: no new ID (113 handled); r11 re-seed s2 fold 3
-- Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 100% sampled, ~35 s/epoch (Valorant still open), no restart this run. r11_..._g15_s2 fold 3/21 (S10A) epoch 5/40, ETA ~07:30.
-- Re-seed s2 GWC (59 blocks, 8 bad): mvgated 0.89 vs 0.97 m no move, within 1 m 55.9 vs 50.9 (better). RWC (77 blocks, 5 bad): 0.73 vs 0.67 m, 67.5 vs 71.4 (worse; red AUC 0.92).
