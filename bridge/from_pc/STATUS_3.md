@@ -1,11 +1,11 @@
 ﻿NEEDS YOU: the PC was off again from about 04:18 to 16:06 on 17 Dec (also 23:07 on 16 Dec and 03:35 on 16 Dec). Each time, training stops until someone logs on. Please leave the PC on at night (sleep/shutdown off), or tell me if these power-offs are on purpose.
 
-# Status 2026-12-17 20:38 IST
+# Status 2026-12-17 21:06 IST
 
 ## 1. TRAINING
-- Running: yes (v10_loop PID 16476 since 16:20; trainer PID 8056 since 20:04), GPU 100%. Restarts today (17 Dec): 1 (power-off 04:18-16:06; the trainer hung after the watchdog restart and was killed, then retried at 16:40). No restart this run. Valorant is open, but epochs now take ~24 s.
+- Running: yes (v10_loop PID 16476 since 16:20; trainer PID 8056 since 20:04), GPU 100%. Restarts today (17 Dec): 1 (power-off 04:18-16:06; the trainer hung after the watchdog restart and was killed, then retried at 16:40). No restart this run. Valorant is open; epochs take ~34 s.
 - Re-seed r11_..._g15_s2 finished at 20:03: NOT promoted. Median 1.40 m vs best 1.35 m, within 1 m 36.3% vs 38.6% (no move 34.9%). No colony got worse by more than 0.3 m.
-- The queue was empty, so the loop started the next re-seed of the best setup on its own: r11_..._g15_s3 (seed 3), fold 2/21 (RWC), epoch 25/40 at 20:35. Fold 1 GWC: move-gated 0.94 m vs 0.97 m no move, within 1 m 55.9% vs 50.8%. 21 folds plus the final model. At ~24-45 s per epoch it should finish about 03:00-07:00 on 18 Dec, if the PC stays on overnight. Gold set v15 (22 colonies, 2,123 blocks).
+- The queue was empty, so the loop started the next re-seed of the best setup on its own: r11_..._g15_s3 (seed 3), fold 4/21 (S15I), epoch 8/40 at 21:05. Fold 1 GWC: move-gated 0.94 m vs 0.97 m no move (better). Fold 2 RWC: 0.68 vs 0.67 m, within 1 m 61.0% vs 71.4% (worse). Fold 3 S10A: 0.89 vs 0.98 m, within 1 m 58.0% vs 53.1% (better). 21 folds plus the final model. At ~24-45 s per epoch it should finish about 03:00-07:00 on 18 Dec, if the PC stays on overnight. Gold set v15 (22 colonies, 2,123 blocks).
 - Last 5 rounds (median / within 1 m, move gate on / promoted): r14 1.29 m / 38.5% no; r15 1.35 m / 36.6% no; r16 1.35 m / 37.0% no; r11 re-seed s1 1.30 m / 36.5% no; r11 re-seed s2 1.40 m / 36.3% no. Best is still r11 1.35 m / 38.6% (YES, 10 Dec).
 
 ## 2. ACCURACY
@@ -17,5 +17,5 @@
 ## 3. GITHUB
 - Last site push: user upload cd88ebf (11 Dec 16:54, Sector 52 checked). Last PC site push: 10 Dec 22:12, d43ab6c.
 - Live check: not run again (no model promoted, no site files changed).
-- Pushed today (17 Dec): STATUS_3 only (00:06 to 04:06 every 30 min, then 16:45, 17:38, 19:08, 20:08 and 20:38 after the power-off).
-- Next push planned: STATUS_3 at the next run (~21:08). Site re-placement only if a round is PROMOTED.
+- Pushed today (17 Dec): STATUS_3 only (00:06 to 04:06 every 30 min, then 16:45, 17:38, 19:08, 20:08 20:38 and 21:06 after the power-off).
+- Next push planned: STATUS_3 at the next run (~21:38). Site re-placement only if a round is PROMOTED.
