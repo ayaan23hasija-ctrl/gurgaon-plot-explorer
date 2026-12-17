@@ -1,4 +1,9 @@
-﻿## 2026-12-18 01:10 - check-in: no new ID (113 handled); loop died 00:36 (Valorant), watchdog restarted 01:05
+﻿## 2026-12-18 01:36 - check-in: no new ID (113 handled); r11 re-seed s3 fold 16
+- Training: v10_loop PID 19132 / trainer 21896 alive (watchdog restart 01:05), GPU 99%, ~36 s/epoch, no restart this run. Valorant is still open (since 00:59) but the loop has survived it so far. r11_..._g15_s3 fold 16/21 (dlf_phase5) epoch 2/40, ETA ~04:00-05:00 18 Dec.
+- Re-seed s3 dlf_phase3 (242 blocks, 162 bad): mvgated 2.64 vs 2.74 m no move, within 1 m 11.6 vs 11.2 (better; red AUC 0.53). dlf_phase4 (111, 52 bad): 1.92 vs 1.83 m, 25.2 vs 29.7 (worse; red AUC 0.61).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 01:36); no site files changed. STATUS_3 pushed 901cc92 (NEEDS YOU kept: sign-in expiry + Valorant/power-offs).
+- NEXT: follow re-seed s3; re-place only if PROMOTED.
+## 2026-12-18 01:10 - check-in: no new ID (113 handled); loop died 00:36 (Valorant), watchdog restarted 01:05
 - Training: old v10_loop PID 16476 / trainer 8056 died at 00:36:03 with no error. Riot Client had started at 00:31 and Valorant is open again (00:59). No reboot. The watchdog restarted the loop at 01:05 (PID 19132, trainer 21896). It resumed r11_..._g15_s3 fold 14/21 (dlf_phase3) at epoch 32/40, GPU 100%. ETA ~03:30-05:00 18 Dec.
 - The 00:36 bridge run exited after ~5 s and wrote no entry. Its stderr has only a warning: the Claude sign-in expires 20-23 Dec. I added this under NEEDS YOU (run "claude setup-token").
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 827f1e7.
@@ -53,8 +58,3 @@
 - Re-seed s2 (mvgated vs no move): dlf_phase2 1.72 vs 2.34 m (better); dlf_phase3 2.67 vs 2.74 (mixed); dlf_phase4 1.82 vs 1.83, w1 22.5 vs 29.7 (worse); dlf_phase5 2.23 vs 1.48 (worse); malibu_town 1.71 vs 2.28 (better, red AUC 0.72).
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed bc7befa ( NEEDS YOU kept: night power-offs). Note: no 18:08/18:38 report entries were written (cause not checked).
 - NEXT: re-seed s2 verdict ~21:00; re-place only if PROMOTED.
-## 2026-12-17 17:38 - check-in: no new ID (113 handled); r11 re-seed s2 fold 15
-- Training: v10_loop PID 16476 / trainer 18832 alive (since 16:40), GPU 99%, ~22 s/epoch, no restart this run. r11_..._g15_s2 fold 15/21 (dlf_phase2) epoch 36/40, ETA ~21:30-22:30.
-- Re-seed s2 S9A (58 blocks, 4 bad): mvgated 0.62 vs 0.71 m no move, within 1 m 70.7 vs 70.7 (better median; red AUC 0.81). dlf_phase1 (206, 98 bad): 1.56 vs 1.95 m, 30.6 vs 16.5 (better; red AUC 0.71).
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 38f07b7 (NEEDS YOU kept: night power-offs).
-- NEXT: follow re-seed s2; re-place only if PROMOTED.## 2026-12-17 16:45 - check-in: no new ID (113 handled); power-off 04:18-16:06, training restarted
