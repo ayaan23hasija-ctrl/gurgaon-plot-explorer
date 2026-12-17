@@ -1,4 +1,9 @@
-﻿## 2026-12-18 01:36 - check-in: no new ID (113 handled); r11 re-seed s3 fold 16
+﻿## 2026-12-18 02:06 - check-in: no new ID (113 handled); r11 re-seed s3 fold 17
+- Training: v10_loop PID 19132 / trainer 21896 alive (watchdog restart 01:05), GPU 99%, ~33 s/epoch, no restart this run. Valorant still open (since 00:59); loop has survived it 1 h. r11_..._g15_s3 fold 17/21 (malibu_town) epoch 23/40, ETA ~04:00-05:00 18 Dec.
+- Re-seed s3 dlf_phase5 (38 blocks, 14 bad): mvgated 2.07 vs 1.48 m no move, within 1 m 13.2 vs 26.3 (worse; red AUC 0.60). 11 of 16 folds better so far.
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 02:05); no site files changed. STATUS_3 pushed 71d49ff (NEEDS YOU kept: sign-in expiry + Valorant/power-offs).
+- NEXT: follow re-seed s3; re-place only if PROMOTED.
+## 2026-12-18 01:36 - check-in: no new ID (113 handled); r11 re-seed s3 fold 16
 - Training: v10_loop PID 19132 / trainer 21896 alive (watchdog restart 01:05), GPU 99%, ~36 s/epoch, no restart this run. Valorant is still open (since 00:59) but the loop has survived it so far. r11_..._g15_s3 fold 16/21 (dlf_phase5) epoch 2/40, ETA ~04:00-05:00 18 Dec.
 - Re-seed s3 dlf_phase3 (242 blocks, 162 bad): mvgated 2.64 vs 2.74 m no move, within 1 m 11.6 vs 11.2 (better; red AUC 0.53). dlf_phase4 (111, 52 bad): 1.92 vs 1.83 m, 25.2 vs 29.7 (worse; red AUC 0.61).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 01:36); no site files changed. STATUS_3 pushed 901cc92 (NEEDS YOU kept: sign-in expiry + Valorant/power-offs).
@@ -53,8 +58,3 @@
 - Queue empty -> the loop started r11_r18_e40_red2_mv1_g15_s3 (seed 3) itself, trainer PID 8056, fold 1/21 GWC ep 1/40 at 20:06, ~40-49 s/epoch (Valorant open). ETA ~06:00-08:00 18 Dec. Log bridge_logs\v10_r11_r18_e40_red2_mv1_g15_s3.log.
 - Best still r11. Site numbers unchanged; no site files changed. STATUS_3 pushed 2ceaa33 (NEEDS YOU kept: night power-offs).
 - NEXT: follow re-seed s3; re-place only if PROMOTED.
-## 2026-12-17 19:08 - check-in: no new ID (113 handled); r11 re-seed s2 fold 20
-- Training: v10_loop PID 16476 / trainer 18832 alive (since 16:40), GPU 99%, ~32 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 20/21 (south_city1) epoch 19/40, ETA ~20:30-21:00.
-- Re-seed s2 (mvgated vs no move): dlf_phase2 1.72 vs 2.34 m (better); dlf_phase3 2.67 vs 2.74 (mixed); dlf_phase4 1.82 vs 1.83, w1 22.5 vs 29.7 (worse); dlf_phase5 2.23 vs 1.48 (worse); malibu_town 1.71 vs 2.28 (better, red AUC 0.72).
-- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed bc7befa ( NEEDS YOU kept: night power-offs). Note: no 18:08/18:38 report entries were written (cause not checked).
-- NEXT: re-seed s2 verdict ~21:00; re-place only if PROMOTED.
