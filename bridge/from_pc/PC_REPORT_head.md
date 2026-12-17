@@ -1,4 +1,9 @@
-﻿## 2026-12-17 23:36 - check-in: no new ID (113 handled); r11 re-seed s3 fold 12
+﻿## 2026-12-18 00:08 - check-in: no new ID (113 handled); r11 re-seed s3 fold 14
+- Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), ~21 s/epoch, no restart this run. r11_..._g15_s3 fold 14/21 (dlf_phase1) epoch 33/40, ETA ~02:00-03:00 18 Dec.
+- Re-seed s3 S45 (97 blocks, 15 bad): mvgated 1.05 vs 1.38 m no move, within 1 m 48.5 vs 35.1 (better). S9A (58, 4 bad): 0.66 vs 0.71 m, 72.4 vs 70.7 (better; red AUC 0.83).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 00:07); no site files changed. STATUS_3 pushed c7ad03b (NEEDS YOU kept: night power-offs).
+- NEXT: follow re-seed s3; re-place only if PROMOTED.
+## 2026-12-17 23:36 - check-in: no new ID (113 handled); r11 re-seed s3 fold 12
 - Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), GPU 100%, ~23 s/epoch, no restart this run. r11_..._g15_s3 fold 12/21 (S45) epoch 34/40, ETA ~02:00-04:00 18 Dec.
 - Re-seed s3 S31_32A (52 blocks, 8 bad): mvgated 0.87 vs 1.02 m no move, within 1 m 59.6 vs 46.2 (better). S42 (42, 18 bad): 1.27 vs 1.42 m, 38.1 vs 38.1 (better median; red AUC 0.74).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 23:36); no site files changed. STATUS_3 pushed c3307d8 (NEEDS YOU kept: night power-offs).
@@ -53,8 +58,3 @@
 - Best is still r11 (no new promotion_log line). Site numbers are unchanged and no site files changed. STATUS_3 pushed 09474b8 (NEEDS YOU updated: third night power-off).
 - NEXT: follow re-seed s2; re-place only if PROMOTED.## 2026-12-17 04:06 - check-in: no new ID (113 handled); r11 re-seed s2 fold 12
 - Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 99%, ~44 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 12/21 (S45) epoch 21/40, ETA ~09:00.
-- Re-seed s2 S42 (42 blocks, 18 bad): mvgated 1.29 vs 1.42 m no move, within 1 m 28.6 vs 38.1 (mixed; red AUC 0.76).
-- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 04:06); no site files changed. STATUS_3 pushed b97300d (NEEDS YOU kept: night power-offs).
-- NEXT: follow re-seed s2; re-place only if PROMOTED.
-## 2026-12-17 03:36 - check-in: no new ID (113 handled); r11 re-seed s2 fold 11
-- Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 99%, 30-45 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 11/21 (S42) epoch 19/40, ETA ~09:00.
