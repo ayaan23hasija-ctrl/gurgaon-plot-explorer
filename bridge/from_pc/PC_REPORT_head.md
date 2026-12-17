@@ -1,4 +1,9 @@
-﻿## 2026-12-17 23:06 - check-in: no new ID (113 handled); r11 re-seed s3 fold 10
+﻿## 2026-12-17 23:36 - check-in: no new ID (113 handled); r11 re-seed s3 fold 12
+- Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), GPU 100%, ~23 s/epoch, no restart this run. r11_..._g15_s3 fold 12/21 (S45) epoch 34/40, ETA ~02:00-04:00 18 Dec.
+- Re-seed s3 S31_32A (52 blocks, 8 bad): mvgated 0.87 vs 1.02 m no move, within 1 m 59.6 vs 46.2 (better). S42 (42, 18 bad): 1.27 vs 1.42 m, 38.1 vs 38.1 (better median; red AUC 0.74).
+- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 23:36); no site files changed. STATUS_3 pushed c3307d8 (NEEDS YOU kept: night power-offs).
+- NEXT: follow re-seed s3; re-place only if PROMOTED.
+## 2026-12-17 23:06 - check-in: no new ID (113 handled); r11 re-seed s3 fold 10
 - Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), GPU 100%, ~24 s/epoch, no restart this run. r11_..._g15_s3 fold 10/21 (S31_32A) epoch 37/40, ETA ~02:00-04:00 18 Dec.
 - Re-seed s3 S27_28 (51 blocks, 3 bad): mvgated 0.81 vs 0.82 m no move, within 1 m 60.8 vs 62.7 (mixed; red AUC 0.82).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 23:06); no site files changed. STATUS_3 pushed ddfb1db (NEEDS YOU kept: night power-offs).
@@ -53,8 +58,3 @@
 - NEXT: follow re-seed s2; re-place only if PROMOTED.
 ## 2026-12-17 03:36 - check-in: no new ID (113 handled); r11 re-seed s2 fold 11
 - Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 99%, 30-45 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 11/21 (S42) epoch 19/40, ETA ~09:00.
-- Re-seed s2 S31_32A (52 blocks, 8 bad): mvgated 0.85 vs 1.02 m no move, within 1 m 53.9 vs 46.2 (better; red AUC 0.63).
-- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 03:36); no site files changed. STATUS_3 pushed e65bee3 (NEEDS YOU kept: night power-offs).
-- NEXT: follow re-seed s2; re-place only if PROMOTED.
-## 2026-12-17 03:06 - check-in: no new ID (113 handled); r11 re-seed s2 fold 10
-- Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 99%, ~44 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 10/21 (S31_32A) epoch 16/40, ETA ~09:00.
