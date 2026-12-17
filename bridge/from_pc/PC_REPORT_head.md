@@ -1,4 +1,8 @@
-﻿## 2026-12-17 16:45 - check-in: no new ID (113 handled); power-off 04:18-16:06, training restarted
+﻿## 2026-12-17 17:38 - check-in: no new ID (113 handled); r11 re-seed s2 fold 15
+- Training: v10_loop PID 16476 / trainer 18832 alive (since 16:40), GPU 99%, ~22 s/epoch, no restart this run. r11_..._g15_s2 fold 15/21 (dlf_phase2) epoch 36/40, ETA ~21:30-22:30.
+- Re-seed s2 S9A (58 blocks, 4 bad): mvgated 0.62 vs 0.71 m no move, within 1 m 70.7 vs 70.7 (better median; red AUC 0.81). dlf_phase1 (206, 98 bad): 1.56 vs 1.95 m, 30.6 vs 16.5 (better; red AUC 0.71).
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 38f07b7 (NEEDS YOU kept: night power-offs).
+- NEXT: follow re-seed s2; re-place only if PROMOTED.## 2026-12-17 16:45 - check-in: no new ID (113 handled); power-off 04:18-16:06, training restarted
 - Training: the PC was off from about 04:18 to 16:06 (boot 16:06). The watchdog restarted v10_loop at 16:20 (PID 16476), but the trainer (PID 9788) hung: 3 s of CPU in 20 min and no log line. ck_S9A.pt is fine (it loads; CUDA works). I killed the trainer, the loop retried at 16:40 (trainer PID 18832), and S9A resumed at epoch 3/40, GPU ~40%+.
 - Re-seed s2 S45 (97 blocks, 15 bad): mvgated 1.08 vs 1.38 m no move, within 1 m 47.4 vs 35.1 (better; red AUC 0.70). 12/21 folds done; ETA ~23:30-00:30.
 - Best is still r11 (no new promotion_log line). Site numbers are unchanged and no site files changed. STATUS_3 pushed 09474b8 (NEEDS YOU updated: third night power-off).
@@ -54,7 +58,3 @@
 - Re-seed s1 verdict: NOT promoted. mvgated median 1.30 vs 1.35 m, within 1 m 36.5 vs 38.6 (no move 34.9), worse>0.3m: none (22 colonies). Seed noise about 0.05 m / 2 points.
 - Best still r11. Site numbers unchanged (refreshed 23:06); no site files changed. STATUS_3 pushed 14f9fc8 (NEEDS YOU kept: night restart + logon).
 - NEXT: follow re-seed s2; re-place only if PROMOTED.## 2026-12-16 22:36 - check-in: no new ID (113 handled); r11 re-seed final model
-- Training: v10_loop PID 19096 / trainer 3280 alive (since 15:56 / 16:16), GPU 38% sampled, ~32 s/epoch, no restart this run. All re-seed folds done; final [ALL] model epoch 20/40, ETA ~22:46, then verdict.
-- Re-seed South City I (143 blocks, 52 bad): mvgated 1.78 vs 1.14 m no move, within 1 m 21.7 vs 46.2 (worse; AUC 0.68). Sushant Lok I (275 blocks, 122 bad): 1.30 vs 1.82 m, 35.6 vs 29.5 (better; AUC 0.72). Re-seed SUMMARY: mvgated median 1.24 m, within 1 m 43.3 (no move 42.0), within 2 m 77.9.
-- Best still r11. Site numbers unchanged (refreshed 22:36); no site files changed. STATUS_3 pushed c228fa5 (NEEDS YOU kept: night restart + logon).
-- NEXT: read re-seed verdict in promotion_log; re-place only if PROMOTED.
