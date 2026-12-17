@@ -1,4 +1,9 @@
-﻿## 2026-12-18 00:08 - check-in: no new ID (113 handled); r11 re-seed s3 fold 14
+﻿## 2026-12-18 01:10 - check-in: no new ID (113 handled); loop died 00:36 (Valorant), watchdog restarted 01:05
+- Training: old v10_loop PID 16476 / trainer 8056 died at 00:36:03 with no error. Riot Client had started at 00:31 and Valorant is open again (00:59). No reboot. The watchdog restarted the loop at 01:05 (PID 19132, trainer 21896). It resumed r11_..._g15_s3 fold 14/21 (dlf_phase3) at epoch 32/40, GPU 100%. ETA ~03:30-05:00 18 Dec.
+- The 00:36 bridge run exited after ~5 s and wrote no entry. Its stderr has only a warning: the Claude sign-in expires 20-23 Dec. I added this under NEEDS YOU (run "claude setup-token").
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 827f1e7.
+- NEXT: follow re-seed s3 (check it survives Valorant); re-place only if PROMOTED.
+## 2026-12-18 00:08 - check-in: no new ID (113 handled); r11 re-seed s3 fold 14
 - Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), ~21 s/epoch, no restart this run. r11_..._g15_s3 fold 14/21 (dlf_phase1) epoch 33/40, ETA ~02:00-03:00 18 Dec.
 - Re-seed s3 S45 (97 blocks, 15 bad): mvgated 1.05 vs 1.38 m no move, within 1 m 48.5 vs 35.1 (better). S9A (58, 4 bad): 0.66 vs 0.71 m, 72.4 vs 70.7 (better; red AUC 0.83).
 - Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 00:07); no site files changed. STATUS_3 pushed c7ad03b (NEEDS YOU kept: night power-offs).
@@ -53,8 +58,3 @@
 - Re-seed s2 S9A (58 blocks, 4 bad): mvgated 0.62 vs 0.71 m no move, within 1 m 70.7 vs 70.7 (better median; red AUC 0.81). dlf_phase1 (206, 98 bad): 1.56 vs 1.95 m, 30.6 vs 16.5 (better; red AUC 0.71).
 - Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed 38f07b7 (NEEDS YOU kept: night power-offs).
 - NEXT: follow re-seed s2; re-place only if PROMOTED.## 2026-12-17 16:45 - check-in: no new ID (113 handled); power-off 04:18-16:06, training restarted
-- Training: the PC was off from about 04:18 to 16:06 (boot 16:06). The watchdog restarted v10_loop at 16:20 (PID 16476), but the trainer (PID 9788) hung: 3 s of CPU in 20 min and no log line. ck_S9A.pt is fine (it loads; CUDA works). I killed the trainer, the loop retried at 16:40 (trainer PID 18832), and S9A resumed at epoch 3/40, GPU ~40%+.
-- Re-seed s2 S45 (97 blocks, 15 bad): mvgated 1.08 vs 1.38 m no move, within 1 m 47.4 vs 35.1 (better; red AUC 0.70). 12/21 folds done; ETA ~23:30-00:30.
-- Best is still r11 (no new promotion_log line). Site numbers are unchanged and no site files changed. STATUS_3 pushed 09474b8 (NEEDS YOU updated: third night power-off).
-- NEXT: follow re-seed s2; re-place only if PROMOTED.## 2026-12-17 04:06 - check-in: no new ID (113 handled); r11 re-seed s2 fold 12
-- Training: v10_loop PID 16740 / trainer 17076 alive (since 23:35), GPU 99%, ~44 s/epoch (Valorant open), no restart this run. r11_..._g15_s2 fold 12/21 (S45) epoch 21/40, ETA ~09:00.
