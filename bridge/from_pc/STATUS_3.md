@@ -3,8 +3,8 @@
 # Status 2026-12-18 20:25 IST
 
 ## 1. TRAINING
-- Running: yes. v10_loop PID 1524 / trainer 17544 (watchdog restart 20:19, after PC restarts at 19:45 (Start menu) and 20:09 (Windows Security)); loading data, GPU not busy yet. Restarts today (18 Dec): 4 crashes (00:36 Valorant; PC off 02:50-16:30; restart 19:45; restart 20:09) + the 17:36 planned restart.
-- Round r17 (resnet34 + move head, gold v20): fold 5/27 (S17) was at epoch 30/40 when the PC restarted at 19:45; the fold restarts from epoch 1. ETA about 07:00-10:00 on 19 Dec if the PC stays on. Gold: v20, 28 colonies, 2,345 blocks (newest: Sector 52, added 11 Dec).
+- Running: yes. v10_loop PID 1524 / trainer 17544 (watchdog restart 20:19, after PC restarts at 19:45 (Start menu) and 20:09 (Windows Security)), GPU 100%, ~47 s/epoch. Restarts today (18 Dec): 4 crashes (00:36 Valorant; PC off 02:50-16:30; restart 19:45; restart 20:09) + the 17:36 planned restart.
+- Round r17 (resnet34 + move head, gold v20): fold 5/27 (S17) resumed from its epoch-30 checkpoint at 20:23 (epoch 31/40 at 20:24). ETA about 06:30-09:30 on 19 Dec if the PC stays on. Gold: v20, 28 colonies, 2,345 blocks (newest: Sector 52, added 11 Dec).
 - r17 folds so far: GWC median 0.97 -> 0.97 m, within 1 m 50.9 -> 55.9% (better); RWC 0.67 -> 0.79 m, 71.4 -> 64.9% (worse; red AUC 0.83); S10A 0.98 -> 0.84 m, 53.1 -> 64.2% (better; red AUC 0.45); S15I 0.98 -> 0.84 m, 58.1 -> 67.7% (better; no bad blocks). Only 4 of 27 folds, too early to judge.
 - Last 5 rounds (median / within 1 m / promoted): r15 1.35 m / 36.6% no; r16 1.35 m / 37.0% no; r11 s1 1.30 m / 36.5% no; r11 s2 1.40 m / 36.3% no; r11 s3 1.34 m / 37.6% no.
 
