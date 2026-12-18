@@ -1,4 +1,9 @@
-﻿## 2026-12-18 18:37 - check-in: no new ID (113 handled); r17 fold 3
+﻿## 2026-12-18 19:06 - check-in: no new ID (113 handled); r17 fold 4
+- Training: v10_loop PID 8076 alive (since 17:36), GPU 100%, ~40 s/epoch, no restart this run. r17_r34_e40_red2_mv1_g20 fold 4/27 (S15I) epoch 10/40, ETA ~06:00-09:00 19 Dec. Riot Client still open.
+- r17 S10A (81 blocks, 5 bad): mvgated 0.84 vs 0.98 m no move, within 1 m 64.2 vs 53.1 (better; red AUC 0.45). 2 of 3 folds better so far.
+- Best still r11. Site numbers refreshed (unchanged); no site files changed. STATUS_3 pushed 5536e56 (NEEDS YOU kept: sign-in expiry 20-23 Dec + PC off at night / Valorant).
+- NEXT: follow r17; re-place only if PROMOTED.
+## 2026-12-18 18:37 - check-in: no new ID (113 handled); r17 fold 3
 - Training: v10_loop PID 8076 alive (since 17:36), GPU 99%, ~39 s/epoch, no restart this run. r17_r34_e40_red2_mv1_g20 fold 3/27 (S10A) epoch 4/40, ETA ~06:00-09:00 19 Dec. Riot Client still open.
 - r17 GWC: mvgated 0.97 vs 0.97 m no move, within 1 m 55.9 vs 50.9 (better). RWC (77, 5 bad): 0.79 vs 0.67 m, 64.9 vs 71.4 (worse; red AUC 0.83).
 - Best still r11. Site numbers refreshed (unchanged); no site files changed. STATUS_3 pushed 43e11b8 (NEEDS YOU kept: sign-in expiry 20-23 Dec + PC off at night / Valorant).
@@ -53,8 +58,3 @@
 - NEXT: follow re-seed s3; re-place only if PROMOTED.
 ## 2026-12-17 22:36 - check-in: no new ID (113 handled); r11 re-seed s3 fold 9
 - Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), GPU 100%, ~24 s/epoch, no restart this run. r11_..._g15_s3 fold 9/21 (S27_28) epoch 1/40, ETA ~02:00-04:00 18 Dec.
-- Re-seed s3 S23 (68 blocks, 7 bad): mvgated 0.85 vs 0.78 m no move, within 1 m 60.3 vs 66.2 (worse). S23A (59, 7 bad): 0.85 vs 0.76 m, 64.4 vs 64.4 (worse median; red AUC 0.62).
-- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 22:36); no site files changed. STATUS_3 pushed bb6aef1 (NEEDS YOU kept: night power-offs).
-- NEXT: follow re-seed s3; re-place only if PROMOTED.
-## 2026-12-17 22:06 - check-in: no new ID (113 handled); r11 re-seed s3 fold 7
-- Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), GPU 100%, ~23 s/epoch (Valorant closed), no restart this run. r11_..._g15_s3 fold 7/21 (S23) epoch 5/40, ETA ~02:00-04:00 18 Dec.
