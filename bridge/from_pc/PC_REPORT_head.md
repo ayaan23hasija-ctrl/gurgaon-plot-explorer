@@ -1,4 +1,9 @@
-﻿## 2026-12-18 17:40 - check-in: no new ID (113 handled); r11 re-seed s3 done, not promoted; queued r17
+﻿## 2026-12-18 18:08 - check-in: no new ID (113 handled); r17 fold 1 running
+- Training: v10_loop PID 8076 alive (since 17:36), no restart this run. r17_r34_e40_red2_mv1_g20 fold 1/27 (GWC) epoch 38/40 at 18:05, ~39-47 s/epoch, ETA ~06:00-09:00 19 Dec. Riot Client open since 16:35 (risk of a crash like 00:36).
+- Best still r11 (no new promotion_log line). Site numbers refreshed (status3_id83, unchanged); no site files changed. STATUS_3 pushed fe26143 (NEEDS YOU kept: sign-in expiry 20-23 Dec + PC off at night / Valorant).
+- Note: stray untracked file "113" in site_repo (not committed, left alone).
+- NEXT: follow r17; re-place only if PROMOTED.
+## 2026-12-18 17:40 - check-in: no new ID (113 handled); r11 re-seed s3 done, not promoted; queued r17
 - Re-seed s3 finished 17:33: not promoted. Move gate on: median 1.34 vs 1.35 m, within 1 m 37.6 vs 38.6% (no move 34.9), no colony worse by >0.3 m (22 common). Three re-seeds of r11 gave medians from 1.30 to 1.40 m, so the seed noise is ~0.1 m.
 - The loop had run out of work ("best re-seeded 3x", GPU idle). I added r17_r34_e40_red2_mv1_g20 to v10\queue_extra.txt (resnet34 + move head, gold v20 = 28 colonies, 2,345 blocks). I restarted v10_loop (old PID 18764 was only sleeping; new PID 8076) so it started at once (17:36). ~49 s/epoch, 27 folds, ETA ~06:00-09:00 19 Dec. Log: bridge_logs\v10_r17_r34_e40_red2_mv1_g20.log.
 - Best still r11. No site files changed. STATUS_3 pushed 0be2019 (NEEDS YOU kept: sign-in expiry 20-23 Dec + PC off at night / Valorant).
@@ -53,8 +58,3 @@
 - NEXT: follow re-seed s3; re-place only if PROMOTED.
 ## 2026-12-17 21:36 - check-in: no new ID (113 handled); r11 re-seed s3 fold 5
 - Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), GPU 99%, ~34 s/epoch (Valorant open), no restart this run. r11_..._g15_s3 fold 5/21 (S17) epoch 21/40, ETA ~03:00-07:00 18 Dec.
-- Re-seed s3 S15I (31 blocks, 0 bad): mvgated 0.84 vs 0.98 m no move, within 1 m 64.5 vs 58.1 (better).
-- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 21:35); no site files changed. STATUS_3 pushed a2fdfd9 (NEEDS YOU kept: night power-offs).
-- NEXT: follow re-seed s3; re-place only if PROMOTED.
-## 2026-12-17 21:06 - check-in: no new ID (113 handled); r11 re-seed s3 fold 4
-- Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), GPU 100%, ~34 s/epoch (Valorant open), no restart this run. r11_..._g15_s3 fold 4/21 (S15I) epoch 8/40, ETA ~03:00-07:00 18 Dec.
