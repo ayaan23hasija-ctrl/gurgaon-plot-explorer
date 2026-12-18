@@ -1,4 +1,8 @@
-﻿## 2026-12-18 19:36 - check-in: no new ID (113 handled); r17 fold 5
+﻿## 2026-12-18 20:27 - check-in: no new ID (113 handled); PC restarted twice, r17 resumed at fold 5 epoch 30
+- Training: v10_loop PID 8076 died at 19:45 when the PC was restarted from the Start menu (event 1074, 19:45:56). Windows Security (SecurityHealthService) restarted the PC again at 20:09 (boot 20:10). The watchdog restarted the loop at 20:08 and again at 20:19 (PID 1524, trainer 17544). r17_r34_e40_red2_mv1_g20 resumed S17 (fold 5/27) from its checkpoint at epoch 30 (20:23). GPU 100%, ~47 s/epoch. ETA ~06:30-09:30 19 Dec. Lost ~35 min. Riot Client open.
+- Best still r11 (no new promotion_log line). Site numbers unchanged; no site files changed. STATUS_3 pushed b0815a2 + 27a81fd (NEEDS YOU kept: sign-in expiry 20-23 Dec; added: PC restarts 19:45/20:09).
+- NEXT: follow r17; re-place only if PROMOTED.
+## 2026-12-18 19:36 - check-in: no new ID (113 handled); r17 fold 5
 - Training: v10_loop PID 8076 alive (since 17:36), GPU 99%, ~39 s/epoch, no restart this run. r17_r34_e40_red2_mv1_g20 fold 5/27 (S17) epoch 15/40, ETA ~06:00-09:00 19 Dec. Riot Client still open.
 - r17 S15I (31 blocks, 0 bad): mvgated 0.84 vs 0.98 m no move, within 1 m 67.7 vs 58.1 (better). 3 of 4 folds better so far.
 - Best still r11. Site numbers refreshed (unchanged); no site files changed. STATUS_3 pushed 1ec8eb0 (NEEDS YOU kept: sign-in expiry 20-23 Dec + PC off at night / Valorant).
@@ -54,7 +58,3 @@
 ## 2026-12-17 23:36 - check-in: no new ID (113 handled); r11 re-seed s3 fold 12
 - Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), GPU 100%, ~23 s/epoch, no restart this run. r11_..._g15_s3 fold 12/21 (S45) epoch 34/40, ETA ~02:00-04:00 18 Dec.
 - Re-seed s3 S31_32A (52 blocks, 8 bad): mvgated 0.87 vs 1.02 m no move, within 1 m 59.6 vs 46.2 (better). S42 (42, 18 bad): 1.27 vs 1.42 m, 38.1 vs 38.1 (better median; red AUC 0.74).
-- Best still r11 (no new promotion_log line). Site numbers unchanged (refreshed 23:36); no site files changed. STATUS_3 pushed c3307d8 (NEEDS YOU kept: night power-offs).
-- NEXT: follow re-seed s3; re-place only if PROMOTED.
-## 2026-12-17 23:06 - check-in: no new ID (113 handled); r11 re-seed s3 fold 10
-- Training: v10_loop PID 16476 / trainer 8056 alive (since 20:04), GPU 100%, ~24 s/epoch, no restart this run. r11_..._g15_s3 fold 10/21 (S31_32A) epoch 37/40, ETA ~02:00-04:00 18 Dec.
