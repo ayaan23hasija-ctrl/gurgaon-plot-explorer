@@ -589,7 +589,7 @@ fetch('dlf_streets.json').then(r=>r.ok?r.json():{}).then(S=>{for(const nm in ARE
   const ord=n=>{const i=TOP.indexOf(n);if(i>=0)return 'a'+i;if(/^Sector/.test(n)){const d=n.match(/(\d+)/);return 'b'+String(d?d[1]:0).padStart(4,'0')+n}return 'c'+n};
   const names=Object.keys(AREAS).sort((a,b)=>ord(a)<ord(b)?-1:ord(a)>ord(b)?1:0);
   setTimeout(()=>{try{fillSugg()}catch(e){}},0);$('area').innerHTML='<option value="__all">All areas</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');
-  let h='';try{h=decodeURIComponent((location.hash||'').slice(1))}catch(e){}const params=new URLSearchParams(location.search),pid=params.get('property'),pa=params.get('area');const start=pid&&AREAS[pa]?pa:(AREAS[h]||h==='__all')?h:'__all';$('area').value=start;if(pid&&AREAS[pa])locateRecord({id:pid,area:pa}).catch(()=>busy('Property link unavailable'));else show(start);if(start!=='__all')loadAreaAge(start);
+  let h='';try{h=decodeURIComponent((location.hash||'').slice(1))}catch(e){}h=Object.keys(AREAS).find(k=>k.toLowerCase()===h.trim().toLowerCase())||h;/* #sector 43 matches Sector 43 */const params=new URLSearchParams(location.search),pid=params.get('property'),pa=params.get('area');const start=pid&&AREAS[pa]?pa:(AREAS[h]||h==='__all')?h:'__all';$('area').value=start;if(pid&&AREAS[pa])locateRecord({id:pid,area:pa}).catch(()=>busy('Property link unavailable'));else show(start);if(start!=='__all')loadAreaAge(start);
 });
 }
 </script>
