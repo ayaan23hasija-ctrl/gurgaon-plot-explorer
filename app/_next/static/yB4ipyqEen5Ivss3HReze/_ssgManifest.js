@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fnew-appartment\u002F[slug]","\u002Fproperty\u002Finfo\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
