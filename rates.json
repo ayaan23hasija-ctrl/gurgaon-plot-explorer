@@ -1,0 +1,199 @@
+{
+ "updated": "2026-12-23",
+ "unit": "lakh INR per sq yd",
+ "note": "Asking-price averages from 99acres and listing sites; estimate only, not a valuation. NC broker rates will replace these.",
+ "areas": {
+  "DLF Phase 1": {
+   "r": 4.37,
+   "lo": 3.75,
+   "hi": 4.98,
+   "src": "99acres land asking rates + web listings"
+  },
+  "DLF Phase 4": {
+   "r": 3.8,
+   "lo": 3.5,
+   "hi": 4.0,
+   "src": "web listings (housing.com, squareyards)"
+  },
+  "Sushant Lok 1": {
+   "r": 3.48,
+   "lo": 3.0,
+   "hi": 3.95,
+   "src": "99acres land asking rates + web listings"
+  },
+  "South City 1": {
+   "r": 3.47,
+   "lo": 3.47,
+   "hi": 3.47,
+   "src": "99acres land asking rates + web listings"
+  },
+  "Palam Vihar": {
+   "r": 2.4,
+   "lo": 2.4,
+   "hi": 2.4,
+   "src": "web listings (housing.com, squareyards)"
+  },
+  "Mayfield Garden": {
+   "r": 3.25,
+   "lo": 3.0,
+   "hi": 3.5,
+   "src": "99acres land asking rates"
+  },
+  "Sector 52": {
+   "r": 2.85,
+   "lo": 2.47,
+   "hi": 3.23,
+   "src": "99acres land asking rates"
+  },
+  "Sector 45": {
+   "r": 3.5,
+   "lo": 3.5,
+   "hi": 3.5,
+   "src": "web listings (housing.com, squareyards)"
+  },
+  "Sushant Lok 2": {
+   "r": 3.48,
+   "lo": 3.0,
+   "hi": 3.95,
+   "src": "99acres land asking rates"
+  },
+  "Sector 4": {
+   "r": 1.9,
+   "lo": 1.5,
+   "hi": 2.1,
+   "src": "web listings (housing.com, squareyards)"
+  },
+  "Sushant Lok 3": {
+   "r": 2.88,
+   "lo": 2.56,
+   "hi": 3.19,
+   "src": "99acres land asking rates + web listings"
+  },
+  "South City 2": {
+   "r": 2.8,
+   "lo": 2.0,
+   "hi": 3.5,
+   "src": "web listings (housing.com, squareyards)"
+  },
+  "Sector 17": {
+   "r": 2.4,
+   "lo": 2.2,
+   "hi": 3.4,
+   "src": "web listings (housing.com, squareyards)"
+  },
+  "Nirvana Country": {
+   "r": 2.78,
+   "lo": 2.78,
+   "hi": 2.78,
+   "src": "99acres land asking rates + web listings"
+  },
+  "Sector 38": {
+   "r": 3.25,
+   "lo": 3.25,
+   "hi": 3.25,
+   "src": "99acres land asking rates"
+  },
+  "Sector 9": {
+   "r": 2.3,
+   "lo": 2.0,
+   "hi": 3.2,
+   "src": "web listings (housing.com, squareyards)"
+  },
+  "Sector 31-32A": {
+   "r": 2.94,
+   "lo": 2.38,
+   "hi": 3.49,
+   "src": "99acres land asking rates"
+  },
+  "Sector 9A": {
+   "r": 2.3,
+   "lo": 2.0,
+   "hi": 3.2,
+   "src": "web listings (housing.com, squareyards)"
+  },
+  "Sector 40": {
+   "r": 3.28,
+   "lo": 3.28,
+   "hi": 3.28,
+   "src": "99acres land asking rates + web listings"
+  },
+  "Sector 47": {
+   "r": 2.95,
+   "lo": 2.65,
+   "hi": 3.25,
+   "src": "99acres land asking rates"
+  },
+  "Sector 23A": {
+   "r": 2.8,
+   "lo": 2.37,
+   "hi": 3.23,
+   "src": "99acres land asking rates"
+  },
+  "Sector 14": {
+   "r": 2.3,
+   "lo": 1.75,
+   "hi": 2.6,
+   "src": "web listings (housing.com, squareyards)"
+  },
+  "Sector 15 Part II": {
+   "r": 2.93,
+   "lo": 2.52,
+   "hi": 3.34,
+   "src": "99acres land asking rates"
+  },
+  "Sector 10": {
+   "r": 2.17,
+   "lo": 2.17,
+   "hi": 2.17,
+   "src": "99acres land asking rates"
+  },
+  "Sector 39": {
+   "r": 2.85,
+   "lo": 2.85,
+   "hi": 2.85,
+   "src": "99acres land asking rates"
+  },
+  "Sector 51": {
+   "r": 3.1,
+   "lo": 3.1,
+   "hi": 3.1,
+   "src": "99acres land asking rates"
+  },
+  "DLF Garden City": {
+   "r": 1.65,
+   "lo": 1.65,
+   "hi": 1.65,
+   "src": "web listings (housing.com, squareyards)"
+  },
+  "Sector 15 Part I": {
+   "r": 2.93,
+   "lo": 2.52,
+   "hi": 3.34,
+   "src": "99acres land asking rates"
+  },
+  "Sector 57": {
+   "r": 2.88,
+   "lo": 2.56,
+   "hi": 3.19,
+   "src": "99acres land asking rates + web listings"
+  },
+  "Sector 46": {
+   "r": 3.1,
+   "lo": 2.82,
+   "hi": 3.39,
+   "src": "99acres land asking rates + web listings"
+  },
+  "Sector 31": {
+   "r": 2.94,
+   "lo": 2.38,
+   "hi": 3.49,
+   "src": "99acres land asking rates"
+  },
+  "Sector 23": {
+   "r": 2.52,
+   "lo": 2.16,
+   "hi": 2.88,
+   "src": "99acres land asking rates"
+  }
+ }
+}
