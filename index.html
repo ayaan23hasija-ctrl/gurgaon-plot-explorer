@@ -607,32 +607,63 @@ window.addEventListener('DOMContentLoaded',function(){
 
  const TL=(lat,lng,z)=>{const n=2**z,x=(lng+180)/360*n,y=(1-Math.asinh(Math.tan(lat*Math.PI/180))/Math.PI)/2*n;return {x,y,n}};
  const turl=(z,x,y)=>'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/'+z+'/'+y+'/'+x;
- function shape(l){try{const g=l.getLatLngs();let r=g;while(Array.isArray(r[0]))r=r[0];const c=l.getBounds().getCenter(),z=19,t=TL(c.lat,c.lng,z),tx=Math.floor(t.x),ty=Math.floor(t.y);
-   const px=p=>{const q=TL(p.lat,p.lng,z);return [(q.x-tx)*256,(q.y-ty)*256]};const cx=(t.x-tx)*256,cy=(t.y-ty)*256;
+ function shape(l){try{const g=l.getLatLngs();let r=g;while(Array.isArray(r[0]))r=r[0];const c=l.getBounds().getCenter();
+   let z=19,P,tx,ty;for(;z>=16;z--){const t=TL(c.lat,c.lng,z);tx=Math.floor(t.x);ty=Math.floor(t.y);P=r.map(p=>{const q=TL(p.lat,p.lng,z);return [(q.x-tx)*256,(q.y-ty)*256]});const xs=P.map(a=>a[0]),ys=P.map(a=>a[1]);if(Math.max(...xs)-Math.min(...xs)<110&&Math.max(...ys)-Math.min(...ys)<70)break}
+   const xs=P.map(a=>a[0]),ys=P.map(a=>a[1]),cx=(Math.max(...xs)+Math.min(...xs))/2,cy=(Math.max(...ys)+Math.min(...ys))/2;
    const vx=Math.max(0,Math.min(256-150,cx-75)),vy=Math.max(0,Math.min(256-92,cy-46));
-   const pts=r.map(p=>px(p).map(v=>v.toFixed(1)).join(',')).join(' ');
+   const pts=P.map(a=>a[0].toFixed(1)+','+a[1].toFixed(1)).join(' ');
    return '<svg viewBox="'+vx.toFixed(1)+' '+vy.toFixed(1)+' 150 92" preserveAspectRatio="xMidYMid slice"><image href="'+turl(z,tx,ty)+'" x="0" y="0" width="256" height="256"/><polygon points="'+pts+'" fill="#ffd40033" stroke="#ffd400" stroke-width="1.6"/></svg>'}catch(e){return ''}}
- function plotCard(l,nm){const p=l._p,rt=(typeof rateFor==='function')&&rateFor(nm);let price='Price on request';
-   if(rt&&p.a){const yd=p.a*1.19599,rw=+(p.w||(p._road&&p._road.rw)||0),adj=1+(p.c?.1:0)+(p.pk?.1:0)+(rw>=24?.05:0);price=cr(yd*rt.r*adj*1e5)}
+ function estOf(p,nm){const rt=rateFor(nm);if(!rt||!p.a)return 0;const yd=p.a*1.19599,rw=+(p.w||(p._road&&p._road.rw)||0);return yd*rt.r*(1+(p.c?.1:0)+(p.pk?.1:0)+(rw>=24?.05:0))*1e5}
+ function plotCard(l,nm){const p=l._p;const ev=estOf(p,nm);let price=ev?cr(ev):'Price on request';
    const yd=p.a?Math.round(p.a*1.19599):0;const bits=[];if(yd)bits.push('<b>'+yd.toLocaleString('en-IN')+'</b> sq yd');if(p.t)bits.push(esc2(/^[A-Z0-9]{1,3}$/.test(p.t)?'Type '+p.t:p.t));
    const tags=[p.c?'Corner':'',p.pk?'Park facing':''].filter(Boolean).join(' · ');
    const d=document.createElement('div');d.className='zcard';d.innerHTML='<div class="zimg">'+shape(l)+(tags?'<span class="zbadge">'+tags+'</span>':'')+'</div><div class="zb"><div class="zp">'+price+'</div><div class="zd">'+(bits.join(' | ')||'Mapped plot')+'</div><div class="za">'+esc2((p.n?'Plot '+p.n+', ':'')+(p.b&&!/^[A-Z0-9_]+-B\d+/.test(p.b)?'Block '+p.b+', ':'')+nm)+'</div></div>';
    let st0=null;d.onmouseenter=()=>{try{st0={color:l.options.color,weight:l.options.weight};l.setStyle({color:'#ffd400',weight:4});l.bringToFront()}catch(e){}};d.onmouseleave=()=>{try{st0&&l.setStyle(st0)}catch(e){}};
-   d.onclick=()=>{back();map.fitBounds(l.getBounds(),{maxZoom:19,padding:[60,60]});setTimeout(()=>l.openPopup&&l.openPopup(),400)};return d}
+   d.onclick=()=>{map.fitBounds(l.getBounds(),{maxZoom:19,padding:[60,60]});openDetail(l,nm)};return d}
  function colonyCard(nm){const A=AREAS[nm],bb=bbOf(nm),rt=(typeof rateFor==='function')&&rateFor(nm);const d=document.createElement('div');d.className='zcard';
    const n=A.n||(A.feats||[]).length;d.innerHTML='<div class="zimg"><span class="zbadge">'+(n?n.toLocaleString('en-IN')+' plots':'Outline')+'</span>'+esc2('')+'</div><div class="zb"><div class="zp">'+(rt?'₹'+(+rt.r).toFixed(2)+' L/sq yd':'Rate coming soon')+'</div><div class="zd">'+esc2(nm)+'</div><div class="za">Gurugram</div></div>';
    try{const cy=(bb[1]+bb[3])/2,cx=(bb[0]+bb[2])/2,t=TL(cy,cx,15);const im=d.querySelector('.zimg');im.style.background='#cfd8e3 url('+turl(15,Math.floor(t.x),Math.floor(t.y))+') center/cover'}catch(e){}
    d.onclick=()=>{back();map.fitBounds([[bb[1],bb[0]],[bb[3],bb[2]]],{padding:[30,30]})};return d}
  let t=0;function render(){clearTimeout(t);t=setTimeout(()=>{try{
    const box=$('zcards');box.innerHTML='';const v=map.getBounds();const names=new Set([...(shown||[]),...(typeof AUTO!=='undefined'?AUTO:[])]);
-   const cards=[];let total=0;
-   for(const nm of names){const lg=layers[nm];if(!lg||!map.hasLayer(lg))continue;lg.eachLayer(l=>{const p=l._p;if(!p||p.L!=='plots'||!l.getBounds)return;if(typeof visible==='function'&&!visible(p))return;if(typeof passes==='function'&&!passes(p))return;const c=l.getBounds().getCenter();if(!v.contains(c))return;total++;if(cards.length<60)cards.push([l,nm])})}
-   if(total){$('zlt').textContent=(names.size===1?[...names][0]:'Gurgaon')+' plots';$('zls').textContent=total.toLocaleString('en-IN')+' plots in this view'+(total>60?' · showing 60, zoom in for more':'');for(const [l,nm] of cards)box.appendChild(plotCard(l,nm));return}
+   let all=[];const so=$('zsort').value,pmax=+$('zprice').value||0;
+   for(const nm of names){const lg=layers[nm];if(!lg||!map.hasLayer(lg))continue;lg.eachLayer(l=>{const p=l._p;if(!p||p.L!=='plots'||!l.getBounds)return;if(typeof visible==='function'&&!visible(p))return;if(typeof passes==='function'&&!passes(p))return;const c=l.getBounds().getCenter();if(!v.contains(c))return;const ev=estOf(p,nm);if(pmax&&(!ev||ev>pmax))return;all.push([l,nm,ev,p.a||0,(p.n?1:0)+(p.c?.5:0)+(p.pk?.5:0)])})}
+   const total=all.length;
+   if(so==='plh')all.sort((a,b)=>(a[2]||9e15)-(b[2]||9e15));else if(so==='phl')all.sort((a,b)=>b[2]-a[2]);else if(so==='big')all.sort((a,b)=>b[3]-a[3]);else all.sort((a,b)=>b[4]-a[4]);
+   const cards=all.slice(0,60);
+   if(total){$('zlt').textContent=(names.size===1?[...names][0]:'Gurgaon')+' plots';$('zls').textContent=total.toLocaleString('en-IN')+' plots in this view'+(total>60?' · showing top 60':'');for(const [l,nm] of cards)box.appendChild(plotCard(l,nm));return}
    const cols=Object.keys(AREAS).filter(nm=>{const bb=bbOf(nm);return bb&&!/draft|GMDA|outline/i.test(nm)&&(AREAS[nm].n||rateFor(nm))&&v.contains(L.latLng((bb[1]+bb[3])/2,(bb[0]+bb[2])/2))});
    cols.sort((a,b)=>((rateFor(b)||{}).r||0)-((rateFor(a)||{}).r||0)||((AREAS[b].n||0)-(AREAS[a].n||0)));
    $('zlt').textContent='Gurgaon colonies & sectors';$('zls').textContent=cols.length+' in this view · zoom in to see every plot';
    if(!cols.length)box.innerHTML='<div class="zempty">Nothing mapped here yet. Move the map or search a colony.</div>';
    for(const nm of cols.slice(0,80))box.appendChild(colonyCard(nm))}catch(e){console.log(e)}},200)}
+
+ // ---- Zillow-style plot details ----
+ const dlg=document.createElement('div');dlg.id='zdet';dlg.innerHTML='<div class="zdbox"><button class="zdx" aria-label="Close">✕</button><div id="zdin"></div></div>';document.body.appendChild(dlg);
+ dlg.onclick=e=>{if(e.target===dlg||e.target.classList.contains('zdx'))dlg.classList.remove('on')};
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')dlg.classList.remove('on')});
+ function hero(l){try{const g=l.getLatLngs();let r=g;while(Array.isArray(r[0]))r=r[0];const c=l.getBounds().getCenter(),z=19,t=TL(c.lat,c.lng,z),x0=Math.floor(t.x)-2,y0=Math.floor(t.y)-2;
+   let im='';for(let i=0;i<5;i++)for(let j=0;j<5;j++)im+='<image href="'+turl(z,x0+i,y0+j)+'" x="'+i*256+'" y="'+j*256+'" width="256" height="256"/>';
+   const P=r.map(p=>{const q=TL(p.lat,p.lng,z);return [(q.x-x0)*256,(q.y-y0)*256]});const pts=P.map(a=>a[0].toFixed(1)+','+a[1].toFixed(1)).join(' ');
+   const xs=P.map(a=>a[0]),ys=P.map(a=>a[1]),bw=Math.max(...xs)-Math.min(...xs),bh=Math.max(...ys)-Math.min(...ys),cx=(Math.max(...xs)+Math.min(...xs))/2,cy=(Math.max(...ys)+Math.min(...ys))/2;
+   let W=Math.min(1000,Math.max(300,bw*2.6,bh*2.6*460/260)),H=W*260/460;
+   return '<svg viewBox="'+(cx-W/2).toFixed(0)+' '+(cy-H/2).toFixed(0)+' '+W.toFixed(0)+' '+H.toFixed(0)+'" preserveAspectRatio="xMidYMid slice">'+im+'<polygon points="'+pts+'" fill="#ffd40030" stroke="#ffd400" stroke-width="2.5"/></svg>'}catch(e){return ''}}
+ function openDetail(l,nm){const p=l._p,ev=estOf(p,nm),yd=p.a?Math.round(p.a*1.19599):0,rt=rateFor(nm);
+   const addr=(p.n?'Plot '+p.n+', ':'')+(p.b&&!/^[A-Z0-9_]+-B\d+/.test(p.b)?'Block '+p.b+', ':'')+nm+', Gurugram';
+   const facts=[['Plot size',yd?yd.toLocaleString('en-IN')+' sq yd ('+Math.round(p.a).toLocaleString('en-IN')+' m²)':'—'],['Plot type',p.t?(/^[A-Z0-9]{1,3}$/.test(p.t)?'Type '+p.t:p.t):'—'],['Corner',p.c?'Yes':'No'],['Park facing',p.pk?'Yes':'No'],['Area rate',rt?'₹'+(+rt.r).toFixed(2)+' L / sq yd':'—'],['Status',p.r?'Being checked':'Checked']];
+   const wa='https://wa.me/919310004460?text='+encodeURIComponent('Hi, I am interested in '+addr+' (seen on propertybecho).');
+   let more='';try{more=popup(p,nm)}catch(e){}
+   $('zdin').innerHTML='<div class="zdhero">'+hero(l)+'</div><div class="zdbody"><div class="zdmain"><div class="zdp">'+(ev?cr(ev):'Price on request')+'</div>'+(ev?'<div class="zdr">Estimate range '+cr(ev*.9)+' – '+cr(ev*1.1)+'</div>':'')+'<div class="zdaddr">'+esc2(addr)+'</div>'+
+     '<div class="zdfacts">'+facts.map(f=>'<div><small>'+f[0]+'</small><b>'+esc2(f[1])+'</b></div>').join('')+'</div>'+
+     '<h3>More about this plot</h3><div class="zdmore">'+more+'</div></div>'+
+     '<aside class="zdside"><a class="zdbtn" href="'+wa+'" target="_blank" rel="noopener">Contact NC Realty</a><button class="zdbtn alt" id="zdsell">Own this plot? Sell it</button><button class="zdbtn alt" id="zdshare">Share</button><small>Prices are estimates from area rates and plot features, not a valuation.</small></aside></div>';
+   $('zdshare').onclick=()=>{const u=location.href.split('#')[0]+'#'+encodeURIComponent(nm);(navigator.share?navigator.share({title:addr,url:u}):navigator.clipboard.writeText(u)).catch(()=>{});$('zdshare').textContent='Link copied'};
+   $('zdsell').onclick=()=>{window.open('https://wa.me/919310004460?text='+encodeURIComponent('Hi, I own '+addr+' and want to sell. Please call me.'),'_blank')};
+   dlg.classList.add('on');$('zdin').scrollTop=0}
+ window.openDetail=openDetail;
+ map.on('popupopen',e=>{try{const src=e.popup._source;if(!src||!src._p||src._p.L!=='plots')return;const el=e.popup.getElement();if(!el||el.querySelector('.zseebtn'))return;let nm=null;for(const k in layers)if(layers[k].hasLayer&&layers[k].hasLayer(src)){nm=k;break}if(!nm)return;
+   const b=document.createElement('button');b.className='zseebtn';b.textContent='See full details';b.onclick=()=>{map.closePopup();openDetail(src,nm)};el.querySelector('.leaflet-popup-content').appendChild(b)}catch(err){}});
+ $('zsort').onchange=render;$('zprice').onchange=render;
  map.on('moveend zoomend layeradd',render);setInterval(()=>{},1e9);setTimeout(render,1500);window.zRender=render;
 });
 
@@ -710,9 +741,23 @@ body.zfilters .panel{display:block}
  .leaflet-popup-content{max-width:78vw!important;min-width:0!important}.leaflet-popup-content-wrapper{max-height:55dvh;overflow:auto}
  #zhead select#area{min-width:130px;max-width:150px;padding:7px 8px;font-size:13px}
 }
+
+.zlrow{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.zsel{width:auto!important;margin:0!important;display:inline-block!important;border:1px solid var(--zl);border-radius:6px;padding:5px 6px;font-size:12px;font-weight:600;background:#fff;color:var(--zt)}
+#zdet{position:fixed;inset:0;background:#0009;z-index:3000;display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:24px 12px}#zdet.on{display:flex}
+.zdbox{background:#fff;border-radius:12px;max-width:980px;width:100%;position:relative;overflow:hidden;box-shadow:0 10px 40px #0006}
+.zdx{position:absolute;top:10px;right:10px;z-index:2;border:0;background:#fff;border-radius:50%;width:36px;height:36px;font-size:16px;cursor:pointer;box-shadow:0 2px 8px #0004}
+.zdhero{height:360px;background:#cfd8e3}.zdhero svg{width:100%;height:100%;display:block}
+.zdbody{display:flex;gap:24px;padding:20px 24px 28px}.zdmain{flex:1;min-width:0}.zdside{width:250px;display:flex;flex-direction:column;gap:10px}
+.zdp{font-size:32px;font-weight:800;letter-spacing:-.5px}.zdr{color:#596b82;font-size:14px;margin-top:2px}.zdaddr{font-size:17px;margin:8px 0 16px}
+.zdfacts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}.zdfacts div{background:#f6f8fa;border-radius:8px;padding:10px 12px}.zdfacts small{display:block;color:#596b82;font-size:12px}.zdfacts b{font-size:15px}
+.zdmain h3{font-size:18px;margin:6px 0 8px}.zdmore{font-size:14px;border-top:1px solid #eee;padding-top:8px}
+.zdbtn{display:block;text-align:center;background:var(--zb);color:#fff!important;border:0;border-radius:8px;padding:13px;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer}.zdbtn.alt{background:#fff;color:var(--zb)!important;border:1px solid var(--zb)}
+.zdside small{color:#596b82;font-size:12px}
+.zseebtn{display:block;width:100%;margin-top:8px;background:var(--zb);color:#fff;border:0;border-radius:6px;padding:9px;font-weight:700;cursor:pointer}
+@media(max-width:700px){#zdet{padding:0}.zdbox{border-radius:0;min-height:100%}.zdhero{height:240px}.zdbody{flex-direction:column;padding:16px}.zdside{width:auto;position:sticky;bottom:0;background:#fff;margin:0 -16px -16px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));flex-direction:row;box-shadow:0 -2px 10px #0002}.zdside .zdbtn{flex:1;padding:11px 6px;font-size:13px}.zdside small{display:none}.zdfacts{grid-template-columns:1fr 1fr}.zdp{font-size:28px}}
 </style>
 <div id="zhead"><a class="zlogo" href="app/">property<b>becho</b></a><div id="zsearchslot"></div><div class="zchips" id="zchips"><span id="zareaslot"></span><button class="zchip" data-k="res">Residential</button><button class="zchip" data-k="com">Commercial</button><button class="zchip" id="zfilt">Filters</button><button class="zchip" id="zsaved">♡ Saved</button></div></div>
-<div id="zlist"><div class="zlh"><h1 id="zlt">Gurgaon plots</h1><small id="zls">Loading…</small></div><div id="zcards"></div></div>
+<div id="zlist"><div class="zlh"><h1 id="zlt">Gurgaon plots</h1><div class="zlrow"><small id="zls">Loading…</small><span><select id="zprice" class="zsel" title="Max price"><option value="0">Any price</option><option value="20000000">Under ₹2 Cr</option><option value="50000000">Under ₹5 Cr</option><option value="100000000">Under ₹10 Cr</option><option value="200000000">Under ₹20 Cr</option></select> <select id="zsort" class="zsel" title="Sort"><option value="rec">Sort: Recommended</option><option value="plh">Price (low to high)</option><option value="phl">Price (high to low)</option><option value="big">Size (largest)</option></select></span></div></div><div id="zcards"></div></div>
 <button id="zlisttoggle">List</button>
 
 
