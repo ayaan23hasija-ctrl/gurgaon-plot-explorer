@@ -155,12 +155,12 @@ function wsfYear(c){if(!WSF||!c)return null;const col=Math.floor((c.lng-WSF.x0)/
 function oldAgeLine(p){const y=wsfYear(p&&p._c);if(y==null)return '';if(y===0)return 'Area not built up before 2016 (satellite record)';return y<=1985?'Area already built up by 1985 (satellite record, 1985 is the earliest year)':'Area first built up around '+y+' (satellite record, 30 m)'}
 function builtInfo(p){const r=ageFor(p),y=wsfYear(p&&p._c);
  if(p&&p.by)return{t:'Built in '+p.by,s:'Confirmed by '+(p.bys||'owner documents'),k:'ok'};
- if(p&&p.b14!=null&&(p.b14>=0.85||p.b14<=0.15)){const P14='Dec 2014 satellite photo, computer check, about 95% accurate';
-  if(p.b14>=0.85)return{t:'Built by Dec 2014',s:'House seen in the '+P14+'. Later rebuilds are not detected',k:'range'};
+ if(p&&p.b14!=null&&(p.b14>=0.85||p.b14<=0.15)){const P14='Dec 2011 satellite photo (computer check, about 95% accurate)';
+  if(p.b14>=0.85)return{t:'Built by Dec 2011',s:'House seen in the '+P14+'. Later rebuilds are not detected',k:'range'};
   if(r&&r.status==='vacant')return{t:'Possibly still empty',s:'Empty in the '+P14+' and no house seen in 2023 (estimate)',k:'vac'};
   if(r&&r.start!=null&&r.end!=null&&r.start>=2016)return{t:'Estimated built '+r.start+'–'+r.end,s:'Empty in the '+P14+'; house seen by '+r.end+' (satellite estimate)',k:'range'};
-  if(r&&r.first===2016)return{t:'Estimated built 2015–2016',s:'Empty in the '+P14+'; house already in the 2016 photo (estimate)',k:'range'};
-  return{t:'Built after 2014',s:'Empty in the '+P14,k:'range'}}
+  if(r&&r.first===2016)return{t:'Estimated built 2012–2016',s:'Empty in the '+P14+'; house already in the 2016 photo (estimate)',k:'range'};
+  return{t:'Built after 2011',s:'Empty in the '+P14,k:'range'}}
  const area=y==null?'':(y===0?'':(y<=1985?'The area was already built up by 1985.':'The area was first built up around '+y+'.'));
  if(!r)return{t:!ageLoaded&&!ageFailed?'Loading…':'Build year not checked yet',s:area?area+' (area-level satellite record, 30 m)':'Not yet checked against satellite photos',k:'none'};
  if(r.status==='vacant')return{t:'Possibly empty (2023 estimate)',s:'Satellite estimate, not yet checked by our team. May have been built since; compare the photos',k:'vac'};
@@ -770,14 +770,14 @@ window.addEventListener('DOMContentLoaded',function(){
    const xs=P.map(a=>a[0]),ys=P.map(a=>a[1]),bw=Math.max(...xs)-Math.min(...xs),bh=Math.max(...ys)-Math.min(...ys),cx=(Math.max(...xs)+Math.min(...xs))/2,cy=(Math.max(...ys)+Math.min(...ys))/2;
    let W=Math.min(1000,Math.max(300,bw*2.6,bh*2.6*460/260)),H=W*260/460;
    return '<svg viewBox="'+(cx-W/2).toFixed(0)+' '+(cy-H/2).toFixed(0)+' '+W.toFixed(0)+' '+H.toFixed(0)+'" preserveAspectRatio="xMidYMid slice">'+im+'<polygon points="'+pts+'" fill="#ffd40030" stroke="#ffd400" stroke-width="2.5"/></svg>'}catch(e){return ''}}
- const WB=[['Dec 2014',5844,17],['Dec 2019',4756,18],['Now',0,19]];
+ const WB=[['Dec 2011',5844,17],['Sep 2017',4756,18],['Now',0,19]];
  const wurl=(rel,z,x,y)=>rel?'https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/'+rel+'/'+z+'/'+y+'/'+x:turl(z,x,y);
  function snap(l,rel,z){try{let r=l.getLatLngs();while(Array.isArray(r[0]))r=r[0];const c=l.getBounds().getCenter(),t=TL(c.lat,c.lng,z),x0=Math.floor(t.x)-1,y0=Math.floor(t.y)-1;
    let im='';for(let i=0;i<3;i++)for(let j=0;j<3;j++)im+='<image href="'+wurl(rel,z,x0+i,y0+j)+'" x="'+i*256+'" y="'+j*256+'" width="256" height="256"/>';
    const P=r.map(p=>{const q=TL(p.lat,p.lng,z);return [(q.x-x0)*256,(q.y-y0)*256]}),xs=P.map(a=>a[0]),ys=P.map(a=>a[1]);
    const cx=(Math.max(...xs)+Math.min(...xs))/2,cy=(Math.max(...ys)+Math.min(...ys))/2,W=Math.min(500,Math.max(60,(Math.max(...xs)-Math.min(...xs))*4,(Math.max(...ys)-Math.min(...ys))*4));
    return '<svg viewBox="'+(cx-W/2).toFixed(1)+' '+(cy-W/2).toFixed(1)+' '+W.toFixed(1)+' '+W.toFixed(1)+'">'+im+'<polygon points="'+P.map(a=>a[0].toFixed(1)+','+a[1].toFixed(1)).join(' ')+'" fill="none" stroke="#ffd400" stroke-width="'+(W/120).toFixed(2)+'"/></svg>'}catch(e){return ''}}
- function histStrip(l){return '<h3>Year built</h3><div class="zdage"><b>'+esc2(builtInfo(l._p).t)+'</b><small>'+esc2(builtInfo(l._p).s)+'</small></div><div class="zdhist">'+WB.map(w=>'<figure>'+snap(l,w[1],w[2])+'<figcaption>'+w[0]+'</figcaption></figure>').join('')+'</div><small class="zdnote">Check it yourself: satellite photos of this plot over the years (Esri archive; a photo labelled Dec 2014 may have been taken earlier that year or before).</small>'}
+ function histStrip(l){return '<h3>Year built</h3><div class="zdage"><b>'+esc2(builtInfo(l._p).t)+'</b><small>'+esc2(builtInfo(l._p).s)+'</small></div><div class="zdhist">'+WB.map(w=>'<figure>'+snap(l,w[1],w[2])+'<figcaption>'+w[0]+'</figcaption></figure>').join('')+'</div><small class="zdnote">Check it yourself: satellite photos of this plot over the years (Esri archive; capture dates checked: Dec 2011 and Sep 2017 for Gurgaon city).</small>'}
  function openDetail(l,nm){const p=l._p,ev=estOf(p,nm),yd=p.a?Math.round(p.a*1.19599):0,rt=rateFor(nm);
    const addr=(p.n?'Plot '+p.n+', ':'')+(p.b&&!/^[A-Z0-9_]+-B\d+/.test(p.b)?'Block '+p.b+', ':'')+nm+', Gurugram';
    const facts=[['Plot size',yd?yd.toLocaleString('en-IN')+' sq yd ('+Math.round(p.a).toLocaleString('en-IN')+' m²)':'—'],['Plot type',p.t?(/^[A-Z0-9]{1,3}$/.test(p.t)?'Type '+p.t:p.t):'—'],['Corner',p.c?'Yes':'No'],['Park facing',p.pk?'Yes':'No'],['Area rate',rt?'₹'+(+rt.r).toFixed(2)+' L / sq yd':'—'],['Status',p.r?'Being checked':'Checked']];
