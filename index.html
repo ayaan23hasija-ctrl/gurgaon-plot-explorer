@@ -102,7 +102,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 <div class="panel" id="panel">
   <div class="hd panel-header"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2V5Zm6-2v16m6-14v16"/></svg></span><div><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon Plot Explorer</h2><small>PROPERTY MAP · GURUGRAM · <a href="app/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">APP PREVIEW ↗</a></small></div></div><button id="min" aria-label="Collapse panel">−</button></div>
   <div class="body panel-body">
-    <div class="search-wrap"><input type="text" id="q" placeholder="Area, society or plot number" aria-label="Search" list="sugg"><button id="searchgo" type="button">Search</button></div><datalist id="sugg"></datalist>
+    <div class="search-wrap"><input type="text" id="q" placeholder="Search a house, e.g. DLF 1 C-12/5 or Sector 14 1023" aria-label="Search" autocomplete="off"><button id="searchgo" type="button">Search</button></div><datalist id="sugg"></datalist>
     <span class="section-label">Property category</span><div class="seg" id="seg"><button data-k="all" class="on">All</button><button data-k="res">Residential</button><button data-k="com">Commercial</button></div>
     <div class="chips2" id="rchips" style="display:none"><button data-r="apt" class="on">Apartment</button><button data-r="plot" class="on">Plot</button><button data-r="villa" class="on">Villa</button><button data-r="bf" class="on">Builder floor</button><button data-r="house" class="on">House</button></div>
     <label class="section-label" for="area">Explore an area</label><select id="area" class="area-filter" aria-label="Area"></select>
@@ -330,7 +330,7 @@ map.on('popupopen',e=>{
     p._facingPending=false;if(l.isPopupOpen())l.setPopupContent(()=>popup(p,p._area));
   });
 });
-function addrOf(p,area){const blk=String(p.sb||'').trim();const no=String(p.n||'').trim();let hn=no?((blk&&!no.toUpperCase().startsWith(blk.toUpperCase())?blk+'-':'')+no):'';if(p.str)return [String(p.str).toUpperCase()+'/'+(p.hn2||no),area,'Gurgaon'].join(', ');const rn=p._road&&String(p._road.nm||'').trim();const B=String(p.sb||p.b||'').trim();if(no&&rn&&/^[A-Z]{1,2}\d?\s*-\s*\d+$/i.test(rn)&&B&&rn.toUpperCase().startsWith(B.toUpperCase()))hn=rn.toUpperCase().replace(/\s/g,'')+'/'+no;
+function addrOf(p,area){const blk=String(p.sb||(/^[A-Za-z]{1,2}\d?$/.test(String(p.b||'').trim())?p.b:'')).trim();const no=String(p.n||'').trim();let hn=no?((blk&&!no.toUpperCase().startsWith(blk.toUpperCase())?blk+'-':'')+no):'';if(p.str)return [String(p.str).toUpperCase()+'/'+(p.hn2||no),area,'Gurgaon'].join(', ');const rn=p._road&&String(p._road.nm||'').trim();const B=String(p.sb||p.b||'').trim();if(no&&rn&&/^[A-Z]{1,2}\d?\s*-\s*\d+$/i.test(rn)&&B&&rn.toUpperCase().startsWith(B.toUpperCase()))hn=rn.toUpperCase().replace(/\s/g,'')+'/'+no;
   const sec=String(p.sec||'').trim();const parts=[hn,area];if(sec&&!/sector/i.test(area))parts.push('Sector '+sec);parts.push('Gurgaon');return parts.filter(Boolean).join(', ')}
 let RATES={};fetch('rates.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{RATES=j.areas||{}}).catch(()=>{});
 function rateFor(area){return RATES[String(area||'').replace(/\s*\(.*?\)/g,'').trim()]||null}
@@ -477,8 +477,99 @@ async function smartSearch(v){const toks=v.trim().split(/[\s,]+/).filter(Boolean
   const fg=L.featureGroup(hits);const go=()=>map.fitBounds(fg.getBounds(),{maxZoom:19,padding:[60,60],animate:false});go();setTimeout(go,700);hits.forEach(l=>{l.setStyle({color:'#ffd400',weight:3.5});l.bringToFront&&l.bringToFront()});
   if(hits.length===1)setTimeout(()=>hits[0].openPopup(),1000);else{busy(hits.length+' houses numbered '+rest+' in '+ar+' (blocks: '+[...new Set(hits.map(l=>l._p.sb||l._p.b||'?'))].join(', ')+') - add the block, e.g. '+(hits[0]._p.sb||hits[0]._p.b||'A')+'-'+num);setTimeout(()=>busy(''),7000)}
   return true}
+/* 24 Dec: smart house search v2 - understands area nicknames, typos and any address style, then flies to the house */
+const SS2=(()=>{
+ const ROM={i:'1',ii:'2',iii:'3',iv:'4',v:'5'};
+ const clean=v=>{let s=' '+String(v||'').toLowerCase()+' ';
+  s=s.replace(/[.,#()'"_:;]/g,' ');
+  s=s.replace(/\bh\s*\.?\s*no\b|\bhouse\s*no\b|\bplot\s*no\b|\bflat\s*no\b/g,' ');
+  s=s.replace(/\b(house|plot|flat|kothi|villa|no|number|gurgaon|gurugram|haryana|india|ggn|hr|near|in|at|the|of|show|me|find|go|to)\b/g,' ');
+  s=s.replace(/\bsec(?:tor|t)?\s*-?\s*(\d)/g,'sector $1').replace(/\bsec(?:tor|t)?\b/g,'sector');
+  s=s.replace(/\b(phase|phse|phas|ph)\s*-?\s*(\d|i{1,3}\b|iv\b|v\b)/g,'$2').replace(/\b(phase|phse|phas|ph)\b/g,' ');
+  s=s.replace(/\bdlf\s*-?\s*(\d)/g,'dlf $1').replace(/\b(lok|city|town|garden|vihar)\s*-\s*/g,'$1 ');
+  s=s.replace(/\b(i{1,3}|iv|v)\b/g,m=>ROM[m]);
+  return s.replace(/\s+/g,' ').trim()};
+ const cmp=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+ const canonName=nm=>clean(String(nm).replace(/\(.*?\)/g,' '));
+ const pri=nm=>{const A=AREAS[nm]||{};let p=0;if(/draft|gmda|hsvp|lic |likely|outline|roads|demarcation/i.test(nm))p-=5;if(!(A.n>0)&&!A.loaded&&!/^gpt|gpt/.test(A.file||''))p-=2;if(A.file&&/gpt_/.test(A.file))p+=3;p+=Math.min(3,Math.log10((A.n||0)+1));return p};
+ let AL=null;
+ function aliases(){if(AL&&AL.n===Object.keys(AREAS).length)return AL;const m=new Map();const add=(k,nm,w)=>{if(!k||k.length<2)return;const a=m.get(k)||[];if(!a.some(x=>x.nm===nm))a.push({nm,w});m.set(k,a)};
+  for(const nm of Object.keys(AREAS)){if(/roads|osm/i.test(nm))continue;const c=canonName(nm);add(cmp(c),nm,3);
+   const par=(String(nm).match(/\((.*?)\)/)||[])[1];if(par&&!/lic|draft|gmda|pocket|part|likely|hsvp|ddjay/i.test(par))add(cmp(clean(par)+' '+c),nm,2);
+   const w=c.split(' ');if(w.length>=2&&/\d/.test(c)){const ini=w.map(x=>/^\d+[a-z]?$/.test(x)?x:x[0]).join('');if(ini.length>=2&&!/^sector/.test(c))add(ini,nm,1)}
+   if(/^dlf \d/.test(c))add('dlf'+c.split(' ')[1],nm,3);
+   const fw=c.split(' ')[0];if(fw.length>=5&&!/^(sector|south|north|other|green|new|old|royal|park|garden|city|vatika|manesar|pataudi)$/.test(fw)&&w.length>=2)add(fw,nm,0);
+   if(/south city/.test(c))add(c.replace('south city','sc').replace(/\s/g,''),nm,1);
+   if(/southend|south end/.test(c)){add('southend',nm,2);add('uppalsouthend',nm,3);add('southcityend',nm,0)}
+  }
+  AL=m;AL.n=Object.keys(AREAS).length;return m}
+ function lev(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];let mn=i;for(let j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));mn=Math.min(mn,c[j])}if(mn>max)return max+1;p=c}return p[b.length]}
+ // find the area named in the query: returns {areas:[names best first], rest, fuzzy}
+ function findArea(q){const s=clean(q),t=s.split(' ').filter(Boolean),M=aliases();let best=null;
+  for(let i=0;i<t.length;i++)for(let j=i+1;j<=Math.min(t.length,i+5);j++){const k=cmp(t.slice(i,j).join(' '));if(k.length<2)continue;let hit=M.get(k),fz=0;
+   if(!hit&&k.length>=5&&!/^\d+$/.test(k)){const mx=k.length>9?2:1;for(const [ak,v] of M){if(ak.length<5||/\d/.test(ak)!==/\d/.test(k))continue;if(ak.replace(/\D/g,'')!==k.replace(/\D/g,''))continue;const d=lev(k,ak,mx);if(d<=mx){hit=v;fz=d;break}}}
+   if(!hit)continue;const sc=fz?k.length-fz*6:(j-i)*10+k.length;if(!best||sc>best.sc)best={i,j,sc,hit,fz}}
+  if(!best)return null;
+  const names=[...new Set(best.hit.sort((a,b)=>b.w-a.w||pri(b.nm)-pri(a.nm)).map(x=>x.nm))];
+  // same place under other layer names (e.g. "Sector 14" + "Sector 14 HSVP (GMDA draft)")
+  const base=canonName(names[0]);for(const nm of Object.keys(AREAS)){if(!names.includes(nm)&&!/roads|osm/i.test(nm)&&canonName(nm).replace(/ (hsvp|part \d)$/,'')===base)names.push(nm)}
+  names.sort((a,b)=>pri(b)-pri(a));
+  let rest=t.slice(0,best.i).concat(t.slice(best.j)).join(' ');
+  if(!/^sector/.test(canonName(names[0])))rest=rest.replace(/\bsector \d+[a-z]?\b/g,' ');
+  return {areas:names,rest:rest.replace(/\s+/g,' ').trim(),fuzzy:best.fz}}
+ // turn the house part into keys to look for
+ function houseKeys(r){r=r.replace(/\s*([-\/])\s*/g,'$1').trim();if(!r)return null;const K=[];let m;
+  if(m=r.match(/^([a-z]{1,2})-?(\d+)\/(\d+[a-z]?)$/)||r.match(/^([a-z]{1,2}\d)-(\d+)\/(\d+[a-z]?)$/))K.push({k:m[1]+m[2]+'/'+m[3],lab:(m[1]+'-'+m[2]+'/'+m[3]).toUpperCase(),blk:m[1],num:m[3],st:m[1]+m[2]});
+  if(m=r.match(/^([a-z]{1,2})-?(\d+) (\d+[a-z]?)$/))K.push({k:m[1]+m[2]+'/'+m[3],lab:(m[1]+'-'+m[2]+'/'+m[3]).toUpperCase(),blk:m[1],num:m[3],st:m[1]+m[2]});
+  if(m=r.match(/^(\d+[a-z]?)\/([a-z]{1,2})-?(\d+)$/))K.push({k:m[2]+m[3]+'/'+m[1],lab:(m[2]+'-'+m[3]+'/'+m[1]).toUpperCase(),blk:m[2],num:m[1],st:m[2]+m[3]});
+  if(m=r.match(/^([a-z]{1,3})[- ]?(\d+[a-z]?)$/))K.push({k:m[1]+m[2],lab:(m[1]+'-'+m[2]).toUpperCase(),blk:m[1],num:m[2]});
+  if(m=r.match(/^(\d+[a-z]?)[- ]([a-z]{1,2})$/))K.push({k:m[2]+m[1],lab:(m[2]+'-'+m[1]).toUpperCase(),blk:m[2],num:m[1]});
+  if(m=r.match(/^(\d+)([a-z])$/))K.push({k:m[1]+m[2],lab:(m[1]+m[2]).toUpperCase(),num:m[1]+m[2]},{k:m[2]+m[1],lab:(m[2]+'-'+m[1]).toUpperCase(),blk:m[2],num:m[1]});
+  if(m=r.match(/^\d+$/))K.push({k:r,lab:r,num:r});
+  if(!K.length){const c=cmp(r);if(/\d/.test(c))K.push({k:c,lab:r.toUpperCase(),num:c})}
+  return K.length?K:null}
+ function plotIndex(nm){const lg=layers[nm];if(!lg)return [];if(lg._ssIdx&&lg._ssN===lg.getLayers().length)return lg._ssIdx;const out=[];
+  lg.eachLayer(l=>{const p=l._p;if(!p||p.L!=='plots')return;const n=cmp(p.n);if(!n)return;const B=cmp(p.sb),b=cmp(p.b).length<=3?cmp(p.b):'';const ks=new Set([n]);if(/-?\s*p$/i.test(String(p.n))&&/\d/.test(n))ks.add(n.replace(/p$/,''));
+   for(const x of [B,b])if(x&&!n.startsWith(x))ks.add(x+n);
+   const rn=p._road&&String(p._road.nm||'').toLowerCase().match(/^([a-z]{1,2}\d?)\s*-\s*(\d+)$/);const st=p.str?cmp(p.str):rn?rn[1]+rn[2]:'';
+   if(st){ks.add(st+'/'+cmp(p.hn2||p.n));}
+   out.push({l,n,ks,st,blk:B||b||(n.match(/^[a-z]+/)||[''])[0]})});
+  lg._ssIdx=out;lg._ssN=lg.getLayers().length;return out}
+ function match(nm,K){const I=plotIndex(nm);for(const q of K){if(q.blk&&!q.st){const s=I.filter(x=>x.st===q.k);if(s.length)return {hits:s,q,how:'street'}}let h=I.filter(x=>x.ks.has(q.k));if(h.length)return {hits:h,q,how:'exact'};
+   if(q.blk&&!q.st){const s=I.filter(x=>x.st===q.k);if(s.length)return {hits:s,q,how:'street'}}}
+  return {hits:[],q:K[0],how:'none'}}
+ function near(nm,q){const I=plotIndex(nm);const num=parseInt(q.num,10);if(isNaN(num))return [];
+  return I.filter(x=>(!q.blk||x.blk===q.blk||x.n.startsWith(q.blk))&&Math.abs(parseInt(x.n.replace(/^[a-z]+/,''),10)-num)<=3).sort((a,b)=>Math.abs(parseInt(a.n.replace(/^[a-z]+/,''),10)-num)-Math.abs(parseInt(b.n.replace(/^[a-z]+/,''),10)-num)).slice(0,8)}
+ // chooser panel
+ let box=null;function chooser(title,items,nm){if(!box){box=document.createElement('div');box.id='sschoose';document.body.appendChild(box)}
+  box.innerHTML='<div class="ssh"><b>'+esc(title)+'</b><button aria-label="Close">✕</button></div><div class="ssl">'+items.map((x,i)=>{const lab=addrOf(x.l._p,nm).replace(/, Gurgaon$/,'').replace(', '+nm,'');const rd=x.l._p._road&&x.l._p._road.nm;return '<button data-i="'+i+'">'+esc(lab)+(rd&&!lab.includes(rd)?' <small>· '+esc(rd)+'</small>':'')+'</button>'}).join('')+'</div>';
+  box.style.display='block';box.querySelector('.ssh button').onclick=()=>box.style.display='none';
+  box.querySelectorAll('.ssl button').forEach(b=>{const it=items[+b.dataset.i];b.onclick=()=>{fly([it]);box.style.display='none'};b.onmouseenter=()=>{try{it.l.setStyle({color:'#ff2d55',weight:5})}catch(e){}};b.onmouseleave=()=>{try{it.l.setStyle({color:'#ffd400',weight:4})}catch(e){}}})}
+ function hideChooser(){if(box)box.style.display='none'}
+ function fly(items){const ls=items.map(x=>x.l);const fg=L.featureGroup(ls);const go=()=>map.fitBounds(fg.getBounds(),{maxZoom:19,padding:[70,70],animate:false});go();setTimeout(go,600);
+  ls.forEach(l=>{try{l.setStyle({color:'#ffd400',weight:4});l.bringToFront&&l.bringToFront()}catch(e){}});if(ls.length===1)setTimeout(()=>ls[0].openPopup(),900)}
+ async function run(v){hideChooser();const fa=findArea(v);if(!fa)return false;const K=houseKeys(fa.rest);
+  if(!K){$('area').value=fa.areas[0];await show(fa.areas[0]);return true}
+  let firstShown=null;
+  for(const nm of fa.areas.slice(0,4)){try{$('area').value=nm;await show(nm)}catch(e){continue}if(!firstShown)firstShown=nm;const r=match(nm,K);
+   if(r.hits.length===1){fly(r.hits);busy('');return true}
+   if(r.hits.length>1){fly(r.hits);const t=r.how==='street'?r.q.lab+' is a street in '+nm+' with '+r.hits.length+' houses - pick one':r.hits.length+' houses match '+r.q.lab+' in '+nm+' - pick one';
+     chooser(t,r.hits.sort((a,b)=>addrOf(a.l._p,nm).localeCompare(addrOf(b.l._p,nm),undefined,{numeric:true})).slice(0,60),nm);return true}}
+  for(const nm of fa.areas.slice(0,4)){if(!layers[nm])continue;const q=K.find(x=>x.blk);if(!q)continue;const I=plotIndex(nm);if(I.some(x=>x.blk===q.blk))continue;
+   const h=I.filter(x=>x.n===cmp(q.num)||x.n.replace(/p$/,'')===cmp(q.num));if(h.length){$('area').value=nm;await show(nm);fly(h);chooser('Block letters are not on the map yet for '+nm+'. Houses numbered '+q.num.toUpperCase()+':',h.slice(0,60),nm);return true}}
+  const nm=firstShown||fa.areas[0];if(nm!==$('area').value){$('area').value=nm;await show(nm)}
+  const nb=near(nm,K[0]);if(nb.length){chooser('No house '+K[0].lab+' found in '+nm+'. Nearby numbers:',nb,nm);return true}
+  busy('No house '+K[0].lab+' found in '+nm+' yet - it may not be mapped or numbered.');setTimeout(()=>busy(''),5000);return true}
+ // live suggestions while typing
+ function suggest(v){const s=clean(v);if(s.length<2)return [];const M=aliases(),k=cmp(s),out=[];const seen=new Set();
+  const fa=findArea(v);if(fa){const K=houseKeys(fa.rest);out.push({t:K?'House '+K[0].lab+', '+fa.areas[0]:fa.areas[0],q:K?fa.areas[0]+' '+K[0].lab:fa.areas[0]});seen.add(fa.areas[0])}
+  for(const [ak,v2] of M){for(const x of v2){if(seen.has(x.nm))continue;const c=cmp(canonName(x.nm));if(c.startsWith(k)||ak.startsWith(k)||(k.length>=4&&c.includes(k))){seen.add(x.nm);out.push({t:x.nm,q:x.nm,p:pri(x.nm)})}}if(out.length>40)break}
+  return out.slice(0,1).concat(out.slice(1).sort((a,b)=>(b.p||0)-(a.p||0)||a.t.length-b.t.length)).slice(0,7)}
+ return {run,suggest,findArea,houseKeys,clean,hideChooser}})();
+
 async function search(){try{return await search0()}catch(e){busy('')}}
 async function search0(){const v=$('q').value.trim();if(!v)return;const k=nrm(v);
+  {let r=false;try{r=await SS2.run(v)}catch(e){console.warn('search v2',e)}if(r)return}
   // smart search: area name anywhere + house number in any order ("A-1082 Sushant Lok 1", "sushant lok 1 a 1082", "dlf 1 c-12", "sector 45 1234")
   {const r=await smartSearch(v);if(r)return}
 
@@ -554,6 +645,16 @@ $('agequick').onclick=()=>{$('buildingtools').open=true;$('agemap').checked=!$('
 ['facingfilter','roadfilter','qualityfilter','plotfilter','cornerfilter','parkfilter'].forEach(id=>$(id).addEventListener('change',refresh));
 $('clearfilters').onclick=()=>{for(const id of ['facingfilter','roadfilter','qualityfilter','plotfilter','ptype','rmin','rmax','agefilter'])$(id).value='';for(const id of ['cornerfilter','parkfilter'])$(id).checked=false;refresh()};
 $('searchgo').onclick=()=>search();
+(function(){const q=$('q');if(!q)return;const dd=document.createElement('div');dd.id='ssug';document.body.appendChild(dd);let sel=-1,items=[];
+ const place=()=>{const r=q.getBoundingClientRect();dd.style.left=r.left+'px';dd.style.top=(r.bottom+4)+'px';dd.style.width=Math.max(r.width,300)+'px'};
+ const render=()=>{items=SS2.suggest(q.value);sel=-1;if(!items.length||document.activeElement!==q){dd.style.display='none';return}place();
+  dd.innerHTML=items.map((x,i)=>'<div data-i="'+i+'"'+(i===0&&/^House /.test(x.t)?' class="go"':'')+'>'+esc(x.t)+'</div>').join('');dd.style.display='block';
+  dd.querySelectorAll('div').forEach(d=>d.onmousedown=e=>{e.preventDefault();q.value=items[+d.dataset.i].q;dd.style.display='none';search()})};
+ q.addEventListener('input',render);q.addEventListener('focus',render);q.addEventListener('blur',()=>setTimeout(()=>dd.style.display='none',150));
+ q.addEventListener('keydown',e=>{const ds=dd.querySelectorAll('div');if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!ds.length)return;e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+ds.length)%ds.length;ds.forEach((d,i)=>d.classList.toggle('on',i===sel))}
+  else if(e.key==='Enter'){if(sel>=0&&items[sel]){q.value=items[sel].q}dd.style.display='none'}else if(e.key==='Escape')dd.style.display='none'});
+ window.addEventListener('resize',()=>{if(dd.style.display==='block')place()})})();
+
 function readSaved(k){try{const v=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(v)?v:[]}catch(e){return []}}
 let saved=readSaved('gpe:saved:v1'),compared=readSaved('gpe:compare:v1').slice(0,3),drawerMode='',activeProfile=null;
 function persist(){try{localStorage.setItem('gpe:saved:v1',JSON.stringify(saved));localStorage.setItem('gpe:compare:v1',JSON.stringify(compared))}catch(e){}$('savedcount').textContent=saved.length;$('comparecount').textContent=compared.length}
@@ -709,7 +810,8 @@ document.getElementById('ddpvil').onchange=e=>e.target.checked?VIL.addTo(map):ma
 (function(){try{const SOC=L.layerGroup();fetch('osm_societies.json').then(r=>r.json()).then(g=>{L.geoJSON(g,{style:()=>({color:'#2f6fe4',weight:1.6,opacity:.9,fill:true,fillOpacity:.04}),onEachFeature:(f,l)=>l.bindTooltip(f.properties.name+'<br><small>Society outline from OpenStreetMap</small>',{sticky:true})}).addTo(SOC)}).catch(()=>{});
 SOC.addTo(map);document.getElementById('osmsoc').onchange=e=>e.target.checked?SOC.addTo(map):map.removeLayer(SOC)}catch(e){console.warn('osm soc',e)}})();
 </script>
-<style id="zshell">#zdet .zdhist{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 4px}#zdet .zdhist figure{margin:0}#zdet .zdhist svg{width:100%;aspect-ratio:1;display:block;border-radius:8px;background:#ddd}#zdet .zdhist figcaption{font-size:12px;text-align:center;color:#555;margin-top:3px}#zdet .zdage b{display:block;font-size:18px}#zdet .zdage small,#zdet .zdnote{color:#666;font-size:12px;display:block}
+<style id="zshell">#ssug{position:fixed;z-index:3000;background:#fff;border:1px solid #d1d1d5;border-radius:10px;box-shadow:0 8px 24px #0002;display:none;overflow:hidden;font-size:14px}#ssug div{padding:9px 12px;cursor:pointer;color:#2a2a33}#ssug div:hover,#ssug div.on{background:#eef4ff}#ssug div.go{font-weight:650;color:#006aff}#sschoose{position:fixed;z-index:2900;top:76px;left:50%;transform:translateX(-50%);width:min(520px,94vw);max-height:60vh;overflow:auto;background:#fff;border-radius:12px;box-shadow:0 10px 30px #0003;display:none;font-size:14px}#sschoose .ssh{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid #eee;position:sticky;top:0;background:#fff}#sschoose .ssh button{border:0;background:none;font-size:16px;cursor:pointer}#sschoose .ssl{display:flex;flex-wrap:wrap;gap:6px;padding:12px}#sschoose .ssl button{border:1px solid #d1d1d5;background:#f7f8fa;border-radius:8px;padding:7px 10px;cursor:pointer}#sschoose .ssl button:hover{border-color:#006aff;color:#006aff}
+#zdet .zdhist{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 4px}#zdet .zdhist figure{margin:0}#zdet .zdhist svg{width:100%;aspect-ratio:1;display:block;border-radius:8px;background:#ddd}#zdet .zdhist figcaption{font-size:12px;text-align:center;color:#555;margin-top:3px}#zdet .zdage b{display:block;font-size:18px}#zdet .zdage small,#zdet .zdnote{color:#666;font-size:12px;display:block}
 
 :root{--zb:#006aff;--zt:#2a2a33;--zl:#d1d1d5}
 body{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--zt)}
