@@ -610,4 +610,41 @@ document.getElementById('ddpvil').onchange=e=>e.target.checked?VIL.addTo(map):ma
 (function(){try{const SOC=L.layerGroup();fetch('osm_societies.json').then(r=>r.json()).then(g=>{L.geoJSON(g,{style:()=>({color:'#2f6fe4',weight:1.6,opacity:.9,fill:true,fillOpacity:.04}),onEachFeature:(f,l)=>l.bindTooltip(f.properties.name+'<br><small>Society outline from OpenStreetMap</small>',{sticky:true})}).addTo(SOC)}).catch(()=>{});
 SOC.addTo(map);document.getElementById('osmsoc').onchange=e=>e.target.checked?SOC.addTo(map):map.removeLayer(SOC)}catch(e){console.warn('osm soc',e)}})();
 </script>
+<style id="phonefix">
+@media(max-width:700px){
+ .panel{left:8px!important;right:8px!important;width:auto!important;bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;max-height:62dvh!important;padding:10px 12px!important;border-radius:16px!important}
+ .brand small{display:none}.brand-mark{width:28px!important;height:28px!important}.hd{margin-bottom:8px!important}
+ .panel.peek .body>*:not(.search-wrap):not(#peekbar){display:none!important}
+ .panel.peek{max-height:none!important}
+ #peekbar{display:flex;gap:8px;margin-top:8px}#peekbar button{flex:1;padding:10px;border-radius:10px;border:1px solid #d0d7de;background:#f6f8fa;font-size:14px;font-weight:600}
+ .panel:not(.peek) #peekbar .more{display:none}.panel.peek #peekbar .less{display:none}
+ .load{top:64px!important;left:8px!important;right:8px!important;transform:none!important;max-width:none!important;font-size:13px;text-align:center}
+ .leaflet-control-zoom{display:none}
+ .leaflet-control-attribution{font-size:9px!important;max-width:60vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .leaflet-popup-content{max-width:78vw!important;min-width:0!important}
+ .leaflet-popup-content-wrapper{max-height:55dvh;overflow:auto}
+}
+@media(min-width:701px){#peekbar{display:none}}
+</style>
+<script>
+(function(){
+ const phone=()=>matchMedia('(max-width:700px)').matches;
+ const P=document.getElementById('panel'),B=P&&P.querySelector('.body'),sw=B&&B.querySelector('.search-wrap');
+ if(!P||!B||!sw)return;
+ const bar=document.createElement('div');bar.id='peekbar';
+ bar.innerHTML='<button type="button" class="more">Filters &amp; tools</button><button type="button" class="less">Show map</button>';
+ sw.after(bar);
+ bar.querySelector('.more').onclick=()=>{P.classList.remove('peek','min')};
+ bar.querySelector('.less').onclick=()=>{P.classList.add('peek');P.classList.remove('min')};
+ const peek=()=>{if(phone()){P.classList.add('peek');P.classList.remove('min')}};
+ peek();
+ // after a search or picking an area, drop the sheet so the map is visible
+ const go=document.getElementById('searchgo'),q=document.getElementById('q'),ar=document.getElementById('area');
+ go&&go.addEventListener('click',()=>{peek();q&&q.blur()});
+ q&&q.addEventListener('keydown',e=>{if(e.key==='Enter'){setTimeout(peek,50);q.blur()}});
+ ar&&ar.addEventListener('change',()=>setTimeout(peek,50));
+ // start on Gurgaon, not the whole region
+ if(phone()&&!location.hash&&typeof map!=='undefined'){window._allFitted=1;try{map.setView([28.445,77.055],12)}catch(e){}}
+})();
+</script>
 </body></html>
