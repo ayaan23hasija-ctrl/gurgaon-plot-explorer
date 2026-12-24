@@ -157,10 +157,10 @@ function builtInfo(p){const r=ageFor(p),y=wsfYear(p&&p._c);
  if(p&&p.by)return{t:'Built in '+p.by,s:'Confirmed by '+(p.bys||'owner documents'),k:'ok'};
  const area=y==null?'':(y===0?'':(y<=1985?'The area was already built up by 1985.':'The area was first built up around '+y+'.'));
  if(!r)return{t:!ageLoaded&&!ageFailed?'Loading…':'Build year not checked yet',s:area?area+' (area-level satellite record, 30 m)':'Not yet checked against satellite photos',k:'none'};
- if(r.status==='vacant')return{t:'No house seen in the 2023 satellite photo',s:'May have been built since. Satellite photos 2016–2023',k:'vac'};
- if(r.start!=null&&r.end!=null)return{t:'Built between '+r.start+' and '+r.end,s:'From yearly satellite photos 2016–2023: empty in '+r.start+', house seen by '+r.end,k:'range'};
- if(r.first===2016)return{t:'Built before 2016',s:'House already in the earliest yearly photo (2016).'+(area?' '+area:''),k:'range'};
- if(r.first)return{t:'House first seen in '+r.first,s:'From satellite photos; exact year not confirmed',k:'range'};
+ if(r.status==='vacant')return{t:'Possibly empty (2023 estimate)',s:'Satellite estimate, not yet checked by our team. May have been built since; compare the photos',k:'vac'};
+ if(r.start!=null&&r.end!=null)return{t:'Estimated built '+r.start+'–'+r.end,s:'Satellite estimate, not yet checked by our team: empty in '+r.start+', house seen by '+r.end+'. Compare the photos to check',k:'range'};
+ if(r.first===2016)return{t:'Estimated built before 2016',s:'Satellite estimate, not yet checked by our team: house already in the 2016 photo.'+(area?' '+area:''),k:'range'};
+ if(r.first)return{t:'Estimated: house first seen '+r.first,s:'Satellite estimate, not yet checked by our team',k:'range'};
  return{t:'Build year not clear from photos',s:area?area+' (area-level record)':'Satellite photos unclear for this plot',k:'none'}}
 function ageLabel(r){if(!r)return !ageLoaded&&!ageFailed?'Loading…':'Unknown';if(r.status==='vacant')return 'Potentially vacant in 2023';if(r.first===2016)return '2016 or earlier';if(r.start!=null&&r.end!=null)return r.start+'–'+r.end;if(r.first)return 'Detected by '+r.first+' (age unresolved)';return 'Unknown'}
 function agePass(p){const f=$('agefilter').value;if(!f)return true;const r=ageFor(p);return f==='change'?!!r?.change:ageCategory(r)===f}
