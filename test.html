@@ -811,7 +811,7 @@ try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=
   {dataLayer:'apt',symbolizer:poly('#2f7bff',.12,'#2f7bff',1.2)},
   {dataLayer:'plots',filter:(z,f)=>!ON.has(f.props.a)&&(f.props.r===2),symbolizer:poly('#ff3b30',.3,'#ff3b30',1)},
   {dataLayer:'plots',filter:(z,f)=>!ON.has(f.props.a)&&(f.props.r===1),symbolizer:poly('#ff6b6b',.12,'#ff6b6b',.8)},
-  {dataLayer:'plots',filter:(z,f)=>!ON.has(f.props.a)&&(!f.props.r),symbolizer:poly('#ffffff',.18,'#ffffff',.8)}]});
+  {dataLayer:'plots',filter:(z,f)=>z>=16&&!ON.has(f.props.a)&&(!f.props.r),symbolizer:poly('#ffffff',0,'#ffffff',.7)}]});
  PM.addTo(map);window.PMT=PM;
  let onT=0;map.on('layeradd layerremove',()=>{clearTimeout(onT);onT=setTimeout(()=>{const n=new Set();for(const nm in layers)if(map.hasLayer(layers[nm])&&AREAS[nm]&&AREAS[nm].file)n.add(AREAS[nm].file.replace(/\.json$/,''));if(n.size===ON.size&&[...n].every(x=>ON.has(x)))return;ON.clear();n.forEach(x=>ON.add(x));try{PM.rerenderTiles()}catch(_){}},250)});
  const nameOf=slug=>Object.keys(AREAS).find(n=>AREAS[n].file===slug+'.json');
