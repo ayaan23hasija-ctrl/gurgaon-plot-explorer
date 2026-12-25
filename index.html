@@ -103,6 +103,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
   </div>
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/protomaps-leaflet@5.1.0/dist/protomaps-leaflet.js"></script>
 <script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-polishedData.js"></script>
 <script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase2Data.js"></script>
 <script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase3Data.js"></script>
@@ -386,6 +387,23 @@ fetch('dlf_streets.json').then(r=>r.ok?r.json():{}).then(S=>{for(const nm in ARE
   setTimeout(()=>{try{fillSugg()}catch(e){}},0);$('area').innerHTML='<option value="__all">All areas</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('');
   const h=decodeURIComponent((location.hash||'').slice(1));const start=(AREAS[h]||h==='__all')?h:'__all';$('area').value=start;show(start);
 });
+/* 25 Dec: whole-city plots from one PMTiles file, drawn at every zoom; click loads that area's full data */
+try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=380;map.getPane('pmt').style.pointerEvents='none';
+ const ON=new Set();const PS=protomapsL,poly=(f,o,s,w)=>new PS.PolygonSymbolizer({fill:f,opacity:o,stroke:s,width:w});
+ const PM=PS.leafletLayer({url:'gurgaon.pmtiles',pane:'pmt',maxDataZoom:16,labelRules:[],paintRules:[
+  {dataLayer:'site',symbolizer:poly('#ffffff',0,'#ffffff',.6)},
+  {dataLayer:'apt',symbolizer:poly('#2f7bff',.12,'#2f7bff',1.2)},
+  {dataLayer:'plots',filter:(z,f)=>!ON.has(f.props.a),symbolizer:poly('#ffffff',0,'#ffffff',.7)}]});
+ PM.addTo(map);window.PMT=PM;
+ let onT=0;map.on('layeradd layerremove',()=>{clearTimeout(onT);onT=setTimeout(()=>{const n=new Set();for(const nm in layers)if(map.hasLayer(layers[nm])&&AREAS[nm]&&AREAS[nm].file)n.add(AREAS[nm].file.replace(/\.json$/,''));if(n.size===ON.size&&[...n].every(x=>ON.has(x)))return;ON.clear();n.forEach(x=>ON.add(x));try{PM.rerenderTiles()}catch(_){}},250)});
+ const nameOf=slug=>Object.keys(AREAS).find(n=>AREAS[n].file===slug+'.json');
+ const inRing=(pt,r)=>{let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const a=r[i],b=r[j];if(((a.lat>pt.lat)!==(b.lat>pt.lat))&&(pt.lng<(b.lng-a.lng)*(pt.lat-a.lat)/(b.lat-a.lat)+a.lng))c=!c}return c};
+ map.on('click',async e=>{try{if(map.getZoom()<14)return;const q=PM.queryTileFeaturesDebug(e.latlng.lng,e.latlng.lat,4);const slugs=new Set();for(const [,arr] of q)for(const x of arr)if(x.layerName==='plots'&&x.feature.props.a)slugs.add(x.feature.props.a);
+  for(const slug of slugs){const nm=nameOf(slug);if(!nm)continue;const lg=layers[nm];if(lg&&map.hasLayer(lg))continue;
+   await ensure(nm);layerFor(nm).addTo(map);AUTO.add(nm);try{applyKind()}catch(_){}
+   let hit=null;layers[nm].eachLayer(l=>{if(hit||!l._p||l._p.L!=='plots'||!l.getLatLngs)return;let r=l.getLatLngs();while(Array.isArray(r[0]))r=r[0];if(inRing(e.latlng,r))hit=l});
+   if(hit){hit.fire('click',{latlng:e.latlng});break}}}catch(err){console.warn('pmt click',err)}});
+}}catch(e){console.warn('pmtiles layer',e)}
 }
 </script>
 <script>
