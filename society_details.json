@@ -1,0 +1,24 @@
+{
+  "Kashish Manor One": {
+    "place": "Sector 111, Gurugram",
+    "status": "Part ready",
+    "developer": "Kashish Developers",
+    "developerLogo": "society/kashish-developers.png",
+    "price": "₹1.25 – 7.84 Cr",
+    "rate": "about ₹14,000 per sq ft",
+    "photo": "society/manor-one.jpg",
+    "photoNote": "Artist's impression",
+    "units": [
+      ["1 BHK", "895", "₹1.25 Cr"],
+      ["2 BHK", "1,455", "₹2.04 Cr"],
+      ["2 BHK", "1,715", "₹2.40 Cr"],
+      ["3 BHK", "2,325", "₹3.26 Cr"],
+      ["4 BHK", "5,450", "₹7.63 Cr"],
+      ["5 BHK villa", "5,600", "₹7.84 Cr"]
+    ],
+    "facts": [["14.84", "acres"], ["12", "towers"], ["15", "floors"], ["75%", "open area"]],
+    "note": "Towers A, B1, B2, C1 and C2 have an occupation certificate (Nov 2025). Ask for it on any other tower or villa.",
+    "brochure": "society/manor-one-brochure.pdf",
+    "source": "Sizes and prices from 99acres, 27 Dec 2026. Prices are indicative, before extra charges."
+  }
+}
