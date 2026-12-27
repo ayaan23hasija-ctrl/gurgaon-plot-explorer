@@ -11352,5 +11352,113 @@
   "layers": {},
   "commercial": 0,
   "source": "27 Dec: official DTCP sector plan (109 to 115), fitted to roads, border and drain"
+ },
+ {
+  "slug": "pace_city_1_brochure",
+  "name": "Pace City 1 (from RealBetter map)",
+  "status": "draft",
+  "layers": {},
+  "commercial": 0,
+  "plots": 150,
+  "red": 150,
+  "plots_hidden": false,
+  "source": "25 Dec rebuild: every plot from the brochure map (type and size from its legend), blocks fitted to the houses on the satellite photo; all red until checked",
+  "bbox": [
+   77.008547,
+   28.436864,
+   77.014214,
+   28.443241
+  ],
+  "hidden": true
+ },
+ {
+  "slug": "pace_city_2_brochure",
+  "name": "Pace City 2 (from RealBetter map)",
+  "status": "draft",
+  "layers": {},
+  "commercial": 0,
+  "plots": 871,
+  "red": 871,
+  "plots_hidden": false,
+  "source": "25 Dec rebuild: every plot from the brochure map (type and size from its legend), blocks fitted to the houses on the satellite photo; all red until checked",
+  "bbox": [
+   76.98934,
+   28.427392,
+   77.003054,
+   28.43956
+  ],
+  "hidden": true
+ },
+ {
+  "slug": "vipul_world_brochure",
+  "name": "Vipul World (from RealBetter map)",
+  "status": "draft",
+  "layers": {},
+  "commercial": 0,
+  "plots": 748,
+  "red": 748,
+  "plots_hidden": false,
+  "source": "25 Dec rebuild: every plot from the brochure map (type and size from its legend), blocks fitted to the houses on the satellite photo; all red until checked",
+  "bbox": [
+   77.037295,
+   28.407947,
+   77.041107,
+   28.413783
+  ],
+  "hidden": true
+ },
+ {
+  "slug": "sector_12a_brochure",
+  "name": "Sector 12A (from RealBetter map)",
+  "status": "draft",
+  "layers": {},
+  "commercial": 0,
+  "plots": 809,
+  "red": 809,
+  "plots_hidden": false,
+  "source": "25 Dec rebuild: every plot from the brochure map (type and size from its legend), blocks fitted to the houses on the satellite photo; all red until checked",
+  "bbox": [
+   77.02662,
+   28.468364,
+   77.032482,
+   28.473572
+  ],
+  "hidden": true
+ },
+ {
+  "slug": "sector_47_brochure",
+  "name": "Sector 47 (from RealBetter map)",
+  "status": "draft",
+  "layers": {},
+  "commercial": 0,
+  "plots": 741,
+  "red": 741,
+  "plots_hidden": false,
+  "source": "25 Dec rebuild: every plot from the brochure map (type and size from its legend), blocks fitted to the houses on the satellite photo; all red until checked",
+  "bbox": [
+   77.044878,
+   28.425054,
+   77.050817,
+   28.432159
+  ],
+  "hidden": true
+ },
+ {
+  "slug": "udyog_vihar_brochure",
+  "name": "Udyog Vihar (from RealBetter map)",
+  "status": "draft",
+  "layers": {},
+  "commercial": 0,
+  "plots": 1092,
+  "red": 1092,
+  "plots_hidden": false,
+  "source": "25 Dec rebuild: every plot from the brochure map (type and size from its legend), blocks fitted to the houses on the satellite photo; all red until checked",
+  "bbox": [
+   77.076555,
+   28.491335,
+   77.084357,
+   28.502725
+  ],
+  "hidden": true
  }
 ]
