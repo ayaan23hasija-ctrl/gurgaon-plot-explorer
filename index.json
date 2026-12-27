@@ -7194,7 +7194,9 @@
   "layers": {
    "outline": 1
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by Sector 111 projects; file kept"
  },
  {
   "slug": "outlines_sector_112",
@@ -11515,5 +11517,21 @@
   "layers": {},
   "commercial": 0,
   "source": "27 Dec: official DTCP sector plan (109 to 115), fitted to roads"
+ },
+ {
+  "slug": "sector_111",
+  "name": "Sector 111",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   77.0254549,
+   28.5153249,
+   77.0415863,
+   28.5279444
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP licence map and HRERA plans"
  }
 ]
