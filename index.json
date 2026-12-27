@@ -919,7 +919,8 @@
    77.109209,
    28.453546
   ],
-  "status": "draft"
+  "status": "draft",
+  "hidden": true
  },
  {
   "slug": "p1_hsvp_sector_3_part_layout_cum_dem_plan_o",
