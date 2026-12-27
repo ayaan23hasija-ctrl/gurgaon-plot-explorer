@@ -7245,7 +7245,9 @@
   "layers": {
    "outline": 1
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by the official Sector 114 plan; file kept"
  },
  {
   "slug": "outlines_sector_m3",
@@ -11117,10 +11119,10 @@
   "plots": 0,
   "red": 0,
   "bbox": [
-   77.001415,
-   28.530027,
-   77.012142,
-   28.542221
+   77.000859,
+   28.529197,
+   77.01169,
+   28.541372
   ],
   "status": "empty",
   "layers": {},
@@ -11334,5 +11336,21 @@
   "layers": {
    "roads": 103
   }
+ },
+ {
+  "slug": "sector_114",
+  "name": "Sector 114",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   77.005394,
+   28.52605,
+   77.019498,
+   28.540672
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: official DTCP sector plan (109 to 115), fitted to roads, border and drain"
  }
 ]

@@ -36,5 +36,108 @@
   ],
   "projects": [],
   "src": "From the DTCP sector plan for Sectors 109 to 115. Position on the map is approximate."
+ },
+ "Sector 114": {
+  "place": "Dwarka Expressway, near Bajghera and the Delhi border",
+  "tag": "Commercial",
+  "acres": 242.94,
+  "use": [
+   [
+    "Commercial",
+    "232.1 acres",
+    ""
+   ],
+   [
+    "60 m road",
+    "10.8 acres",
+    ""
+   ],
+   [
+    "Power substation",
+    "3 acres",
+    "Included in the commercial area."
+   ]
+  ],
+  "roads": [
+   [
+    "Main road",
+    "75 m"
+   ],
+   [
+    "Sector roads",
+    "60 m"
+   ],
+   [
+    "Inside the sector",
+    "24 m"
+   ],
+   [
+    "Existing road",
+    "30 m"
+   ],
+   [
+    "Service road",
+    "12 m"
+   ]
+  ],
+  "groups": [
+   [
+    "Completion papers on HRERA",
+    [
+     [
+      "Emaar Business District 114",
+      "SCO, 6.4 acres"
+     ],
+     [
+      "Emaar EBD 114 Nxt",
+      "SCO, 11.4 acres"
+     ],
+     [
+      "Grand Central 114 (Spaze)",
+      "SCO, 12.3 acres"
+     ],
+     [
+      "Reach Buzz 114",
+      "SCO, 5.1 acres"
+     ],
+     [
+      "M3M 114 Market",
+      "SCO, 3.8 acres"
+     ],
+     [
+      "Paras Arcade 114",
+      "SCO, 3.3 acres"
+     ],
+     [
+      "M3M Xpressway 114",
+      "SCO, 2.5 acres"
+     ],
+     [
+      "114 Avenue (VSR)",
+      "Shops, offices"
+     ],
+     [
+      "Nimai Place",
+      "Shops, studios"
+     ]
+    ]
+   ],
+   [
+    "Registered, no completion papers yet",
+    [
+     [
+      "Aarize The Tessoro",
+      "till Feb 2029"
+     ],
+     [
+      "Emaar EBD Next 114",
+      "till Dec 2029"
+     ]
+    ]
+   ]
+  ],
+  "projects": [],
+  "n": 11,
+  "src": "Plan: DTCP. Projects: HRERA Gurugram register, checked 27 Dec 2026. Completion papers can cover only part of a project. Position on the map is approximate."
  }
 }
