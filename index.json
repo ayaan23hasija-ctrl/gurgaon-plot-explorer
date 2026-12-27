@@ -11613,5 +11613,21 @@
   "layers": {},
   "commercial": 0,
   "source": "27 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_106",
+  "name": "Sector 106",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9855399,
+   28.4931173,
+   77.0076174,
+   28.5139322
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence map and HRERA"
  }
 ]
