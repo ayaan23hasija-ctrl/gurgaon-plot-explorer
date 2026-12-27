@@ -7165,7 +7165,7 @@
  },
  {
   "slug": "outlines_sector_110",
-  "name": "Sector 110 (outlines, draft)",
+  "name": "Saraswati Kunj (outlines, draft)",
   "plots": 0,
   "red": 0,
   "bbox": [
@@ -7786,7 +7786,9 @@
   "layers": {
    "apartments": 1
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by Sector 110 projects; file kept"
  },
  {
   "slug": "gmda_outlines_sector_110a",
@@ -7803,7 +7805,9 @@
   "layers": {
    "sites": 2
   },
-  "commercial": 2
+  "commercial": 2,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by Sector 110A projects; file kept"
  },
  {
   "slug": "gmda_outlines_sector_111",
@@ -11534,5 +11538,37 @@
   "layers": {},
   "commercial": 0,
   "source": "27 Dec: DTCP licence map and HRERA plans"
+ },
+ {
+  "slug": "sector_110",
+  "name": "Sector 110",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   77.008697,
+   28.4942135,
+   77.0266068,
+   28.5175965
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_110a",
+  "name": "Sector 110A",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   77.0238332,
+   28.5083849,
+   77.0321413,
+   28.5199887
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence map and HRERA"
  }
 ]
