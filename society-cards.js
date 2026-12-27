@@ -42,7 +42,7 @@ body.soc-hover .leaflet-tooltip{display:none}
   el.setAttribute('role', 'dialog');
   const h = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   let data = window.SOC_DATA || {}, cur = null, pinned = false, timer;
-  if (!window.SOC_DATA) fetch('society_details.json').then(r => r.ok ? r.json() : {}).then(d => data = d).catch(() => {});
+  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json').then(r => r.ok ? r.json() : {}).then(d => { data = d; }).catch(() => {});
 
   function html(n, d) {
     return `<div class="ph"${d.photo ? ` style="background-image:url('${h(d.photo)}')"` : ''}>${d.photoNote ? `<small>${h(d.photoNote)}</small>` : ''}<button class="x" type="button" aria-label="Close">&times;</button><div class="nm"><b>${h(n)}</b><span>${h(d.place)}</span></div></div>
@@ -72,6 +72,15 @@ ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
   el.addEventListener('mouseleave', leave);
   document.addEventListener('keydown', e => e.key === 'Escape' && close());
 
+  function open(name) {   // keep the card open on the right, out of the way of the side panel
+    if (!data[name]) return false;
+    if (cur && cur !== name) close();
+    show(name, innerWidth, 12); pinned = true; el.classList.add('pin');
+    el.style.left = Math.max(10, innerWidth - el.offsetWidth - 16) + 'px'; el.style.top = '12px';
+    return true;
+  }
+  const has = async name => { await ready; return !!data[name]; };
+
   function attach(layer, name) {
     layer.on('mouseover', e => {
       if (!data[name]) return;
@@ -82,10 +91,9 @@ ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
     layer.on('click', e => {
       if (!data[name]) return;
       L.DomEvent.stopPropagation(e);
-      show(name, innerWidth, 12); pinned = true; el.classList.add('pin');
-      el.style.left = Math.max(10, innerWidth - el.offsetWidth - 16) + 'px'; el.style.top = '12px';   // out of the way of the side panel
+      open(name);
     });
     return layer;
   }
-  return {attach, close};
+  return {attach, close, open, has};
 })();
