@@ -7168,7 +7168,8 @@
   "commercial": 0,
   "source": "Rough fill 10 Dec (OSM streets, no plan) - all red, not checked",
   "plots_hidden": true,
-  "hidden_note": "14 Dec: plots hidden (rough/unchecked), outline only until rebuilt from plan and checked"
+  "hidden_note": "27 Dec: replaced by Sector 108 projects; file kept",
+  "hidden": true
  },
  {
   "slug": "outlines_sector_110",
@@ -11642,6 +11643,22 @@
    28.4965682,
    76.9853507,
    28.5161768
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_108",
+  "name": "Sector 108",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9719114,
+   28.5076867,
+   76.9991608,
+   28.5203992
   ],
   "status": "empty",
   "layers": {},
