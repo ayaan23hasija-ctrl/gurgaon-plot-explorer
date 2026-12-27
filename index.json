@@ -3839,7 +3839,9 @@
    "apartments": 4,
    "sites": 7
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_fill_sector_106",
@@ -3894,7 +3896,9 @@
   "layers": {
    "sites": 2
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_fill_sector_82",
@@ -7731,7 +7735,9 @@
    "sites": 6,
    "apartments": 1
   },
-  "commercial": 6
+  "commercial": 6,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_outlines_sector_103",
@@ -11699,6 +11705,38 @@
    28.4675773,
    77.007732,
    28.4927061
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_102",
+  "name": "Sector 102",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.961106,
+   28.4680164,
+   76.9804662,
+   28.4856065
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_102a",
+  "name": "Sector 102A",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9695535,
+   28.4761998,
+   76.9850052,
+   28.4910049
   ],
   "status": "empty",
   "layers": {},
