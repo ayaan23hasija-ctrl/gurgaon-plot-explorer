@@ -231,7 +231,7 @@ async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown
 let BND=null,bndLayer=null;
 async function drawBoundary(sel){try{if(bndLayer){map.removeLayer(bndLayer);bndLayer=null}if(sel==='__all')return;
   if(!BND)BND=await fetch('boundaries.json').then(r=>r.ok?r.json():{}).catch(()=>({}));const g=BND[sel];if(!g)return;
-  bndLayer=L.geoJSON({type:'Feature',geometry:g,properties:{}},AREAS[sel]&&AREAS[sel].empty?{style:()=>({color:'#ffffff',weight:3,opacity:1,fill:false}),interactive:false,attribution:'Sector outline &copy; OpenStreetMap contributors'}:{style:()=>({color:'#ff9f1a',weight:2.5,dashArray:'8 6',fill:false}),interactive:false}).addTo(map)}catch(e){}}
+  bndLayer=L.geoJSON({type:'Feature',geometry:g,properties:{}},AREAS[sel]&&AREAS[sel].empty?{style:()=>({color:'#ffffff',weight:3,opacity:1,fill:true,fillColor:'#ffd84d',fillOpacity:.18}),interactive:false,attribution:'Sector outline &copy; OpenStreetMap contributors'}:{style:()=>({color:'#ff9f1a',weight:2.5,dashArray:'8 6',fill:false}),interactive:false}).addTo(map)}catch(e){}}
 function plotSearch(){const v=$('q').value.trim().toLowerCase();if(!v)return;const k=v.replace(/[^a-z0-9]/g,'');let hit=null;
   for(const nm of shown){layers[nm].eachLayer(l=>{if(hit)return;const n=String(l._p.n).toLowerCase();if(n===v||n.replace(/[^a-z0-9]/g,'')===k)hit=l})}
   if(!hit){busy('No plot '+v+' in this area');setTimeout(()=>busy(''),1800);return}
