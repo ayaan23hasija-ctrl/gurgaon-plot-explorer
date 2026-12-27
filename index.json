@@ -7146,7 +7146,9 @@
   "layers": {
    "outline": 3
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by Sector 107 projects; file kept"
  },
  {
   "slug": "outlines_sector_108",
@@ -11624,6 +11626,22 @@
    28.4931173,
    77.0076174,
    28.5139322
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_107",
+  "name": "Sector 107",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9587622,
+   28.4965682,
+   76.9853507,
+   28.5161768
   ],
   "status": "empty",
   "layers": {},
