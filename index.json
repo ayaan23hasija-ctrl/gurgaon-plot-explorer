@@ -7124,7 +7124,8 @@
   "commercial": 0,
   "source": "Rough fill 10 Dec (OSM streets, no plan) - all red, not checked",
   "plots_hidden": true,
-  "hidden_note": "14 Dec: plots hidden (rough/unchecked), outline only until rebuilt from plan and checked"
+  "hidden_note": "27 Dec: replaced by Sector 105 projects; file kept",
+  "hidden": true
  },
  {
   "slug": "outlines_sector_107",
@@ -7769,7 +7770,9 @@
   "layers": {
    "apartments": 1
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by Sector 105 projects; file kept"
  },
  {
   "slug": "gmda_outlines_sector_110",
@@ -11581,6 +11584,22 @@
    28.5017677,
    77.0177103,
    28.5177064
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_105",
+  "name": "Sector 105",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   77.0002796,
+   28.4862189,
+   77.0144934,
+   28.5005604
   ],
   "status": "empty",
   "layers": {},
