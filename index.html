@@ -210,7 +210,7 @@ function sizeVals(){const u=U[$('unit').value];const a=$('rmin').value,b=$('rmax
 const sizeAll=()=>$('rmin').value===''&&$('rmax').value==='';
 function sizeLabel(){const u=U[$('unit').value];const un=UN[$('unit').value];$('szlbl').textContent=sizeAll()?'All sizes · up to '+fmt(maxA*u)+' '+un:'Showing '+($('rmin').value||0)+' – '+($('rmax').value||'any')+' '+un}
 function passes(p){const t=$('ptype').value;if(t&&p.t!==t)return false;const [lo,hi]=sizeVals();if(!sizeAll()){if(!p.a||p.a<lo||p.a>hi)return false}return true}
-let tmr=0;function refresh(){clearTimeout(tmr);tmr=setTimeout(()=>{let n=0;for(const nm of shown){layers[nm].eachLayer(l=>{if(l._p&&l._p.L==='plots'&&passes(l._p))n++})}try{applyKind()}catch(e){}$('cnt').textContent=fmt(n)+' plot outlines';sizeLabel()},60)}
+let tmr=0;function refresh(){clearTimeout(tmr);tmr=setTimeout(()=>{let n=0;for(const nm of shown){layers[nm].eachLayer(l=>{if(l._p&&l._p.L==='plots'&&passes(l._p))n++})}try{applyKind()}catch(e){}$('cnt').textContent=(shown.length===1&&AREAS[shown[0]].empty)?'Nothing here yet':fmt(n)+' plot outlines';sizeLabel()},60)}
 async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown=[];if(sel!=='__all'){for(const nm of Object.keys(layers))if(nm!==sel&&map.hasLayer(layers[nm]))map.removeLayer(layers[nm]);AUTO.clear()}
   const names=sel==='__all'?Object.keys(AREAS):[sel];let i=0;
   if(sel==='__all'){ // 9 Dec: fast open - fetch in parallel, nearest to the view first, draw each as it arrives
@@ -224,14 +224,14 @@ async function show(sel){for(const nm of shown)map.removeLayer(layers[nm]);shown
   } else {
   for(const nm of names){i++;await ensure(nm);layerFor(nm).addTo(map);shown.push(nm)}busy('');}
   maxA=1;for(const nm of shown)for(const f of AREAS[nm].feats)if(f.p.a>maxA&&f.p.a<20000)maxA=f.p.a;
-  if(sel!=='__all'){const b=L.latLngBounds([]);for(const nm of shown)layers[nm].eachLayer(l=>b.extend(l.getBounds()));if(b.isValid())map.fitBounds(b,{padding:[20,20]})}
+  if(sel!=='__all'){const b=L.latLngBounds([]);for(const nm of shown)layers[nm].eachLayer(l=>b.extend(l.getBounds()));if(!b.isValid()&&bbOf(sel)){const q=bbOf(sel);b.extend([[q[1],q[0]],[q[3],q[2]]])}if(b.isValid())map.fitBounds(b,{padding:[20,20]})}
   refresh();highlight(sel==='__all'?[]:[sel]);try{history.replaceState(null,'','#'+encodeURIComponent(sel))}catch(e){}
   drawBoundary(sel)}
 // ID 67: exact area boundary (GMDA licence parcels) for the selected area; nothing when the area has none
 let BND=null,bndLayer=null;
 async function drawBoundary(sel){try{if(bndLayer){map.removeLayer(bndLayer);bndLayer=null}if(sel==='__all')return;
   if(!BND)BND=await fetch('boundaries.json').then(r=>r.ok?r.json():{}).catch(()=>({}));const g=BND[sel];if(!g)return;
-  bndLayer=L.geoJSON({type:'Feature',geometry:g,properties:{}},{style:()=>({color:'#ff9f1a',weight:2.5,dashArray:'8 6',fill:false}),interactive:false}).addTo(map)}catch(e){}}
+  bndLayer=L.geoJSON({type:'Feature',geometry:g,properties:{}},AREAS[sel]&&AREAS[sel].empty?{style:()=>({color:'#ffffff',weight:3,opacity:1,fill:false}),interactive:false,attribution:'Sector outline &copy; OpenStreetMap contributors'}:{style:()=>({color:'#ff9f1a',weight:2.5,dashArray:'8 6',fill:false}),interactive:false}).addTo(map)}catch(e){}}
 function plotSearch(){const v=$('q').value.trim().toLowerCase();if(!v)return;const k=v.replace(/[^a-z0-9]/g,'');let hit=null;
   for(const nm of shown){layers[nm].eachLayer(l=>{if(hit)return;const n=String(l._p.n).toLowerCase();if(n===v||n.replace(/[^a-z0-9]/g,'')===k)hit=l})}
   if(!hit){busy('No plot '+v+' in this area');setTimeout(()=>busy(''),1800);return}
@@ -376,7 +376,7 @@ window.render=function(){const ms=[...document.querySelectorAll('.panel-body sel
 
 /* PC ID 81: DLF street + house_no (A-29/20) keyed by plot_id */
 fetch('dlf_streets.json').then(r=>r.ok?r.json():{}).then(S=>{for(const nm in AREAS)for(const f of AREAS[nm].feats){const s=f.p.pid&&S[f.p.pid];if(s){f.p.str=s[0];f.p.hn2=s[1];if(f.p.n===''||f.p.n==null)f.p.n=s[1];if(s[2])f.p.ns=s[2]}}}).catch(()=>{}).then(()=>fetch('hide_plots.json').then(r=>r.ok?r.json():{}).then(h=>{window.__HP=h}).catch(()=>{})).then(()=>fetch('index.json')).then(r=>r.json()).then(ix=>{
-  const HP=window.__HP||{};for(const c of ix){if(SKIP.has(c.slug)||c.extra||c.hidden)continue;const nm=CLEAN(c.name);if(AREAS[nm])continue;AREAS[nm]={feats:[],file:c.slug+'.json',bbox:c.bbox,np:!!c.plots_hidden||c.status==='draft'||c.status==='gmda_draft',hp:new Set(HP[c.slug]||[])}}
+  const HP=window.__HP||{};for(const c of ix){if(SKIP.has(c.slug)||c.extra||c.hidden)continue;const nm=CLEAN(c.name);if(AREAS[nm])continue;AREAS[nm]={feats:[],file:c.slug+'.json',bbox:c.bbox,empty:c.status==='empty',np:!!c.plots_hidden||c.status==='draft'||c.status==='gmda_draft',hp:new Set(HP[c.slug]||[])}}
   /* PC ID 72/73: extra layer files (roads, sites, apartments) for areas whose plots come from elsewhere */
   for(const c of ix){if(!c.extra)continue;const nm=CLEAN(c.name);const A=AREAS[nm]||(AREAS[nm]={feats:[],bbox:c.bbox});(A.xf=A.xf||[]).push(c.slug+'.json')}
 }).catch(()=>{}).finally(()=>{
@@ -410,7 +410,7 @@ try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=
 /* 6 Dec: sector outlines + village abadis from the Gurgaon-Manesar DDP 2031 drawing (approximate, about 100-150 m) */
 (function(){try{map.createPane('ddp');map.getPane('ddp').style.zIndex=390;
 const SEC=L.layerGroup(),VIL=L.layerGroup();const st={checked:'checked',unchecked:'placed, not checked',draft:'draft','apartments only':'apartments only','not started':'not on the map yet'};
-fetch('ddp_sectors.json').then(r=>r.json()).then(g=>{L.geoJSON(g,{pane:'ddp',style:()=>({color:'#ffffff',weight:1.3,opacity:.75,dashArray:'6 5',fill:false}),onEachFeature:(f,l)=>{const p=f.properties;l.bindTooltip('Sector '+p.s+(p.n?' &middot; '+p.n.toLocaleString('en-IN')+' plots':'')+' &middot; '+(st[p.st]||p.st)+'<br><small>Outline from DDP 2031, approximate</small>',{sticky:true})}}).addTo(SEC)}).catch(()=>{});
+fetch('ddp_sectors.json').then(r=>r.json()).then(g=>{L.geoJSON(g,{pane:'ddp',style:()=>({color:'#ffffff',weight:1.3,opacity:.75,dashArray:'6 5',fill:false}),onEachFeature:(f,l)=>{const p=f.properties;l.bindTooltip('Sector '+p.s+(p.n?' &middot; '+p.n.toLocaleString('en-IN')+' plots':'')+' &middot; '+(st[p.st]||p.st)+'<br><small>Outline from '+(p.src||'DDP 2031')+', approximate</small>',{sticky:true})}}).addTo(SEC)}).catch(()=>{});
 fetch('ddp_villages.json').then(r=>r.json()).then(g=>{g.features=g.features.filter(f=>f.geometry.type!=='Point');L.geoJSON(g,{pane:'ddp',style:()=>({color:'#e8c07a',weight:1.4,opacity:.9,dashArray:'3 3',fill:true,fillOpacity:.04}),onEachFeature:(f,l)=>l.bindTooltip('Village: '+f.properties.v+'<br><small>Abadi from DDP 2031, approximate</small>',{sticky:true})}).addTo(VIL)}).catch(()=>{});
 
 document.getElementById('ddpsec').onchange=e=>e.target.checked?SEC.addTo(map):map.removeLayer(SEC);
