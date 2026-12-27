@@ -1,0 +1,40 @@
+{
+ "Sector 115": {
+  "place": "Dwarka Expressway, near Bajghera and the Delhi border",
+  "tag": "Public / semi-public",
+  "acres": 170.14,
+  "use": [
+   [
+    "Institutional",
+    "81.6 acres",
+    "To be developed by the government. Includes an 8 acre hospital site."
+   ],
+   [
+    "Commercial",
+    "81.6 acres",
+    ""
+   ],
+   [
+    "Najafgarh drain",
+    "7 acres",
+    ""
+   ]
+  ],
+  "roads": [
+   [
+    "Main road",
+    "75 m"
+   ],
+   [
+    "Inside the sector",
+    "24 m"
+   ],
+   [
+    "Service road",
+    "12 m"
+   ]
+  ],
+  "projects": [],
+  "src": "From the DTCP sector plan for Sectors 109 to 115. Position on the map is approximate."
+ }
+}
