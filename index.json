@@ -11742,5 +11742,37 @@
   "layers": {},
   "commercial": 0,
   "source": "27 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_100",
+  "name": "Sector 100",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9643934,
+   28.4546238,
+   76.9791008,
+   28.4670868
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence list and HRERA"
+ },
+ {
+  "slug": "sector_101",
+  "name": "Sector 101",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9724844,
+   28.4626428,
+   76.9878912,
+   28.4751935
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence list and HRERA"
  }
 ]
