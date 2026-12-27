@@ -3856,7 +3856,9 @@
   "layers": {
    "sites": 6
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: user - clean up; draft government shapes not lined up; file kept"
  },
  {
   "slug": "gmda_fill_sector_109",
@@ -3873,7 +3875,9 @@
   "layers": {
    "sites": 6
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: user - clean up; draft government shapes not lined up; file kept"
  },
  {
   "slug": "gmda_fill_sector_102a",
@@ -7179,7 +7183,9 @@
   "layers": {
    "outline": 1
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: user - clean up; draft government shapes not lined up; file kept"
  },
  {
   "slug": "outlines_sector_111",
@@ -7827,7 +7833,9 @@
   "layers": {
    "apartments": 1
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: user - clean up; draft government shapes not lined up; file kept"
  },
  {
   "slug": "gmda_outlines_sector_m1a",
