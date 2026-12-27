@@ -780,7 +780,7 @@
  },
  {
   "slug": "p1_licence_95_of_2011_s99",
-  "name": "Sector 99 (Lic 95/2011)",
+  "name": "Uppal G99",
   "plots": 772,
   "red": 747,
   "bbox": [
@@ -2449,7 +2449,7 @@
  },
  {
   "slug": "sector_99_lic_95_2011_roads_osm",
-  "name": "Sector 99 (Lic 95/2011)",
+  "name": "Uppal G99",
   "plots": 0,
   "red": 0,
   "bbox": [
@@ -3821,7 +3821,9 @@
   "layers": {
    "sites": 8
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_fill_sector_102",
@@ -7700,7 +7702,9 @@
    "apartments": 4,
    "sites": 1
   },
-  "commercial": 1
+  "commercial": 1,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_outlines_sector_99a",
@@ -7717,7 +7721,9 @@
   "layers": {
    "apartments": 1
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_outlines_sector_102",
@@ -11774,5 +11780,37 @@
   "layers": {},
   "commercial": 0,
   "source": "27 Dec: DTCP sector plan, licence list and HRERA"
+ },
+ {
+  "slug": "sector_99",
+  "name": "Sector 99",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9539241,
+   28.4531068,
+   76.9710643,
+   28.4703939
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_99a",
+  "name": "Sector 99A",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9463839,
+   28.4453455,
+   76.9604551,
+   28.4641285
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan, licence map and HRERA"
  }
 ]
