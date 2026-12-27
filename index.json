@@ -713,7 +713,7 @@
  },
  {
   "slug": "p1_licence_199_of_2008_s106_s109",
-  "name": "Sectors 106 & 109 (Lic 199/2008)",
+  "name": "Sobha International City (Lic 199/2008)",
   "plots": 841,
   "red": 779,
   "bbox": [
@@ -2381,7 +2381,7 @@
  },
  {
   "slug": "sectors_106_109_lic_199_2008_roads_osm",
-  "name": "Sectors 106 & 109 (Lic 199/2008)",
+  "name": "Sobha International City (Lic 199/2008) (part)",
   "plots": 0,
   "red": 0,
   "bbox": [
@@ -11565,6 +11565,22 @@
    28.5083849,
    77.0321413,
    28.5199887
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_109",
+  "name": "Sector 109",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9957464,
+   28.5017677,
+   77.0177103,
+   28.5177064
   ],
   "status": "empty",
   "layers": {},
