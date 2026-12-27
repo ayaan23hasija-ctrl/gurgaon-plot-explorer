@@ -7091,7 +7091,9 @@
   "layers": {
    "outline": 8
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by Sector 103 projects; file kept"
  },
  {
   "slug": "outlines_sector_104",
@@ -7745,7 +7747,9 @@
    "apartments": 1,
    "sites": 2
   },
-  "commercial": 2
+  "commercial": 2,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by Sector 103 projects; file kept"
  },
  {
   "slug": "gmda_outlines_sector_104",
@@ -11659,6 +11663,22 @@
    28.5076867,
    76.9991608,
    28.5203992
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_103",
+  "name": "Sector 103",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9722349,
+   28.4803565,
+   76.9985408,
+   28.5072809
   ],
   "status": "empty",
   "layers": {},
