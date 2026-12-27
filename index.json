@@ -7211,7 +7211,9 @@
   "layers": {
    "outline": 5
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "27 Dec: replaced by the official Sector 112 plan; file kept"
  },
  {
   "slug": "outlines_sector_113",
@@ -11492,6 +11494,22 @@
    28.5203607,
    77.033425,
    28.5362265
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "27 Dec: official DTCP sector plan (109 to 115), fitted to roads"
+ },
+ {
+  "slug": "sector_112",
+  "name": "Sector 112",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   77.01088,
+   28.5131375,
+   77.0231692,
+   28.5342419
   ],
   "status": "empty",
   "layers": {},
