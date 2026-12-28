@@ -11848,5 +11848,37 @@
   "layers": {},
   "commercial": 0,
   "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "sector_89a",
+  "name": "Sector 89A",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9344133,
+   28.4246781,
+   76.9491946,
+   28.4381173
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "sector_89b",
+  "name": "Sector 89B",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.934158,
+   28.4355991,
+   76.9471803,
+   28.444404
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
  }
 ]

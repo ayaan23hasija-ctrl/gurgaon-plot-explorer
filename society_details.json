@@ -1730,6 +1730,117 @@
   ],
   "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
  },
+ "ATS Marigold": {
+  "place": "Sector 89A, Gurugram",
+  "status": "Ready to move",
+  "developer": "ATS Real Estate Builders",
+  "dev": "ats",
+  "price": "₹2.27 – 3.44 Cr",
+  "rate": "about ₹13,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.943186,28.436440,76.948385,28.438171&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,750",
+    "₹2.27 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,150",
+    "₹2.79 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,650",
+    "₹3.44 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "11.13",
+    "acres"
+   ],
+   [
+    "428",
+    "homes"
+   ],
+   [
+    "6",
+    "towers"
+   ],
+   [
+    "23",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 17 Jul 2025 for Tower 6. That certificate covers only Tower 6, which has 48 homes. No certificate for the other five towers was found in the online records, so ask for it before a deal.",
+  "links": [
+   [
+    "Occupation certificate, Tower 6",
+    "https://tcpharyana.gov.in/documents/WEBSITEDOC/License/BR4DOC/20250725_6757_LIC%2087%20OF%202013.pdf"
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/ef6ad95eafMTExNTA="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Vatika Seven Elements": {
+  "place": "Sector 89A, Gurugram",
+  "status": "Part ready",
+  "developer": "Vatika Seven Elements, earlier Strong Infrabuild",
+  "dev": "vatika",
+  "price": "₹2.02 – 3.13 Cr",
+  "rate": "about ₹12,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.936996,28.426458,76.944738,28.429036&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,620",
+    "₹2.02 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,920",
+    "₹2.40 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,090",
+    "₹2.61 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,505",
+    "₹3.13 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "14.3",
+    "acres"
+   ],
+   [
+    "589",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificate 31 Aug 2026 for Towers A2 to A4 and Blocks B1 to B4. The certificate covers 356 homes and 114 EWS homes. Ask which tower or block a flat is in. Many portals still show the project as under construction.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/MjM5OQ=="
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/2304426f8fMTExMjk="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
  "Godrej Oasis": {
   "place": "Sector 88A, Gurugram",
   "status": "Ready to move",
