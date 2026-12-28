@@ -551,7 +551,9 @@
    76.961994,
    28.400925
   ],
-  "status": "unchecked"
+  "status": "unchecked",
+  "hidden": true,
+  "hidden_note": "28 Dec: rough draft replaced by vatika_india_next (approved layout); file kept"
  },
  {
   "slug": "vatika_4",
@@ -564,7 +566,9 @@
    76.96465,
    28.394362
   ],
-  "status": "unchecked"
+  "status": "unchecked",
+  "hidden": true,
+  "hidden_note": "28 Dec: rough draft replaced by vatika_india_next (approved layout); file kept"
  },
  {
   "slug": "sector_17_checked",
@@ -1130,7 +1134,9 @@
    28.387521,
    76.971854,
    28.400912
-  ]
+  ],
+  "hidden": true,
+  "hidden_note": "28 Dec: rough draft replaced by vatika_india_next (approved layout); file kept"
  },
  {
   "slug": "p1_licence_1_9_of_1997_s52_likely_ardee_cit",
@@ -2262,7 +2268,7 @@
  },
  {
   "slug": "vatika_2_roads_osm",
-  "name": "Vatika 2",
+  "name": "Vatika India Next",
   "plots": 0,
   "red": 0,
   "bbox": [
@@ -2279,7 +2285,7 @@
  },
  {
   "slug": "vatika_4_roads_osm",
-  "name": "Vatika 4",
+  "name": "Vatika India Next",
   "plots": 0,
   "red": 0,
   "bbox": [
@@ -2891,7 +2897,7 @@
  },
  {
   "slug": "sectors_81_85_lic_113_2008_near_vatika_roads_osm",
-  "name": "Sectors 81-85 (Lic 113/2008, near Vatika)",
+  "name": "Vatika India Next",
   "plots": 0,
   "red": 0,
   "bbox": [
@@ -3116,7 +3122,9 @@
   "status": "unchecked",
   "layers": {
    "roads": 26
-  }
+  },
+  "hidden": true,
+  "hidden_note": "28 Dec: rough draft replaced by vatika_india_next (approved layout); file kept"
  },
  {
   "slug": "vatika_3",
@@ -3132,7 +3140,9 @@
   "status": "unchecked",
   "layers": {
    "roads": 12
-  }
+  },
+  "hidden": true,
+  "hidden_note": "28 Dec: rough draft replaced by vatika_india_next (approved layout); file kept"
  },
  {
   "slug": "sector_29",
@@ -3919,7 +3929,8 @@
   "layers": {
    "sites": 15
   },
-  "commercial": 0
+  "commercial": 0,
+  "pmhide": true
  },
  {
   "slug": "gmda_fill_sector_81",
@@ -3936,7 +3947,8 @@
   "layers": {
    "sites": 3
   },
-  "commercial": 0
+  "commercial": 0,
+  "pmhide": true
  },
  {
   "slug": "gmda_fill_sector_85",
@@ -3973,7 +3985,8 @@
    "apartments": 1,
    "sites": 6
   },
-  "commercial": 0
+  "commercial": 0,
+  "pmhide": true
  },
  {
   "slug": "gmda_fill_sector_91",
@@ -4009,7 +4022,8 @@
    "apartments": 1,
    "sites": 5
   },
-  "commercial": 0
+  "commercial": 0,
+  "pmhide": true
  },
  {
   "slug": "gmda_fill_sector_92",
@@ -12010,5 +12024,18 @@
   "layers": {},
   "commercial": 0,
   "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "vatika_india_next",
+  "name": "Vatika India Next",
+  "plots": 2760,
+  "red": 2760,
+  "bbox": [
+   76.9505505,
+   28.3861333,
+   76.9756355,
+   28.4073013
+  ],
+  "status": "unchecked"
  }
 ]
