@@ -6134,5 +6134,280 @@
    ]
   ],
   "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "DLF New Town Heights II": {
+  "place": "Sector 86, Gurugram",
+  "status": "Lived in",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹1.69 – 4.51 Cr",
+  "rate": "about ₹11,000 to 14,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,535",
+    "₹1.69 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,845",
+    "₹2.03 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,230",
+    "₹2.45 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,530",
+    "₹2.78 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,090",
+    "₹4.33 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,220",
+    "₹4.51 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "DLF The Skycourt": {
+  "place": "Sector 86, Gurugram",
+  "status": "Lived in",
+  "developer": "DLF New Gurgaon Homes Developers",
+  "dev": "dlf",
+  "price": "₹2.30 – 2.34 Cr",
+  "rate": "about ₹12,100 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,900",
+    "₹2.30 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,931",
+    "₹2.34 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Microtek Greenburg": {
+  "place": "Sector 86, Gurugram",
+  "status": "Lived in",
+  "developer": "Microtek Infrastructures",
+  "dev": "micro",
+  "price": "₹2.22 – 4.51 Cr",
+  "rate": "about ₹15,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,480",
+    "₹2.22 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,895",
+    "₹2.84 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,285",
+    "₹3.43 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,005",
+    "₹4.51 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Ansal Heights 86": {
+  "place": "Sector 86, Gurugram",
+  "status": "Built",
+  "developer": "Ansal Housing",
+  "dev": "ansal",
+  "price": "₹1.23 – 2.91 Cr",
+  "rate": "about ₹9,000 to 9,100 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,360",
+    "₹1.23 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,690",
+    "₹1.53 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,895",
+    "₹1.71 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,780",
+    "₹2.52 Cr"
+   ],
+   [
+    "5 BHK",
+    "3,210",
+    "₹2.91 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Emaar Serenity Hills": {
+  "place": "Sector 86, Gurugram",
+  "status": "Under construction",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹2.89 – 4.76 Cr",
+  "rate": "about ₹17,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,700",
+    "₹2.89 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,800",
+    "₹4.76 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "L&T Realty Aravista": {
+  "place": "Sector 86, Gurugram",
+  "status": "New launch",
+  "developer": "L&T Realty, on International Green Scapes land",
+  "dev": "lnt",
+  "price": "₹4.23 – 6.87 Cr",
+  "rate": "about ₹17,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,490",
+    "₹4.23 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,040",
+    "₹6.87 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "GLS Avenue 86": {
+  "place": "Sector 86, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "GLS Infraprojects",
+  "dev": "gls",
+  "price": "₹52 – 78 lakh",
+  "rate": "about ₹9,900 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "529",
+    "₹52 lakh"
+   ],
+   [
+    "2 BHK",
+    "550",
+    "₹54 lakh"
+   ],
+   [
+    "3 BHK",
+    "783",
+    "₹78 lakh"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Pyramid Elite": {
+  "place": "Sector 86, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹72 – 74 lakh",
+  "rate": "about ₹10,700 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "673",
+    "₹72 lakh"
+   ],
+   [
+    "2 BHK",
+    "681",
+    "₹73 lakh"
+   ],
+   [
+    "2 BHK",
+    "691",
+    "₹74 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Pyramid Urban Homes II": {
+  "place": "Sector 86, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹45 – 72 lakh",
+  "rate": "about ₹11,700 to 11,800 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "382",
+    "₹45 lakh"
+   ],
+   [
+    "1 BHK",
+    "399",
+    "₹47 lakh"
+   ],
+   [
+    "2 BHK",
+    "601",
+    "₹71 lakh"
+   ],
+   [
+    "2 BHK",
+    "616",
+    "₹72 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Pyramid Urban Homes II Extension": {
+  "place": "Sector 86, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹81 – 84 lakh",
+  "rate": "about ₹11,300 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "720",
+    "₹81 lakh"
+   ],
+   [
+    "3 BHK",
+    "742",
+    "₹84 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
  }
 }
