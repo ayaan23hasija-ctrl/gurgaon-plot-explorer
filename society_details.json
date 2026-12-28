@@ -1737,7 +1737,7 @@
   "dev": "ats",
   "price": "₹2.27 – 3.44 Cr",
   "rate": "about ₹13,000 per sq ft",
-  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.943186,28.436440,76.948385,28.438171&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.943141,28.436439,76.948424,28.438198&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
   "photoNote": "Satellite photo",
   "units": [
    [

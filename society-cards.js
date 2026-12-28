@@ -54,7 +54,7 @@ body.soc-hover .leaflet-tooltip{display:none}
   const h = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const api = {};
   let data = window.SOC_DATA || {}, cur = null, pinned = false, timer;
-  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715e').then(r => r.ok ? r.json() : {}).then(d => { data = d; }).catch(() => {});
+  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715f').then(r => r.ok ? r.json() : {}).then(d => { data = d; }).catch(() => {});
 
   function html(n, d) {
     return `<div class="ph"${d.photo ? ` style="background-image:url('${h(d.photo)}')"` : ''}>${d.photoNote ? `<small>${h(d.photoNote)}</small>` : ''}<button class="x" type="button" aria-label="Close">&times;</button><div class="nm"><b>${h(n)}</b><span>${h(d.place)}</span></div></div>
