@@ -55,8 +55,8 @@ body.soc-hover .leaflet-tooltip{display:none}
   el.setAttribute('role', 'dialog');
   const h = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const api = {};
-  let raw = window.SOC_DATA || {}, data = {...raw}, cur = null, pinned = false, timer;
-  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715o').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
+  let raw = window.SOC_DATA || {}, data = {...raw}, cur = null, was = null, pinned = false, timer;
+  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715p').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
 
   const get = k => typeof data[k] === 'function' ? (data[k] = data[k]()) : data[k];
   // small satellite photo of the land with its outline, from the same photo tiles as the map
@@ -97,7 +97,7 @@ ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
     if (!el.classList.contains('on')) place(x, y);
     el.classList.add('on');
   }
-  function close() { clearTimeout(timer); if (cur && cur[0] === '@' && api.devLeave) api.devLeave(); pinned = false; cur = null; el.classList.remove('on', 'pin'); document.body.classList.remove('soc-pin'); }
+  function close() { clearTimeout(timer); if (cur && cur[0] === '@' && api.devLeave) api.devLeave(); pinned = false; cur = null; el.classList.remove('on', 'pin'); document.body.classList.remove('soc-pin'); const w = was; was = null; if (w && api.onClose) api.onClose(w); }
   function leave() { clearTimeout(timer); if (!pinned) timer = setTimeout(close, 280); }   // time to reach the card
   el.addEventListener('mouseenter', () => clearTimeout(timer));
   el.addEventListener('mouseleave', leave);
@@ -106,12 +106,13 @@ ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
   function open(name) {   // keep the card open on the right, out of the way of the side panel
     if (!data[name]) return false;
     if (cur && cur !== name) close();
-    show(name, innerWidth, 12); pinned = true; openedAt = Date.now(); el.classList.add('pin'); document.body.classList.add('soc-pin');
+    show(name, innerWidth, 12); pinned = true; openedAt = Date.now(); el.classList.add('pin'); document.body.classList.add('soc-pin'); was = name; if (api.onOpen) api.onOpen(name);
     el.style.left = Math.max(10, innerWidth - el.offsetWidth - 16) + 'px'; el.style.top = '12px';
     return true;
   }
   // developer profile: the same card turns into the developer, with every project
   async function openDev(id, from) {
+    if (api.onOpen) api.onOpen('@' + id);
     const d = api.devInfo && await api.devInfo(id); if (!d) return false;
     clearTimeout(timer); cur = '@' + id; pinned = true; openedAt = Date.now();
     const row = (p, i) => `<${p.go ? 'button type="button"' : 'div'} class="pj"${p.go ? ` data-i="${i}"` : ''}><span><b>${h(p.name)}</b><small>${h(p.sub)}</small></span><span>${h(p.price)}</span></${p.go ? 'button' : 'div'}>`;
