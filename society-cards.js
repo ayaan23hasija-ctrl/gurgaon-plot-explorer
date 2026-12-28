@@ -3,7 +3,7 @@ window.SocCard = (() => {
   const css = `
 #soccard{position:fixed;z-index:1200;width:330px;max-width:calc(100vw - 20px);max-height:calc(100vh - 24px);overflow:auto;box-sizing:border-box;background:#fff;color:#18283b;border-radius:16px;box-shadow:0 14px 44px rgba(10,23,40,.38);font:13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;visibility:hidden;opacity:0;transition:opacity .13s}
 #soccard.on{visibility:visible;opacity:1}
-#soccard .ph{position:relative;height:150px;overflow:hidden;background:#33465e center/cover}
+#soccard .ph{position:relative;height:122px;overflow:hidden;background:#33465e center/cover}
 #soccard .sat{position:absolute;inset:0}#soccard .sat img{position:absolute;max-width:none}#soccard .sat svg{position:absolute;inset:0;width:100%;height:100%}
 #soccard .bk2{display:block;border:0;background:none;padding:0 0 8px;font:inherit;font-size:12.5px;font-weight:650;color:#235ed8;cursor:pointer}#soccard .rs{margin:9px 0 6px;border-top:1px solid #e8edf4;padding-top:5px}#soccard .rs .rw{padding:4px 0}#soccard .rs .rw span:first-child{flex:none}#soccard .rs .rw span:last-child{font-weight:600}
 #soccard .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(9,18,32,.82))}
@@ -27,7 +27,7 @@ window.SocCard = (() => {
 #soccard .un{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
 #soccard .un div{padding:9px 4px 8px;border:1px solid #dbe4f3;border-radius:10px;background:#f8faff;text-align:center;font-variant-numeric:tabular-nums}
 #soccard .un span{display:block;font-size:12px;font-weight:650;color:#235ed8}
-#soccard .un b{display:block;margin:2px 0 1px;font-size:15px}
+#soccard .un b{display:block;margin:2px 0 1px;font-size:15px;letter-spacing:-.2px}
 #soccard .un small{display:block;font-size:11.5px;color:#5b6b86}
 #soccard .hu b{font-size:13.5px}#soccard .hu small+small{font-size:10.5px}
 #soccard .fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(60px,1fr));margin:9px 0;padding:8px 0;border-top:1px solid #e8edf4;border-bottom:1px solid #e8edf4;text-align:center}
@@ -57,11 +57,11 @@ body.soc-hover .leaflet-tooltip{display:none}
   const h = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const api = {};
   let raw = window.SOC_DATA || {}, data = {...raw}, cur = null, was = null, pinned = false, timer;
-  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715q').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
+  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715r').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
 
   const get = k => typeof data[k] === 'function' ? (data[k] = data[k]()) : data[k];
   // small satellite photo of the land with its outline, from the same photo tiles as the map
-  function sat(rings, H = 150) {
+  function sat(rings, H = 122) {
     const W = innerWidth <= 700 ? innerWidth - 20 : 330;
     const X = o => (o + 180) / 360, Y = a => { const s = Math.sin(a * Math.PI / 180); return .5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI); };
     const P = rings.map(r => r.map(c => [X(c[1]), Y(c[0])])), A = P.flat(); if (!A.length) return '';
@@ -71,7 +71,7 @@ body.soc-hover .leaflet-tooltip{display:none}
     let s = '';
     for (let i = Math.floor(ox / t); i * t < ox + W; i++) for (let k = Math.floor(oy / t); k * t < oy + H; k++) if (i >= 0 && k >= 0 && i < n && k < n)
       s += `<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${k}/${i}" style="left:${(i * t - ox).toFixed(1)}px;top:${(k * t - oy).toFixed(1)}px;width:${(t + .6).toFixed(1)}px;height:${(t + .6).toFixed(1)}px">`;
-    return `<div class="sat">${s}<svg viewBox="0 0 ${W} ${H}">${P.map(r => `<polygon points="${r.map(p => (p[0] * sc - ox).toFixed(1) + ',' + (p[1] * sc - oy).toFixed(1)).join(' ')}" fill="rgba(255,212,0,.10)" stroke="#ffd400" stroke-width="2"/>`).join('')}</svg></div>`;
+    return `<div class="sat">${s}<svg viewBox="0 0 ${W} ${H}">${P.map(r => `<polygon points="${r.map(p => (p[0] * sc - ox).toFixed(1) + ',' + (p[1] * sc - oy).toFixed(1)).join(' ')}" fill="rgba(255,255,255,.08)" stroke="#fff" stroke-width="2"/>`).join('')}</svg></div>`;
   }
   function html(n, d) {
     n = d.title || n;
@@ -79,10 +79,8 @@ body.soc-hover .leaflet-tooltip{display:none}
     return `<div class="ph"${d.photo ? ` style="background-image:url('${h(d.photo)}')"` : ''}>${!d.photo && d.rings ? sat(d.rings) : ''}${note ? `<small>${h(note)}</small>` : ''}<button class="x" type="button" aria-label="Close">&times;</button><div class="nm"><b>${h(n)}</b><span>${h(d.place)}</span></div></div>
 <div class="bd">${d.back ? `<button type="button" class="bk2">&larr; ${h(d.back)}</button>` : ''}<div class="pr"><b${d.price ? '' : ' class="np"'}>${h(d.price || 'Price not published')}</b>${d.status && d.status.length <= 20 ? `<i>${h(d.status)}</i>` : ''}</div>${d.status && d.status.length > 20 ? `<div class="pr" style="margin-top:4px"><i style="text-align:left">${h(d.status)}</i></div>` : ''}${d.rate ? `<div class="rt">${h(d.rate)}</div>` : ''}
 ${!d.developer ? '<div class="dv" style="display:none">' : d.dev && api.devInfo ? '<button type="button" class="dv">' : '<div class="dv">'}${d.developerLogo ? `<img src="${h(d.developerLogo)}" alt="${h(d.developer)} logo">` : ''}<div><span>Developer</span><b>${h(d.developer)}</b></div>${d.developer && d.dev && api.devInfo ? '<em>All projects &rsaquo;</em></button>' : '</div>'}
-${(d.units || []).length ? '<h5>Asking price by size, as listed</h5><div class="un">' : '<div>'}${(d.units || []).map(u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])} sq ft</small></div>`).join('')}</div>
-${(d.hu || []).length ? `<h5>Official unit sizes, carpet area</h5><div class="un hu">${d.hu.map(u => `<div><span>${h(u[0])}</span><b>${h(u[1])}</b><small>sq ft carpet</small><small>${h(u[2])} ${d.com ? 'units' : 'homes'}</small></div>`).join('')}</div><div class="sf" style="margin-top:5px">${h(d.hun)}</div>` : ''}
+${(d.units || []).length ? '<div class="un">' : '<div>'}${(d.units || []).map(u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])}${u[3] ? '' : ' sq ft'}</small></div>`).join('')}</div>
 ${d.facts && d.facts.length ? `<div class="fx">${d.facts.map(f => `<div><b>${h(f[0])}</b><span>${h(f[1])}</span></div>`).join('')}</div>` : ''}
-${(d.rows || []).length ? `<div class="rs">${d.rows.map(r => `<div class="rw"><span>${h(r[0])}</span><span>${h(r[1])}</span></div>`).join('')}</div>` : ''}
 ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
 <div class="bt">${d.brochure ? `<a href="${h(d.brochure)}" target="_blank" rel="noopener">View brochure</a>` : ''}${(d.links || []).map(l => `<a href="${h(l[1])}" target="_blank" rel="noopener">${h(l[0])}</a>`).join('')}</div>
 <div class="sf">${h(d.source)}</div></div>`;
@@ -115,7 +113,7 @@ ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
   // developer profile: the same card turns into the developer, with every project
   async function openDev(id, from) {
     if (api.onOpen) api.onOpen('@' + id);
-    const d = api.devInfo && await api.devInfo(id); if (!d) return false;
+    const d = api.devInfo && await api.devInfo(id); if (!d) return false; was = '@' + id;
     clearTimeout(timer); cur = '@' + id; pinned = true; openedAt = Date.now();
     const row = (p, i) => `<${p.go ? 'button type="button"' : 'div'} class="pj"${p.go ? ` data-i="${i}"` : ''}><span><b>${h(p.name)}</b><small>${h(p.sub)}</small></span><span>${h(p.price)}</span></${p.go ? 'button' : 'div'}>`;
     el.innerHTML = `<div class="dh">${from ? `<button type="button" class="bk">&larr; ${h((get(from) || {}).title || from)}</button>` : ''}${d.logo ? `<img src="${h(d.logo)}" alt="">` : ''}<b>${h(d.name)}</b><span>${h(d.count)}</span><button class="x" type="button" aria-label="Close">&times;</button></div>
