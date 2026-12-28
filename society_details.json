@@ -1,24 +1,1786 @@
 {
-  "Kashish Manor One": {
-    "place": "Sector 111, Gurugram",
-    "status": "Part ready",
-    "developer": "Kashish Developers",
-    "developerLogo": "society/kashish-developers.png",
-    "price": "₹1.25 – 7.84 Cr",
-    "rate": "about ₹14,000 per sq ft",
-    "photo": "society/manor-one.jpg",
-    "photoNote": "Artist's impression",
-    "units": [
-      ["1 BHK", "895", "₹1.25 Cr"],
-      ["2 BHK", "1,455", "₹2.04 Cr"],
-      ["2 BHK", "1,715", "₹2.40 Cr"],
-      ["3 BHK", "2,325", "₹3.26 Cr"],
-      ["4 BHK", "5,450", "₹7.63 Cr"],
-      ["5 BHK villa", "5,600", "₹7.84 Cr"]
-    ],
-    "facts": [["14.84", "acres"], ["12", "towers"], ["15", "floors"], ["75%", "open area"]],
-    "note": "Towers A, B1, B2, C1 and C2 have an occupation certificate (Nov 2025). Ask for it on any other tower or villa.",
-    "brochure": "society/manor-one-brochure.pdf",
-    "source": "Sizes and prices from 99acres, 27 Dec 2026. Prices are indicative, before extra charges."
-  }
+ "Kashish Manor One": {
+  "place": "Sector 111, Gurugram",
+  "status": "Part ready",
+  "developer": "Kashish Developers",
+  "developerLogo": "society/kashish-developers.png",
+  "price": "₹1.25 – 7.84 Cr",
+  "rate": "about ₹14,000 per sq ft",
+  "photo": "society/manor-one.jpg",
+  "photoNote": "Artist's impression",
+  "units": [
+   [
+    "1 BHK",
+    "895",
+    "₹1.25 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,455",
+    "₹2.04 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,715",
+    "₹2.40 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,325",
+    "₹3.26 Cr"
+   ],
+   [
+    "4 BHK",
+    "5,450",
+    "₹7.63 Cr"
+   ],
+   [
+    "5 BHK villa",
+    "5,600",
+    "₹7.84 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "14.84",
+    "acres"
+   ],
+   [
+    "12",
+    "towers"
+   ],
+   [
+    "15",
+    "floors"
+   ],
+   [
+    "75%",
+    "open area"
+   ]
+  ],
+  "note": "Towers A, B1, B2, C1 and C2 have an occupation certificate (Nov 2025). Ask for it on any other tower or villa.",
+  "brochure": "society/manor-one-brochure.pdf",
+  "source": "Sizes and prices from 99acres, 27 Dec 2026. Prices are indicative, before extra charges.",
+  "dev": "kash"
+ },
+ "Experion Windchants": {
+  "place": "Sector 112, Gurugram",
+  "status": "Ready to move",
+  "developer": "Experion Developers",
+  "dev": "exp",
+  "price": "₹3.66 – 7.27 Cr",
+  "rate": "about ₹15,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=77.007464,28.515881,77.022872,28.521010&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "2,441",
+    "₹3.66 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,802",
+    "₹4.20 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,848",
+    "₹7.27 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "23.43",
+    "acres"
+   ],
+   [
+    "645",
+    "homes"
+   ],
+   [
+    "7",
+    "towers"
+   ],
+   [
+    "28",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates filed Aug 2023. The nursery school registration (112 of 2017) is marked lapsed on the HRERA list.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/af3dd0e289MTAwNTY="
+   ],
+   [
+    "HRERA page, phase 2",
+    "https://haryanarera.gov.in/view_project/project_preview_open/2097"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Tata Gurgaon Gateway": {
+  "place": "Sector 112, Gurugram",
+  "status": "Ready to move",
+  "developer": "Tata Housing (Gatevida Developers)",
+  "dev": "tata",
+  "price": "₹3.01 – 3.98 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=77.013749,28.531508,77.022273,28.534345&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "2,215",
+    "₹3.01 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,225",
+    "₹3.03 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,520",
+    "₹3.43 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,575",
+    "₹3.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,870",
+    "₹3.90 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,925",
+    "₹3.98 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "8.88",
+    "acres"
+   ],
+   [
+    "358",
+    "homes"
+   ],
+   [
+    "24",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate on the HRERA register.",
+  "links": [
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1429"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Puri Diplomatic Greens": {
+  "place": "Sector 111, Gurugram",
+  "status": "Ready to move",
+  "developer": "Puri Constructions",
+  "dev": "puri",
+  "price": "₹2.74 – 7.25 Cr",
+  "rate": "about ₹16,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=77.024030,28.518568,77.030878,28.520848&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,700",
+    "₹2.74 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,950",
+    "₹4.75 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,500",
+    "₹7.25 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "15.6",
+    "acres"
+   ],
+   [
+    "460",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificate dated 29 Aug 2016. The project is on both sides of the 30 m road. The part on the other side is under Sector 110A. The licence also covers land under the road, which is not shown.",
+  "links": [],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Tashee Capital Gateway": {
+  "place": "Sector 111, Gurugram",
+  "status": "Part ready",
+  "developer": "Tashee Group (KNS Infracon)",
+  "dev": "tash",
+  "price": "₹1.55 – 2.03 Cr",
+  "rate": "about ₹12,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=77.025221,28.515719,77.035877,28.519266&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,295",
+    "₹1.55 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,695",
+    "₹2.03 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "10.46",
+    "acres"
+   ],
+   [
+    "572",
+    "homes"
+   ],
+   [
+    "18",
+    "floors"
+   ]
+  ],
+  "note": "No occupation certificate on the HRERA register. Long delays, with HRERA orders in favour of buyers. The front towers are built and the back ones are still being finished on the satellite photo. Ask for the occupation certificate of the exact tower.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/84a50db288MTQwOTg="
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1214"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Indiabulls Enigma": {
+  "place": "Sector 110, Gurugram",
+  "status": "Ready to move",
+  "developer": "Indiabulls Real Estate (Athena Infrastructure)",
+  "dev": "indb",
+  "price": "₹5.25 – 6.00 Cr",
+  "rate": "about ₹15,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=77.004255,28.499674,77.016501,28.503750&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "4 BHK",
+    "3,350",
+    "₹5.25 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,400",
+    "₹5.33 Cr"
+   ],
+   [
+    "5 BHK",
+    "3,830",
+    "₹6.00 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "19.86",
+    "acres"
+   ],
+   [
+    "472",
+    "homes"
+   ],
+   [
+    "15",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates 6 Apr 2018, 17 Sep 2018 and 12 Oct 2021 (tower C). HRERA marks registrations 346 and 354 as lapsed, so ask for the occupation certificate of the exact tower. HRERA has also ordered the company to pay interest to buyers for late possession, for example in an order dated 10 Jan 2025.",
+  "links": [
+   [
+    "Occupation certificate, towers A, E, F",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/NTA0"
+   ],
+   [
+    "HRERA page, 351 of 2017",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1164"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "ATS Tourmaline": {
+  "place": "Sector 109, Gurugram",
+  "status": "Ready to move",
+  "developer": "ATS (Almond Infrabuild)",
+  "dev": "ats",
+  "price": "₹2.32 – 4.17 Cr",
+  "rate": "about ₹13,000 to 13,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.999523,28.514568,77.007812,28.517327&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,750",
+    "₹2.32 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,150",
+    "₹2.85 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,585",
+    "₹3.43 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,150",
+    "₹4.17 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "10.42",
+    "acres"
+   ],
+   [
+    "492",
+    "homes"
+   ],
+   [
+    "27",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate dated 9 Aug 2019. Shares its licence with Chintels Serenity next door.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/c70cb7ed1aMTQ1MTc="
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/982"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "ATS Kocoon": {
+  "place": "Sector 109, Gurugram",
+  "status": "Ready to move",
+  "developer": "ATS (Umritha Infrastructure)",
+  "dev": "ats",
+  "price": "₹2.35 – 4.10 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.998753,28.507560,77.006405,28.510107&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,745",
+    "₹2.35 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,095",
+    "₹2.82 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,045",
+    "₹4.10 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "9.3",
+    "acres"
+   ],
+   [
+    "444",
+    "homes"
+   ],
+   [
+    "30",
+    "floors"
+   ]
+  ],
+  "note": "People live here. HRERA has a case about the missing registration, and says Umritha Infrastructure is in insolvency court. Ask for the occupation certificate of the exact tower.",
+  "links": [],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Chintels Serenity": {
+  "place": "Sector 109, Gurugram",
+  "status": "Ready to move",
+  "developer": "Chintels India",
+  "dev": "chin",
+  "price": "₹3.55 – 4.97 Cr",
+  "rate": "about ₹17,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=77.001420,28.513907,77.009112,28.516468&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "2,090",
+    "₹3.55 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,925",
+    "₹4.97 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "9.75",
+    "acres"
+   ],
+   [
+    "768",
+    "homes"
+   ],
+   [
+    "9",
+    "towers"
+   ]
+  ],
+  "note": "Occupation certificates 12 Feb 2019 (towers 3, 4 and 5) and 28 Aug 2024 (phase 2). Licence 50 of 2012 shows an end date of 16 May 2025 on the government list, so check if it was renewed.",
+  "links": [
+   [
+    "Occupation certificate, phase 2",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/MTE0Ng=="
+   ],
+   [
+    "HRERA page, towers 3 to 5",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1070"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Raheja Atharva": {
+  "place": "Sector 109, Gurugram",
+  "status": "Ready to move",
+  "developer": "Raheja Developers",
+  "dev": "rahe",
+  "price": "₹1.66 – 2.42 Cr",
+  "rate": "about ₹10,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=77.003341,28.507418,77.010395,28.509766&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,640",
+    "₹1.66 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,251",
+    "₹2.28 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,381",
+    "₹2.42 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "15.61",
+    "acres"
+   ],
+   [
+    "774",
+    "homes"
+   ],
+   [
+    "14",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate dated 19 Sep 2025 on the government list. A certificate can cover only some towers, so check the tower before a deal.",
+  "links": [],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Godrej Meridien": {
+  "place": "Sector 106, Gurugram",
+  "status": "Part ready",
+  "developer": "Godrej Real View Developers",
+  "dev": "godrej",
+  "price": "₹2.90 – 4.41 Cr",
+  "rate": "about ₹15,500 to 16,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.985856,28.504967,76.994943,28.507992&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,855",
+    "₹2.90 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,002",
+    "₹3.20 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,720",
+    "₹4.41 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "14.79",
+    "acres"
+   ],
+   [
+    "892",
+    "homes"
+   ],
+   [
+    "7",
+    "towers"
+   ],
+   [
+    "34",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates 13 Mar 2026 and 15 Jul 2026 on the government list. A certificate can cover only some towers, so check the tower before a deal. Portals also list phase 3 as Godrej Grandeur.",
+  "links": [
+   [
+    "Site plan, phase 1",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/057da000b5MTA2OTU="
+   ],
+   [
+    "HRERA page, phase 1",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1037"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Paras Dews": {
+  "place": "Sector 106, Gurugram",
+  "status": "Ready to move",
+  "developer": "Sepset Properties (Paras Buildtech)",
+  "dev": "paras",
+  "price": "₹1.34 – 1.71 Cr",
+  "rate": "about ₹9,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.992417,28.497058,77.006605,28.501781&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,385",
+    "₹1.34 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,665",
+    "₹1.61 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,760",
+    "₹1.71 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "13.76",
+    "acres"
+   ],
+   [
+    "724",
+    "homes"
+   ],
+   [
+    "6",
+    "towers"
+   ],
+   [
+    "24",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates 15 Jan 2019 (part), 26 Apr 2023 and 17 Sep 2024. Completion certificate 16 Jan 2026.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/1d4f30f4dfMTYyMzg="
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1043"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "M3M Woodshire": {
+  "place": "Sector 107, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹1.34 – 2.72 Cr",
+  "rate": "about ₹10,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.967404,28.512927,76.977387,28.516251&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,366",
+    "₹1.34 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,943",
+    "₹1.91 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,361",
+    "₹2.32 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,746",
+    "₹2.70 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,768",
+    "₹2.72 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "18.88",
+    "acres"
+   ],
+   [
+    "984",
+    "homes"
+   ],
+   [
+    "14",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates 20 Apr 2017 and 24 Jul 2017. Completion certificate 27 Jan 2025. People live here. The licence is in the name of Cogent Realtors, so search that name on the government list.",
+  "links": [],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Experion The Heartsong": {
+  "place": "Sector 108, Gurugram",
+  "status": "Ready to move",
+  "developer": "Experion Developers",
+  "dev": "exp",
+  "price": "₹1.95 – 3.40 Cr",
+  "rate": "about ₹11,000 to 12,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.980233,28.510391,76.988908,28.513279&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,758",
+    "₹1.95 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,003",
+    "₹2.28 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,631",
+    "₹3.10 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,779",
+    "₹3.40 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "15.03",
+    "acres"
+   ],
+   [
+    "811",
+    "homes"
+   ],
+   [
+    "14",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates from 30 Jun 2016 to 2 May 2018. Completion certificate 23 Feb 2023. Portals also list it as Experion 108 Heights.",
+  "links": [
+   [
+    "Site plan, phase 4",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/609e5ca039Mjk4NDY="
+   ],
+   [
+    "HRERA page, phase 4",
+    "https://haryanarera.gov.in/view_project/project_preview_open/2085"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Sobha City": {
+  "place": "Sector 108, Gurugram",
+  "status": "Part ready",
+  "developer": "Sobha",
+  "dev": "sobha",
+  "price": "₹2.90 – 4.52 Cr",
+  "rate": "about ₹19,500 to 21,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.987778,28.514518,77.003651,28.519802&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,381",
+    "₹2.90 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,711",
+    "₹3.30 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,072",
+    "₹4.35 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,343",
+    "₹4.52 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "39.37",
+    "acres"
+   ],
+   [
+    "2,124",
+    "homes"
+   ],
+   [
+    "24",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates 8 Apr 2022, 30 Jan 2024, 8 Aug 2024, 1 Dec 2025, 29 May 2026 and 29 Sep 2026. A certificate covers only some towers, so check the tower before a deal. Phase 5’s registration ends on 31 Dec 2026.",
+  "links": [
+   [
+    "Site plan, phase 6",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/4182fe5318MzAyMjM="
+   ],
+   [
+    "HRERA page, phase 1, part 1",
+    "https://haryanarera.gov.in/view_project/project_preview_open/965"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Indiabulls Centrum Park": {
+  "place": "Sector 103, Gurugram",
+  "status": "Ready to move",
+  "developer": "Selene Construction (Indiabulls)",
+  "dev": "indb",
+  "price": "₹1.38 – 3.18 Cr",
+  "rate": "about ₹11,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.976567,28.495929,76.987885,28.499697&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,250",
+    "₹1.38 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,315",
+    "₹1.46 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,325",
+    "₹1.47 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,385",
+    "₹1.53 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,550",
+    "₹1.72 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,790",
+    "₹1.98 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,900",
+    "₹2.10 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,875",
+    "₹3.18 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "22.05",
+    "acres"
+   ],
+   [
+    "1,222",
+    "homes"
+   ],
+   [
+    "18",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates 5 Feb 2018, 23 Jul 2018 and 1 Jan 2019 on the government list.",
+  "links": [
+   [
+    "Site plan, phase 1",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/a9c45e2ba1MTIyNjY="
+   ],
+   [
+    "HRERA page, phase 1",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1154"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Ansals Highland Park": {
+  "place": "Sector 103, Gurugram",
+  "status": "Part ready",
+  "developer": "Identity Buildtech (Ansal Housing)",
+  "dev": "ansal",
+  "price": "₹1.59 – 2.40 Cr",
+  "rate": "about ₹9,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.977379,28.488182,76.990399,28.492516&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,762",
+    "₹1.59 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,940",
+    "₹1.75 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,670",
+    "₹2.40 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "11.7",
+    "acres"
+   ],
+   [
+    "730",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificate dated 2 Mar 2026 for most towers. The certificate does not cover every tower, so check the tower before a deal.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/2f4725bfd9MTk0NQ=="
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/359"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Satya The Hermitage": {
+  "place": "Sector 103, Gurugram",
+  "status": "Ready to move",
+  "developer": "Satya Developers",
+  "dev": "satya",
+  "price": "₹1.92 – 2.55 Cr",
+  "rate": "about ₹9,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.984792,28.494556,76.991893,28.496920&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,991",
+    "₹1.92 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,639",
+    "₹2.55 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "10.2",
+    "acres"
+   ],
+   [
+    "512",
+    "homes"
+   ],
+   [
+    "8",
+    "towers"
+   ],
+   [
+    "11",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates 12 Aug 2016, 13 Jun 2017 and 12 Mar 2018. Portals also list parts of it as Satya Platina, Satya Nora and Satya The Villas. Ask for the licence renewal.",
+  "links": [],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Hero Homes": {
+  "place": "Sector 104, Gurugram",
+  "status": "Part ready",
+  "developer": "Vikas Parks (Hero Realty)",
+  "dev": "hero",
+  "price": "₹1.63 – 2.50 Cr",
+  "rate": "about ₹15,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.991822,28.483098,76.996793,28.484753&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,099",
+    "₹1.63 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,359",
+    "₹2.01 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,389",
+    "₹2.06 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,689",
+    "₹2.50 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "9.05",
+    "acres"
+   ],
+   [
+    "1,144",
+    "homes"
+   ],
+   [
+    "7",
+    "towers"
+   ],
+   [
+    "36",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates dated 20 Jan 2025 and 7 Jan 2026 on the government list for the shared licence. Tower 8 is planned for 30 Sep 2027. The licence is in Indiabulls’ name and is shared with its projects next door. Check which towers the certificates cover. Portals also list it as Hero Homes Phase 2.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/d636195e8dODQ2OQ=="
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/787"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Godrej Summit": {
+  "place": "Sector 104, Gurugram",
+  "status": "Ready to move",
+  "developer": "Godrej Projects Development",
+  "dev": "godrej",
+  "price": "₹1.27 – 1.84 Cr",
+  "rate": "about ₹10,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.998058,28.481865,77.006150,28.484559&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,269",
+    "₹1.27 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,446",
+    "₹1.45 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,647",
+    "₹1.65 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,844",
+    "₹1.84 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "22.12",
+    "acres"
+   ],
+   [
+    "1,154",
+    "homes"
+   ],
+   [
+    "11",
+    "towers"
+   ],
+   [
+    "17",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates 7 Apr 2017, 20 Jun 2017, 26 Dec 2018 and 27 Aug 2026. Portals split it into Premia Towers, Signature Homes and Summit phases 1 to 4. All are one society.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/206cf37548MTU5NzQ="
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1314"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Puri Emerald Bay": {
+  "place": "Sector 104, Gurugram",
+  "status": "Ready to move",
+  "developer": "Florentine Estate (Puri Constructions)",
+  "dev": "puri",
+  "price": "₹2.22 – 3.50 Cr",
+  "rate": "about ₹14,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.988022,28.481160,76.994326,28.483259&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,550",
+    "₹2.22 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,700",
+    "₹2.43 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,450",
+    "₹3.50 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "17.17",
+    "acres"
+   ],
+   [
+    "498",
+    "homes"
+   ],
+   [
+    "29",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 21 Nov 2018. HRERA lists it as Emerald Ray. The outline leaves out a licensed pond plot of about 1.6 acres beside it.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/b61f8a605cNTQwMQ=="
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/662"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Conscient Heritage Max": {
+  "place": "Sector 102, Gurugram",
+  "status": "Ready to move",
+  "developer": "Dreamhome Infrastructure (Conscient)",
+  "dev": "cons",
+  "price": "₹2.53 – 2.81 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.966328,28.468649,76.975251,28.471620&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,870",
+    "₹2.53 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,880",
+    "₹2.55 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,075",
+    "₹2.81 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "11.25",
+    "acres"
+   ],
+   [
+    "500",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificates 23 Nov 2017, 8 Jan 2019 and 4 Jul 2023. Completion certificate 18 Nov 2024.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/MTE0NQ=="
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/9235781979MTU4NDQ="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Emaar Imperial Gardens": {
+  "place": "Sector 102, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹2.51 – 2.54 Cr",
+  "rate": "about ₹12,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.965698,28.479060,76.972817,28.481430&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "2,000",
+    "₹2.51 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,025",
+    "₹2.54 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "12",
+    "acres"
+   ],
+   [
+    "786",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificates 17 Oct 2018 and 17 Oct 2019. Completion certificate 18 Sep 2025.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/36063b7eabMTQzNDc="
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1257"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Emaar Gurgaon Greens": {
+  "place": "Sector 102, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹2.05 Cr",
+  "rate": "about ₹12,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.961446,28.470952,76.970061,28.473820&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,650",
+    "₹2.05 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "13.53",
+    "acres"
+   ],
+   [
+    "791",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificates 5 Dec 2018, 30 Jun 2019 and 16 Jul 2019.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/be7696c106MTQyNTQ="
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1223"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Shapoorji Pallonji Joyville": {
+  "place": "Sector 102, Gurugram",
+  "status": "Ready to move",
+  "developer": "Joyville Shapoorji Housing",
+  "dev": "shap",
+  "price": "₹1.48 – 3.50 Cr",
+  "rate": "about ₹16,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.970739,28.478463,76.977773,28.480804&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "915",
+    "₹1.48 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,692",
+    "₹2.74 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,162",
+    "₹3.50 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "17.9",
+    "acres"
+   ],
+   [
+    "1,843",
+    "homes"
+   ],
+   [
+    "26",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates 16 Jan 2023 and 7 Feb 2025. Completion certificate 3 Dec 2025. All phases are one society.",
+  "links": [
+   [
+    "Site plan, phase I",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/afc942d782MzE4"
+   ],
+   [
+    "HRERA page, phase I",
+    "https://haryanarera.gov.in/view_project/project_preview_open/223"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Adani M2K Oyster Grande": {
+  "place": "Sector 102, Gurugram",
+  "status": "Ready to move",
+  "developer": "Adani M2K Projects",
+  "dev": "adani",
+  "price": "₹2.50 – 9.95 Cr",
+  "rate": "about ₹12,500 to 15,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.969493,28.480620,76.976620,28.482992&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,689",
+    "₹2.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,889",
+    "₹2.60 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,579",
+    "₹3.50 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,198",
+    "₹4.00 Cr"
+   ],
+   [
+    "5 BHK",
+    "5,826",
+    "₹7.28 Cr"
+   ],
+   [
+    "5 BHK",
+    "7,283",
+    "₹9.95 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "19.24",
+    "acres"
+   ],
+   [
+    "756",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificates 11 Dec 2017, 20 Dec 2017, 12 Feb 2019 and 26 Jul 2023. The 60 m road splits it, so part of it is in Sector 102A. HRERA marks tower G as lapsed. Ask for its occupation certificate.",
+  "links": [
+   [
+    "Site plan, tower G",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/feba87a473MTI2MzM="
+   ],
+   [
+    "HRERA page, tower G",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1170"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Vatika Sovereign Park": {
+  "place": "Sector 99, Gurugram",
+  "status": "Part ready",
+  "developer": "Vatika Sovereign Park Pvt Ltd",
+  "dev": "vatika",
+  "price": "₹3.77 – 4.60 Cr",
+  "rate": "about ₹13,500 to 14,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.962725,28.462335,76.969367,28.464546&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "2,750",
+    "₹3.77 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,780",
+    "₹3.86 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,360",
+    "₹4.60 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "10.43",
+    "acres"
+   ],
+   [
+    "312",
+    "homes"
+   ],
+   [
+    "12",
+    "towers"
+   ],
+   [
+    "12",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 16 Oct 2025 on the government list. The list does not say which towers it covers. HRERA marks phase 1 as lapsed. Ask for the occupation certificate of the exact tower.",
+  "links": [
+   [
+    "Site plan, phase 1",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/9950c64ac8MTU2NTA="
+   ],
+   [
+    "HRERA page, phase 1",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1079"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Assotech Blith": {
+  "place": "Sector 99, Gurugram",
+  "status": "Newly completed",
+  "developer": "Assotech Moonshine Urban Developers",
+  "dev": "assotech",
+  "price": "₹1.77 – 3.69 Cr",
+  "rate": "about ₹13,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.958643,28.455688,76.963996,28.457470&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,365",
+    "₹1.77 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,685",
+    "₹2.19 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,400",
+    "₹3.12 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,835",
+    "₹3.69 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "12.06",
+    "acres"
+   ],
+   [
+    "560",
+    "homes"
+   ],
+   [
+    "25",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 3 Nov 2026 on the government list. The list does not say which towers the certificate covers. Ask to see it for the exact tower.",
+  "links": [
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/8abd2a942fMTU2MjA="
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1038"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Cosmos Express 99": {
+  "place": "Sector 99, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cosmos Infra Engineering",
+  "dev": "cosmos",
+  "price": "₹1.34 – 2.02 Cr",
+  "rate": "about ₹10,000 to 10,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.956734,28.453295,76.965594,28.456244&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,310",
+    "₹1.34 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,770",
+    "₹1.81 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,970",
+    "₹2.02 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "5.47",
+    "acres"
+   ],
+   [
+    "616",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificate 1 Aug 2025. Also called Cascade Garden. Cosmos Express 99, Express Heights and Lotus Elise share one licence and one campus, so one outline covers all three.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/MTcyOA=="
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/4d47a9274fNzE3Ng=="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Pareena Coban Residences": {
+  "place": "Sector 99A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pareena Infrastructures",
+  "dev": "pareena",
+  "price": "₹1.90 – 2.45 Cr",
+  "rate": "about ₹12,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.950507,28.453181,76.957159,28.455395&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,550",
+    "₹1.90 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,997",
+    "₹2.45 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "10.59",
+    "acres"
+   ],
+   [
+    "640",
+    "homes"
+   ],
+   [
+    "20",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates in Dec 2022, including towers A, C, D and F. Ask for the certificate of the exact tower.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/NTAw"
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/6077e6f7a1MTkwNTE="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "The Center Court": {
+  "place": "Sector 88A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ashiana Landcraft Realty (County Group)",
+  "dev": "county",
+  "price": "₹2.32 – 3.23 Cr",
+  "rate": "about ₹15,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.950336,28.429895,76.953871,28.431071&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,565",
+    "₹2.32 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,175",
+    "₹3.23 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "6.12",
+    "acres"
+   ],
+   [
+    "476",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificate 12 Aug 2025. Also sold as County or Ashiana The Center Court.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/MTU5NQ=="
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/705fb0341fMTQ1NTI="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Godrej Icon": {
+  "place": "Sector 88A, Gurugram",
+  "status": "Part ready",
+  "developer": "Oasis Landmarks (Godrej Properties)",
+  "dev": "godrej",
+  "price": "₹2.01 – 4.06 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.947997,28.431535,76.951494,28.432699&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,490",
+    "₹2.01 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,498",
+    "₹2.02 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,575",
+    "₹2.13 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,617",
+    "₹2.18 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,630",
+    "₹2.20 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,779",
+    "₹2.40 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,142",
+    "₹2.89 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,317",
+    "₹3.13 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,008",
+    "₹4.06 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "886",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificate 18 Sep 2020 for the first towers. Towers 4 and 5 are due by 31 Dec 2029. Ask which tower a flat is in, because towers 4 and 5 were registered later.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/NTQ2"
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/c3dc09e8e6MzE2ODA="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Godrej Oasis": {
+  "place": "Sector 88A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Oasis Landmarks (Godrej Properties)",
+  "dev": "godrej",
+  "price": "₹1.50 – 2.38 Cr",
+  "rate": "about ₹11,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.948480,28.430449,76.951669,28.431511&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,307",
+    "₹1.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,850",
+    "₹2.13 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,066",
+    "₹2.38 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "4.4",
+    "acres"
+   ],
+   [
+    "306",
+    "homes"
+   ],
+   [
+    "17",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 29 Mar 2019.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/NTQ3"
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1274"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ }
 }
