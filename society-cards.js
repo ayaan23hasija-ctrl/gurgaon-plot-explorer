@@ -4,8 +4,10 @@ window.SocCard = (() => {
   const css = `
 #soccard{position:fixed;z-index:1200;width:330px;max-width:calc(100vw - 20px);max-height:calc(100vh - 24px);overflow:auto;box-sizing:border-box;background:#fff;color:#18283b;border-radius:16px;box-shadow:0 14px 44px rgba(10,23,40,.38);font:13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;visibility:hidden;opacity:0;transition:opacity .13s}
 #soccard.on{visibility:visible;opacity:1}
-#soccard .ph{position:relative;height:122px;background:#33465e center/cover}
-#soccard .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,rgba(9,18,32,.85))}
+#soccard .ph{position:relative;height:150px;overflow:hidden;background:#33465e center/cover}
+#soccard .sat{position:absolute;inset:0}#soccard .sat img{position:absolute;max-width:none}#soccard .sat svg{position:absolute;inset:0;width:100%;height:100%}
+#soccard .bk2{display:block;border:0;background:none;padding:0 0 8px;font:inherit;font-size:12.5px;font-weight:650;color:#235ed8;cursor:pointer}#soccard .rs{margin:9px 0 6px;border-top:1px solid #e8edf4;padding-top:5px}#soccard .rs .rw{padding:4px 0}#soccard .rs .rw span:first-child{flex:none}#soccard .rs .rw span:last-child{font-weight:600}
+#soccard .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(9,18,32,.82))}
 #soccard .ph small{position:absolute;z-index:1;left:10px;top:9px;padding:2px 7px;border-radius:6px;background:rgba(9,18,32,.62);color:#fff;font-size:10.5px}
 #soccard .nm{position:absolute;z-index:1;left:15px;right:15px;bottom:10px;color:#fff}
 #soccard .nm b{display:block;font-size:18px;line-height:1.2}
@@ -16,6 +18,7 @@ window.SocCard = (() => {
 #soccard .bd{padding:12px 15px 13px}
 #soccard .pr{display:flex;justify-content:space-between;align-items:center;gap:8px}
 #soccard .pr b{white-space:nowrap;font-size:19px;letter-spacing:-.3px}
+#soccard .pr b.np{font-size:14px;color:#5b6b86;letter-spacing:0}
 #soccard .pr i{font-style:normal;font-size:11.5px;font-weight:650;padding:3px 9px;border-radius:8px;background:#fff3d1;color:#7a5200;white-space:nowrap}
 #soccard .rt{color:#5b6b86;font-size:12px}
 #soccard .dv{margin:9px 0 8px;padding:8px 11px;border-radius:10px;background:#f2f6fe;display:flex;align-items:center;gap:12px}
@@ -30,8 +33,8 @@ window.SocCard = (() => {
 #soccard .fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(60px,1fr));margin:9px 0;padding:8px 0;border-top:1px solid #e8edf4;border-bottom:1px solid #e8edf4;text-align:center}
 #soccard .fx b{display:block;font-size:14px}#soccard .fx span{font-size:11px;color:#5b6b86}
 #soccard .nt{font-size:12px;color:#40516a}
-#soccard .bt{display:flex;gap:8px;margin:10px 0 8px}
-#soccard .bt a{flex:1;text-align:center;padding:9px 8px;border-radius:9px;font-weight:650;text-decoration:none;border:1px solid #235ed8;color:#235ed8}
+#soccard .bt{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 8px}
+#soccard .bt a{flex:1 1 44%;box-sizing:border-box;text-align:center;padding:9px 8px;border-radius:9px;font-weight:650;text-decoration:none;border:1px solid #235ed8;color:#235ed8}
 #soccard .bt a:first-child{background:#235ed8;color:#fff}
 #soccard .bt a:focus-visible,#soccard .x:focus-visible{outline:3px solid #9dbcff;outline-offset:2px}
 #soccard .sf{font-size:11px;color:#5b6b86}
@@ -53,15 +56,32 @@ body.soc-hover .leaflet-tooltip{display:none}
   el.setAttribute('role', 'dialog');
   const h = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const api = {};
-  let data = window.SOC_DATA || {}, cur = null, pinned = false, timer;
-  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715m').then(r => r.ok ? r.json() : {}).then(d => { data = d; }).catch(() => {});
+  let raw = window.SOC_DATA || {}, data = {...raw}, cur = null, pinned = false, timer;
+  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715n').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
 
+  const get = k => typeof data[k] === 'function' ? (data[k] = data[k]()) : data[k];
+  // small satellite photo of the land with its outline, from the same photo tiles as the map
+  function sat(rings, H = 150) {
+    const W = innerWidth <= 700 ? innerWidth - 20 : 330;
+    const X = o => (o + 180) / 360, Y = a => { const s = Math.sin(a * Math.PI / 180); return .5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI); };
+    const P = rings.map(r => r.map(c => [X(c[1]), Y(c[0])])), A = P.flat(); if (!A.length) return '';
+    const x0 = Math.min(...A.map(p => p[0])), x1 = Math.max(...A.map(p => p[0])), y0 = Math.min(...A.map(p => p[1])), y1 = Math.max(...A.map(p => p[1]));
+    const f = Math.min(18.6, Math.log2(Math.min(W * .8 / Math.max(x1 - x0, 1e-9), (H - 34) * .86 / Math.max(y1 - y0, 1e-9)) / 256)), z = Math.min(19, Math.ceil(f)), sc = 256 * 2 ** f, t = 256 * 2 ** (f - z), n = 2 ** z;
+    const ox = (x0 + x1) / 2 * sc - W / 2, oy = (y0 + y1) / 2 * sc - (H - 34) / 2;
+    let s = '';
+    for (let i = Math.floor(ox / t); i * t < ox + W; i++) for (let k = Math.floor(oy / t); k * t < oy + H; k++) if (i >= 0 && k >= 0 && i < n && k < n)
+      s += `<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${k}/${i}" style="left:${(i * t - ox).toFixed(1)}px;top:${(k * t - oy).toFixed(1)}px;width:${(t + .6).toFixed(1)}px;height:${(t + .6).toFixed(1)}px">`;
+    return `<div class="sat">${s}<svg viewBox="0 0 ${W} ${H}">${P.map(r => `<polygon points="${r.map(p => (p[0] * sc - ox).toFixed(1) + ',' + (p[1] * sc - oy).toFixed(1)).join(' ')}" fill="rgba(255,212,0,.10)" stroke="#ffd400" stroke-width="2"/>`).join('')}</svg></div>`;
+  }
   function html(n, d) {
-    return `<div class="ph"${d.photo ? ` style="background-image:url('${h(d.photo)}')"` : ''}>${d.photoNote ? `<small>${h(d.photoNote)}</small>` : ''}<button class="x" type="button" aria-label="Close">&times;</button><div class="nm"><b>${h(n)}</b><span>${h(d.place)}</span></div></div>
-<div class="bd"><div class="pr"><b>${h(d.price)}</b>${d.status ? `<i>${h(d.status)}</i>` : ''}</div>${d.rate ? `<div class="rt">${h(d.rate)}</div>` : ''}
-${d.dev && api.devInfo ? '<button type="button" class="dv">' : '<div class="dv">'}${d.developerLogo ? `<img src="${h(d.developerLogo)}" alt="${h(d.developer)} logo">` : ''}<div><span>Developer</span><b>${h(d.developer)}</b></div>${d.dev && api.devInfo ? '<em>All projects &rsaquo;</em></button>' : '</div>'}
-<div class="un">${(d.units || []).map(u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])} sq ft</small></div>`).join('')}</div>
-${d.facts ? `<div class="fx">${d.facts.map(f => `<div><b>${h(f[0])}</b><span>${h(f[1])}</span></div>`).join('')}</div>` : ''}
+    n = d.title || n;
+    const note = d.photoNote || (!d.photo && d.rings && d.rings.length ? 'Satellite photo' : '');
+    return `<div class="ph"${d.photo ? ` style="background-image:url('${h(d.photo)}')"` : ''}>${!d.photo && d.rings ? sat(d.rings) : ''}${note ? `<small>${h(note)}</small>` : ''}<button class="x" type="button" aria-label="Close">&times;</button><div class="nm"><b>${h(n)}</b><span>${h(d.place)}</span></div></div>
+<div class="bd">${d.back ? `<button type="button" class="bk2">&larr; ${h(d.back)}</button>` : ''}<div class="pr"><b${d.price ? '' : ' class="np"'}>${h(d.price || 'Price not published')}</b>${d.status ? `<i>${h(d.status)}</i>` : ''}</div>${d.rate ? `<div class="rt">${h(d.rate)}</div>` : ''}
+${!d.developer ? '<div class="dv" style="display:none">' : d.dev && api.devInfo ? '<button type="button" class="dv">' : '<div class="dv">'}${d.developerLogo ? `<img src="${h(d.developerLogo)}" alt="${h(d.developer)} logo">` : ''}<div><span>Developer</span><b>${h(d.developer)}</b></div>${d.developer && d.dev && api.devInfo ? '<em>All projects &rsaquo;</em></button>' : '</div>'}
+${(d.units || []).length ? '<div class="un">' : '<div>'}${(d.units || []).map(u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])} sq ft</small></div>`).join('')}</div>
+${d.facts && d.facts.length ? `<div class="fx">${d.facts.map(f => `<div><b>${h(f[0])}</b><span>${h(f[1])}</span></div>`).join('')}</div>` : ''}
+${(d.rows || []).length ? `<div class="rs">${d.rows.map(r => `<div class="rw"><span>${h(r[0])}</span><span>${h(r[1])}</span></div>`).join('')}</div>` : ''}
 ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
 <div class="bt">${d.brochure ? `<a href="${h(d.brochure)}" target="_blank" rel="noopener">View brochure</a>` : ''}${(d.links || []).map(l => `<a href="${h(l[1])}" target="_blank" rel="noopener">${h(l[0])}</a>`).join('')}</div>
 <div class="sf">${h(d.source)}</div></div>`;
@@ -74,11 +94,11 @@ ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
   }
   function show(n, x, y) {
     clearTimeout(timer);
-    if (cur !== n) { cur = n; el.innerHTML = html(n, data[n]); el.setAttribute('aria-label', n); el.querySelector('.x').onclick = close; const dv = el.querySelector('button.dv'); if (dv) dv.onclick = () => openDev(data[n].dev, n); el.scrollTop = 0; }
+    if (cur !== n) { cur = n; const d = get(n); el.innerHTML = html(n, d); el.setAttribute('aria-label', d.title || n); const b2 = el.querySelector('.bk2'); if (b2) b2.onclick = close; el.querySelector('.x').onclick = close; const dv = el.querySelector('button.dv'); if (dv) dv.onclick = () => openDev(get(n).dev, n); el.scrollTop = 0; }
     if (!el.classList.contains('on')) place(x, y);
     el.classList.add('on');
   }
-  function close() { clearTimeout(timer); if (cur && cur[0] === '@' && api.devLeave) api.devLeave(); pinned = false; cur = null; el.classList.remove('on', 'pin'); }
+  function close() { clearTimeout(timer); if (cur && cur[0] === '@' && api.devLeave) api.devLeave(); pinned = false; cur = null; el.classList.remove('on', 'pin'); document.body.classList.remove('soc-pin'); }
   function leave() { clearTimeout(timer); if (!pinned) timer = setTimeout(close, 280); }   // time to reach the card
   el.addEventListener('mouseenter', () => clearTimeout(timer));
   el.addEventListener('mouseleave', leave);
@@ -87,7 +107,7 @@ ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
   function open(name) {   // keep the card open on the right, out of the way of the side panel
     if (!data[name]) return false;
     if (cur && cur !== name) close();
-    show(name, innerWidth, 12); pinned = true; openedAt = Date.now(); el.classList.add('pin');
+    show(name, innerWidth, 12); pinned = true; openedAt = Date.now(); el.classList.add('pin'); document.body.classList.add('soc-pin');
     el.style.left = Math.max(10, innerWidth - el.offsetWidth - 16) + 'px'; el.style.top = '12px';
     return true;
   }
@@ -96,11 +116,11 @@ ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
     const d = api.devInfo && await api.devInfo(id); if (!d) return false;
     clearTimeout(timer); cur = '@' + id; pinned = true; openedAt = Date.now();
     const row = (p, i) => `<${p.go ? 'button type="button"' : 'div'} class="pj"${p.go ? ` data-i="${i}"` : ''}><span><b>${h(p.name)}</b><small>${h(p.sub)}</small></span><span>${h(p.price)}</span></${p.go ? 'button' : 'div'}>`;
-    el.innerHTML = `<div class="dh">${from ? `<button type="button" class="bk">&larr; ${h(from)}</button>` : ''}${d.logo ? `<img src="${h(d.logo)}" alt="">` : ''}<b>${h(d.name)}</b><span>${h(d.count)}</span><button class="x" type="button" aria-label="Close">&times;</button></div>
+    el.innerHTML = `<div class="dh">${from ? `<button type="button" class="bk">&larr; ${h((get(from) || {}).title || from)}</button>` : ''}${d.logo ? `<img src="${h(d.logo)}" alt="">` : ''}<b>${h(d.name)}</b><span>${h(d.count)}</span><button class="x" type="button" aria-label="Close">&times;</button></div>
 <div class="bd">${d.rows.map(r => `<div class="rw"><span>${h(r[0])}</span><span>${h(r[1])}</span></div>`).join('')}${d.web ? `<div class="bt"><a href="${h(d.web)}" target="_blank" rel="noopener">Company website</a></div>` : ''}
 ${d.groups.map(g => `<h5>${h(g[0])}</h5>${g[1].map(p => row(p, d.all.indexOf(p))).join('')}`).join('')}
 <div class="sf" style="margin-top:10px">${h(d.source)}</div></div>`;
-    el.setAttribute('aria-label', d.name); el.scrollTop = 0; el.classList.add('on', 'pin');
+    el.setAttribute('aria-label', d.name); el.scrollTop = 0; el.classList.add('on', 'pin'); document.body.classList.add('soc-pin');
     el.style.left = Math.max(10, innerWidth - el.offsetWidth - 16) + 'px'; el.style.top = '12px';
     el.querySelector('.x').onclick = close;
     const bk = el.querySelector('.bk'); if (bk) bk.onclick = () => { if (api.devLeave) api.devLeave(); open(from); };
@@ -127,6 +147,6 @@ ${d.groups.map(g => `<h5>${h(g[0])}</h5>${g[1].map(p => row(p, d.all.indexOf(p))
     });
     return layer;
   }
-  Object.assign(api, {attach, close, open, has, openDev});
+  Object.assign(api, {attach, close, open, has, openDev, ready, raw: n => raw[n], add: (k, v) => { data[k] = v; return k; }});
   return api;
 })();
