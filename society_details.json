@@ -2068,6 +2068,324 @@
   ],
   "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
  },
+ "SS The Coralwood": {
+  "place": "Sector 84, Gurugram",
+  "status": "Ready to move",
+  "developer": "SS Group (North Star Apartments)",
+  "dev": "ss",
+  "price": "₹1.48 – 2.33 Cr",
+  "rate": "about ₹10,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.958604,28.408805,76.965704,28.411169&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,425",
+    "₹1.48 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,750",
+    "₹1.81 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,890",
+    "₹1.96 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,250",
+    "₹2.33 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "15.28",
+    "acres"
+   ],
+   [
+    "639",
+    "homes"
+   ],
+   [
+    "21",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 17 Oct 2018. Completion certificate 27 Jan 2025. HRERA still shows the registration as lapsed, although both certificates came later.",
+  "links": [
+   [
+    "Completion certificate",
+    "https://tcpharyana.gov.in/documents/WEBSITEDOC/License/LC9DOC/20250128_6316_LC-1189.pdf"
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/ebd7d10e15MTI2NjA="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Alpha GurgaonOne 84": {
+  "place": "Sector 84, Gurugram",
+  "status": "Ready to move",
+  "developer": "Alpha Corp",
+  "dev": "alpha",
+  "price": "₹1.47 – 3.98 Cr",
+  "rate": "about ₹11,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.961129,28.404983,76.968134,28.407315&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,270",
+    "₹1.47 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,534",
+    "₹1.78 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,963",
+    "₹2.28 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,244",
+    "₹2.60 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,434",
+    "₹3.98 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "12.52",
+    "acres"
+   ],
+   [
+    "685",
+    "homes"
+   ],
+   [
+    "26",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 9 Oct 2017. Completion certificate 13 Dec 2019. Not on the HRERA list for Sector 84.",
+  "links": [
+   [
+    "Completion certificate",
+    "https://tcpharyana.gov.in/documents/WEBSITEDOC/License/LC9DOC/20200207_2618_LC-1485%20Magnum%20International%20Trading%20Company%20Pvt%20Ltd.pdf"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "SS The Leaf": {
+  "place": "Sector 85, Gurugram",
+  "status": "Ready to move",
+  "developer": "SS Group (Shiva Profins)",
+  "dev": "ss",
+  "price": "₹2.00 – 5.50 Cr",
+  "rate": "about ₹12,000 to 14,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.950126,28.406903,76.958705,28.409759&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,640",
+    "₹2.00 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,408",
+    "₹2.85 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,812",
+    "₹3.40 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,950",
+    "₹5.50 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "11.09",
+    "acres"
+   ],
+   [
+    "659",
+    "homes"
+   ],
+   [
+    "26",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 24 Aug 2021 for 140 homes in Block B. The certificate on HRERA names Blocks B-1 to B-6. Ask for the certificate of the exact tower.",
+  "links": [
+   [
+    "Occupation certificate, Block B",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/MTAwOQ=="
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/44d99ea527MTgwMTE="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Godrej Air": {
+  "place": "Sector 85, Gurugram",
+  "status": "Ready to move",
+  "developer": "Godrej Properties",
+  "dev": "godrej",
+  "price": "₹2.65 – 3.75 Cr",
+  "rate": "about ₹14,000 to 14,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.945983,28.405868,76.956027,28.409211&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,829",
+    "₹2.65 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,129",
+    "₹3.00 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,599",
+    "₹3.75 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "10.04",
+    "acres"
+   ],
+   [
+    "511",
+    "homes"
+   ],
+   [
+    "5",
+    "towers"
+   ],
+   [
+    "32",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 19 Sep 2025 for Towers A1 to A5. HRERA has four registrations for this estate. The occupation certificate leaves only paperwork and handover, but the HRERA dates still run to 2027.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://tcpharyana.gov.in/documents/WEBSITEDOC/License/BR4DOC/20250924_7173_LIC%20115%20OF%202012.pdf"
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/aab836b4d0MTg2"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Orris Carnation Residency": {
+  "place": "Sector 85, Gurugram",
+  "status": "Ready to move",
+  "developer": "Orris Infrastructure",
+  "dev": "orris",
+  "price": "₹1.01 – 1.78 Cr",
+  "rate": "about ₹9,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.944895,28.402843,76.959236,28.407617&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,115",
+    "₹1.01 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,475",
+    "₹1.33 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,645",
+    "₹1.49 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,975",
+    "₹1.78 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "672",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificates 6 Apr 2017 and 18 Oct 2018 on this licence. Ask which certificate names the exact tower.",
+  "links": [
+   [
+    "Occupation certificate, 2018",
+    "https://tcpharyana.gov.in/documents/WEBSITEDOC/License/BR4DOC/20181026_1255_LC-1750A_B_Orris_POC.pdf"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Orris Aster Court Premier": {
+  "place": "Sector 85, Gurugram",
+  "status": "Ready to move",
+  "developer": "Orris Infrastructure",
+  "dev": "orris",
+  "price": "₹2.35 – 2.84 Cr",
+  "rate": "about ₹11,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.944895,28.402843,76.959236,28.407617&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "2,120",
+    "₹2.35 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,560",
+    "₹2.84 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "262",
+    "homes"
+   ]
+  ],
+  "note": "Occupation certificate 11 Jun 2024 for Towers 3O, 3P, 4B, 4E and 4F. Check that your tower is named in the 2024 certificate.",
+  "links": [
+   [
+    "Occupation certificate, Jun 2024",
+    "https://tcpharyana.gov.in/documents/WEBSITEDOC/License/BR4DOC/20240614_5544_LC-1750.pdf"
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/1d9471550cMTE0ODA="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
  "Godrej Oasis": {
   "place": "Sector 88A, Gurugram",
   "status": "Ready to move",

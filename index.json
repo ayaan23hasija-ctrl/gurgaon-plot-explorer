@@ -3951,7 +3951,9 @@
   "layers": {
    "sites": 26
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_fill_sector_83",
@@ -6961,7 +6963,9 @@
   "layers": {
    "outline": 3
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "outlines_sector_86",
@@ -7569,7 +7573,9 @@
   "layers": {
    "sites": 4
   },
-  "commercial": 4
+  "commercial": 4,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_outlines_sector_86",
@@ -11911,6 +11917,38 @@
    28.4076774,
    76.954408,
    28.4278392
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "sector_84",
+  "name": "Sector 84",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.954891,
+   28.3997447,
+   76.9724907,
+   28.4163206
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "sector_85",
+  "name": "Sector 85",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9456875,
+   28.3961654,
+   76.9609595,
+   28.4117818
   ],
   "status": "empty",
   "layers": {},
