@@ -5153,5 +5153,431 @@
    ]
   ],
   "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "SARE Crescent ParC, DXP Estate 92": {
+  "place": "Sector 92, Gurugram",
+  "status": "Part ready",
+  "developer": "SARE Gurugram",
+  "dev": "sare",
+  "price": "₹1.14 – 2.16 Cr",
+  "rate": "about ₹9,200 to 11,400 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,000",
+    "₹1.14 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,180",
+    "₹1.15 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,516",
+    "₹1.52 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,098",
+    "₹1.93 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,859",
+    "₹1.86 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,349",
+    "₹2.16 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "SARE The Grand": {
+  "place": "Sector 92, Gurugram",
+  "status": "No occupation certificate found",
+  "developer": "Ramprastha SARE Realty",
+  "dev": "sare",
+  "price": "₹2.41 – 2.85 Cr",
+  "rate": "about ₹12,500 to 13,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,853",
+    "₹2.41 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,280",
+    "₹2.85 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Bestech Park View Sanskruti": {
+  "place": "Sector 92, Gurugram",
+  "status": "Ready to move",
+  "developer": "Bestech India",
+  "dev": "bestech",
+  "price": "₹2.23 – 2.87 Cr",
+  "rate": "about ₹11,600 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,920",
+    "₹2.23 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,995",
+    "₹2.31 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,120",
+    "₹2.46 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,325",
+    "₹2.70 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,475",
+    "₹2.87 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Ansal Heights 92": {
+  "place": "Sector 92, Gurugram",
+  "status": "Lived in",
+  "developer": "Ansal Housing",
+  "dev": "ansal",
+  "price": "₹90 lakh – 1.32 Cr",
+  "rate": "about ₹6,800 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,320",
+    "₹90 lakh"
+   ],
+   [
+    "3 BHK",
+    "1,565",
+    "₹1.06 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,770",
+    "₹1.20 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,935",
+    "₹1.32 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Parkwood Westend": {
+  "place": "Sector 92, Gurugram",
+  "status": "Built",
+  "developer": "Parkwood Infrastructure",
+  "dev": "parkwd",
+  "price": "₹1.00 – 1.34 Cr",
+  "rate": "about ₹6,700 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,495",
+    "₹1.00 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,685",
+    "₹1.13 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,995",
+    "₹1.34 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "DLF Garden City": {
+  "place": "Sector 92, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹6.30 – 7.66 Cr",
+  "rate": "about ₹22,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,864",
+    "₹6.30 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,158",
+    "₹6.95 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,480",
+    "₹7.66 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "GLS Avenue 51": {
+  "place": "Sector 92, Gurugram",
+  "status": "Ready to move",
+  "developer": "GLS Infraprojects",
+  "dev": "gls",
+  "price": "₹38 – 78 lakh",
+  "rate": "about ₹12,300 per sq ft of carpet area",
+  "units": [
+   [
+    "1 BHK",
+    "310",
+    "₹38 lakh"
+   ],
+   [
+    "2 BHK",
+    "590",
+    "₹72 lakh"
+   ],
+   [
+    "3 BHK",
+    "640",
+    "₹78 lakh"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "GLS South Avenue": {
+  "place": "Sector 92, Gurugram",
+  "status": "Ready to move",
+  "developer": "GLS Infraprojects",
+  "dev": "gls",
+  "price": "₹76 lakh",
+  "rate": "about ₹11,800 per sq ft of carpet area",
+  "units": [
+   [
+    "3 BHK",
+    "646",
+    "₹76 lakh"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "GLS Central Avenue": {
+  "place": "Sector 92, Gurugram",
+  "status": "HRERA date passed",
+  "developer": "GLS Infraprojects",
+  "dev": "gls",
+  "price": "₹42 – 58 lakh",
+  "rate": "about ₹9,300 to 9,800 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "427",
+    "₹42 lakh"
+   ],
+   [
+    "2 BHK",
+    "446",
+    "₹43 lakh"
+   ],
+   [
+    "3 BHK",
+    "603",
+    "₹56 lakh"
+   ],
+   [
+    "3 BHK",
+    "624",
+    "₹58 lakh"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "ROF Amaltas": {
+  "place": "Sector 92, Gurugram",
+  "status": "Ready to move",
+  "developer": "ROF Group",
+  "dev": "rof",
+  "price": "₹38 – 70 lakh",
+  "rate": "about ₹11,000 to 12,300 per sq ft of carpet area",
+  "units": [
+   [
+    "1 BHK",
+    "312",
+    "₹38 lakh"
+   ],
+   [
+    "1 BHK",
+    "326",
+    "₹40 lakh"
+   ],
+   [
+    "2 BHK",
+    "643",
+    "₹70 lakh"
+   ]
+  ],
+  "source": "Carpet sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "WAL Serenia 92": {
+  "place": "Sector 92, Gurugram",
+  "status": "Under construction",
+  "developer": "WAL Developments",
+  "dev": "waldev",
+  "price": "₹1.47 – 1.59 Cr",
+  "rate": "about ₹11,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,250",
+    "₹1.47 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,350",
+    "₹1.59 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "AMB Selfie Street": {
+  "place": "Sector 92, Gurugram",
+  "status": "Ready to move",
+  "developer": "AMB Infraventures",
+  "dev": "ambg",
+  "price": "₹36 lakh – 1.88 Cr",
+  "rate": "about ₹18,600 to 18,700 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "195",
+    "₹36 lakh"
+   ],
+   [
+    "Shop",
+    "600",
+    "₹1.12 Cr"
+   ],
+   [
+    "Shop",
+    "1,012",
+    "₹1.88 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Spaze Tristaar": {
+  "place": "Sector 92, Gurugram",
+  "status": "Ready to move",
+  "developer": "Spaze Towers",
+  "dev": "spaze",
+  "price": "₹60 lakh – 2.40 Cr",
+  "rate": "about ₹18,500 to 20,000 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "324",
+    "₹60 lakh"
+   ],
+   [
+    "Shop",
+    "1,200",
+    "₹2.40 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Ameya Sapphire 92": {
+  "place": "Sector 92, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Ameya Commercial Projects",
+  "dev": "ameya",
+  "price": "₹63 lakh – 2.10 Cr",
+  "rate": "about ₹8,700 to 30,000 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "209",
+    "₹63 lakh"
+   ],
+   [
+    "Shop",
+    "700",
+    "₹2.10 Cr"
+   ],
+   [
+    "Studio",
+    "750",
+    "₹65 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Bestech 92 Market Place": {
+  "place": "Sector 92, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Bestech India",
+  "dev": "bestech",
+  "price": "₹70 lakh – 1.23 Cr",
+  "rate": "about ₹17,500 to 17,600 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "400",
+    "₹70 lakh"
+   ],
+   [
+    "Shop",
+    "700",
+    "₹1.23 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Signature Global City 92": {
+  "place": "Sector 92, Gurugram",
+  "status": "Plots complete",
+  "developer": "Signature Infrabuild (Signature Global)",
+  "dev": "sig",
+  "price": "₹1.37 – 1.65 Cr",
+  "rate": "about ₹13,600 to 14,600 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "959",
+    "₹1.38 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,010",
+    "₹1.37 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,091",
+    "₹1.59 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,190",
+    "₹1.65 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices as listed on Square Yards, 28 Dec 2026, before extra charges. HRERA carpet areas are smaller, mostly 589 and 712 sq ft."
  }
 }
