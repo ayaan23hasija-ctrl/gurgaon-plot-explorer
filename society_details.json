@@ -5579,5 +5579,98 @@
    ]
   ],
   "source": "Sizes and asking prices as listed on Square Yards, 28 Dec 2026, before extra charges. HRERA carpet areas are smaller, mostly 589 and 712 sq ft."
+ },
+ "Anant Raj Maceo": {
+  "place": "Sector 91, Gurugram",
+  "status": "Ready to move",
+  "developer": "Anant Raj, on Jubilant Software licence land",
+  "dev": "anraj",
+  "price": "₹1.56 – 3.24 Cr",
+  "rate": "about ₹11,900 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,310",
+    "₹1.56 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,404",
+    "₹1.67 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,862",
+    "₹2.22 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,320",
+    "₹2.76 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,724",
+    "₹3.24 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "DLF New Town Heights III": {
+  "place": "Sector 91, Gurugram",
+  "status": "Lived in",
+  "developer": "DLF New Gurgaon Homes Developers",
+  "dev": "dlf",
+  "price": "₹1.66 – 2.61 Cr",
+  "rate": "about ₹10,300 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,615",
+    "₹1.66 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,845",
+    "₹1.90 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,930",
+    "₹1.99 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,230",
+    "₹2.30 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,530",
+    "₹2.61 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Manish Gallexie 91": {
+  "place": "Sector 91, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Manish Buildwell",
+  "dev": "manish",
+  "price": "₹37 lakh – 1.68 Cr",
+  "rate": "about ₹22,000 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "166",
+    "₹37 lakh"
+   ],
+   [
+    "Shop",
+    "763",
+    "₹1.68 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
  }
 }
