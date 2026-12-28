@@ -12,6 +12,7 @@ window.SocCard = (() => {
 #soccard .nm span{font-size:12.5px;color:#e2e8f1}
 #soccard .x{display:none;position:absolute;z-index:2;right:9px;top:9px;width:30px;height:30px;border:0;border-radius:50%;background:rgba(9,18,32,.7);color:#fff;font-size:18px;line-height:1;cursor:pointer}
 #soccard.pin .x{display:block}
+@media(hover:none),(max-width:700px){#soccard .x{display:block;width:38px;height:38px;font-size:23px}}
 #soccard .bd{padding:12px 15px 13px}
 #soccard .pr{display:flex;justify-content:space-between;align-items:center;gap:8px}
 #soccard .pr b{font-size:19px;letter-spacing:-.3px}
@@ -75,15 +76,19 @@ ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
   function open(name) {   // keep the card open on the right, out of the way of the side panel
     if (!data[name]) return false;
     if (cur && cur !== name) close();
-    show(name, innerWidth, 12); pinned = true; el.classList.add('pin');
+    show(name, innerWidth, 12); pinned = true; openedAt = Date.now(); el.classList.add('pin');
     el.style.left = Math.max(10, innerWidth - el.offsetWidth - 16) + 'px'; el.style.top = '12px';
     return true;
   }
   const has = async name => { await ready; return !!data[name]; };
 
+  const touch = () => matchMedia('(hover:none)').matches || innerWidth <= 700;
+  let openedAt = 0;   // a tap anywhere outside the card closes it
+  document.addEventListener('pointerdown', e => { if (pinned && touch() && Date.now() - openedAt > 400 && !el.contains(e.target)) close(); }, true);
   function attach(layer, name) {
     layer.on('mouseover', e => {
       if (!data[name]) return;
+      if (touch()) return open(name);   // phones: the first tap only fires a hover, so open it properly with its close button
       document.body.classList.add('soc-hover');   // the card replaces the small name label
       if (!pinned) { if (cur && cur !== name) close(); show(name, e.originalEvent.clientX, e.originalEvent.clientY); }
     });
