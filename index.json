@@ -3166,7 +3166,9 @@
   "status": "unchecked",
   "layers": {
    "roads": 86
-  }
+  },
+  "hidden": true,
+  "hidden_note": "28 Dec: plots land on other projects (Antriksh Heights, Devaan, Privy AT4, Raheja) and on roads; never checked; file kept"
  },
  {
   "slug": "gmda_sector_52_hsvp",
@@ -7698,7 +7700,9 @@
   "layers": {
    "sites": 1
   },
-  "commercial": 1
+  "commercial": 1,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_outlines_sector_99",
@@ -11949,6 +11953,38 @@
    28.3961654,
    76.9609595,
    28.4117818
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "sector_95a",
+  "name": "Sector 95A",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9052397,
+   28.4192956,
+   76.9351328,
+   28.4349473
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "sector_95b",
+  "name": "Sector 95B",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9021109,
+   28.4205506,
+   76.9344212,
+   28.4389807
   ],
   "status": "empty",
   "layers": {},
