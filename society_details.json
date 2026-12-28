@@ -7035,5 +7035,99 @@
    ]
   ],
   "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "DLF The Primus": {
+  "place": "Sector 82A, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF (licence with Naja Builders)",
+  "dev": "dlf",
+  "price": "₹3.02 – 4.33 Cr",
+  "rate": "about ₹16,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,799",
+    "₹3.02 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,086",
+    "₹3.50 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,273",
+    "₹3.82 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,576",
+    "₹4.33 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Vatika Sovereign Next": {
+  "place": "Sector 82A, Gurugram",
+  "status": "Part ready",
+  "developer": "Vatika",
+  "dev": "vatika",
+  "price": "₹3.12 – 3.92 Cr",
+  "rate": "about ₹12,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,600",
+    "₹3.12 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,650",
+    "₹3.18 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,270",
+    "₹3.92 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Ameya Sapphire 82A": {
+  "place": "Sector 82A, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Ameya Group",
+  "dev": "ameya",
+  "price": "₹96 lakh",
+  "rate": "about ₹35,000 per sq ft",
+  "units": [
+   [
+    "Studio or office",
+    "275",
+    "₹96 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Gurgaon Spectrum Centre": {
+  "place": "Sector 82A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Burman Estate",
+  "dev": "burman",
+  "price": "₹70 – 94 lakh",
+  "rate": "about ₹10,500 to 10,600 per sq ft",
+  "units": [
+   [
+    "Studio",
+    "663",
+    "₹70 lakh"
+   ],
+   [
+    "Studio",
+    "893",
+    "₹94 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
  }
 }
