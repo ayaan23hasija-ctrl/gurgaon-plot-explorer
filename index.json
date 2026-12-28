@@ -6995,7 +6995,9 @@
   "layers": {
    "outline": 4
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "outlines_sector_89",
@@ -7012,7 +7014,9 @@
   "layers": {
    "outline": 3
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "outlines_sector_90",
@@ -11875,6 +11879,38 @@
    28.4355991,
    76.9471803,
    28.444404
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "sector_88",
+  "name": "Sector 88",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9497578,
+   28.4125688,
+   76.9645876,
+   28.4296412
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "sector_89",
+  "name": "Sector 89",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9359488,
+   28.4076774,
+   76.954408,
+   28.4278392
   ],
   "status": "empty",
   "layers": {},

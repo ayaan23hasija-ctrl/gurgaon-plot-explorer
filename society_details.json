@@ -1841,6 +1841,233 @@
   ],
   "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
  },
+ "M3M Soulitude": {
+  "place": "Sector 89, Gurugram",
+  "status": "Ready to move",
+  "developer": "Aawam Residency (M3M India)",
+  "dev": "m3m",
+  "price": "₹1.27 – 1.64 Cr",
+  "rate": "about ₹11,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.933563,28.417187,76.961901,28.426620&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,158",
+    "₹1.27 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,494",
+    "₹1.64 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "57.4",
+    "acres"
+   ],
+   [
+    "1,522",
+    "homes"
+   ],
+   [
+    "4",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificates since Aug 2024, given plot by plot. The shop sites got theirs in Apr and May 2026. The outline covers both M3M Soulitude and Smartworld Gems, because the floors are mixed on one licence. Ask for the certificate of the exact plot. The bigger licence ended in Jul 2026, so ask for its renewal. Built under the Deen Dayal small-plot scheme, so check its resale and floor rules.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/MTUyMA=="
+   ],
+   [
+    "Layout plan, colony",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/c2b88e4aeaMjMyNTc="
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Tulip Ace": {
+  "place": "Sector 89, Gurugram",
+  "status": "Ready to move",
+  "developer": "Tulip Infratech",
+  "dev": "tulip",
+  "price": "₹2.33 – 4.27 Cr",
+  "rate": "about ₹10,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.940983,28.424489,76.949096,28.427190&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "2,200",
+    "₹2.33 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,030",
+    "₹3.21 Cr"
+   ],
+   [
+    "5 BHK",
+    "4,031",
+    "₹4.27 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "13.85",
+    "acres"
+   ],
+   [
+    "600",
+    "homes"
+   ],
+   [
+    "12",
+    "floors"
+   ]
+  ],
+  "note": "Completion certificate 18 Jul 2017. Finished before HRERA started, so there is no HRERA number.",
+  "links": [
+   [
+    "Completion certificate",
+    "https://tcpharyana.gov.in/Licences/Completion%20Certificate/LC-1133_Tulip_CC.pdf"
+   ],
+   [
+    "Site plan",
+    "https://tcpharyana.gov.in/Licences/PLANS-LOP-SP/LC%201133A%20OF%202007.pdf"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "NBCC Heights": {
+  "place": "Sector 89, Gurugram",
+  "status": "Ready to move",
+  "developer": "NBCC",
+  "dev": "nbcc",
+  "price": "₹1.08 – 2.33 Cr",
+  "rate": "about ₹9,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.935055,28.422195,76.948008,28.426506&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,140",
+    "₹1.08 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,765",
+    "₹1.67 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,125",
+    "₹2.01 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,458",
+    "₹2.33 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,462",
+    "₹2.33 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "11.31",
+    "acres"
+   ],
+   [
+    "450",
+    "homes"
+   ],
+   [
+    "13",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 19 Jul 2017. Not on the HRERA list for Sector 89.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://tcpharyana.gov.in/Licences/OC-LICENCE/LC-1751_NBCC_RGH_GGN_OC.pdf"
+   ],
+   [
+    "Site plan",
+    "https://tcpharyana.gov.in/Licences/PLANS-LOP-SP/LC%201751A%20OF%202009.pdf"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Orris Greenopolis": {
+  "place": "Sector 89, Gurugram",
+  "status": "Part ready",
+  "developer": "Orris Infrastructure and Three C Shelters",
+  "dev": "orris",
+  "price": "₹1.13 – 2.41 Cr",
+  "rate": "about ₹8,500 to 9,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.937777,28.413369,76.952612,28.418308&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,297",
+    "₹1.13 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,910",
+    "₹1.67 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,957",
+    "₹1.71 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,036",
+    "₹1.78 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,750",
+    "₹2.41 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "47.22",
+    "acres"
+   ],
+   [
+    "1,862",
+    "homes"
+   ],
+   [
+    "28",
+    "towers"
+   ]
+  ],
+  "note": "Occupation certificate 1 Oct 2024 for Towers 15 to 21, 512 homes. Only Towers 15 to 21 have a certificate. The project is caught in a long court dispute between buyers, Orris and the insolvent Three C company, including over which buyers are recognised. Take legal advice before any deal, and ask who made the first sale.",
+  "links": [
+   [
+    "Occupation certificate, Towers 15 to 21",
+    "https://tcpharyana.gov.in/documents/WEBSITEDOC/License/BR4DOC/20241205_6115_orris.pdf"
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/389"
+   ]
+  ],
+  "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
  "Godrej Oasis": {
   "place": "Sector 88A, Gurugram",
   "status": "Ready to move",
