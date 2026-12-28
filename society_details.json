@@ -5672,5 +5672,467 @@
    ]
   ],
   "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Ashiana Amarah": {
+  "place": "Sector 93, Gurugram",
+  "status": "Phase 1 ready",
+  "developer": "Ashiana Housing, on Ramprastha licence land",
+  "dev": "ashi",
+  "price": "₹2.76 – 3.89 Cr",
+  "rate": "about ₹26,900 to 27,600 per sq ft of carpet area",
+  "units": [
+   [
+    "3 BHK",
+    "1,000",
+    "₹2.76 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,205",
+    "₹3.29 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,444",
+    "₹3.89 Cr"
+   ]
+  ],
+  "source": "Carpet sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Signature Global City 93": {
+  "place": "Sector 93, Gurugram",
+  "status": "Under construction",
+  "developer": "Signature Builders (Signature Global)",
+  "dev": "sig",
+  "price": "₹1.67 – 2.23 Cr",
+  "rate": "about ₹22,700 to 23,400 per sq ft of carpet area",
+  "units": [
+   [
+    "3 BHK",
+    "737",
+    "₹1.67 Cr"
+   ],
+   [
+    "3 BHK",
+    "951",
+    "₹2.23 Cr"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Signature Orchard Avenue 2": {
+  "place": "Sector 93, Gurugram",
+  "status": "Ready to move",
+  "developer": "Signature Builders (Signature Global)",
+  "dev": "sig",
+  "price": "₹52 – 57 lakh",
+  "rate": "about ₹8,400 to 8,500 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "617",
+    "₹52 lakh"
+   ],
+   [
+    "2 BHK",
+    "656",
+    "₹55 lakh"
+   ],
+   [
+    "2 BHK",
+    "666",
+    "₹56 lakh"
+   ],
+   [
+    "2 BHK",
+    "680",
+    "₹57 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "The Balcony, Sector 93": {
+  "place": "Sector 93, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pyramid Propmoto",
+  "dev": "pyr",
+  "price": "₹98 lakh – 1.03 Cr",
+  "rate": "about ₹9,300 to 9,400 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,050",
+    "₹98 lakh"
+   ],
+   [
+    "2 BHK",
+    "1,100",
+    "₹1.03 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Spaze Privy The Address": {
+  "place": "Sector 93, Gurugram",
+  "status": "Ready to move",
+  "developer": "Spaze Towers",
+  "dev": "spaze",
+  "price": "₹1.32 – 2.58 Cr",
+  "rate": "about ₹10,200 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,297",
+    "₹1.32 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,697",
+    "₹1.73 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,998",
+    "₹2.04 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,532",
+    "₹2.58 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Signature Global Orchard Avenue": {
+  "place": "Sector 93, Gurugram",
+  "status": "Ready to move",
+  "developer": "Signature Builders (Signature Global)",
+  "dev": "sig",
+  "price": "₹40 – 86 lakh",
+  "rate": "about ₹9,500 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "421",
+    "₹40 lakh"
+   ],
+   [
+    "2 BHK",
+    "750",
+    "₹71 lakh"
+   ],
+   [
+    "2 BHK",
+    "900",
+    "₹86 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "DLF Gardencity Enclave": {
+  "place": "Sector 93, Gurugram",
+  "status": "Part ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹2.22 – 3.48 Cr",
+  "rate": "about ₹14,800 to 14,900 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,496",
+    "₹2.22 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,614",
+    "₹2.40 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,340",
+    "₹3.48 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "ROF Insignia Park, Sector 93": {
+  "place": "Sector 93, Gurugram",
+  "status": "HRERA date passed",
+  "developer": "Diverse Developers (ROF Group)",
+  "dev": "rof",
+  "price": "₹1.55 – 1.90 Cr",
+  "rate": "about ₹12,700 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,225",
+    "₹1.55 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,500",
+    "₹1.90 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "ROF Atulyas": {
+  "place": "Sector 93, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Pegasus Land and Housing (ROF Group)",
+  "dev": "rof",
+  "price": "₹19 – 26 lakh",
+  "rate": "about ₹4,100 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "468",
+    "₹19 lakh"
+   ],
+   [
+    "2 BHK",
+    "502",
+    "₹21 lakh"
+   ],
+   [
+    "3 BHK",
+    "643",
+    "₹26 lakh"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Shree Vardhman Flora": {
+  "place": "Sector 90, Gurugram",
+  "status": "Ready to move",
+  "developer": "Shree Vardhman Infrahome",
+  "dev": "vard",
+  "price": "₹1.25 – 2.39 Cr",
+  "rate": "about ₹9,600 to 9,700 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,300",
+    "₹1.25 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,875",
+    "₹1.81 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,475",
+    "₹2.39 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Pardos Sakura": {
+  "place": "Sector 90, Gurugram",
+  "status": "New launch",
+  "developer": "Pardos Crafthomes",
+  "dev": "pardos",
+  "price": "₹2.92 – 4.42 Cr",
+  "rate": "about ₹13,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,250",
+    "₹2.92 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,800",
+    "₹3.64 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,000",
+    "₹3.90 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,400",
+    "₹4.42 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "DLF New Town Heights I": {
+  "place": "Sector 90, Gurugram",
+  "status": "Lived in",
+  "developer": "DLF Home Developers",
+  "dev": "dlf",
+  "price": "₹1.73 – 3.17 Cr",
+  "rate": "about ₹10,700 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,615",
+    "₹1.73 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,845",
+    "₹1.97 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,384",
+    "₹2.55 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,230",
+    "₹2.39 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,630",
+    "₹2.81 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,960",
+    "₹3.17 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "DLF Regal Gardens": {
+  "place": "Sector 90, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF New Gurgaon Homes Developers",
+  "dev": "dlf",
+  "price": "₹1.78 – 2.13 Cr",
+  "rate": "about ₹12,400 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,438",
+    "₹1.78 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,467",
+    "₹1.82 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,527",
+    "₹1.89 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,693",
+    "₹2.10 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,721",
+    "₹2.13 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "SS Camasa": {
+  "place": "Sector 90, Gurugram",
+  "status": "Under construction",
+  "developer": "North Star Towers (SS Group)",
+  "dev": "ss",
+  "price": "₹3.81 Cr",
+  "rate": "about ₹25,700 per sq ft of carpet area",
+  "units": [
+   [
+    "4 BHK",
+    "1,485",
+    "₹3.81 Cr"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "MRG Ultimus": {
+  "place": "Sector 90, Gurugram",
+  "status": "Ready to move",
+  "developer": "BD Infradevelopers (MRG Group)",
+  "dev": "mrg",
+  "price": "₹83 – 96 lakh",
+  "rate": "about ₹13,500 to 14,800 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "570",
+    "₹84 lakh"
+   ],
+   [
+    "2 BHK",
+    "604",
+    "₹84 lakh"
+   ],
+   [
+    "2 BHK",
+    "613",
+    "₹83 lakh"
+   ],
+   [
+    "2 BHK",
+    "645",
+    "₹96 lakh"
+   ]
+  ],
+  "source": "Carpet sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "MRG Primark": {
+  "place": "Sector 90, Gurugram",
+  "status": "Under construction",
+  "developer": "MRG Ecoworld",
+  "dev": "mrg",
+  "price": "₹68 – 71 lakh",
+  "rate": "about ₹11,000 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "622",
+    "₹68 lakh"
+   ],
+   [
+    "2 BHK",
+    "646",
+    "₹71 lakh"
+   ]
+  ],
+  "source": "Carpet sizes from Square Yards. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
+ },
+ "Shree Vardhman Green Court": {
+  "place": "Sector 90, Gurugram",
+  "status": "Ready to move",
+  "developer": "Aster Infrahome (Shree Vardhman)",
+  "dev": "vard",
+  "price": "₹46 – 76 lakh",
+  "rate": "about ₹12,800 to 14,300 per sq ft of carpet area",
+  "units": [
+   [
+    "1 BHK",
+    "320",
+    "₹46 lakh"
+   ],
+   [
+    "1 BHK",
+    "336",
+    "₹47 lakh"
+   ],
+   [
+    "2 BHK",
+    "526",
+    "₹69 lakh"
+   ],
+   [
+    "2 BHK",
+    "590",
+    "₹76 lakh"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, 28 Dec 2026, before extra charges."
  }
 }
