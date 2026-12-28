@@ -1,5 +1,4 @@
-/* Society hover card. Details live in society_details.json, keyed by the society's name on the map.
-   Hover shows the card; click keeps it open (and is how it opens on phones). */
+/* Society card. Details live in society_details.json, keyed by the society's name on the map. Opens on a click or tap. */
 window.SocCard = (() => {
   const css = `
 #soccard{position:fixed;z-index:1200;width:330px;max-width:calc(100vw - 20px);max-height:calc(100vh - 24px);overflow:auto;box-sizing:border-box;background:#fff;color:#18283b;border-radius:16px;box-shadow:0 14px 44px rgba(10,23,40,.38);font:13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;visibility:hidden;opacity:0;transition:opacity .13s}
@@ -19,7 +18,7 @@ window.SocCard = (() => {
 #soccard .pr{display:flex;justify-content:space-between;align-items:center;gap:8px}
 #soccard .pr b{white-space:nowrap;font-size:19px;letter-spacing:-.3px}
 #soccard .pr b.np{font-size:14px;color:#5b6b86;letter-spacing:0}
-#soccard .pr i{font-style:normal;font-size:11.5px;font-weight:650;padding:3px 9px;border-radius:8px;background:#fff3d1;color:#7a5200;white-space:nowrap}
+#soccard .pr i{font-style:normal;font-size:11.5px;font-weight:650;padding:3px 9px;border-radius:8px;background:#fff3d1;color:#7a5200;text-align:right}
 #soccard .rt{color:#5b6b86;font-size:12px}
 #soccard .dv{margin:9px 0 8px;padding:8px 11px;border-radius:10px;background:#f2f6fe;display:flex;align-items:center;gap:12px}
 #soccard .dv img{height:54px;width:auto;max-width:110px;object-fit:contain;border-radius:7px;flex:none}
@@ -57,7 +56,7 @@ body.soc-hover .leaflet-tooltip{display:none}
   const h = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const api = {};
   let raw = window.SOC_DATA || {}, data = {...raw}, cur = null, pinned = false, timer;
-  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715n').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
+  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715o').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
 
   const get = k => typeof data[k] === 'function' ? (data[k] = data[k]()) : data[k];
   // small satellite photo of the land with its outline, from the same photo tiles as the map
@@ -77,7 +76,7 @@ body.soc-hover .leaflet-tooltip{display:none}
     n = d.title || n;
     const note = d.photoNote || (!d.photo && d.rings && d.rings.length ? 'Satellite photo' : '');
     return `<div class="ph"${d.photo ? ` style="background-image:url('${h(d.photo)}')"` : ''}>${!d.photo && d.rings ? sat(d.rings) : ''}${note ? `<small>${h(note)}</small>` : ''}<button class="x" type="button" aria-label="Close">&times;</button><div class="nm"><b>${h(n)}</b><span>${h(d.place)}</span></div></div>
-<div class="bd">${d.back ? `<button type="button" class="bk2">&larr; ${h(d.back)}</button>` : ''}<div class="pr"><b${d.price ? '' : ' class="np"'}>${h(d.price || 'Price not published')}</b>${d.status ? `<i>${h(d.status)}</i>` : ''}</div>${d.rate ? `<div class="rt">${h(d.rate)}</div>` : ''}
+<div class="bd">${d.back ? `<button type="button" class="bk2">&larr; ${h(d.back)}</button>` : ''}<div class="pr"><b${d.price ? '' : ' class="np"'}>${h(d.price || 'Price not published')}</b>${d.status && d.status.length <= 20 ? `<i>${h(d.status)}</i>` : ''}</div>${d.status && d.status.length > 20 ? `<div class="pr" style="margin-top:4px"><i style="text-align:left">${h(d.status)}</i></div>` : ''}${d.rate ? `<div class="rt">${h(d.rate)}</div>` : ''}
 ${!d.developer ? '<div class="dv" style="display:none">' : d.dev && api.devInfo ? '<button type="button" class="dv">' : '<div class="dv">'}${d.developerLogo ? `<img src="${h(d.developerLogo)}" alt="${h(d.developer)} logo">` : ''}<div><span>Developer</span><b>${h(d.developer)}</b></div>${d.developer && d.dev && api.devInfo ? '<em>All projects &rsaquo;</em></button>' : '</div>'}
 ${(d.units || []).length ? '<div class="un">' : '<div>'}${(d.units || []).map(u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])} sq ft</small></div>`).join('')}</div>
 ${d.facts && d.facts.length ? `<div class="fx">${d.facts.map(f => `<div><b>${h(f[0])}</b><span>${h(f[1])}</span></div>`).join('')}</div>` : ''}
@@ -133,13 +132,6 @@ ${d.groups.map(g => `<h5>${h(g[0])}</h5>${g[1].map(p => row(p, d.all.indexOf(p))
   let openedAt = 0;   // a tap anywhere outside the card closes it
   document.addEventListener('pointerdown', e => { if (pinned && touch() && Date.now() - openedAt > 400 && !el.contains(e.target)) close(); }, true);
   function attach(layer, name) {
-    layer.on('mouseover', e => {
-      if (!data[name]) return;
-      if (touch()) return open(name);   // phones: the first tap only fires a hover, so open it properly with its close button
-      document.body.classList.add('soc-hover');   // the card replaces the small name label
-      if (!pinned) { if (cur && cur !== name) close(); show(name, e.originalEvent.clientX, e.originalEvent.clientY); }
-    });
-    layer.on('mouseout', () => { document.body.classList.remove('soc-hover'); leave(); });
     layer.on('click', e => {
       if (!data[name]) return;
       L.DomEvent.stopPropagation(e);
