@@ -6138,7 +6138,7 @@
  "DLF New Town Heights II": {
   "place": "Sector 86, Gurugram",
   "status": "Lived in",
-  "developer": "DLF",
+  "developer": "DLF New Gurgaon Homes Developers",
   "dev": "dlf",
   "price": "₹1.69 – 4.51 Cr",
   "rate": "about ₹11,000 to 14,000 per sq ft",
@@ -6178,8 +6178,8 @@
  },
  "DLF The Skycourt": {
   "place": "Sector 86, Gurugram",
-  "status": "Lived in",
-  "developer": "DLF New Gurgaon Homes Developers",
+  "status": "Ready to move",
+  "developer": "DLF",
   "dev": "dlf",
   "price": "₹2.30 – 2.34 Cr",
   "rate": "about ₹12,100 per sq ft",
@@ -6199,8 +6199,8 @@
  },
  "Microtek Greenburg": {
   "place": "Sector 86, Gurugram",
-  "status": "Lived in",
-  "developer": "Microtek Infrastructures",
+  "status": "Ready to move",
+  "developer": "Microtek (licence with Deepanshu Projects)",
   "dev": "micro",
   "price": "₹2.22 – 4.51 Cr",
   "rate": "about ₹15,000 per sq ft",
@@ -6231,7 +6231,7 @@
  "Ansal Heights 86": {
   "place": "Sector 86, Gurugram",
   "status": "Built",
-  "developer": "Ansal Housing",
+  "developer": "Ansal Housing (licence with Resolve Estate)",
   "dev": "ansal",
   "price": "₹1.23 – 2.91 Cr",
   "rate": "about ₹9,000 to 9,100 per sq ft",
