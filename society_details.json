@@ -107,7 +107,7 @@
     "floors"
    ]
   ],
-  "note": "Occupation certificates filed Aug 2023. The nursery school registration (112 of 2017) is marked lapsed on the HRERA list.",
+  "note": "Occupation certificates 6 Dec 2017, 23 Jul 2018, 24 Dec 2018 and 9 Mar 2022 on the government list. The nursery school registration (112 of 2017) is marked lapsed on the HRERA list.",
   "links": [
    [
     "Site plan",
@@ -175,7 +175,7 @@
     "floors"
    ]
   ],
-  "note": "Occupation certificate on the HRERA register.",
+  "note": "Occupation certificates 15 Feb 2019 and 24 Mar 2023 on the government list, for the licence shared with Tata La Vida.",
   "links": [
    [
     "HRERA page",
@@ -259,15 +259,15 @@
     "floors"
    ]
   ],
-  "note": "No occupation certificate on the HRERA register. Long delays, with HRERA orders in favour of buyers. The front towers are built and the back ones are still being finished on the satellite photo. Ask for the occupation certificate of the exact tower.",
+  "note": "Occupation certificate 24 Oct 2024 for Towers A to G, 385 homes. The certificate covers phase 1 only. The back towers are not in it. HRERA orders are in favour of buyers because of long delays.",
   "links": [
+   [
+    "Occupation certificate",
+    "https://tcpharyana.gov.in/documents/WEBSITEDOC/License/BR4DOC/20241104_6008_LC-2320.pdf"
+   ],
    [
     "Site plan",
     "https://haryanarera.gov.in/project/view_uploaded_Document_open/84a50db288MTQwOTg="
-   ],
-   [
-    "HRERA page",
-    "https://haryanarera.gov.in/view_project/project_preview_open/1214"
    ]
   ],
   "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
@@ -385,7 +385,7 @@
  },
  "ATS Kocoon": {
   "place": "Sector 109, Gurugram",
-  "status": "Ready to move",
+  "status": "Lived in",
   "developer": "ATS (Umritha Infrastructure)",
   "dev": "ats",
   "price": "₹2.35 – 4.10 Cr",
@@ -423,7 +423,7 @@
     "floors"
    ]
   ],
-  "note": "People live here. HRERA has a case about the missing registration, and says Umritha Infrastructure is in insolvency court. Ask for the occupation certificate of the exact tower.",
+  "note": "People live here. The government list shows no occupation certificate for this licence. HRERA has a case about the missing registration, and says Umritha Infrastructure is in insolvency court. Ask for the occupation certificate of the exact tower.",
   "links": [],
   "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
  },
@@ -2438,5 +2438,338 @@
    ]
   ],
   "source": "Super built-up sizes, shown only where 99acres and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "AWHO Shanti Vihar": {
+  "place": "Sector 95, Gurugram",
+  "status": "Ready to move",
+  "developer": "Army Welfare Housing Organisation",
+  "dev": "awho",
+  "price": "₹95 lakh – ₹2.27 Cr",
+  "rate": "about ₹10,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.910856,28.416736,76.926479,28.421937&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "900",
+    "₹95 lakh"
+   ],
+   [
+    "2 BHK",
+    "1,400",
+    "₹1.48 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,750",
+    "₹1.85 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,150",
+    "₹2.27 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "24.53",
+    "acres"
+   ],
+   [
+    "1,221",
+    "homes"
+   ]
+  ],
+  "note": "Completion certificate 13 Jun 2025, for the full licence. Army housing society. Check its transfer rules before a resale deal. The paper called an occupation certificate on HRERA, dated 5 Oct 2020, is only an in-principle approval, so rely on the completion certificate.",
+  "links": [
+   [
+    "Completion certificate",
+    "https://tcpharyana.gov.in/documents/WEBSITEDOC/License/LC9DOC/20251013_7247_LC-1609.pdf"
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/998"
+   ]
+  ],
+  "source": "Sizes as listed, shown only where Housing and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "ROF Ananda": {
+  "place": "Sector 95, Gurugram",
+  "status": "Ready to move",
+  "developer": "Chirag Buildtech (ROF Group)",
+  "dev": "rof",
+  "price": "₹40 lakh – ₹58 lakh",
+  "rate": "about ₹10,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.903733,28.413704,76.907277,28.414884&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "1 BHK",
+    "380",
+    "₹40 lakh"
+   ],
+   [
+    "2 BHK",
+    "555",
+    "₹58 lakh"
+   ]
+  ],
+  "facts": [
+   [
+    "5.04",
+    "acres"
+   ],
+   [
+    "748",
+    "homes"
+   ],
+   [
+    "6",
+    "towers"
+   ],
+   [
+    "14",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 22 Feb 2022 for Towers A to F, all 748 homes. Affordable housing has resale rules.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/NDc2"
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/1e79eb21b9MTM4MTc="
+   ]
+  ],
+  "source": "Carpet sizes, shown only where Housing and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "ATS Triumph": {
+  "place": "Sector 104, Gurugram",
+  "status": "Ready to move",
+  "developer": "Great Value HPL Infratech (ATS)",
+  "dev": "ats",
+  "price": "₹3.11 Cr – ₹4.28 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.982895,28.476030,76.989157,28.478114&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "2,290",
+    "₹3.11 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,150",
+    "₹4.28 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "14.09",
+    "acres"
+   ],
+   [
+    "443",
+    "homes"
+   ],
+   [
+    "8",
+    "towers"
+   ]
+  ],
+  "note": "Occupation certificate 29 May 2019 for the towers. Villas planned for 31 Dec 2028. A village road runs between its two parts. Only the villas are on the HRERA list.",
+  "links": [
+   [
+    "Site plan, villas",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/ca99e4af8fNjQ0Mjk="
+   ],
+   [
+    "HRERA page, villas",
+    "https://haryanarera.gov.in/view_project/project_preview_open/3728"
+   ]
+  ],
+  "source": "Sizes as listed, shown only where Housing and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Tulip Petals": {
+  "place": "Sector 89, Gurugram",
+  "status": "Ready to move",
+  "developer": "Tulip Infratech",
+  "dev": "tulip",
+  "price": "₹2.09 Cr – ₹2.67 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.941057,28.424491,76.949022,28.427142&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "1,550",
+    "₹2.09 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,975",
+    "₹2.67 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "13.85",
+    "acres"
+   ],
+   [
+    "336",
+    "homes"
+   ]
+  ],
+  "note": "Completion certificate 18 Jul 2017, for the full licence. Same estate as Tulip Ace. No HRERA number, because it was finished earlier. Housing shows resale flats from about ₹1.5 Cr, so check a live quote.",
+  "links": [
+   [
+    "Completion certificate",
+    "https://tcpharyana.gov.in/Licences/Completion%20Certificate/LC-1133_Tulip_CC.pdf"
+   ]
+  ],
+  "source": "Sizes as listed, shown only where Housing and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "SS Almeria": {
+  "place": "Sector 84, Gurugram",
+  "status": "Ready to move",
+  "developer": "SS Group (North Star Apartments)",
+  "dev": "ss",
+  "price": "₹2.00 Cr",
+  "rate": "about ₹10,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.958604,28.408805,76.965704,28.411169&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "2,000",
+    "₹2.00 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "15.28",
+    "acres"
+   ],
+   [
+    "165",
+    "homes"
+   ],
+   [
+    "5",
+    "towers"
+   ]
+  ],
+  "note": "Occupation certificate 17 Oct 2018. Completion certificate 27 Jan 2025. Shares its licence and HRERA registration with The Coralwood.",
+  "links": [
+   [
+    "Completion certificate",
+    "https://tcpharyana.gov.in/documents/WEBSITEDOC/License/LC9DOC/20250128_6316_LC-1189.pdf"
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1147"
+   ]
+  ],
+  "source": "Sizes as listed, shown only where Housing and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Spaze Privy AT4": {
+  "place": "Sector 84, Gurugram",
+  "status": "Ready to move",
+  "developer": "Spaze Group (Mohinder Kaur and others)",
+  "dev": "spaze",
+  "price": "₹1.70 Cr – ₹1.95 Cr",
+  "rate": "about ₹11,000 to 11,500 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.959150,28.406844,76.965510,28.408961&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "2 BHK",
+    "1,465",
+    "₹1.70 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,745",
+    "₹1.95 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "10.51",
+    "acres"
+   ],
+   [
+    "539",
+    "homes"
+   ],
+   [
+    "10",
+    "towers"
+   ],
+   [
+    "21",
+    "floors"
+   ]
+  ],
+  "note": "Occupation certificate 11 Nov 2020 for 532 homes. The licence ended in 2019, so ask for its renewal.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/NjA4"
+   ],
+   [
+    "Site plan",
+    "https://haryanarera.gov.in/project/view_uploaded_Document_open/0474fa9228MTE4NzU="
+   ]
+  ],
+  "source": "Sizes as listed, shown only where Housing and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Spaze Kalistaa": {
+  "place": "Sector 84, Gurugram",
+  "status": "Ready to move",
+  "developer": "Spaze Group",
+  "dev": "spaze",
+  "price": "₹2.96 Cr – ₹3.94 Cr",
+  "rate": "about ₹10,000 per sq ft",
+  "photo": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=76.959150,28.406844,76.965510,28.408961&bboxSR=4326&imageSR=3857&size=660,250&format=jpg&f=image",
+  "photoNote": "Satellite photo",
+  "units": [
+   [
+    "3 BHK",
+    "2,905",
+    "₹2.96 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,865",
+    "₹3.94 Cr"
+   ]
+  ],
+  "facts": [
+   [
+    "10.51",
+    "acres"
+   ],
+   [
+    "80",
+    "homes"
+   ]
+  ],
+  "note": "Built on the Privy AT4 licence. Ask which certificate names its tower. Shares its licence and HRERA registration with Privy AT4.",
+  "links": [
+   [
+    "Occupation certificate",
+    "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/NjA4"
+   ],
+   [
+    "HRERA page",
+    "https://haryanarera.gov.in/view_project/project_preview_open/1132"
+   ]
+  ],
+  "source": "Sizes as listed, shown only where Housing and Square Yards agree. Other sizes may exist. Asking prices from Square Yards, Dec 2026, before extra charges."
  }
 }

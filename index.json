@@ -7090,7 +7090,9 @@
   "layers": {
    "outline": 6
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "outlines_sector_103",
@@ -7683,7 +7685,9 @@
   "layers": {
    "apartments": 2
   },
-  "commercial": 0
+  "commercial": 0,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_outlines_sector_95a",
@@ -11985,6 +11989,22 @@
    28.4205506,
    76.9344212,
    28.4389807
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "sector_95",
+  "name": "Sector 95",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.8951088,
+   28.4077769,
+   76.925013,
+   28.4225204
   ],
   "status": "empty",
   "layers": {},
