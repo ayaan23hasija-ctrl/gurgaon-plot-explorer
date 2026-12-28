@@ -7599,7 +7599,9 @@
   "layers": {
    "sites": 1
   },
-  "commercial": 1
+  "commercial": 1,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_outlines_sector_88b",
@@ -7616,7 +7618,9 @@
   "layers": {
    "sites": 1
   },
-  "commercial": 1
+  "commercial": 1,
+  "hidden": true,
+  "hidden_note": "28 Dec: replaced by the finished sector; file kept"
  },
  {
   "slug": "gmda_outlines_sector_91",
@@ -11812,5 +11816,37 @@
   "layers": {},
   "commercial": 0,
   "source": "28 Dec: DTCP sector plan, licence map and HRERA"
+ },
+ {
+  "slug": "sector_88a",
+  "name": "Sector 88A",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9475906,
+   28.4276139,
+   76.9608642,
+   28.4394759
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
+ },
+ {
+  "slug": "sector_88b",
+  "name": "Sector 88B",
+  "plots": 0,
+  "red": 0,
+  "bbox": [
+   76.9472781,
+   28.4386813,
+   76.9622378,
+   28.4524335
+  ],
+  "status": "empty",
+  "layers": {},
+  "commercial": 0,
+  "source": "28 Dec: DTCP sector plan and HRERA approved plans"
  }
 ]
