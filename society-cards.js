@@ -29,6 +29,7 @@ window.SocCard = (() => {
 #soccard .un span{display:block;font-size:12px;font-weight:650;color:#235ed8}
 #soccard .un b{display:block;margin:2px 0 1px;font-size:15px}
 #soccard .un small{display:block;font-size:11.5px;color:#5b6b86}
+#soccard .hu b{font-size:13.5px}#soccard .hu small+small{font-size:10.5px}
 #soccard .fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(60px,1fr));margin:9px 0;padding:8px 0;border-top:1px solid #e8edf4;border-bottom:1px solid #e8edf4;text-align:center}
 #soccard .fx b{display:block;font-size:14px}#soccard .fx span{font-size:11px;color:#5b6b86}
 #soccard .nt{font-size:12px;color:#40516a}
@@ -44,7 +45,7 @@ window.SocCard = (() => {
 #soccard .dh img{display:block;width:78px;border-radius:8px;margin-bottom:9px}
 #soccard .bk{border:0;background:none;padding:0 0 9px;font:inherit;font-size:12.5px;color:#d5e0f3;cursor:pointer}
 #soccard .rw{display:flex;justify-content:space-between;gap:12px;padding:4px 0;font-size:12.5px}#soccard .rw span:first-child{color:#5b6b86}#soccard .rw span:last-child{text-align:right}
-#soccard h5{margin:13px 0 3px;font-size:12.5px;color:#40516a}
+#soccard h5{margin:13px 0 5px;font-size:12.5px;color:#40516a}
 #soccard .pj{display:flex;justify-content:space-between;gap:10px;width:100%;padding:8px 0;border:0;border-top:1px solid #e8edf4;background:none;font:inherit;color:inherit;text-align:left}
 #soccard button.pj{cursor:pointer}#soccard button.pj:hover b{color:#235ed8}#soccard .pj b{display:block;font-size:13px}#soccard .pj small{color:#5b6b86;font-size:11.5px}#soccard .pj>span:last-child{white-space:nowrap;font-weight:650;font-size:12.5px;text-align:right}
 body.soc-hover .leaflet-tooltip{display:none}
@@ -56,7 +57,7 @@ body.soc-hover .leaflet-tooltip{display:none}
   const h = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const api = {};
   let raw = window.SOC_DATA || {}, data = {...raw}, cur = null, was = null, pinned = false, timer;
-  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715p').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
+  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2715q').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
 
   const get = k => typeof data[k] === 'function' ? (data[k] = data[k]()) : data[k];
   // small satellite photo of the land with its outline, from the same photo tiles as the map
@@ -78,7 +79,8 @@ body.soc-hover .leaflet-tooltip{display:none}
     return `<div class="ph"${d.photo ? ` style="background-image:url('${h(d.photo)}')"` : ''}>${!d.photo && d.rings ? sat(d.rings) : ''}${note ? `<small>${h(note)}</small>` : ''}<button class="x" type="button" aria-label="Close">&times;</button><div class="nm"><b>${h(n)}</b><span>${h(d.place)}</span></div></div>
 <div class="bd">${d.back ? `<button type="button" class="bk2">&larr; ${h(d.back)}</button>` : ''}<div class="pr"><b${d.price ? '' : ' class="np"'}>${h(d.price || 'Price not published')}</b>${d.status && d.status.length <= 20 ? `<i>${h(d.status)}</i>` : ''}</div>${d.status && d.status.length > 20 ? `<div class="pr" style="margin-top:4px"><i style="text-align:left">${h(d.status)}</i></div>` : ''}${d.rate ? `<div class="rt">${h(d.rate)}</div>` : ''}
 ${!d.developer ? '<div class="dv" style="display:none">' : d.dev && api.devInfo ? '<button type="button" class="dv">' : '<div class="dv">'}${d.developerLogo ? `<img src="${h(d.developerLogo)}" alt="${h(d.developer)} logo">` : ''}<div><span>Developer</span><b>${h(d.developer)}</b></div>${d.developer && d.dev && api.devInfo ? '<em>All projects &rsaquo;</em></button>' : '</div>'}
-${(d.units || []).length ? '<div class="un">' : '<div>'}${(d.units || []).map(u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])} sq ft</small></div>`).join('')}</div>
+${(d.units || []).length ? '<h5>Asking price by size, as listed</h5><div class="un">' : '<div>'}${(d.units || []).map(u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])} sq ft</small></div>`).join('')}</div>
+${(d.hu || []).length ? `<h5>Official unit sizes, carpet area</h5><div class="un hu">${d.hu.map(u => `<div><span>${h(u[0])}</span><b>${h(u[1])}</b><small>sq ft carpet</small><small>${h(u[2])} ${d.com ? 'units' : 'homes'}</small></div>`).join('')}</div><div class="sf" style="margin-top:5px">${h(d.hun)}</div>` : ''}
 ${d.facts && d.facts.length ? `<div class="fx">${d.facts.map(f => `<div><b>${h(f[0])}</b><span>${h(f[1])}</span></div>`).join('')}</div>` : ''}
 ${(d.rows || []).length ? `<div class="rs">${d.rows.map(r => `<div class="rw"><span>${h(r[0])}</span><span>${h(r[1])}</span></div>`).join('')}</div>` : ''}
 ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
