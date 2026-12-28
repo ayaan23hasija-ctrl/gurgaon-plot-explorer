@@ -6409,5 +6409,631 @@
    ]
   ],
   "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Bestech Park View Grand Spa": {
+  "place": "Sector 81, Gurugram",
+  "status": "Ready to move",
+  "developer": "Bestech India",
+  "dev": "bestech",
+  "price": "₹3.32 – 6.20 Cr",
+  "rate": "about ₹12,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,660",
+    "₹3.32 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,185",
+    "₹3.98 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,470",
+    "₹4.34 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,200",
+    "₹5.25 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,960",
+    "₹6.20 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Bestech Park View Ananda": {
+  "place": "Sector 81, Gurugram",
+  "status": "Ready to move",
+  "developer": "Bestech India",
+  "dev": "bestech",
+  "price": "₹1.49 – 2.05 Cr",
+  "rate": "about ₹11,300 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,320",
+    "₹1.49 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,360",
+    "₹1.54 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,645",
+    "₹1.86 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,790",
+    "₹2.02 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,810",
+    "₹2.05 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "DLF The Ultima": {
+  "place": "Sector 81, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹3.31 – 4.90 Cr",
+  "rate": "about ₹17,300 to 17,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,911",
+    "₹3.31 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,078",
+    "₹3.60 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,132",
+    "₹3.70 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,549",
+    "₹4.42 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,824",
+    "₹4.90 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "DLF Ultima Phase II": {
+  "place": "Sector 81, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹3.23 – 4.77 Cr",
+  "rate": "about ₹16,900 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,912",
+    "₹3.23 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,132",
+    "₹3.60 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,549",
+    "₹4.31 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,824",
+    "₹4.77 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Vipul Lavanya": {
+  "place": "Sector 81, Gurugram",
+  "status": "Part ready",
+  "developer": "Vipul (licence with Graphic Research Consultants)",
+  "dev": "vipul",
+  "price": "₹1.75 – 2.55 Cr",
+  "rate": "about ₹11,400 to 11,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,530",
+    "₹1.75 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,780",
+    "₹2.04 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,225",
+    "₹2.55 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Signature Global Synera": {
+  "place": "Sector 81, Gurugram",
+  "status": "Ready to move",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹40 – 80 lakh",
+  "rate": "about ₹10,800 to 10,900 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "365",
+    "₹40 lakh"
+   ],
+   [
+    "1 BHK",
+    "432",
+    "₹47 lakh"
+   ],
+   [
+    "2 BHK",
+    "598",
+    "₹65 lakh"
+   ],
+   [
+    "2 BHK",
+    "735",
+    "₹80 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Landmark The Homes 81": {
+  "place": "Sector 81, Gurugram",
+  "status": "Ready to move",
+  "developer": "SRV Automotives (Landmark Group)",
+  "dev": "landm",
+  "price": "₹52 – 96 lakh",
+  "rate": "about ₹12,100 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "433",
+    "₹52 lakh"
+   ],
+   [
+    "2 BHK",
+    "665",
+    "₹80 lakh"
+   ],
+   [
+    "2 BHK",
+    "691",
+    "₹84 lakh"
+   ],
+   [
+    "3 BHK",
+    "797",
+    "₹96 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Mapsko Casa Bella": {
+  "place": "Sector 82, Gurugram",
+  "status": "Ready to move",
+  "developer": "Mapsko Builders",
+  "dev": "mapsko",
+  "price": "₹1.51 – 5.17 Cr",
+  "rate": "about ₹10,600 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,430",
+    "₹1.51 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,690",
+    "₹1.79 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,960",
+    "₹2.07 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,535",
+    "₹2.68 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,250",
+    "₹3.43 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,890",
+    "₹5.17 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Mapsko Royale Ville": {
+  "place": "Sector 82, Gurugram",
+  "status": "Ready to move",
+  "developer": "Mapsko Builders",
+  "dev": "mapsko",
+  "price": "₹1.84 – 3.60 Cr",
+  "rate": "about ₹10,300 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,790",
+    "₹1.84 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,300",
+    "₹2.37 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,500",
+    "₹3.60 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Vatika The Seven Lamps": {
+  "place": "Sector 82, Gurugram",
+  "status": "Built",
+  "developer": "Vatika (licence with Alden)",
+  "dev": "vatika",
+  "price": "₹1.03 – 2.74 Cr",
+  "rate": "about ₹11,300 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "910",
+    "₹1.03 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,300",
+    "₹1.47 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,430",
+    "₹1.62 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,877",
+    "₹2.12 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,158",
+    "₹2.44 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,423",
+    "₹2.74 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Universal Aura": {
+  "place": "Sector 82, Gurugram",
+  "status": "Unfinished",
+  "developer": "Universal Group (licence with Shiv Ganesh)",
+  "dev": "univ",
+  "price": "₹76 lakh – 1.48 Cr",
+  "rate": "about ₹6,400 to 6,500 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,179",
+    "₹76 lakh"
+   ],
+   [
+    "3 BHK",
+    "1,587",
+    "₹1.02 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,293",
+    "₹1.48 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Emaar Palm Gardens": {
+  "place": "Sector 83, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹2.50 – 5.61 Cr",
+  "rate": "about ₹14,500 to 15,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,720",
+    "₹2.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,850",
+    "₹2.70 Cr"
+   ],
+   [
+    "5 BHK",
+    "3,745",
+    "₹5.61 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "SS Cendana and SS Kiavasa": {
+  "place": "Sector 83, Gurugram",
+  "status": "Under construction",
+  "developer": "A&D Estates (SS Group)",
+  "dev": "ss",
+  "price": "₹2.03 – 2.59 Cr",
+  "rate": "about ₹14,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,450",
+    "₹2.03 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,850",
+    "₹2.59 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Vatika Gurgaon 21": {
+  "place": "Sector 83, Gurugram",
+  "status": "Ready to move",
+  "developer": "Vatika",
+  "dev": "vatika",
+  "price": "₹1.25 – 2.45 Cr",
+  "rate": "about ₹10,200 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,230",
+    "₹1.25 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,433",
+    "₹1.46 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,733",
+    "₹1.77 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,981",
+    "₹2.02 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,406",
+    "₹2.45 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Vatika Lifestyle Homes": {
+  "place": "Sector 83, Gurugram",
+  "status": "Lived in",
+  "developer": "Vatika",
+  "dev": "vatika",
+  "price": "₹1.82 – 2.19 Cr",
+  "rate": "about ₹10,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,735",
+    "₹1.82 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,802",
+    "₹1.89 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,828",
+    "₹1.92 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,086",
+    "₹2.19 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Vatika Boulevard Residences": {
+  "place": "Sector 83, Gurugram",
+  "status": "Check the tower certificate",
+  "developer": "Vatika",
+  "dev": "vatika",
+  "price": "₹1.90 – 4.01 Cr",
+  "rate": "about ₹10,700 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,775",
+    "₹1.90 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,840",
+    "₹1.97 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,110",
+    "₹2.26 Cr"
+   ],
+   [
+    "3 BHK",
+    "3,210",
+    "₹3.43 Cr"
+   ],
+   [
+    "3 BHK",
+    "3,750",
+    "₹4.01 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Vatika City Homes": {
+  "place": "Sector 83, Gurugram",
+  "status": "Lived in",
+  "developer": "Vatika",
+  "dev": "vatika",
+  "price": "₹91 lakh – 1.99 Cr",
+  "rate": "about ₹10,200 to 10,300 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "890",
+    "₹91 lakh"
+   ],
+   [
+    "2 BHK",
+    "1,180",
+    "₹1.21 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,457",
+    "₹1.49 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,940",
+    "₹1.99 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Mapsko Paradise": {
+  "place": "Sector 83, Gurugram",
+  "status": "Ready to move",
+  "developer": "Mapsko Builders",
+  "dev": "mapsko",
+  "price": "₹1.04 – 1.33 Cr",
+  "rate": "about ₹9,900 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,050",
+    "₹1.04 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,340",
+    "₹1.33 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "KLJ Square": {
+  "place": "Sector 83, Gurugram",
+  "status": "Ready to move",
+  "developer": "KLJ Realtech",
+  "dev": "klj",
+  "price": "₹54 – 81 lakh",
+  "rate": "about ₹9,000 to 9,100 per sq ft",
+  "units": [
+   [
+    "Studio",
+    "600",
+    "₹54 lakh"
+   ],
+   [
+    "Studio",
+    "900",
+    "₹81 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "V Square Oodles Skywalk": {
+  "place": "Sector 83, Gurugram",
+  "status": "Ready to move",
+  "developer": "Hometown Properties (V Square)",
+  "dev": "vsr",
+  "price": "₹55 – 95 lakh",
+  "rate": "about ₹10,000 per sq ft",
+  "units": [
+   [
+    "Studio",
+    "550",
+    "₹55 lakh"
+   ],
+   [
+    "Studio",
+    "650",
+    "₹65 lakh"
+   ],
+   [
+    "Suite",
+    "950",
+    "₹95 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Elan Imperial": {
+  "place": "Sector 82, Gurugram",
+  "status": "Under construction",
+  "developer": "Elan Imperial (earlier Ambience Infrastructure)",
+  "dev": "elan",
+  "price": "₹1.89 Cr",
+  "rate": "about ₹29,700 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "636",
+    "₹1.89 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
  }
 }
