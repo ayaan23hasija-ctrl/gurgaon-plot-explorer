@@ -9196,5 +9196,261 @@
    ]
   ],
   "source": "Carpet sizes from the HRERA registration."
+ },
+ "Tata Primanti": {
+  "place": "Sector 72, Gurugram",
+  "status": "Ready to move",
+  "developer": "Tata Housing",
+  "dev": "tata",
+  "price": "₹4.10 – 10.20 Cr",
+  "rate": "about ₹20,150 per sq ft for phase 2",
+  "units": [
+   [
+    "3 BHK",
+    "2,550",
+    "₹4.10 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,320",
+    "₹5.34 Cr"
+   ],
+   [
+    "Villa",
+    "7,000 – 8,500",
+    "₹8.40 – 10.20 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Mar 2026, before extra charges."
+ },
+ "Spaze Privy": {
+  "place": "Sector 72, Gurugram",
+  "status": "Ready to move",
+  "developer": "Spaze Group",
+  "dev": "spaze",
+  "price": "₹1.72 – 2.50 Cr",
+  "rate": "about ₹12,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,755",
+    "₹1.72 – 2.35 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,975",
+    "₹2.50 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, 2025."
+ },
+ "Signature Global Titanium SPR": {
+  "place": "Sector 71, Gurugram",
+  "status": "Under construction",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹5.00 – 6.80 Cr",
+  "rate": "about ₹18,000 per sq ft",
+  "units": [
+   [
+    "3.5 BHK",
+    "2,780",
+    "₹5.00 Cr"
+   ],
+   [
+    "4.5 BHK",
+    "3,780",
+    "₹6.80 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, 2026."
+ },
+ "Signature Global Cloverdale SPR": {
+  "place": "Sector 71, Gurugram",
+  "status": "Under construction",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹3.88 – 7.31 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "carpet",
+    "1,168 – 1,276 sq ft",
+    1
+   ],
+   [
+    "4 BHK",
+    "carpet",
+    "1,807 sq ft",
+    1
+   ]
+  ],
+  "source": "Carpet sizes from the HRERA registration. Asking price range from Housing.com, 2026."
+ },
+ "Tonino Lamborghini Residences Gurugram": {
+  "place": "Sector 71, Gurugram",
+  "status": "New launch",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹4.80 – 8.00 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "2,050",
+    "₹4.80 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,800",
+    "₹8.00 Cr"
+   ]
+  ],
+  "source": "Sizes and price range from MegaRealtyMax, 2026."
+ },
+ "Birla Pravaah": {
+  "place": "Sector 71, Gurugram",
+  "status": "Under construction",
+  "developer": "Birla Estates",
+  "dev": "birla",
+  "price": "₹3.26 – 3.99 Cr",
+  "rate": "about ₹16,300 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,000",
+    "₹3.26 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,450",
+    "₹3.99 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Feb 2026, before extra charges."
+ },
+ "Pyramid Alban": {
+  "place": "Sector 71, Gurugram",
+  "status": "Under construction",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹3.75 – 4.03 Cr",
+  "rate": "about ₹16,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,271 – 2,445",
+    "₹3.75 – 4.03 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, 2026."
+ },
+ "CHD Avenue 71": {
+  "place": "Sector 71, Gurugram",
+  "status": "Ready to move",
+  "developer": "CHD Developers",
+  "dev": "chd",
+  "price": "₹1.35 – 2.62 Cr",
+  "rate": "about ₹10,800 to 11,300 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,198",
+    "₹1.35 – 1.52 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,385",
+    "₹1.49 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,433",
+    "₹2.62 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, resale listings, 2026."
+ },
+ "One Good Earth": {
+  "place": "Sector 71, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Good Earth Plotted Development",
+  "dev": "goode",
+  "price": "₹2.72 Cr",
+  "rate": "about ₹1.5 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "180 sq yd",
+    "₹2.72 Cr",
+    1
+   ]
+  ],
+  "source": "Plot size and asking price from Housing.com, 2026."
+ },
+ "Signature Global Andour Heights": {
+  "place": "Sector 71, Gurugram",
+  "status": "Ready to move",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹48 – 95 lakh",
+  "rate": "",
+  "units": [
+   [
+    "1 BHK",
+    "325 onwards",
+    "₹48 lakh"
+   ],
+   [
+    "2 BHK",
+    "514 – 541",
+    "₹95 lakh"
+   ]
+  ],
+  "source": "Carpet sizes from HRERA and Housing.com. Asking prices from Housing.com, 2026."
+ },
+ "M3M Broadway": {
+  "place": "Sector 71, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹28.5 lakh – 1.20 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Shop",
+    "228",
+    "₹28.5 lakh"
+   ],
+   [
+    "Shop",
+    "451",
+    "₹56.4 lakh"
+   ],
+   [
+    "Studio",
+    "760 – 942",
+    "₹1.10 – 1.20 Cr"
+   ]
+  ],
+  "source": "Asking prices from Square Yards for shops and Housing.com for Sky Lofts, 2026."
+ },
+ "Whiteland Urban Cubes 71": {
+  "place": "Sector 71, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "Whiteland Corporation",
+  "dev": "white",
+  "price": "₹5.75 Cr onwards",
+  "rate": "",
+  "units": [
+   [
+    "SCO plot",
+    "105 – 162 sq yd",
+    "₹5.75 Cr onwards",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan on HRERA. Starting price from MegaRealtyMax."
  }
 }
