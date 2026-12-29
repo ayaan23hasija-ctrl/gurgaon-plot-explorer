@@ -7752,5 +7752,114 @@
    ]
   ],
   "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "DLF Express Greens, M1": {
+  "place": "Sector M1, Gurugram",
+  "status": "Part ready",
+  "developer": "Built by DLF. Now held by HSIIDC",
+  "dev": "dlf",
+  "price": "₹1.50 – 2.47 Cr",
+  "rate": "about ₹7,710 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,943",
+    "₹1.50 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,359",
+    "₹1.82 Cr"
+   ],
+   [
+    "Floor",
+    "3,161",
+    "₹2.44 Cr"
+   ],
+   [
+    "Townhouse",
+    "3,209",
+    "₹2.47 Cr"
+   ]
+  ],
+  "source": "Sizes from the HRERA filing. Prices are worked out from the average asking rate on portals, May 2026, before extra charges."
+ },
+ "DLF Express Greens, M1A": {
+  "place": "Sector M1A, Gurugram",
+  "status": "Part ready",
+  "developer": "Built by DLF. Now held by HSIIDC",
+  "dev": "dlf",
+  "price": "₹1.51 – 2.48 Cr",
+  "rate": "about ₹7,710 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,958",
+    "₹1.51 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,375",
+    "₹1.83 Cr"
+   ],
+   [
+    "Floor",
+    "3,164",
+    "₹2.44 Cr"
+   ],
+   [
+    "Townhouse",
+    "3,212",
+    "₹2.48 Cr"
+   ]
+  ],
+  "source": "Sizes from the HRERA filing. Prices are worked out from the average asking rate on portals, May 2026, before extra charges."
+ },
+ "Sidco Shivalik Apartments": {
+  "place": "Sector M1D, Gurugram",
+  "status": "Ready to move",
+  "developer": "HSIIDC",
+  "dev": "hsiidc",
+  "price": "₹1.16 – 2.12 Cr",
+  "rate": "about ₹10,300 to 10,400 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,125",
+    "₹1.16 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,465",
+    "₹1.52 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,500",
+    "₹1.55 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,050",
+    "₹2.12 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Prices are worked out from its average asking rate, Jun 2026, before extra charges."
+ },
+ "The Crew Bos Society": {
+  "place": "Sector M1, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative society on HSIIDC land",
+  "dev": "coopm",
+  "price": "₹1.30 Cr",
+  "rate": "about ₹7,100 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,820",
+    "₹1.30 Cr"
+   ]
+  ],
+  "source": "From one resale listing on NoBroker, Aug 2025."
  }
 }
