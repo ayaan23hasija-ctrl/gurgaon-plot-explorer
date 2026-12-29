@@ -11587,5 +11587,154 @@
    ]
   ],
   "source": "Size and price from Housing.com. Square Yards shows ₹3.29 Cr."
+ },
+ "DLF The Arbour": {
+  "place": "Sector 63, Gurugram",
+  "status": "Under construction",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹9.40 – 12.45 Cr",
+  "rate": "about ₹28,500 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,900",
+    "₹9.40 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,950",
+    "₹11.65 – 12.45 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Square Yards and Housing.com, 2026."
+ },
+ "DLF The Aureva": {
+  "place": "Sector 63, Gurugram",
+  "status": "New launch",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹10.42 – 13.44 Cr",
+  "rate": "about ₹28,000 to 32,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "4,121 – 4,200",
+    "₹10.42 – 13.44 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from broker sites, 2026. They differ, so ask DLF for the price list."
+ },
+ "Baani City Center": {
+  "place": "Sector 63, Gurugram",
+  "status": "Ready to move",
+  "developer": "Baani Group",
+  "dev": "baani",
+  "price": "₹73 lakh – 1.65 Cr",
+  "rate": "about ₹14,000 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "500",
+    "₹73 lakh"
+   ],
+   [
+    "Shop",
+    "578",
+    "₹84 lakh"
+   ],
+   [
+    "Studio",
+    "1,180",
+    "₹1.65 Cr"
+   ]
+  ],
+  "source": "Shops from Square Yards, 2026. Studio from Housing.com, 2025."
+ },
+ "Brahma City (Sector 63)": {
+  "place": "Sector 63, Gurugram",
+  "status": "Under development",
+  "developer": "Brahma City",
+  "dev": "brahma",
+  "price": "₹10.00 – 10.67 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "323 sq yd",
+    "₹10.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "395 sq yd",
+    "₹10.67 Cr",
+    1
+   ]
+  ],
+  "source": "Sector 63 plot listings on Square Yards and RealEstateIndia. The block is not stated."
+ },
+ "Adani Samsara Vilasa and Arya": {
+  "place": "Sector 63, Gurugram",
+  "status": "Ready to move",
+  "developer": "Adani Realty",
+  "dev": "adani",
+  "price": "₹3.50 – 6.39 Cr",
+  "rate": "about ₹17,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,872",
+    "₹3.50 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,800",
+    "₹5.40 – 5.50 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, 2025. The higher price is from Square Yards."
+ },
+ "Adani Samsara Avasa": {
+  "place": "Sector 63, Gurugram",
+  "status": "Ready to move",
+  "developer": "Adani Realty",
+  "dev": "adani",
+  "price": "₹4.10 – 4.45 Cr",
+  "rate": "about ₹15,700 to 18,600 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,200",
+    "₹4.10 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,709",
+    "₹4.45 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, 2025."
+ },
+ "Adani Samsara Ivana": {
+  "place": "Sector 63, Gurugram",
+  "status": "Under construction",
+  "developer": "Adani Realty",
+  "dev": "adani",
+  "price": "₹4.80 – 6.77 Cr",
+  "rate": "about ₹21,150 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,800",
+    "₹5.92 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,200",
+    "₹6.77 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Square Yards, December 2025. The lower price is from Housing.com."
  }
 }
