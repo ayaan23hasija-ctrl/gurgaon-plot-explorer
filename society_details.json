@@ -7861,5 +7861,455 @@
    ]
   ],
   "source": "From one resale listing on NoBroker, Aug 2025."
+ },
+ "Spiti Heritage Homes": {
+  "place": "Pataudi Sector 1, Gurugram",
+  "status": "Under development",
+  "developer": "Spiti Developers",
+  "dev": "spiti",
+  "price": "₹1.09 – 1.92 Cr",
+  "rate": "about ₹1.03 to 1.12 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "101 sq yd",
+    "₹1.09 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "128 sq yd",
+    "₹1.38 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "140 sq yd",
+    "₹1.51 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "147 sq yd",
+    "₹1.58 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹1.92 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on portals, Oct 2026, before extra charges."
+ },
+ "3B Homes Pataudi One": {
+  "place": "Pataudi Sector 1, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "3B Homes",
+  "dev": "b3",
+  "price": "₹89 lakh – 1.52 Cr",
+  "rate": "about ₹84,000 to 86,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "105 sq yd",
+    "₹89 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "120 sq yd",
+    "₹1.02 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "150 sq yd",
+    "₹1.28 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹1.52 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on portals, 2026, before extra charges."
+ },
+ "Roof and Vedmaan plots": {
+  "place": "Pataudi Sector 1, Gurugram",
+  "status": "New licence",
+  "developer": "Roof and Vedmaan Developers",
+  "dev": "roofv",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "119 sq yd",
+    "14 plots",
+    1
+   ],
+   [
+    "Plot",
+    "124 sq yd",
+    "23 plots",
+    1
+   ],
+   [
+    "Plot",
+    "143 sq yd",
+    "19 plots",
+    1
+   ],
+   [
+    "Plot",
+    "159 sq yd",
+    "22 plots",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan."
+ },
+ "VKS Palm Drive": {
+  "place": "Pataudi Sector 2, Gurugram",
+  "status": "Under development",
+  "developer": "VK and Sons (VKS)",
+  "dev": "vks",
+  "price": "₹1.25 – 1.38 Cr",
+  "rate": "about ₹88,000 to 1.04 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "130 sq yd",
+    "₹1.25 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "136 sq yd",
+    "₹1.31 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "141 sq yd",
+    "₹1.35 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "144 sq yd",
+    "₹1.38 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on portals, Oct and Nov 2026, before extra charges."
+ },
+ "VKS Palm Drive 2": {
+  "place": "Pataudi Sector 2, Gurugram",
+  "status": "Under development",
+  "developer": "VK and Sons (VKS)",
+  "dev": "vks",
+  "price": "₹89 lakh – 1.72 Cr",
+  "rate": "about ₹88,000 to 1.04 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "93 sq yd",
+    "₹89 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "108 sq yd",
+    "₹1.04 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "149 sq yd",
+    "₹1.43 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "152 sq yd",
+    "₹1.46 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹1.72 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on portals, Oct and Nov 2026, for Palm Drive as a whole, before extra charges."
+ },
+ "Jay Shree Royal Greens": {
+  "place": "Pataudi Sector 3, Gurugram",
+  "status": "Under development",
+  "developer": "GSK Infratech",
+  "dev": "gsk",
+  "price": "₹1.06 – 1.83 Cr",
+  "rate": "about ₹99,000 to 1.05 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "104 sq yd",
+    "₹1.06 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "128 sq yd",
+    "₹1.30 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "152 sq yd",
+    "₹1.55 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "161 sq yd",
+    "₹1.65 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹1.83 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on portals, Sep to Nov 2026, before extra charges."
+ },
+ "VK and Sons plots, Sector 3": {
+  "place": "Pataudi Sector 3, Gurugram",
+  "status": "New licence",
+  "developer": "VK and Sons (VKS)",
+  "dev": "vks",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "123 sq yd",
+    "10 plots",
+    1
+   ],
+   [
+    "Plot",
+    "133 sq yd",
+    "30 plots",
+    1
+   ],
+   [
+    "Plot",
+    "139 sq yd",
+    "23 plots",
+    1
+   ],
+   [
+    "Plot",
+    "151 sq yd",
+    "51 plots",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "27 plots",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan."
+ },
+ "Garden 28 Pataudi": {
+  "place": "Pataudi Sector 4, Gurugram",
+  "status": "Marked complete on HRERA",
+  "developer": "Himanshu Garg",
+  "dev": "hgarg",
+  "price": "₹86 lakh – 1.39 Cr",
+  "rate": "about ₹80,000 to 85,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "104 sq yd",
+    "₹86 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "120 sq yd",
+    "₹99 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "126 sq yd",
+    "₹1.04 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "142 sq yd",
+    "₹1.17 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "169 sq yd",
+    "₹1.39 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on portals, 2026, before extra charges."
+ },
+ "Aum Green Residency": {
+  "place": "Pataudi Sector 4, Gurugram",
+  "status": "Under development",
+  "developer": "Consulate Realty",
+  "dev": "consul",
+  "price": "₹82 lakh – 1.74 Cr",
+  "rate": "about ₹98,500 to 1.05 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "80 sq yd",
+    "₹82 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "138 sq yd",
+    "₹1.41 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "161 sq yd",
+    "₹1.64 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "170 sq yd",
+    "₹1.74 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on portals, 2026, before extra charges."
+ },
+ "3B Pataudi Greens": {
+  "place": "Pataudi Sector 4, Gurugram",
+  "status": "Under development",
+  "developer": "3B Homes",
+  "dev": "b3",
+  "price": "₹90 lakh – 1.22 Cr",
+  "rate": "about ₹80,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "112 sq yd",
+    "₹90 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "132 sq yd",
+    "₹1.06 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "143 sq yd",
+    "₹1.15 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "153 sq yd",
+    "₹1.22 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on portals, 2026, before extra charges."
+ },
+ "Yash Vihar": {
+  "place": "Pataudi Sector 5, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "KSD Buildtech",
+  "dev": "ksd",
+  "price": "₹50 – 61 lakh",
+  "rate": "about ₹52,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "97 sq yd",
+    "₹50 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "118 sq yd",
+    "₹61 lakh",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices from one portal listing with no date, so check today's rate."
+ },
+ "Ycon Platinum Heights": {
+  "place": "Pataudi Sector 3, Gurugram",
+  "status": "Under construction",
+  "developer": "Ycon Infra",
+  "dev": "ycon",
+  "price": "₹26.64 – 33.85 lakh",
+  "rate": "₹5,050 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "502",
+    "₹26.64 lakh"
+   ],
+   [
+    "2 BHK",
+    "513",
+    "₹27.19 lakh"
+   ],
+   [
+    "2 BHK",
+    "530",
+    "₹28.05 lakh"
+   ],
+   [
+    "3 BHK",
+    "645",
+    "₹33.85 lakh"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Prices are the fixed government scheme rates, before taxes."
+ },
+ "VKS Palm Floors": {
+  "place": "Pataudi Sector 2, Gurugram",
+  "status": "Under construction",
+  "developer": "VK and Sons (VKS)",
+  "dev": "vks",
+  "price": "₹89 lakh",
+  "rate": "about ₹6,900 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,295",
+    "₹89 lakh"
+   ]
+  ],
+  "source": "Saleable size and asking price from Square Yards, 2026, before extra charges."
  }
 }
