@@ -8311,5 +8311,385 @@
    ]
   ],
   "source": "Saleable size and asking price from Square Yards, 2026, before extra charges."
+ },
+ "Emaar Palm Hills": {
+  "place": "Sector 77, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹2.02 – 2.50 Cr",
+  "rate": "about ₹12,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,575",
+    "₹2.02 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,950",
+    "₹2.50 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Emaar Palm Heights": {
+  "place": "Sector 77, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹2.70 – 2.73 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,000",
+    "₹2.70 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,025",
+    "₹2.73 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Emaar Palm Premier": {
+  "place": "Sector 77, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹2.47 – 2.50 Cr",
+  "rate": "about ₹12,350 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,000",
+    "₹2.47 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,025",
+    "₹2.50 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Emaar Palm Select": {
+  "place": "Sector 77, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹2.05 Cr",
+  "rate": "about ₹12,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,650",
+    "₹2.05 Cr"
+   ]
+  ],
+  "source": "Saleable size and asking price from Homes247, Nov 2026, before extra charges."
+ },
+ "Umang Winter Hills 77": {
+  "place": "Sector 77, Gurugram",
+  "status": "Ready to move",
+  "developer": "Umang Realtech",
+  "dev": "umang",
+  "price": "₹1.39 – 2.17 Cr",
+  "rate": "about ₹10,400 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,342",
+    "₹1.39 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,616",
+    "₹1.69 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,822",
+    "₹1.90 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,077",
+    "₹2.17 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Houssed, 2026. They match the average rate on Square Yards."
+ },
+ "Keystone Seasons": {
+  "place": "Sector 77, Gurugram",
+  "status": "Under construction",
+  "developer": "Keystone World",
+  "dev": "keyst",
+  "price": "₹3.18 – 4.15 Cr",
+  "rate": "about ₹13,950 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,280",
+    "₹3.18 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,972",
+    "₹4.15 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from BigEstate, 2026, before extra charges."
+ },
+ "Adore The Select Premia": {
+  "place": "Sector 77, Gurugram",
+  "status": "Under construction",
+  "developer": "Adore",
+  "dev": "adore",
+  "price": "₹2.57 – 3.92 Cr",
+  "rate": "about ₹14,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,833",
+    "₹2.57 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,231",
+    "₹3.12 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,800",
+    "₹3.92 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Nov 2026, before extra charges."
+ },
+ "DLF Privana South": {
+  "place": "Sector 77, Gurugram",
+  "status": "Under construction",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹7.15 – 10.94 Cr",
+  "rate": "about ₹20,000 per sq ft on resale",
+  "units": [
+   [
+    "4 BHK",
+    "3,577",
+    "₹7.15 Cr"
+   ],
+   [
+    "Penthouse",
+    "5,472",
+    "₹10.94 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and resale asking prices from a broker's listing, Oct 2026, before extra charges."
+ },
+ "Suncity Monarch Residences": {
+  "place": "Sector 78, Gurugram",
+  "status": "New launch",
+  "developer": "Suncity Projects",
+  "dev": "suncity",
+  "price": "₹4.00 – 5.36 Cr",
+  "rate": "about ₹17,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,350",
+    "₹4.00 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,150",
+    "₹5.36 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Umang Monsoon Breeze": {
+  "place": "Sector 78, Gurugram",
+  "status": "Phase I ready",
+  "developer": "Umang Realtech",
+  "dev": "umang",
+  "price": "₹1.50 – 2.42 Cr",
+  "rate": "about ₹10,900 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,377",
+    "₹1.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,726",
+    "₹1.88 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,158",
+    "₹2.35 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,220",
+    "₹2.42 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Prices are worked out from its asking rate, Dec 2026, before extra charges."
+ },
+ "ROF Ambliss": {
+  "place": "Sector 78, Gurugram",
+  "status": "Under construction",
+  "developer": "ROF Group",
+  "dev": "rof",
+  "price": "₹59 – 76 lakh",
+  "rate": "about ₹9,500 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "618",
+    "₹59 lakh"
+   ],
+   [
+    "2 BHK",
+    "671",
+    "₹64 lakh"
+   ],
+   [
+    "3 BHK",
+    "804",
+    "₹76 lakh"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Mapsko Aspr Hills": {
+  "place": "Sector 78, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "Mapsko Builders",
+  "dev": "mapsko",
+  "price": "₹2.49 – 4.28 Cr",
+  "rate": "about ₹2.39 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "104 sq yd",
+    "₹2.49 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "130 sq yd",
+    "₹3.12 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "152 sq yd",
+    "₹3.64 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹4.28 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on Square Yards, Dec 2026, before extra charges."
+ },
+ "Pyramid Palm County": {
+  "place": "Sector 78, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹2.30 – 3.40 Cr",
+  "rate": "about ₹1.90 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "121 sq yd",
+    "₹2.30 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹3.40 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes and asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "GLF Palm Meadows": {
+  "place": "Sector 78, Gurugram",
+  "status": "Under development",
+  "developer": "Gurugram Land and Finance",
+  "dev": "glf",
+  "price": "₹2.24 – 2.90 Cr",
+  "rate": "about ₹1.70 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "132 sq yd",
+    "₹2.24 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "149 sq yd",
+    "₹2.53 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "171 sq yd",
+    "₹2.90 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on Square Yards, Dec 2026, before extra charges."
+ },
+ "Grace Resilviaa": {
+  "place": "Sector 78, Gurugram",
+  "status": "Under construction",
+  "developer": "Grace",
+  "dev": "grace",
+  "price": "₹2.12 Cr",
+  "rate": "about ₹13,360 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,587",
+    "₹2.12 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Ganga Valley Floors": {
+  "place": "Sector 78, Gurugram",
+  "status": "Under construction",
+  "developer": "Ganga Realty",
+  "dev": "ganga",
+  "price": "₹2.00 – 2.15 Cr",
+  "rate": "about ₹14,200 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,413",
+    "₹2.00 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,512",
+    "₹2.15 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Dec 2026, before extra charges."
  }
 }
