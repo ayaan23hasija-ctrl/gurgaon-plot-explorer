@@ -8691,5 +8691,237 @@
    ]
   ],
   "source": "Saleable sizes and asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "DLF Privana West": {
+  "place": "Sector 76, Gurugram",
+  "status": "Under construction",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹7.80 Cr",
+  "rate": "about ₹21,800 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,577",
+    "₹7.80 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "DLF Privana North": {
+  "place": "Sector 76, Gurugram",
+  "status": "Under construction",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹9.35 Cr",
+  "rate": "about ₹23,500 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,977",
+    "₹9.35 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "DLF Privana Enclave": {
+  "place": "Sector 76, Gurugram",
+  "status": "New launch",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "16 plots",
+    "244 sq yd",
+    1
+   ],
+   [
+    "Plot",
+    "22 plots",
+    "342 – 367 sq yd",
+    1
+   ],
+   [
+    "Plot",
+    "3 plots",
+    "510 sq yd",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan on HRERA."
+ },
+ "Whiteland The Aspen": {
+  "place": "Sector 76, Gurugram",
+  "status": "Under construction",
+  "developer": "Whiteland Corporation",
+  "dev": "white",
+  "price": "₹3.39 – 4.80 Cr",
+  "rate": "about ₹14,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,290",
+    "₹3.39 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,937",
+    "₹4.35 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,243",
+    "₹4.80 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, Dec 2026, before extra charges."
+ },
+ "Whiteland Aspen One": {
+  "place": "Sector 76, Gurugram",
+  "status": "Under construction",
+  "developer": "Whiteland Corporation",
+  "dev": "white",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "3 and 4 BHK",
+    "carpet",
+    "1,256 – 1,430 sq ft",
+    1
+   ]
+  ],
+  "source": "Carpet sizes from the HRERA registration."
+ },
+ "Whiteland Blissville": {
+  "place": "Sector 76, Gurugram",
+  "status": "Marked complete on HRERA",
+  "developer": "Whiteland Corporation",
+  "dev": "white",
+  "price": "₹2.04 – 2.25 Cr",
+  "rate": "about ₹13,700 to 15,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,311",
+    "₹2.04 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,640",
+    "₹2.25 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from PropertyPistol and Housing.com listings, 2025."
+ },
+ "Ninex City": {
+  "place": "Sector 76, Gurugram",
+  "status": "Lived in",
+  "developer": "Ninex Developers",
+  "dev": "ninex",
+  "price": "₹1.52 – 4.74 Cr",
+  "rate": "about ₹8,600 per sq ft in Feb 2025",
+  "units": [
+   [
+    "3 BHK",
+    "1,758",
+    "₹1.52 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,370",
+    "₹2.04 Cr"
+   ],
+   [
+    "5 BHK",
+    "5,500",
+    "₹4.74 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Housing.com, Feb 2025. These may be higher now."
+ },
+ "Corona Gracieux": {
+  "place": "Sector 76, Gurugram",
+  "status": "Lived in",
+  "developer": "Corona Group",
+  "dev": "corona",
+  "price": "₹1.26 – 2.52 Cr",
+  "rate": "about ₹9,500 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,325",
+    "₹1.26 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,960",
+    "₹1.86 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,650",
+    "₹2.52 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Prices are worked out from the asking rate on Housing.com, 2026."
+ },
+ "Suncity Avenue 76": {
+  "place": "Sector 76, Gurugram",
+  "status": "Ready to move",
+  "developer": "Suncity Projects",
+  "dev": "suncity",
+  "price": "₹76 – 83 lakh",
+  "rate": "about ₹11,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "570 – 741",
+    "₹76 – 83 lakh"
+   ]
+  ],
+  "source": "Sizes from BrokerSaathi and asking prices from Housing.com, late 2025."
+ },
+ "Pyramid Pride": {
+  "place": "Sector 76, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹65 – 75 lakh",
+  "rate": "about ₹11,250 to 12,500 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "578 – 598",
+    "₹65 – 75 lakh"
+   ]
+  ],
+  "source": "Carpet sizes from HRERA. Asking prices from Housing.com, 2026."
+ },
+ "Emaar Business District 75A": {
+  "place": "Sector 75A, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹7.07 – 14.14 Cr",
+  "rate": "about ₹7 lakh per sq yd",
+  "units": [
+   [
+    "SCO plot",
+    "101 sq yd",
+    "₹7.07 Cr",
+    1
+   ],
+   [
+    "SCO plot",
+    "202 sq yd",
+    "₹14.14 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes and asking prices from Square Yards, 2026, before extra charges."
  }
 }
