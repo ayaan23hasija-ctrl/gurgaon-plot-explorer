@@ -12028,5 +12028,130 @@
    ]
   ],
   "source": "Price from Houssed. The range is from resale listings on Square Yards."
+ },
+ "Pioneer Park": {
+  "place": "Sector 61, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pioneer Urban",
+  "dev": "pioneer",
+  "price": "₹2.10 – 4.80 Cr",
+  "rate": "about ₹16,000 to 18,600 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,200 – 1,280",
+    "₹2.10 – 2.20 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,700 – 1,950",
+    "₹2.60 – 3.50 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,430",
+    "₹4.45 Cr"
+   ]
+  ],
+  "source": "Prices from Housing.com, 2025. 3 BHK sizes from Square Yards."
+ },
+ "Smartworld Orchard": {
+  "place": "Sector 61, Gurugram",
+  "status": "Ready to move",
+  "developer": "Smartworld Developers",
+  "dev": "smart",
+  "price": "₹1.72 – 2.77 Cr",
+  "rate": "about ₹16,000 to 18,500 per sq ft",
+  "units": [
+   [
+    "2.5 BHK",
+    "1,150",
+    "₹1.72 – 1.96 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,400",
+    "₹2.55 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,630",
+    "₹2.77 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards and resale listings on Housing.com, 2025 and 2026."
+ },
+ "Puri The Aravallis": {
+  "place": "Sector 61, Gurugram",
+  "status": "Under construction",
+  "developer": "Puri Constructions",
+  "dev": "puri",
+  "price": "₹4.45 – 5.99 Cr",
+  "rate": "about ₹19,800 to 21,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,250",
+    "₹4.45 – 4.90 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,750",
+    "₹5.99 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards. The lower 3 BHK price is a resale listing on Housing.com, 2025."
+ },
+ "BPTP Centra One": {
+  "place": "Sector 61, Gurugram",
+  "status": "Ready to move",
+  "developer": "BPTP",
+  "dev": "bptp",
+  "price": "₹22 lakh – 2.27 Cr",
+  "rate": "about ₹14,800 per sq ft",
+  "units": [
+   [
+    "Office",
+    "150",
+    "₹22 lakh"
+   ],
+   [
+    "Office",
+    "1,000",
+    "₹1.48 Cr"
+   ],
+   [
+    "Shop",
+    "1,033",
+    "₹2.27 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards."
+ },
+ "Emaar Digital Greens": {
+  "place": "Sector 61, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹1.33 – 2.50 Cr",
+  "rate": "about ₹16,500 to 24,000 per sq ft",
+  "units": [
+   [
+    "Office",
+    "800",
+    "₹1.33 Cr"
+   ],
+   [
+    "Office",
+    "1,000",
+    "₹1.67 Cr"
+   ],
+   [
+    "Office",
+    "1,500",
+    "₹2.50 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from AddressOfChoice."
  }
 }
