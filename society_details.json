@@ -11233,5 +11233,359 @@
    ]
   ],
   "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "M3M Cosmopolitan": {
+  "place": "Sector 66, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹90 lakh onwards",
+  "rate": "about ₹18,100 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "500",
+    "₹90 lakh"
+   ]
+  ],
+  "source": "Size and asking price from Housing.com."
+ },
+ "M3M Golf Estate": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹5.05 – 14.68 Cr",
+  "rate": "about ₹23,800 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "2,124",
+    "₹5.05 Cr"
+   ]
+  ],
+  "source": "Size and asking prices from Housing.com. Its range is ₹5.05 to 14.68 Cr for homes up to 6,171 sq ft."
+ },
+ "M3M Latitude": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹5.50 – 6.83 Cr",
+  "rate": "about ₹23,100 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,380",
+    "₹5.50 – 5.65 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,850 – 2,875",
+    "₹6.83 – 7.10 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, 2025."
+ },
+ "Trump Towers Delhi NCR": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹10.66 – 18.29 Cr",
+  "rate": "about ₹30,200 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "3,525",
+    "₹11.30 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,550",
+    "₹15.00 Cr"
+   ]
+  ],
+  "source": "Unit prices from Houssed. The range is from Housing.com, 2025 and 2026."
+ },
+ "M3M Altitude": {
+  "place": "Sector 65, Gurugram",
+  "status": "Under construction",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹8.82 – 10.14 Cr",
+  "rate": "about ₹23,800 per sq ft",
+  "units": [
+   [
+    "3 / 4 BHK",
+    "3,712 onwards",
+    "₹8.82 – 10.14 Cr"
+   ]
+  ],
+  "source": "Size and asking prices from Housing.com, 2026."
+ },
+ "M3M Heights, Skycity and 65th Avenue": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹2.46 – 4.00 Cr",
+  "rate": "about ₹18,800 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,261",
+    "₹2.46 – 2.65 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,516",
+    "₹2.85 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,828",
+    "₹3.45 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,054",
+    "₹3.70 – 4.00 Cr"
+   ],
+   [
+    "Shop",
+    "300",
+    "₹1.10 Cr"
+   ]
+  ],
+  "source": "Homes from Housing.com, 2025 and 2026. Shop price from Square Yards."
+ },
+ "Emaar Emerald Estate and Emerald Floors Premier": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹2.00 – 3.60 Cr",
+  "rate": "about ₹14,500 to 18,500 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,000",
+    "₹2.00 Cr"
+   ],
+   [
+    "3.5 BHK",
+    "1,650",
+    "₹3.25 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, 2025 and 2026."
+ },
+ "Emaar Emerald Hills": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹6.24 – 7.25 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "208 sq yd",
+    "₹6.24 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "210 sq yd",
+    "₹7.25 Cr",
+    1
+   ]
+  ],
+  "source": "Resale plot listings on Housing.com and Dwello, 2026."
+ },
+ "Emaar Business District 65 (SCO)": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to build",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹6.15 – 9.10 Cr",
+  "rate": "",
+  "units": [
+   [
+    "SCO plot",
+    "88 sq yd",
+    "₹6.15 Cr",
+    1
+   ],
+   [
+    "SCO plot",
+    "130 sq yd",
+    "₹9.10 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes and asking prices from Square Yards, 2026."
+ },
+ "Emaar Business District 65 Nxt (SCO)": {
+  "place": "Sector 65, Gurugram",
+  "status": "Under development",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹11 Cr onwards",
+  "rate": "",
+  "units": [
+   [
+    "SCO plot",
+    "147 sq yd",
+    "₹11 Cr",
+    1
+   ]
+  ],
+  "source": "Starting price from RealtyHunting."
+ },
+ "Emaar Business Square": {
+  "place": "Sector 65, Gurugram",
+  "status": "Newly registered",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹4.00 Cr onwards",
+  "rate": "₹18,000 per sq ft onwards",
+  "units": [
+   [
+    "Office",
+    "2,500 onwards",
+    "₹4.00 Cr"
+   ]
+  ],
+  "source": "Starting size and price from Invest Plus Realty, December 2026."
+ },
+ "Emaar Marbella (Sector 65 side)": {
+  "place": "Sector 65, Gurugram",
+  "status": "Under development",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹11.38 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "350 sq yd",
+    "₹11.38 Cr",
+    1
+   ]
+  ],
+  "source": "One resale listing on Housing.com for Phase 2, 2026."
+ },
+ "AIPL Joy Central": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "AIPL",
+  "dev": "aipl",
+  "price": "₹4.50 – 6.60 Cr",
+  "rate": "about ₹15,000 for offices and ₹33,000 per sq ft for shops",
+  "units": [
+   [
+    "Office",
+    "3,000",
+    "₹4.50 Cr"
+   ],
+   [
+    "Shop",
+    "2,000",
+    "₹6.60 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "M3M Tee Point": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹48 – 95 lakh",
+  "rate": "",
+  "units": [
+   [
+    "Shop",
+    "300 – 500",
+    "₹48 – 95 lakh"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "M3M Route 65": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹1.17 – 1.31 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Shop",
+    "328 – 538",
+    "₹1.17 – 1.31 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Suncity Success Tower": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "Suncity Projects",
+  "dev": "suncity",
+  "price": "₹1.80 – 3.00 Cr",
+  "rate": "about ₹15,000 per sq ft",
+  "units": [
+   [
+    "Office",
+    "1,205",
+    "₹1.80 Cr"
+   ],
+   [
+    "Office",
+    "1,450",
+    "₹2.17 Cr"
+   ],
+   [
+    "Office",
+    "2,000",
+    "₹3.00 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Houssed, 2026."
+ },
+ "Splendor Trade Tower": {
+  "place": "Sector 65, Gurugram",
+  "status": "Ready to move",
+  "developer": "Splendor",
+  "dev": "splendor",
+  "price": "₹2.00 Cr onwards",
+  "rate": "about ₹13,300 per sq ft",
+  "units": [
+   [
+    "Office",
+    "1,500",
+    "₹2.00 Cr"
+   ]
+  ],
+  "source": "Size and asking price from Houssed, 2026."
+ },
+ "Prime Residences": {
+  "place": "Sector 65, Gurugram",
+  "status": "Under construction",
+  "developer": "Countryside Properties",
+  "dev": "csp",
+  "price": "₹3.29 – 4.30 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK floor",
+    "1,299",
+    "₹4.30 Cr"
+   ]
+  ],
+  "source": "Size and price from Housing.com. Square Yards shows ₹3.29 Cr."
  }
 }
