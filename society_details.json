@@ -10268,5 +10268,375 @@
    ]
   ],
   "source": "Carpet sizes from the HRERA registration."
+ },
+ "Smartworld Sky Arc": {
+  "place": "Sector 69, Gurugram",
+  "status": "Under construction",
+  "developer": "Smartworld Developers",
+  "dev": "smart",
+  "price": "₹4.97 – 6.90 Cr",
+  "rate": "about ₹21,100 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,355",
+    "₹4.97 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,690",
+    "₹5.68 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,270",
+    "₹6.90 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Trump Residences Gurgaon": {
+  "place": "Sector 69, Gurugram",
+  "status": "Under construction",
+  "developer": "Smartworld Developers",
+  "dev": "smart",
+  "price": "₹8.35 – 13.50 Cr",
+  "rate": "about ₹27,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "3,091",
+    "₹8.35 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,929",
+    "₹10.61 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,500",
+    "₹12.15 Cr"
+   ],
+   [
+    "4 BHK",
+    "5,000",
+    "₹13.50 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Tulip Violet": {
+  "place": "Sector 69, Gurugram",
+  "status": "Ready to move",
+  "developer": "Tulip Infratech",
+  "dev": "tulip",
+  "price": "₹2.37 – 4.73 Cr",
+  "rate": "about ₹14,900 per sq ft in 2025",
+  "units": [
+   [
+    "3 BHK",
+    "1,578",
+    "₹2.37 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,010",
+    "₹3.02 Cr"
+   ],
+   [
+    "Penthouse",
+    "3,156",
+    "₹4.73 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, 2025 and 2026."
+ },
+ "Tulip Violet, new towers": {
+  "place": "Sector 69, Gurugram",
+  "status": "New launch",
+  "developer": "Tulip Infratech",
+  "dev": "tulip",
+  "price": "₹4.02 Cr onwards",
+  "rate": "",
+  "units": [
+   [
+    "4 BHK",
+    "1,863 carpet",
+    "₹4.02 Cr onwards"
+   ]
+  ],
+  "source": "Carpet size from HRERA. Asking price from PropertyPistol, 2026."
+ },
+ "Tulip White and Tulip Purple": {
+  "place": "Sector 69, Gurugram",
+  "status": "Ready to move",
+  "developer": "Tulip Infratech",
+  "dev": "tulip",
+  "price": "₹2.65 – 2.75 Cr",
+  "rate": "",
+  "units": [
+   [
+    "4 BHK",
+    "2,395 – 2,405",
+    "₹2.65 – 2.75 Cr"
+   ]
+  ],
+  "source": "Tulip Purple size and price from Houssed, 2026."
+ },
+ "Tulip Yellow": {
+  "place": "Sector 69, Gurugram",
+  "status": "Marked complete on HRERA",
+  "developer": "Tulip Infratech",
+  "dev": "tulip",
+  "price": "₹2.28 – 2.45 Cr",
+  "rate": "about ₹13,400 to 14,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,704",
+    "₹2.28 – 2.45 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, 2025."
+ },
+ "Spaze Corporate Parkk": {
+  "place": "Sector 69, Gurugram",
+  "status": "Ready to move",
+  "developer": "Spaze Group",
+  "dev": "spaze",
+  "price": "₹75 lakh onwards",
+  "rate": "about ₹7,200 per sq ft",
+  "units": [
+   [
+    "Office",
+    "1,044",
+    "₹75 lakh"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "M3M Marina": {
+  "place": "Sector 68, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹1.69 – 2.09 Cr",
+  "rate": "about ₹12,700 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,330",
+    "₹1.69 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,650",
+    "₹2.09 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "M3M Sierra": {
+  "place": "Sector 68, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹1.31 – 1.63 Cr",
+  "rate": "about ₹11,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,192",
+    "₹1.31 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,244",
+    "₹1.37 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "M3M Ikonic": {
+  "place": "Sector 68, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹1.67 – 2.50 Cr",
+  "rate": "about ₹12,800 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,304",
+    "₹1.67 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,594 – 1,692",
+    "₹2.04 – 2.17 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,950",
+    "₹2.50 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "M3M Flora 68": {
+  "place": "Sector 68, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹1.40 – 1.80 Cr",
+  "rate": "about ₹11,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,270",
+    "₹1.40 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,635",
+    "₹1.80 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Pareena Micasa": {
+  "place": "Sector 68, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pareena Infrastructures",
+  "dev": "pareena",
+  "price": "₹1.10 – 2.25 Cr",
+  "rate": "about ₹13,100 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "865",
+    "₹1.10 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,245",
+    "₹1.63 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, 2025 and 2026. The 3 BHK asks about ₹2.25 Cr."
+ },
+ "Pareena Hanu Residency": {
+  "place": "Sector 68, Gurugram",
+  "status": "Under construction",
+  "developer": "Pareena Infrastructures",
+  "dev": "pareena",
+  "price": "₹20 – 57 lakh",
+  "rate": "",
+  "units": [
+   [
+    "1 BHK",
+    "376 – 383",
+    "₹20 lakh"
+   ],
+   [
+    "2 BHK",
+    "646",
+    "₹56 – 57 lakh"
+   ]
+  ],
+  "source": "Carpet sizes from HRERA. 1 BHK first price and 2 BHK resale price from Square Yards, 2026."
+ },
+ "Reach The Bazaria": {
+  "place": "Sector 68, Gurugram",
+  "status": "New launch",
+  "developer": "Reach Group",
+  "dev": "reach",
+  "price": "₹6.37 Cr onwards",
+  "rate": "about ₹6.25 lakh per sq yd",
+  "units": [
+   [
+    "SCO plot",
+    "103 sq yd",
+    "₹6.37 – 6.44 Cr",
+    1
+   ]
+  ],
+  "source": "Plot size and asking price from Square Yards, 2026."
+ },
+ "DLF Arcade 68": {
+  "place": "Sector 68, Gurugram",
+  "status": "Completion certificate Aug 2026",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹6.93 – 8.55 Cr",
+  "rate": "about ₹4.7 lakh per sq yd",
+  "units": [
+   [
+    "SCO plot",
+    "148 sq yd",
+    "₹6.93 Cr",
+    1
+   ],
+   [
+    "SCO plot",
+    "180 sq yd",
+    "₹8.55 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from Housing.com and asking prices from Broker Saathi, 2026."
+ },
+ "Ocus 24K": {
+  "place": "Sector 68, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ocus Group",
+  "dev": "ocus",
+  "price": "₹54 lakh – 1.05 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Shop",
+    "150",
+    "₹54 lakh"
+   ],
+   [
+    "Shop",
+    "246",
+    "₹89 lakh"
+   ],
+   [
+    "Shop",
+    "290",
+    "₹1.05 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Houssed, 2026."
+ },
+ "VSR 68 Avenue": {
+  "place": "Sector 68, Gurugram",
+  "status": "Ready to move",
+  "developer": "VSR Infratech",
+  "dev": "vsr",
+  "price": "₹57 lakh – 1.42 Cr",
+  "rate": "about ₹14,000 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "405",
+    "₹57 lakh"
+   ],
+   [
+    "Shop",
+    "727",
+    "₹1.02 Cr"
+   ],
+   [
+    "Shop",
+    "1,015",
+    "₹1.42 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
  }
 }
