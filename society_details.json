@@ -7129,5 +7129,628 @@
    ]
   ],
   "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Sobha Aranya": {
+  "place": "Sector 80, Gurugram",
+  "status": "Under construction",
+  "developer": "Sobha (licence with Karma Lakelands)",
+  "dev": "sobha",
+  "price": "₹7.09 – 10.71 Cr",
+  "rate": "about ₹25,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,836",
+    "₹7.09 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,847",
+    "₹7.12 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,393",
+    "₹8.48 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,285",
+    "₹10.71 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Godrej Frontier": {
+  "place": "Sector 80, Gurugram",
+  "status": "Ready to move",
+  "developer": "Godrej Properties (licence with Frontier Home Developers)",
+  "dev": "godrej",
+  "price": "₹1.92 – 4.86 Cr",
+  "rate": "about ₹10,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,821",
+    "₹1.92 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,928",
+    "₹2.03 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,263",
+    "₹2.38 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,611",
+    "₹4.86 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Conscient ParQ": {
+  "place": "Sector 80, Gurugram",
+  "status": "Under construction",
+  "developer": "Conscient (licence with Keywest)",
+  "dev": "cons",
+  "price": "₹3.40 – 4.99 Cr",
+  "rate": "about ₹17,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,945",
+    "₹3.40 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,395",
+    "₹4.19 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,850",
+    "₹4.99 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Conscient Elaira Residences": {
+  "place": "Sector 80, Gurugram",
+  "status": "New launch",
+  "developer": "Conscient",
+  "dev": "cons",
+  "price": "₹3.18 – 4.30 Cr",
+  "rate": "about ₹15,900 to 16,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,995",
+    "₹3.18 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,495",
+    "₹3.98 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,695",
+    "₹4.30 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Eldeco Fairway Reserve": {
+  "place": "Sector 80, Gurugram",
+  "status": "Under construction",
+  "developer": "Eldeco",
+  "dev": "eldeco",
+  "price": "₹3.85 – 6.30 Cr",
+  "rate": "about ₹17,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,200",
+    "₹3.85 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,875",
+    "₹5.03 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,600",
+    "₹6.30 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Eldeco Terra and Sol": {
+  "place": "Sector 80, Gurugram",
+  "status": "New launch",
+  "developer": "Eldeco",
+  "dev": "eldeco",
+  "price": "₹3.12 – 3.55 Cr",
+  "rate": "about ₹14,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,150",
+    "₹3.12 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,450",
+    "₹3.55 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Trehan Iris Omara": {
+  "place": "Sector 80, Gurugram",
+  "status": "New launch",
+  "developer": "Trehan Iris",
+  "dev": "trehan",
+  "price": "₹7.30 – 9.32 Cr",
+  "rate": "about ₹22,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "3,250",
+    "₹7.30 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,150",
+    "₹9.32 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Ashiana Aaroham": {
+  "place": "Sector 80, Gurugram",
+  "status": "New launch",
+  "developer": "Ashiana Housing",
+  "dev": "ashi",
+  "price": "₹3.49 – 6.72 Cr",
+  "rate": "about ₹28,400 to 34,800 per sq ft of carpet area",
+  "units": [
+   [
+    "3 BHK",
+    "1,057",
+    "₹3.49 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,223",
+    "₹4.25 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,521",
+    "₹4.93 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,100",
+    "₹5.98 Cr"
+   ],
+   [
+    "5 BHK",
+    "2,366",
+    "₹6.72 Cr"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Elan Mercado": {
+  "place": "Sector 80, Gurugram",
+  "status": "Ready to move",
+  "developer": "Elan Group (licence with RP Estates)",
+  "dev": "elan",
+  "price": "₹56 – 83 lakh",
+  "rate": "about ₹20,700 to 20,800 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "270",
+    "₹56 lakh"
+   ],
+   [
+    "Shop",
+    "350",
+    "₹73 lakh"
+   ],
+   [
+    "Shop",
+    "400",
+    "₹83 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "M3M Golf Hills": {
+  "place": "Sector 79, Gurugram",
+  "status": "Under construction",
+  "developer": "M3M India (Loon Land Development)",
+  "dev": "m3m",
+  "price": "₹4.24 – 15.83 Cr",
+  "rate": "about ₹18,700 to 19,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,260",
+    "₹4.24 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,365",
+    "₹4.43 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,685",
+    "₹5.03 Cr"
+   ],
+   [
+    "4 BHK",
+    "8,120",
+    "₹15.83 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "M3M Antalya Hills Phase 1": {
+  "place": "Sector 79, Gurugram",
+  "status": "Under construction",
+  "developer": "M3M India (Loon Land Development)",
+  "dev": "m3m",
+  "price": "₹1.70 – 2.47 Cr",
+  "rate": "about ₹14,700 to 14,800 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,155",
+    "₹1.70 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,193",
+    "₹1.76 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,673",
+    "₹2.47 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "M3M Antalya Hills Phases II and III": {
+  "place": "Sector 79B, Gurugram",
+  "status": "Under construction",
+  "developer": "M3M India (Loon Land Development)",
+  "dev": "m3m",
+  "price": "₹1.70 – 2.47 Cr",
+  "rate": "about ₹14,700 to 14,800 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,155",
+    "₹1.70 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,193",
+    "₹1.76 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,673",
+    "₹2.47 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Godrej Aria and Godrej 101": {
+  "place": "Sector 79, Gurugram",
+  "status": "Ready to move",
+  "developer": "Godrej Properties (licence with Sterling)",
+  "dev": "godrej",
+  "price": "₹1.49 – 2.52 Cr",
+  "rate": "about ₹11,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,351",
+    "₹1.49 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,503",
+    "₹1.65 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,983",
+    "₹2.18 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,289",
+    "₹2.52 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Mapsko Mount Ville": {
+  "place": "Sector 79, Gurugram",
+  "status": "Ready to move",
+  "developer": "Mapsko Builders",
+  "dev": "mapsko",
+  "price": "₹1.75 – 4.00 Cr",
+  "rate": "about ₹11,700 to 14,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,490",
+    "₹1.75 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,960",
+    "₹2.54 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,650",
+    "₹3.40 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,710",
+    "₹4.00 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Mapsko The Icon 79": {
+  "place": "Sector 79, Gurugram",
+  "status": "Under construction",
+  "developer": "Mapsko Builders",
+  "dev": "mapsko",
+  "price": "₹4.45 Cr",
+  "rate": "about ₹12,700 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,500",
+    "₹4.45 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Bestech Park View Altura": {
+  "place": "Sector 79, Gurugram",
+  "status": "Ready to move",
+  "developer": "Bestech",
+  "dev": "bestech",
+  "price": "₹3.57 – 4.74 Cr",
+  "rate": "about ₹17,700 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,015",
+    "₹3.57 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,050",
+    "₹3.63 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,150",
+    "₹3.81 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,675",
+    "₹4.74 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Supertech Araville": {
+  "place": "Sector 79, Gurugram",
+  "status": "Part ready",
+  "developer": "Supertech (licence with Tirupati Buildplaza)",
+  "dev": "super",
+  "price": "₹1.32 – 3.69 Cr",
+  "rate": "about ₹10,200 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,295",
+    "₹1.32 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,530",
+    "₹1.56 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,945",
+    "₹1.98 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,215",
+    "₹2.26 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,620",
+    "₹3.69 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Signature Global Golf Greens": {
+  "place": "Sector 79, Gurugram",
+  "status": "Ready to move",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹37 – 67 lakh",
+  "rate": "about ₹9,200 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "405",
+    "₹37 lakh"
+   ],
+   [
+    "1 BHK",
+    "464",
+    "₹43 lakh"
+   ],
+   [
+    "3 BHK",
+    "728",
+    "₹67 lakh"
+   ],
+   [
+    "3 BHK",
+    "732",
+    "₹67 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Bodh 79": {
+  "place": "Sector 79, Gurugram",
+  "status": "Under construction",
+  "developer": "True Habitat (licence with Top Haven)",
+  "dev": "true",
+  "price": "₹66 – 81 lakh",
+  "rate": "about ₹12,200 to 12,500 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "533",
+    "₹66 lakh"
+   ],
+   [
+    "3 BHK",
+    "637",
+    "₹78 lakh"
+   ],
+   [
+    "3 BHK",
+    "644",
+    "₹81 lakh"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "The Aerth": {
+  "place": "Sector 79, Gurugram",
+  "status": "New launch",
+  "developer": "Aura World (Boxacres Developers)",
+  "dev": "aura",
+  "price": "₹2.03 – 2.63 Cr",
+  "rate": "about ₹13,900 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,465",
+    "₹2.03 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,895",
+    "₹2.63 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Signature Global City 79B": {
+  "place": "Sector 79B, Gurugram",
+  "status": "Under construction",
+  "developer": "Signature Global (licence with JMK)",
+  "dev": "sig",
+  "price": "₹1.27 – 1.83 Cr",
+  "rate": "about ₹12,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,055",
+    "₹1.27 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,325",
+    "₹1.59 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,525",
+    "₹1.83 Cr"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Rajvik Greens": {
+  "place": "Sector 79B, Gurugram",
+  "status": "Under construction",
+  "developer": "Rajvik Group (Silver X Projects)",
+  "dev": "rajvik",
+  "price": "₹56 – 65 lakh",
+  "rate": "about ₹10,200 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "544",
+    "₹56 lakh"
+   ],
+   [
+    "3 BHK",
+    "636",
+    "₹65 lakh"
+   ]
+  ],
+  "source": "Carpet sizes match the HRERA filing. Asking prices from Square Yards, late 2026, before extra charges."
+ },
+ "Supertech Basera": {
+  "place": "Sector 79B, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Supertech (Revital Reality)",
+  "dev": "super",
+  "price": "₹36 – 52 lakh",
+  "rate": "about ₹8,800 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "404",
+    "₹36 lakh"
+   ],
+   [
+    "2 BHK",
+    "546",
+    "₹48 lakh"
+   ],
+   [
+    "2 BHK",
+    "592",
+    "₹52 lakh"
+   ]
+  ],
+  "source": "Saleable sizes from Square Yards. Asking prices from Square Yards, late 2026, before extra charges."
  }
 }
