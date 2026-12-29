@@ -12153,5 +12153,67 @@
    ]
   ],
   "source": "Sizes and prices from AddressOfChoice."
+ },
+ "Ireo Skyon": {
+  "place": "Sector 60, Gurugram",
+  "status": "Ready to move",
+  "developer": "IREO",
+  "dev": "ireo",
+  "price": "₹2.47 – 6.20 Cr",
+  "rate": "about ₹18,000 to 22,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,365",
+    "₹2.47 Cr"
+   ],
+   [
+    "2.5 BHK",
+    "1,524",
+    "₹2.76 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,045",
+    "₹3.70 – 4.00 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,791",
+    "₹5.05 – 6.20 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards. The higher prices are resale listings on Housing.com, 2025."
+ },
+ "Adani Miracle Mile": {
+  "place": "Sector 60, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Adani Realty",
+  "dev": "adani",
+  "price": "₹64 lakh – 2.59 Cr",
+  "rate": "about ₹40,000 to 48,000 per sq ft for shops",
+  "units": [
+   [
+    "Shop",
+    "160",
+    "₹64 lakh"
+   ],
+   [
+    "Shop",
+    "248",
+    "₹99 lakh"
+   ],
+   [
+    "Shop",
+    "450",
+    "₹1.80 – 2.00 Cr"
+   ],
+   [
+    "Shop",
+    "538",
+    "₹2.59 Cr"
+   ]
+  ],
+  "source": "Shop sizes and prices from Houssed and Square Yards."
  }
 }
