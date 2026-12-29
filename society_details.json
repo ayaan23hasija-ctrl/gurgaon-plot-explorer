@@ -9452,5 +9452,568 @@
    ]
   ],
   "source": "Plot sizes from the approved plan on HRERA. Starting price from MegaRealtyMax."
+ },
+ "Tulip Crimson": {
+  "place": "Sector 70, Gurugram",
+  "status": "Under construction",
+  "developer": "Tulip Infratech",
+  "dev": "tulip",
+  "price": "₹4.40 – 4.97 Cr",
+  "rate": "about ₹14,200 per sq ft in Sep 2024",
+  "units": [
+   [
+    "4 BHK",
+    "3,090",
+    "₹4.40 – 4.97 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, Sep 2024. These may be higher now."
+ },
+ "Tulip Melrose": {
+  "place": "Sector 70, Gurugram",
+  "status": "New launch",
+  "developer": "Tulip Infratech",
+  "dev": "tulip",
+  "price": "₹4.82 Cr",
+  "rate": "about ₹15,000 per sq ft",
+  "units": [
+   [
+    "5 BHK",
+    "3,216",
+    "₹4.82 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Shree Ambrosia": {
+  "place": "Sector 70, Gurugram",
+  "status": "Under construction",
+  "developer": "Shree Vardhman",
+  "dev": "vard",
+  "price": "₹4.67 – 5.09 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "1,770",
+    "₹4.67 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,930",
+    "₹5.09 Cr"
+   ]
+  ],
+  "source": "Carpet sizes and asking prices from Housing.com, Nov 2026."
+ },
+ "Shree Vardhman Victoria": {
+  "place": "Sector 70, Gurugram",
+  "status": "Ready to move",
+  "developer": "Shree Vardhman",
+  "dev": "vard",
+  "price": "₹1.65 – 2.47 Cr",
+  "rate": "about ₹12,700 per sq ft",
+  "units": [
+   [
+    "2.5 BHK",
+    "1,300",
+    "₹1.65 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,950",
+    "₹2.47 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, Nov 2026."
+ },
+ "GPL Eden Heights": {
+  "place": "Sector 70, Gurugram",
+  "status": "Ready to move",
+  "developer": "Gupta Promoters (GPL)",
+  "dev": "gpl",
+  "price": "₹1.60 – 3.64 Cr",
+  "rate": "about ₹12,800 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,250",
+    "₹1.60 Cr"
+   ],
+   [
+    "4.5 BHK",
+    "2,845",
+    "₹3.64 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, Nov 2026."
+ },
+ "Tulip Ivory": {
+  "place": "Sector 70, Gurugram",
+  "status": "Ready to move",
+  "developer": "Tulip Infratech",
+  "dev": "tulip",
+  "price": "₹5.06 – 8.25 Cr",
+  "rate": "about ₹11,000 per sq ft",
+  "units": [
+   [
+    "5 BHK",
+    "4,600",
+    "₹5.06 Cr"
+   ],
+   [
+    "6 BHK",
+    "7,500",
+    "₹8.25 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, Nov 2026."
+ },
+ "Tulip Orange": {
+  "place": "Sector 70, Gurugram",
+  "status": "Ready to move",
+  "developer": "Tulip Infratech",
+  "dev": "tulip",
+  "price": "₹1.40 – 1.77 Cr",
+  "rate": "about ₹12,300 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,137",
+    "₹1.40 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,437",
+    "₹1.77 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com, Nov 2026."
+ },
+ "Riseonic Solitaire 70": {
+  "place": "Sector 70, Gurugram",
+  "status": "HRERA ends 6 Jan 2027",
+  "developer": "Riseonic Realty",
+  "dev": "riseo",
+  "price": "₹76 – 90 lakh",
+  "rate": "about ₹14,000 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "543",
+    "₹76 lakh"
+   ],
+   [
+    "2 BHK",
+    "641",
+    "₹90 lakh"
+   ]
+  ],
+  "source": "Carpet sizes and asking prices from Housing.com, Nov 2026."
+ },
+ "Pyramid Altia": {
+  "place": "Sector 70, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹44 – 90 lakh",
+  "rate": "",
+  "units": [
+   [
+    "1 BHK",
+    "315",
+    "₹44 lakh"
+   ],
+   [
+    "2 BHK",
+    "645",
+    "₹90 lakh"
+   ]
+  ],
+  "source": "Carpet sizes and asking prices from Housing.com, Nov 2026."
+ },
+ "Pyramid Infinity": {
+  "place": "Sector 70, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹38 – 74 lakh",
+  "rate": "",
+  "units": [
+   [
+    "1 BHK",
+    "315 – 342",
+    "₹38 lakh"
+   ],
+   [
+    "2 BHK",
+    "644 – 645",
+    "₹74 lakh"
+   ]
+  ],
+  "source": "Carpet sizes from HRERA. Asking prices from Square Yards, 2026."
+ },
+ "OSB The Venetian": {
+  "place": "Sector 70, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Ocean Seven Buildtech",
+  "dev": "osb",
+  "price": "₹22.24 – 22.84 lakh",
+  "rate": "",
+  "units": [
+   [
+    "2 BHK",
+    "571",
+    "₹22.24 – 22.84 lakh"
+   ]
+  ],
+  "source": "Carpet size and scheme price from Housing.com, Nov 2026."
+ },
+ "BNB Nature Valley": {
+  "place": "Sector 70, Gurugram",
+  "status": "Under construction",
+  "developer": "BNB Group",
+  "dev": "bnb",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "50 plots",
+    "154 sq yd",
+    1
+   ],
+   [
+    "Plot",
+    "other plots",
+    "107 – 179 sq yd",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the HRERA registration."
+ },
+ "Krrish Florence Estate": {
+  "place": "Sector 70, Gurugram",
+  "status": "Stalled",
+  "developer": "Krrish Group",
+  "dev": "krrish",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "carpet",
+    "1,129 – 1,300 sq ft",
+    1
+   ]
+  ],
+  "source": "Carpet sizes from the HRERA registration."
+ },
+ "Unitech Crestview Apartments": {
+  "place": "Sector 70, Gurugram",
+  "status": "Stalled",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "1.5 to 3 BHK",
+    "saleable",
+    "925 – 1,402 sq ft",
+    1
+   ]
+  ],
+  "source": "Sizes from Housing.com, Nov 2026."
+ },
+ "Elan Epic": {
+  "place": "Sector 70, Gurugram",
+  "status": "Ready to move",
+  "developer": "Elan Group",
+  "dev": "elan",
+  "price": "₹1.29 – 1.93 Cr",
+  "rate": "about ₹25,750 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "500",
+    "₹1.29 Cr"
+   ],
+   [
+    "Shop",
+    "750",
+    "₹1.93 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Paras Irene": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Paras Buildtech",
+  "dev": "paras",
+  "price": "₹2.03 – 3.61 Cr",
+  "rate": "about ₹14,300 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,420",
+    "₹2.03 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,830 – 2,150",
+    "₹2.62 – 3.07 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,525",
+    "₹3.61 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "AIPL The Peaceful Homes": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Ready to move",
+  "developer": "AIPL",
+  "dev": "aipl",
+  "price": "₹2.45 – 4.53 Cr",
+  "rate": "about ₹15,500 to 16,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,565",
+    "₹2.45 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,150 – 2,475",
+    "₹3.40 – 4.05 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,925",
+    "₹4.53 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "AIPL Zen Residences": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Ready to move",
+  "developer": "AIPL",
+  "dev": "aipl",
+  "price": "₹2.13 – 2.80 Cr",
+  "rate": "about ₹16,900 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,262",
+    "₹2.13 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,655",
+    "₹2.80 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Capital The Residences 360": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Part ready",
+  "developer": "Capital Heights",
+  "dev": "caph",
+  "price": "₹1.88 – 2.56 Cr",
+  "rate": "about ₹13,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,450",
+    "₹1.88 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,976",
+    "₹2.56 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "M3M Escala": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹2.00 – 4.75 Cr",
+  "rate": "about ₹13,600 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,475 – 1,600",
+    "₹2.00 – 2.17 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,100",
+    "₹2.85 Cr"
+   ],
+   [
+    "3 BHK",
+    "3,275 – 3,500",
+    "₹4.44 – 4.75 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "BPTP Astaire Gardens": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Part lived in",
+  "developer": "BPTP",
+  "dev": "bptp",
+  "price": "₹1.82 – 10.40 Cr",
+  "rate": "about ₹2.6 lakh per sq yd for plots",
+  "units": [
+   [
+    "Plot",
+    "108 – 179 sq yd",
+    "₹2.81 – 4.65 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "250 – 400 sq yd",
+    "₹6.50 – 10.40 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "1,400 – 1,803",
+    "₹1.82 – 2.82 Cr"
+   ],
+   [
+    "Villa",
+    "4,660 – 6,000",
+    "₹6.59 – 6.92 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "BPTP The Oval at Astaire Gardens": {
+  "place": "Sector 70A, Gurugram",
+  "status": "New launch",
+  "developer": "BPTP",
+  "dev": "bptp",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "SCO plot",
+    "20 plots",
+    "95 sq yd",
+    1
+   ],
+   [
+    "SCO plot",
+    "11 plots",
+    "95 – 136 sq yd",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the HRERA registration."
+ },
+ "BPTP Green Oaks": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Marked complete on HRERA",
+  "developer": "BPTP",
+  "dev": "bptp",
+  "price": "₹4.27 – 5.10 Cr",
+  "rate": "about ₹2.85 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "150 sq yd",
+    "₹4.27 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹5.10 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Pyramid Imperial Estate": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Marked complete on HRERA",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹5.28 Cr",
+  "rate": "about ₹2.95 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "179 sq yd",
+    "₹5.28 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Pyramid Urban Homes": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹47 – 66 lakh",
+  "rate": "about ₹10,550 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "448 – 454",
+    "₹47 – 48 lakh"
+   ],
+   [
+    "2 BHK",
+    "601 – 625",
+    "₹63 – 66 lakh"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Pyramid Fusion Homes": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pyramid Infratech",
+  "dev": "pyr",
+  "price": "₹70 – 72 lakh",
+  "rate": "about ₹10,300 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "680 – 698",
+    "₹70 – 72 lakh"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Subh Seggovias": {
+  "place": "Sector 70A, Gurugram",
+  "status": "Under construction",
+  "developer": "Subh Housing",
+  "dev": "subh",
+  "price": "₹2.63 – 2.93 Cr",
+  "rate": "about ₹14,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,948",
+    "₹2.63 – 2.93 Cr"
+   ]
+  ],
+  "source": "Saleable size and asking prices from Houssed and RealEstateIndia, 2026."
  }
 }
