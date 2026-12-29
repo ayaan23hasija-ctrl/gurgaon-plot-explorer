@@ -11736,5 +11736,297 @@
    ]
   ],
   "source": "Sizes and asking prices from Square Yards, December 2025. The lower price is from Housing.com."
+ },
+ "Pioneer Araya": {
+  "place": "Sector 62, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pioneer Urban",
+  "dev": "pioneer",
+  "price": "₹9.79 – 26.95 Cr",
+  "rate": "about ₹28,000 to 38,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "3,498",
+    "₹9.79 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,279",
+    "₹11.98 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,690",
+    "₹15.40 – 15.60 Cr"
+   ],
+   [
+    "5 BHK",
+    "9,625",
+    "₹26.95 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, 2026. The 4,690 sq ft price is from resale listings on Housing.com."
+ },
+ "Pioneer Presidia": {
+  "place": "Sector 62, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pioneer Urban",
+  "dev": "pioneer",
+  "price": "₹4.50 – 13.55 Cr",
+  "rate": "about ₹19,750 to 25,600 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,279",
+    "₹4.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,595",
+    "₹5.12 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,821",
+    "₹5.57 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,104",
+    "₹6.13 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, 2025. Housing.com shows up to ₹13.55 Cr for 5 BHK."
+ },
+ "Pioneer Square and Urban Square": {
+  "place": "Sector 62, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pioneer Urban",
+  "dev": "pioneer",
+  "price": "₹88 lakh – 2.99 Cr",
+  "rate": "about ₹16,000 per sq ft",
+  "units": [
+   [
+    "Office",
+    "550",
+    "₹88 lakh"
+   ],
+   [
+    "Office",
+    "1,870",
+    "₹2.99 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards."
+ },
+ "Conscient Elevate Reserve": {
+  "place": "Sector 62, Gurugram",
+  "status": "Under construction",
+  "developer": "Conscient",
+  "dev": "cons",
+  "price": "₹6.31 – 7.81 Cr",
+  "rate": "about ₹23,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,745",
+    "₹6.31 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,395",
+    "₹7.81 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, before extra charges."
+ },
+ "Emaar Amaris": {
+  "place": "Sector 62, Gurugram",
+  "status": "Under construction",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹3.46 – 6.51 Cr",
+  "rate": "about ₹21,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,650",
+    "₹3.46 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,200",
+    "₹4.62 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,700",
+    "₹5.67 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,100",
+    "₹6.51 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards."
+ },
+ "Emaar Digi Homes": {
+  "place": "Sector 62, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹3.25 – 5.64 Cr",
+  "rate": "about ₹21,500 to 25,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,508",
+    "₹3.25 – 3.80 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,550",
+    "₹5.50 Cr"
+   ]
+  ],
+  "source": "Resale listings on Housing.com, 2025."
+ },
+ "Emaar Urban Oasis": {
+  "place": "Sector 62, Gurugram",
+  "status": "Under construction",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹3.80 – 10.01 Cr",
+  "rate": "about ₹19,000 to 20,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,122",
+    "₹3.80 – 4.25 Cr"
+   ],
+   [
+    "4 BHK",
+    "5,266",
+    "₹10.01 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com and Square Yards. 5,266 sq ft is the largest home."
+ },
+ "Conscient Heritage One": {
+  "place": "Sector 62, Gurugram",
+  "status": "Ready to move",
+  "developer": "Conscient",
+  "dev": "cons",
+  "price": "₹3.49 – 4.93 Cr",
+  "rate": "about ₹18,500 to 19,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,890",
+    "₹3.49 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,996",
+    "₹3.80 – 3.90 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,390",
+    "₹4.41 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,527",
+    "₹4.67 – 4.93 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com and JLL Homes, 2025."
+ },
+ "Royal Green Heights": {
+  "place": "Sector 62, Gurugram",
+  "status": "Under construction",
+  "developer": "Royal Green Realty",
+  "dev": "royal",
+  "price": "₹56 – 72 lakh",
+  "rate": "",
+  "units": [
+   [
+    "2 BHK",
+    "586",
+    "₹56 lakh"
+   ],
+   [
+    "3 BHK",
+    "710",
+    "₹69 lakh"
+   ],
+   [
+    "3 BHK",
+    "767",
+    "₹72 lakh"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards."
+ },
+ "Pivotal Paradise": {
+  "place": "Sector 62, Gurugram",
+  "status": "Ready to move",
+  "developer": "Pivotal Infrastructure",
+  "dev": "pivotal",
+  "price": "₹45 – 90 lakh",
+  "rate": "",
+  "units": [
+   [
+    "1 BHK",
+    "361",
+    "₹45 – 55 lakh"
+   ],
+   [
+    "2 BHK",
+    "587",
+    "₹82 lakh"
+   ],
+   [
+    "2 BHK",
+    "876",
+    "₹90 lakh"
+   ]
+  ],
+  "source": "Resale listings on Housing.com, 2024 and 2025. Listings measure area differently: HRERA shows 574 to 645 sq ft carpet for 2 BHK."
+ },
+ "Senate Court": {
+  "place": "Sector 62, Gurugram",
+  "status": "Ready to move",
+  "developer": "Plus Projects",
+  "dev": "plus",
+  "price": "₹75 – 82 lakh",
+  "rate": "about ₹12,200 to 12,800 per sq ft",
+  "units": [
+   [
+    "Studio",
+    "639",
+    "₹78 – 82 lakh"
+   ]
+  ],
+  "source": "Resale listings on Housing.com, 2025."
+ },
+ "Splendor Epitome": {
+  "place": "Sector 62, Gurugram",
+  "status": "Under construction",
+  "developer": "Splendor",
+  "dev": "splendor",
+  "price": "₹70 lakh – 2.40 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Shop",
+    "418",
+    "₹2.25 Cr"
+   ]
+  ],
+  "source": "Price from Houssed. The range is from resale listings on Square Yards."
  }
 }
