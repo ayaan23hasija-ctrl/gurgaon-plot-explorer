@@ -10015,5 +10015,258 @@
    ]
   ],
   "source": "Saleable size and asking prices from Houssed and RealEstateIndia, 2026."
+ },
+ "M3M Gurgaon International City": {
+  "place": "Sector M11, Gurugram",
+  "status": "New launch",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹1.10 – 5.02 Cr",
+  "rate": "about ₹10,200 per sq ft of plot",
+  "units": [
+   [
+    "Plot",
+    "120 sq yd",
+    "₹1.10 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "546 sq yd",
+    "₹5.02 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "M3M Forestia West I": {
+  "place": "Sector M11, Gurugram",
+  "status": "New launch",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹2.43 – 2.58 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,800",
+    "₹2.43 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,910",
+    "₹2.58 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "M3M Forestia East I": {
+  "place": "Sector M11, Gurugram",
+  "status": "New launch",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹2.50 – 2.56 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,850",
+    "₹2.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,900",
+    "₹2.56 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Smartworld Nature's Court I": {
+  "place": "Sector M11, Gurugram",
+  "status": "New launch",
+  "developer": "Smartworld Developers",
+  "dev": "smart",
+  "price": "₹1.36 – 1.84 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "1,005",
+    "₹1.36 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,339 – 1,360",
+    "₹1.81 – 1.84 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "Swastik Greens": {
+  "place": "Sector M9, Gurugram",
+  "status": "Plots being sold",
+  "developer": "Prominent Enterprises",
+  "dev": "promi",
+  "price": "₹1.67 – 1.86 Cr",
+  "rate": "about ₹1.4 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "120 sq yd",
+    "₹1.67 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "134 sq yd",
+    "₹1.86 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "The Golden City": {
+  "place": "Sector M14, Gurugram",
+  "status": "Plots being sold",
+  "developer": "Worldwide Realty",
+  "dev": "world",
+  "price": "₹90 lakh – 1.02 Cr",
+  "rate": "about ₹58,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "155 sq yd",
+    "₹90 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "176 sq yd",
+    "₹1.02 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "The Golden Residences": {
+  "place": "Sector M14, Gurugram",
+  "status": "Under construction",
+  "developer": "Worldwide Realty",
+  "dev": "world",
+  "price": "₹1.50 Cr",
+  "rate": "about ₹9,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,525",
+    "₹1.50 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "The Golden Residences II": {
+  "place": "Sector M14, Gurugram",
+  "status": "Under construction",
+  "developer": "Worldwide Realty",
+  "dev": "world",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Floor",
+    "carpet",
+    "803 – 932 sq ft",
+    1
+   ]
+  ],
+  "source": "Carpet sizes from the HRERA registration."
+ },
+ "JMS The Majestic": {
+  "place": "Sector M14, Gurugram",
+  "status": "Under construction",
+  "developer": "JMS Group",
+  "dev": "jms",
+  "price": "₹1.51 – 1.73 Cr",
+  "rate": "about ₹8,450 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,691",
+    "₹1.51 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,170",
+    "₹1.73 Cr"
+   ]
+  ],
+  "source": "Saleable sizes and asking prices from Square Yards, 2026, before extra charges."
+ },
+ "JMS The Majestic Floors": {
+  "place": "Sector M14, Gurugram",
+  "status": "Under construction",
+  "developer": "JMS Group",
+  "dev": "jms",
+  "price": "₹2.01 – 2.11 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "814 – 860 carpet",
+    "₹2.01 – 2.11 Cr"
+   ]
+  ],
+  "source": "Carpet sizes from HRERA. Asking prices from Housing.com, 2026."
+ },
+ "JMS The Majestic Abode": {
+  "place": "Sector M14, Gurugram",
+  "status": "Under construction",
+  "developer": "JMS Group",
+  "dev": "jms",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Floor",
+    "carpet",
+    "725 – 871 sq ft",
+    1
+   ]
+  ],
+  "source": "Carpet sizes from the HRERA registration."
+ },
+ "JMS The Majestic Homes": {
+  "place": "Sector M14, Gurugram",
+  "status": "New launch",
+  "developer": "JMS Group",
+  "dev": "jms",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Floor",
+    "carpet",
+    "930 sq ft",
+    1
+   ]
+  ],
+  "source": "Carpet size from the HRERA registration."
+ },
+ "M9 Square": {
+  "place": "Sector M14, Gurugram",
+  "status": "New launch",
+  "developer": "Worldwide Realty",
+  "dev": "world",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Shop",
+    "carpet",
+    "180 – 544 sq ft",
+    1
+   ]
+  ],
+  "source": "Carpet sizes from the HRERA registration."
  }
 }
