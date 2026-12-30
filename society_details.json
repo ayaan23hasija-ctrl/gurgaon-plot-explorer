@@ -13574,5 +13574,234 @@
    ]
   ],
   "source": "Sizes and prices from Square Yards."
+ },
+ "Krisumi Waterfall Residences": {
+  "place": "Sector 36A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Krisumi",
+  "dev": "krisumi",
+  "price": "₹3.04 – 9.17 Cr",
+  "rate": "about ₹21,000 to 25,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,448",
+    "₹3.04 – 3.62 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,955",
+    "₹4.22 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,529",
+    "₹6.32 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,667",
+    "₹9.17 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, Dwello and Dhanbhumi, 2026."
+ },
+ "Krisumi Waterfall Suites": {
+  "place": "Sector 36A, Gurugram",
+  "status": "Under construction",
+  "developer": "Krisumi",
+  "dev": "krisumi",
+  "price": "₹2.10 – 3.16 Cr",
+  "rate": "about ₹19,000 to 27,000 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "940",
+    "₹2.10 – 2.54 Cr"
+   ],
+   [
+    "1 BHK",
+    "1,172",
+    "₹2.13 – 3.16 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, Dwello and Housing.com, 2026."
+ },
+ "Krisumi Waterfall Suites II": {
+  "place": "Sector 36A, Gurugram",
+  "status": "Under construction",
+  "developer": "Krisumi",
+  "dev": "krisumi",
+  "price": "₹2.09 – 2.81 Cr",
+  "rate": "about ₹22,000 to 24,000 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "940",
+    "₹2.09 – 2.25 Cr"
+   ],
+   [
+    "1 BHK",
+    "1,012",
+    "₹2.43 Cr"
+   ],
+   [
+    "1 BHK",
+    "1,172",
+    "₹2.61 – 2.81 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Houssed and 100acress, 2026."
+ },
+ "Krisumi Waterside Residences": {
+  "place": "Sector 36A, Gurugram",
+  "status": "Under construction",
+  "developer": "Krisumi",
+  "dev": "krisumi",
+  "price": "₹3.65 – 5.67 Cr",
+  "rate": "about ₹21,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,740",
+    "₹3.65 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,964",
+    "₹4.12 – 4.22 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,260",
+    "₹4.75 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,700",
+    "₹5.67 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards and Dwello, 2026."
+ },
+ "Krisumi Waterside Residences The Forest Reserve": {
+  "place": "Sector 36A, Gurugram",
+  "status": "Under construction",
+  "developer": "Krisumi",
+  "dev": "krisumi",
+  "price": "₹6.83 – 9.07 Cr",
+  "rate": "about ₹25,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,733",
+    "₹6.83 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,776",
+    "₹6.94 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,630",
+    "₹9.07 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, late 2026."
+ },
+ "Krisumi Waterside Residences The Forest Reserve II": {
+  "place": "Sector 36A, Gurugram",
+  "status": "Under construction",
+  "developer": "Krisumi",
+  "dev": "krisumi",
+  "price": "₹5.20 – 5.95 Cr",
+  "rate": "about ₹23,000 to 24,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "2,166",
+    "₹5.20 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,585",
+    "₹5.95 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from BrokerSaathi, 2026."
+ },
+ "Max Estate 360": {
+  "place": "Sector 36A, Gurugram",
+  "status": "Under construction",
+  "developer": "Max Estates",
+  "dev": "maxe",
+  "price": "₹5.54 – 7.49 Cr",
+  "rate": "about ₹21,200 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,611",
+    "₹5.54 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,844",
+    "₹6.03 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,531",
+    "₹7.49 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, 2026."
+ },
+ "Max Estate 361": {
+  "place": "Sector 36A, Gurugram",
+  "status": "New launch",
+  "developer": "Max Estates",
+  "dev": "maxe",
+  "price": "₹6.33 – 9.59 Cr",
+  "rate": "about ₹23,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,693",
+    "₹6.33 Cr"
+   ],
+   [
+    "3 BHK",
+    "3,238",
+    "₹7.61 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,082",
+    "₹9.59 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, late 2026."
+ },
+ "AVL 36": {
+  "place": "Sector 36A, Gurugram",
+  "status": "Ready to move",
+  "developer": "AVL Infrastructure",
+  "dev": "avl",
+  "price": "₹45 – 98 lakh",
+  "rate": "about ₹13,500 per sq ft of carpet area",
+  "units": [
+   [
+    "1 BHK",
+    "337 – 463",
+    "₹45 – 67 lakh"
+   ],
+   [
+    "2 BHK",
+    "606 – 635",
+    "₹82 – 98 lakh"
+   ]
+  ],
+  "source": "Carpet area. Sizes and prices from Housing.com."
  }
 }
