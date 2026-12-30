@@ -12444,5 +12444,57 @@
    ]
   ],
   "source": "Sizes and prices from Houssed."
+ },
+ "Ireo The Grand Arch": {
+  "place": "Sector 58, Gurugram",
+  "status": "Ready to move",
+  "developer": "IREO",
+  "dev": "ireo",
+  "price": "₹3.40 – 7.80 Cr",
+  "rate": "about ₹20,000 to 27,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,375",
+    "₹3.40 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,632",
+    "₹3.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,160",
+    "₹4.90 – 5.35 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,884",
+    "₹5.80 – 7.80 Cr"
+   ]
+  ],
+  "source": "Sizes and resale prices from Housing.com, 2024 and 2025."
+ },
+ "Oberoi Three Sixty North": {
+  "place": "Sector 58, Gurugram",
+  "status": "New launch",
+  "developer": "Oberoi Realty",
+  "dev": "oberoi",
+  "price": "₹18.00 – 30.10 Cr",
+  "rate": "about ₹32,000 to 37,500 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "5,600",
+    "₹18.00 – 21.00 Cr"
+   ],
+   [
+    "5 BHK",
+    "8,500",
+    "₹28.00 – 30.10 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards and RealtyHunting. Broker sites quote up to ₹45 Cr, so get the latest price sheet from Oberoi. Homes counted from the HRERA filings."
  }
 }
