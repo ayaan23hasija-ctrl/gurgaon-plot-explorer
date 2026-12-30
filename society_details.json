@@ -16122,5 +16122,302 @@
    ]
   ],
   "source": "Built-up sizes and asking prices from Housing.com. Another portal lists the 671 sq ft studio at ₹1.16 Cr."
+ },
+ "Experion The Trillion": {
+  "place": "Sector 48, Gurugram",
+  "status": "Under construction",
+  "developer": "Experion Developers",
+  "dev": "exp",
+  "price": "₹6.62 – 8.39 Cr",
+  "rate": "about ₹23,300 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,842",
+    "₹6.62 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,917",
+    "₹6.80 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,529",
+    "₹8.22 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,601",
+    "₹8.39 Cr"
+   ]
+  ],
+  "source": "Super areas and starting prices from 100acress. Square Yards shows ₹22,500 to 24,000 per sq ft."
+ },
+ "Central Park Resorts": {
+  "place": "Sector 48, Gurugram",
+  "status": "Ready to move",
+  "developer": "Central Park",
+  "dev": "cpark",
+  "price": "₹3.69 – 11.55 Cr",
+  "rate": "about ₹29,400 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,255",
+    "₹3.69 Cr"
+   ],
+   [
+    "2 BHK",
+    "1,495",
+    "₹4.39 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,700",
+    "₹4.99 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,590",
+    "₹7.61 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,800",
+    "₹11.16 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,931",
+    "₹11.55 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Housing.com. Resale listings in the older towers can be much lower."
+ },
+ "Vipul World": {
+  "place": "Sector 48, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Vipul",
+  "dev": "vipul",
+  "price": "₹2.06 – 5.36 Cr",
+  "rate": "about ₹1.07 to 2.20 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "192 sq yd",
+    "₹2.06 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "240 sq yd",
+    "₹2.57 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "360 sq yd",
+    "₹3.86 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "500 sq yd",
+    "₹5.36 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing.com, Sep 2025. Square Yards lists a 192 sq yd plot at ₹4.22 Cr."
+ },
+ "Vipul Tatvam Villas": {
+  "place": "Sector 48, Gurugram",
+  "status": "Villas",
+  "developer": "Vipul",
+  "dev": "vipul",
+  "price": "₹8.70 – 23.50 Cr",
+  "rate": "about ₹3.13 lakh per sq yd for a big villa",
+  "units": [
+   [
+    "4 BHK villa",
+    "4,200",
+    "₹11.25 Cr"
+   ],
+   [
+    "5 BHK villa",
+    "750 sq yd",
+    "₹23.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing.com (2025) and Real Estate India."
+ },
+ "Eldeco Mansionz": {
+  "place": "Sector 48, Gurugram",
+  "status": "Villas",
+  "developer": "Eldeco",
+  "dev": "eldeco",
+  "price": "₹5.12 – 9.43 Cr",
+  "rate": "about ₹23,000 to 27,800 per sq ft built",
+  "units": [
+   [
+    "Villa",
+    "3,240",
+    "₹9.00 Cr"
+   ]
+  ],
+  "source": "Price range from Housing.com, Mar 2026. The villa is one listing."
+ },
+ "Ashiana Silver Crest": {
+  "place": "Sector 48, Gurugram",
+  "status": "Villas",
+  "developer": "Ashiana Housing",
+  "dev": "ashi",
+  "price": "₹2.50 – 3.20 Cr",
+  "rate": "about ₹11,600 to 14,300 per sq ft built",
+  "units": [
+   [
+    "Home",
+    "1,750",
+    "₹2.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,250",
+    "₹2.60 Cr"
+   ],
+   [
+    "Home",
+    "2,400",
+    "₹3.20 Cr"
+   ]
+  ],
+  "source": "Built-up sizes and asking prices from Housing.com."
+ },
+ "Vipul Greens": {
+  "place": "Sector 48, Gurugram",
+  "status": "Ready to move",
+  "developer": "Vipul",
+  "dev": "vipul",
+  "price": "₹2.65 – 5.51 Cr",
+  "rate": "about ₹18,600 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,665",
+    "₹3.10 Cr"
+   ]
+  ],
+  "source": "Price range from Housing.com. The 3 BHK is one listing of Jun 2025."
+ },
+ "Parsvnath Green Ville": {
+  "place": "Sector 48, Gurugram",
+  "status": "Ready to move",
+  "developer": "Parsvnath Developers",
+  "dev": "parsvnath",
+  "price": "₹2.50 – 5.50 Cr",
+  "rate": "about ₹13,500 to 17,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,800",
+    "₹2.60 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,850",
+    "₹2.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,061",
+    "₹3.50 Cr"
+   ],
+   [
+    "Flat",
+    "3,305",
+    "₹5.50 Cr"
+   ]
+  ],
+  "source": "Built-up sizes and asking prices from Housing.com, 2025."
+ },
+ "Bestech Park View City 1": {
+  "place": "Sector 48, Gurugram",
+  "status": "Ready to move",
+  "developer": "Bestech",
+  "dev": "bestech",
+  "price": "₹3.11 – 5.60 Cr",
+  "rate": "about ₹12,300 per sq ft for a big flat",
+  "units": [
+   [
+    "4 BHK",
+    "4,553",
+    "₹5.60 Cr"
+   ]
+  ],
+  "source": "Price range from Housing.com. The 4 BHK is one listing of Dec 2024."
+ },
+ "JMD Megapolis": {
+  "place": "Sector 48, Gurugram",
+  "status": "Ready to move",
+  "developer": "JMD Ltd",
+  "dev": "jmd",
+  "price": "₹1.20 Cr",
+  "rate": "about ₹12,000 per sq ft",
+  "units": [
+   [
+    "Office",
+    "1,000",
+    "₹1.20 Cr"
+   ]
+  ],
+  "source": "Built-up size and asking price from a Square Yards listing."
+ },
+ "Vipul Trade Centre": {
+  "place": "Sector 48, Gurugram",
+  "status": "Ready to move",
+  "developer": "Vipul",
+  "dev": "vipul",
+  "price": "₹95 lakh",
+  "rate": "about ₹13,570 per sq ft in 2024",
+  "units": [
+   [
+    "Office",
+    "700",
+    "₹95 lakh"
+   ]
+  ],
+  "source": "Carpet area and asking price from Housing.com, Jul 2024."
+ },
+ "Bestech Business Tower": {
+  "place": "Sector 48, Gurugram",
+  "status": "Ready to move",
+  "developer": "Bestech",
+  "dev": "bestech",
+  "price": "₹1.70 – 9.00 Cr",
+  "rate": "about ₹15,000 to 18,200 per sq ft",
+  "units": [
+   [
+    "Office",
+    "1,138",
+    "₹1.70 Cr"
+   ],
+   [
+    "Office",
+    "1,250",
+    "₹2.27 Cr"
+   ],
+   [
+    "Office",
+    "2,500",
+    "₹3.75 Cr"
+   ],
+   [
+    "Office",
+    "6,000",
+    "₹9.00 Cr"
+   ]
+  ],
+  "source": "Asking prices from Houssed and Square Yards."
  }
 }
