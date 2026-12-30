@@ -15790,7 +15790,7 @@
  },
  "Elan The Statement": {
   "place": "Sector 49, Gurugram",
-  "status": "New launch",
+  "status": "Under construction",
   "developer": "Elan Group",
   "dev": "elan",
   "price": "₹11.10 – 19.15 Cr",
@@ -16419,5 +16419,333 @@
    ]
   ],
   "source": "Asking prices from Houssed and Square Yards."
+ },
+ "Malibu Towne": {
+  "place": "Sector 47, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Kohli One Housing",
+  "dev": "kone",
+  "price": "₹6.00 – 24.81 Cr",
+  "rate": "about ₹2.40 to 3.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "250 sq yd",
+    "₹6.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "460 sq yd",
+    "₹13.80 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "604 sq yd",
+    "₹15.10 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "827 sq yd",
+    "₹24.81 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Dwello listings, 2026. The 250 sq yd plot is a Housing.com listing of Aug 2024."
+ },
+ "HSVP plots, Sector 47": {
+  "place": "Sector 47, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹2.90 – 4.60 Cr",
+  "rate": "about ₹2.25 to 3.80 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "100 sq yd",
+    "₹2.90 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "102 sq yd",
+    "₹3.25 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "121 sq yd",
+    "₹4.60 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "162 sq yd",
+    "₹3.65 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Real Estate India and Square Yards listings, 2026."
+ },
+ "Mayfield Garden, Sector 47": {
+  "place": "Sector 47, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Sheetal International",
+  "dev": "sheetal",
+  "price": "₹3.90 – 12.99 Cr",
+  "rate": "about ₹2.59 lakh per sq yd for plots",
+  "units": [
+   [
+    "Plot",
+    "502 sq yd",
+    "₹12.99 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "2,200",
+    "₹3.90 Cr"
+   ]
+  ],
+  "source": "Prices from listings on the Sector 51 side, 2026."
+ },
+ "Unitech Uniworld Gardens 1": {
+  "place": "Sector 47, Gurugram",
+  "status": "Ready to move",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹3.15 Cr",
+  "rate": "about ₹15,000 to 15,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,027",
+    "₹3.15 Cr"
+   ]
+  ],
+  "source": "Built-up size and asking price from a Housing.com listing, Mar 2025."
+ },
+ "Unitech Uniworld Gardens 2": {
+  "place": "Sector 47, Gurugram",
+  "status": "Ready to move",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹1.05 – 1.98 Cr",
+  "rate": "about ₹14,600 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "719",
+    "₹1.05 Cr"
+   ],
+   [
+    "2 BHK",
+    "937",
+    "₹1.37 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,275",
+    "₹1.86 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,355",
+    "₹1.98 Cr"
+   ]
+  ],
+  "source": "Super built-up sizes and prices from Houssed."
+ },
+ "Bestech Park View Spa": {
+  "place": "Sector 47, Gurugram",
+  "status": "Ready to move",
+  "developer": "Bestech",
+  "dev": "bestech",
+  "price": "₹4.95 – 7.83 Cr",
+  "rate": "about ₹20,000 to 22,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,470",
+    "₹4.95 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,995",
+    "₹6.00 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,125",
+    "₹7.00 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,495",
+    "₹7.83 Cr"
+   ]
+  ],
+  "source": "Super built-up sizes and prices from Houssed. A Housing.com listing asked ₹5.50 Cr for a 3 BHK in Nov 2025."
+ },
+ "Malibu Towne towers (Imperia)": {
+  "place": "Sector 47, Gurugram",
+  "status": "Ready to move",
+  "developer": "Kohli One Housing",
+  "dev": "kone",
+  "price": "₹4.89 – 8.87 Cr",
+  "rate": "about ₹16,200 to 16,600 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,281",
+    "₹5.45 Cr"
+   ]
+  ],
+  "source": "Prices are for Imperia Tower, from Housing.com. The 4 BHK is one listing of Aug 2025."
+ },
+ "Millennium Residency": {
+  "place": "Sector 47, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.49 – 2.55 Cr",
+  "rate": "about ₹10,500 to 10,800 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,370",
+    "₹2.55 Cr"
+   ]
+  ],
+  "source": "Built-up size and asking price from Housing.com, Oct 2025."
+ },
+ "Pragati Hills": {
+  "place": "Sector 47, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.75 Cr",
+  "rate": "about ₹13,100 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,100",
+    "₹2.75 Cr"
+   ]
+  ],
+  "source": "Built-up size and asking price from Housing.com, Aug 2025."
+ },
+ "Dew Drops Apartments": {
+  "place": "Sector 47, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹3.50 Cr",
+  "rate": "about ₹10,900 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "3,200",
+    "₹3.50 Cr"
+   ]
+  ],
+  "source": "Built-up size and asking price from Housing.com."
+ },
+ "Spazedge": {
+  "place": "Sector 47, Gurugram",
+  "status": "Ready to move",
+  "developer": "Spaze Group",
+  "dev": "spaze",
+  "price": "₹57.75 lakh – 2.62 Cr",
+  "rate": "about ₹10,500 per sq ft",
+  "units": [
+   [
+    "Office",
+    "500",
+    "₹57.75 lakh"
+   ],
+   [
+    "Office",
+    "1,000",
+    "₹1.05 Cr"
+   ],
+   [
+    "Office",
+    "1,470",
+    "₹1.54 Cr"
+   ],
+   [
+    "Office",
+    "2,500",
+    "₹2.62 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Houssed."
+ },
+ "ILD Trade Centre": {
+  "place": "Sector 47, Gurugram",
+  "status": "Ready to move",
+  "developer": "ILD",
+  "dev": "ild",
+  "price": "₹50 – 76.50 lakh",
+  "rate": "about ₹6,500 to 11,100 per sq ft",
+  "units": [
+   [
+    "Office",
+    "450",
+    "₹50 lakh"
+   ],
+   [
+    "Office",
+    "1,178",
+    "₹76.50 lakh"
+   ]
+  ],
+  "source": "Asking prices from Real Estate India listings."
+ },
+ "Satya Element One, Sector 47 part": {
+  "place": "Sector 47, Gurugram",
+  "status": "Ready to move",
+  "developer": "Satya Developers",
+  "dev": "satya",
+  "price": "₹85 – 90 lakh",
+  "rate": "about ₹12,700 to 12,900 per sq ft",
+  "units": [
+   [
+    "Studio",
+    "670",
+    "₹85 lakh"
+   ],
+   [
+    "Studio",
+    "700",
+    "₹90 lakh"
+   ]
+  ],
+  "source": "Built-up sizes and asking prices from Housing.com. Another portal lists the 671 sq ft studio at ₹1.16 Cr."
+ },
+ "Bestech Park View City 2": {
+  "place": "Sector 49, Gurugram",
+  "status": "Ready to move",
+  "developer": "Bestech",
+  "dev": "bestech",
+  "price": "₹3.20 – 4.67 Cr",
+  "rate": "about ₹17,300 to 18,600 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,850",
+    "₹3.20 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,153",
+    "₹4.00 Cr"
+   ]
+  ],
+  "source": "Asking prices from Housing.com (Nov 2025) and JLL Homes. The top price is from Square Yards."
  }
 }
