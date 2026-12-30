@@ -12819,5 +12819,518 @@
    ]
   ],
   "source": "Carpet area. Resale prices from Housing.com, 2025."
+ },
+ "Ramprastha The Edge Towers": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready",
+  "developer": "Ramprastha Group",
+  "dev": "rampr",
+  "price": "₹1.15 – 2.09 Cr",
+  "rate": "about ₹8,750 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,310",
+    "₹1.15 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,390",
+    "₹2.09 Cr"
+   ]
+  ],
+  "source": "Smallest and biggest sizes, with prices from Square Yards, 2026."
+ },
+ "Ramprastha The View": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ramprastha Group",
+  "dev": "rampr",
+  "price": "₹1.21 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "1,485",
+    "₹1.21 Cr"
+   ]
+  ],
+  "source": "Size and price from Housing.com."
+ },
+ "Ramprastha The Atrium": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ramprastha Group",
+  "dev": "rampr",
+  "price": "₹99 lakh – 1.32 Cr",
+  "rate": "about ₹10,250 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "965",
+    "₹99 lakh"
+   ],
+   [
+    "3 BHK",
+    "1,285",
+    "₹1.32 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards."
+ },
+ "Ramprastha Skyz": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Built",
+  "developer": "Ramprastha Group",
+  "dev": "rampr",
+  "price": "₹1.15 – 1.58 Cr",
+  "rate": "about ₹7,100 to 7,650 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,725",
+    "₹1.15 – 1.29 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,025",
+    "₹1.34 – 1.58 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Rathi Global, BigEstate and Square Yards, 2026."
+ },
+ "Ramprastha Rise": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Built",
+  "developer": "Ramprastha Group",
+  "dev": "rampr",
+  "price": "₹1.27 – 1.45 Cr",
+  "rate": "about ₹7,200 to 8,100 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,765",
+    "₹1.27 – 1.40 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,825",
+    "₹1.35 – 1.45 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com, 2026."
+ },
+ "Ramprastha Primera": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ramprastha Group",
+  "dev": "rampr",
+  "price": "₹1.85 – 1.88 Cr",
+  "rate": "about ₹10,000 to 10,900 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,695",
+    "₹1.85 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,720",
+    "₹1.88 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, 2026."
+ },
+ "Navraj The Antalyas": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Under construction",
+  "developer": "Navraj Group",
+  "dev": "navraj",
+  "price": "₹2.28 – 2.81 Cr",
+  "rate": "about ₹11,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,071",
+    "₹2.28 Cr"
+   ],
+   [
+    "3 BHK + utility",
+    "2,250",
+    "₹2.48 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,390",
+    "₹2.63 Cr"
+   ],
+   [
+    "4 BHK + utility",
+    "2,553",
+    "₹2.81 Cr"
+   ]
+  ],
+  "source": "Sizes from broker price lists and prices from Housing.com."
+ },
+ "Navraj The Kingstown Heights": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Under construction",
+  "developer": "Navraj Group",
+  "dev": "navraj",
+  "price": "₹4.00 – 4.28 Cr",
+  "rate": "about ₹15,500 to 16,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,590",
+    "₹4.00 – 4.14 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,675",
+    "₹4.14 – 4.28 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Orion Realtors and Square Yards, 2026."
+ },
+ "BPTP Park Serene": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready to move",
+  "developer": "BPTP",
+  "dev": "bptp",
+  "price": "₹1.68 – 2.98 Cr",
+  "rate": "about ₹11,000 to 12,450 per sq ft",
+  "units": [
+   [
+    "2.5 BHK",
+    "1,540",
+    "₹1.68 – 1.76 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,814",
+    "₹1.98 – 2.07 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,450",
+    "₹2.66 – 2.98 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com and Square Yards."
+ },
+ "BPTP Park Spacio": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready to move",
+  "developer": "BPTP",
+  "dev": "bptp",
+  "price": "₹1.28 – 2.31 Cr",
+  "rate": "about ₹12,850 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,000",
+    "₹1.28 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,800",
+    "₹2.31 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, September 2026."
+ },
+ "BPTP Park Generation": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready to move",
+  "developer": "BPTP",
+  "dev": "bptp",
+  "price": "₹1.57 – 2.40 Cr",
+  "rate": "about ₹10,700 to 12,100 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,470",
+    "₹1.57 – 1.95 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,760",
+    "₹1.88 – 2.40 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards and Houssed."
+ },
+ "BPTP Terra": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready to move",
+  "developer": "BPTP",
+  "dev": "bptp",
+  "price": "₹1.76 – 2.67 Cr",
+  "rate": "about ₹12,500 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,410",
+    "₹1.76 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,691",
+    "₹2.27 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,998",
+    "₹2.67 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards."
+ },
+ "BPTP The Amaario": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Under construction",
+  "developer": "BPTP",
+  "dev": "bptp",
+  "price": "₹6.28 – 6.35 Cr",
+  "rate": "about ₹17,250 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,640",
+    "₹6.28 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,680",
+    "₹6.35 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, 2026."
+ },
+ "ILD Engracia": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Plots",
+  "developer": "ILD",
+  "dev": "ild",
+  "price": "₹1.46 – 1.49 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK floor",
+    "2,600",
+    "₹1.46 Cr"
+   ],
+   [
+    "3 BHK floor",
+    "2,650",
+    "₹1.49 Cr"
+   ]
+  ],
+  "source": "Old listing on Square Yards, so ask for a fresh quote."
+ },
+ "Signature Global City 37D": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Mostly ready",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹1.17 – 1.59 Cr",
+  "rate": "about ₹10,600 to 12,300 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "990",
+    "₹1.17 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,295",
+    "₹1.59 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,365",
+    "₹1.45 Cr"
+   ]
+  ],
+  "source": "Resale prices from Houssed and Square Yards, 2026."
+ },
+ "Signature Global City 37D II": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Part ready",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹1.16 – 1.62 Cr",
+  "rate": "",
+  "units": [
+   [
+    "2 and 3 BHK",
+    "1,050 up",
+    "₹1.16 – 1.62 Cr"
+   ]
+  ],
+  "source": "Price range from Housing.com."
+ },
+ "Signature Global De-Luxe DXP": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Under construction",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹4.07 – 5.50 Cr",
+  "rate": "about ₹15,600 to 17,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,469",
+    "₹4.07 – 4.17 Cr"
+   ],
+   [
+    "4.5 BHK",
+    "3,250",
+    "₹5.50 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Group3 Realtors and Luxury Residences India, 2026."
+ },
+ "Signature Global Sarvam at DXP Estate": {
+  "place": "Sector 37D, Gurugram",
+  "status": "New launch",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹2.89 – 3.99 Cr",
+  "rate": "about ₹15,700 to 16,950 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,815",
+    "₹2.89 – 3.08 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,040",
+    "₹3.22 – 3.27 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,495",
+    "₹3.92 – 3.99 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from broker price lists, 2026."
+ },
+ "Signature Global The Millennia": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready to move",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹71 – 75 lakh",
+  "rate": "about ₹10,600 to 11,600 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "645",
+    "₹71 – 75 lakh"
+   ]
+  ],
+  "source": "Saleable area. Resale prices from KMA Global Property."
+ },
+ "Signature Global The Millennia 2": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready to move",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹72 – 76 lakh",
+  "rate": "",
+  "units": [
+   [
+    "2 BHK",
+    "552",
+    "₹72 lakh"
+   ],
+   [
+    "2 BHK",
+    "603",
+    "₹76 lakh"
+   ]
+  ],
+  "source": "Carpet area. Resale prices from Houssed."
+ },
+ "Signature Global The Millennia 3": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Ready to move",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹67 – 75 lakh",
+  "rate": "",
+  "units": [
+   [
+    "2 BHK",
+    "581",
+    "₹67 – 75 lakh"
+   ]
+  ],
+  "source": "Carpet area. Resale prices from Realty of India and KMA Global Property, 2026."
+ },
+ "MVN Aero One": {
+  "place": "Sector 37D, Gurugram",
+  "status": "Under construction",
+  "developer": "MVN Infrastructure",
+  "dev": "mvn",
+  "price": "₹15.75 – 20.00 Cr",
+  "rate": "about ₹25,000 to 31,750 per sq ft",
+  "units": [
+   [
+    "5.5 BHK",
+    "6,300",
+    "₹15.75 – 20.00 Cr"
+   ]
+  ],
+  "source": "Size and prices from ReraTracker and Housing.com."
+ },
+ "Courtyard 37D": {
+  "place": "Sector 37D, Gurugram",
+  "status": "SCO plots",
+  "developer": "Royal Green Realty",
+  "dev": "royal",
+  "price": "₹4.50 – 5.96 Cr",
+  "rate": "about ₹3.80 to 5.00 lakh per sq yd",
+  "units": [
+   [
+    "SCO plot",
+    "116 sq yd",
+    "₹4.50 – 5.80 Cr",
+    1
+   ],
+   [
+    "SCO plot",
+    "119 sq yd",
+    "₹5.96 Cr",
+    1
+   ]
+  ],
+  "source": "Prices from DLC Group and Square Yards."
+ },
+ "Signature Global SCO 37D": {
+  "place": "Sector 37D, Gurugram",
+  "status": "SCO plots",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹2.14 – 3.05 Cr",
+  "rate": "about ₹3.30 to 3.55 lakh per sq yd",
+  "units": [
+   [
+    "SCO plot",
+    "65 sq yd",
+    "₹2.14 Cr",
+    1
+   ],
+   [
+    "SCO plot",
+    "86 sq yd",
+    "₹2.84 – 3.05 Cr",
+    1
+   ]
+  ],
+  "source": "Prices from 100acress and one resale listing."
  }
 }
