@@ -13348,5 +13348,231 @@
    ]
   ],
   "source": "One undated listing on Square Yards, so ask for a fresh quote."
+ },
+ "Corona Optus": {
+  "place": "Sector 37C, Gurugram",
+  "status": "Ready to move",
+  "developer": "Corona Group",
+  "dev": "corona",
+  "price": "₹1.40 – 2.95 Cr",
+  "rate": "about ₹9,100 to 11,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,345",
+    "₹1.40 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,720",
+    "₹1.56 – 1.88 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,145",
+    "₹1.95 – 2.34 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,696",
+    "₹2.95 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com, BigEstate and Hunt Vastu Homes, 2026."
+ },
+ "Piedmont Taksila Heights": {
+  "place": "Sector 37C, Gurugram",
+  "status": "Ready to move",
+  "developer": "Piedmont",
+  "dev": "piedm",
+  "price": "₹98 lakh – 2.24 Cr",
+  "rate": "about ₹8,950 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,100",
+    "₹98 lakh"
+   ],
+   [
+    "3 BHK",
+    "1,816",
+    "₹1.63 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,215",
+    "₹1.98 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,504",
+    "₹2.24 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards."
+ },
+ "Imperia The Esfera": {
+  "place": "Sector 37C, Gurugram",
+  "status": "Part ready",
+  "developer": "Imperia Structures",
+  "dev": "imperia",
+  "price": "₹1.24 – 2.25 Cr",
+  "rate": "about ₹7,600 to 9,800 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,578",
+    "₹1.24 – 1.37 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,760",
+    "₹1.38 – 1.76 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,600",
+    "₹1.99 – 2.25 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Address of Choice, Houssed and RealEstateIndia, 2026."
+ },
+ "ILD Greens": {
+  "place": "Sector 37C, Gurugram",
+  "status": "Ready",
+  "developer": "ILD",
+  "dev": "ild",
+  "price": "₹1.15 – 2.93 Cr",
+  "rate": "about ₹8,400 to 9,450 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,365",
+    "₹1.15 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,790",
+    "₹1.51 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,822",
+    "₹2.38 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,472",
+    "₹2.93 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from PropertyBaazi, 2026."
+ },
+ "ILD Grand": {
+  "place": "Sector 37C, Gurugram",
+  "status": "Ready to move",
+  "developer": "ILD",
+  "dev": "ild",
+  "price": "₹1.15 – 1.64 Cr",
+  "rate": "about ₹9,000 to 9,300 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,280",
+    "₹1.15 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,820",
+    "₹1.64 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, December 2026."
+ },
+ "Emperium Premio": {
+  "place": "Sector 37C, Gurugram",
+  "status": "Under construction",
+  "developer": "Emperium",
+  "dev": "empe",
+  "price": "₹1.57 – 4.49 Cr",
+  "rate": "about ₹12,000 to 12,400 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,310",
+    "₹1.57 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,840",
+    "₹2.21 – 2.29 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,610",
+    "₹4.49 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Zyn33 and BigEstate, 2026."
+ },
+ "Apex Our Homes": {
+  "place": "Sector 37C, Gurugram",
+  "status": "Ready to move",
+  "developer": "Apex Buildwell",
+  "dev": "apexb",
+  "price": "₹63 – 66 lakh",
+  "rate": "about ₹10,800 to 11,000 per sq ft of carpet area",
+  "units": [
+   [
+    "2 BHK",
+    "580",
+    "₹63 – 66 lakh"
+   ]
+  ],
+  "source": "Carpet area. Resale listings on Square Yards, June 2026."
+ },
+ "RMG Residency": {
+  "place": "Sector 37C, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ninex Developers",
+  "dev": "ninex",
+  "price": "₹39 – 55 lakh",
+  "rate": "about ₹8,900 per sq ft of carpet area",
+  "units": [
+   [
+    "1 BHK",
+    "441",
+    "₹39 lakh"
+   ],
+   [
+    "2 BHK",
+    "618",
+    "₹55 lakh"
+   ]
+  ],
+  "source": "Carpet area. Prices from Square Yards, 2026."
+ },
+ "Imperia Shopping Central": {
+  "place": "Sector 37C, Gurugram",
+  "status": "SCO plots",
+  "developer": "Imperia Structures",
+  "dev": "imperia",
+  "price": "₹2.52 – 4.90 Cr",
+  "rate": "about ₹2.80 lakh per sq yd",
+  "units": [
+   [
+    "SCO plot",
+    "90 sq yd",
+    "₹2.52 Cr",
+    1
+   ],
+   [
+    "SCO plot",
+    "175 sq yd",
+    "₹4.90 Cr",
+    1
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards."
  }
 }
