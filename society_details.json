@@ -12496,5 +12496,328 @@
    ]
   ],
   "source": "Sizes and prices from Square Yards and RealtyHunting. Broker sites quote up to ₹45 Cr, so get the latest price sheet from Oberoi. Homes counted from the HRERA filings."
+ },
+ "Anant Raj Estate": {
+  "place": "Sector 63A, Gurugram",
+  "status": "Plots",
+  "developer": "Anant Raj",
+  "dev": "anraj",
+  "price": "₹4.80 – 7.10 Cr",
+  "rate": "about ₹2.84 to 3.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "160 sq yd",
+    "₹4.80 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "180 sq yd",
+    "₹5.40 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "250 sq yd",
+    "₹7.10 Cr",
+    1
+   ]
+  ],
+  "source": "Resale prices from Housing.com, 2025. Plot sizes on the layout run from 91 to 799 sq yd."
+ },
+ "Birla Navya": {
+  "place": "Sector 63A, Gurugram",
+  "status": "Part ready",
+  "developer": "Birla Estates",
+  "dev": "birla",
+  "price": "₹2.50 – 8.35 Cr",
+  "rate": "about ₹14,800 to 19,250 per sq ft on resale",
+  "units": [
+   [
+    "3 BHK",
+    "1,695",
+    "₹2.50 – 2.75 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,600",
+    "₹5.00 Cr"
+   ],
+   [
+    "3 BHK (Avik)",
+    "2,250",
+    "₹5.55 – 5.79 Cr"
+   ],
+   [
+    "4 BHK (Avik)",
+    "2,034",
+    "₹8.35 Cr"
+   ]
+  ],
+  "source": "Resale floors from Square Yards. Avik prices from HomeBazaar and Housing.com, 2026. The 4 BHK size is carpet area."
+ },
+ "Anant Raj The Estate Floors": {
+  "place": "Sector 63A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Anant Raj",
+  "dev": "anraj",
+  "price": "₹2.00 – 3.75 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "1,620",
+    "₹2.25 Cr"
+   ]
+  ],
+  "source": "One resale listing on Square Yards. Its listings here run from ₹2.00 to 3.75 Cr for 3 and 4 BHK."
+ },
+ "Ashok Estate": {
+  "place": "Sector 63A, Gurugram",
+  "status": "Plots",
+  "developer": "Anant Raj",
+  "dev": "anraj",
+  "price": "₹2.19 – 3.44 Cr",
+  "rate": "about ₹1.50 to 1.91 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "146 sq yd",
+    "₹2.19 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "180 sq yd",
+    "₹2.70 – 3.44 Cr",
+    1
+   ]
+  ],
+  "source": "Prices from Housing.com and Square Yards, 2025."
+ },
+ "Anant Raj The Estate Residences": {
+  "place": "Sector 63A, Gurugram",
+  "status": "Under construction",
+  "developer": "Anant Raj",
+  "dev": "anraj",
+  "price": "₹8.90 – 11.47 Cr",
+  "rate": "about ₹24,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,710",
+    "₹8.90 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,781",
+    "₹11.47 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, 2026."
+ },
+ "Anant Raj The Estate One": {
+  "place": "Sector 63A, Gurugram",
+  "status": "New launch",
+  "developer": "Anant Raj",
+  "dev": "anraj",
+  "price": "₹4.58 – 5.74 Cr",
+  "rate": "about ₹19,500 to 20,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,350",
+    "₹4.58 – 4.68 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,800",
+    "₹5.74 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from PropJunction, a broker page and Square Yards, 2026. The 4 BHK goes up to 3,100 sq ft."
+ },
+ "TARC Ishva": {
+  "place": "Sector 63A, Gurugram",
+  "status": "Under construction",
+  "developer": "TARC",
+  "dev": "tarc",
+  "price": "₹6.72 – 10.48 Cr",
+  "rate": "about ₹23,500 to 27,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,858",
+    "₹6.72 – 6.86 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,945",
+    "₹7.07 – 7.70 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,883",
+    "₹9.32 – 10.48 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from NoBroker, 100acress and Housing.com."
+ },
+ "Godrej Verano": {
+  "place": "Sector 63A, Gurugram",
+  "status": "New launch",
+  "developer": "Godrej Properties",
+  "dev": "godrej",
+  "price": "₹4.80 – 8.62 Cr",
+  "rate": "about ₹22,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,133",
+    "₹4.80 Cr"
+   ],
+   [
+    "3 BHK + utility",
+    "2,560",
+    "₹5.76 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,909",
+    "₹6.55 Cr"
+   ],
+   [
+    "5 BHK",
+    "3,829",
+    "₹8.62 Cr"
+   ]
+  ],
+  "source": "Sizes and base prices from broker price lists, December 2026."
+ },
+ "Conscient Hines Elevate Vista": {
+  "place": "Sector 63A, Gurugram",
+  "status": "New launch",
+  "developer": "Conscient",
+  "dev": "cons",
+  "price": "₹7.36 – 10.31 Cr",
+  "rate": "about ₹24,600 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,993",
+    "₹7.36 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,084",
+    "₹10.05 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,190",
+    "₹10.31 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from a Conscient price page, December 2026."
+ },
+ "Sobha Crescent": {
+  "place": "Sector 63A, Gurugram",
+  "status": "New launch",
+  "developer": "Sobha",
+  "dev": "sobha",
+  "price": "₹5.46 – 7.12 Cr",
+  "rate": "about ₹24,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,277",
+    "₹5.46 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,634",
+    "₹6.32 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,669",
+    "₹6.41 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,967",
+    "₹7.12 Cr"
+   ]
+  ],
+  "source": "Sizes from Sobha and prices from Square Yards, 2026."
+ },
+ "Silverglades The Legacy": {
+  "place": "Sector 63A, Gurugram",
+  "status": "Under construction",
+  "developer": "Silverglades",
+  "dev": "silver",
+  "price": "₹6.86 – 11.76 Cr",
+  "rate": "about ₹24,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,800",
+    "₹6.86 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,800",
+    "₹9.31 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,800",
+    "₹11.76 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards. Homes counted from the HRERA filing."
+ },
+ "Signature Global City 63A": {
+  "place": "Sector 63A, Gurugram",
+  "status": "Ready in part",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹2.00 – 2.65 Cr",
+  "rate": "about ₹16,200 to 18,800 per sq ft",
+  "units": [
+   [
+    "2.5 BHK",
+    "1,232",
+    "₹2.00 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,300",
+    "₹2.10 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,407",
+    "₹2.65 Cr"
+   ]
+  ],
+  "source": "Resale prices from RealEstateIndia and Housing.com."
+ },
+ "Signature Global Prime": {
+  "place": "Sector 63A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹86 – 90 lakh",
+  "rate": "",
+  "units": [
+   [
+    "2 BHK",
+    "578",
+    "₹86 – 90 lakh"
+   ]
+  ],
+  "source": "Carpet area. Resale prices from Housing.com, 2025."
  }
 }
