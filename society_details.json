@@ -14215,5 +14215,54 @@
    ]
   ],
   "source": "Sizes and prices from Square Yards and Leasing NCR. The last one is a leased office."
+ },
+ "Progressive Apartments": {
+  "place": "Sector 55, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "From ₹1.82 Cr",
+  "rate": "about ₹15,200 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,200",
+    "₹1.82 Cr"
+   ]
+  ],
+  "source": "Price and rate from Square Yards, 2026. The size is worked out from them."
+ },
+ "Vaastu Apartments": {
+  "place": "Sector 55, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.70 – 4.09 Cr",
+  "rate": "about ₹17,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,300",
+    "₹4.09 Cr"
+   ]
+  ],
+  "source": "Price and rate from Square Yards, with the size worked out. The lower price is a 2025 NoBroker listing."
+ },
+ "Sushant Lok II, Sector 55 part": {
+  "place": "Sector 55, Gurugram",
+  "status": "Plots",
+  "developer": "Ansal Buildwell",
+  "dev": "ansb",
+  "price": "₹11.50 Cr",
+  "rate": "about ₹2.25 to 3.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "500 sq yd",
+    "₹11.50 Cr",
+    1
+   ]
+  ],
+  "source": "Price from NStay Homes, 2026, for a Sushant Lok II plot in Sector 56."
  }
 }
