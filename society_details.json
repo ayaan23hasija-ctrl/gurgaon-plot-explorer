@@ -13332,5 +13332,21 @@
    ]
   ],
   "source": "Prices from 100acress and one resale listing."
+ },
+ "Karma Lakelands": {
+  "place": "Next to Sector 80, NH-48, Gurugram",
+  "status": "Golf resort and villas",
+  "developer": "Karma Lakelands",
+  "dev": "karma",
+  "price": "₹9.00 Cr",
+  "rate": "",
+  "units": [
+   [
+    "4 BHK villa",
+    "5,867",
+    "₹9.00 Cr"
+   ]
+  ],
+  "source": "One undated listing on Square Yards, so ask for a fresh quote."
  }
 }
