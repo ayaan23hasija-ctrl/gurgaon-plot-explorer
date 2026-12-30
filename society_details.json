@@ -14940,5 +14940,149 @@
    ]
   ],
   "source": "Asking prices from NoBroker. They vary this much because of the court case."
+ },
+ "Ardee City": {
+  "place": "Sector 52, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Ardee Infrastructure",
+  "dev": "ardee",
+  "price": "₹2.60 – 4.68 Cr",
+  "rate": "about ₹1.55 lakh per sq yd for plots",
+  "units": [
+   [
+    "Plot",
+    "302 sq yd",
+    "₹4.68 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "2,300",
+    "₹2.60 – 3.60 Cr"
+   ]
+  ],
+  "source": "Prices from Real Estate India and True Asset Consultancy, 2026."
+ },
+ "HSVP plots, Sector 52": {
+  "place": "Sector 52, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹3.53 – 3.85 Cr",
+  "rate": "about ₹1.77 to 1.98 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "199 sq yd",
+    "₹3.53 – 3.85 Cr",
+    1
+   ]
+  ],
+  "source": "HSVP auction starting prices, March 2026, from My Property Point."
+ },
+ "Ardee Palm Grove Heights": {
+  "place": "Sector 52, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ardee Infrastructure",
+  "dev": "ardee",
+  "price": "₹2.91 – 4.48 Cr",
+  "rate": "about ₹15,700 to 17,950 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,850",
+    "₹2.91 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,350",
+    "₹3.70 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,850",
+    "₹4.48 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from BigEstate. Rate from Society Flats, 2026."
+ },
+ "Ardee The Residency": {
+  "place": "Sector 52, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ardee Infrastructure",
+  "dev": "ardee",
+  "price": "₹1.84 – 2.23 Cr",
+  "rate": "about ₹11,100 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "1,660",
+    "₹1.84 – 2.05 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,800",
+    "₹2.00 – 2.23 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from BigEstate and Housing.com, 2026."
+ },
+ "Ansal Sushant Estate": {
+  "place": "Sector 52, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ansal Housing",
+  "dev": "ansal",
+  "price": "₹1.76 – 3.02 Cr",
+  "rate": "about ₹17,200 to 18,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "980",
+    "₹1.76 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,340",
+    "₹2.41 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,680",
+    "₹3.02 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from IndiaRealty. Rate from BigEstate."
+ },
+ "Adhunik Apartments": {
+  "place": "Sector 52, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.34 – 2.99 Cr",
+  "rate": "about ₹11,100 to 12,100 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,470",
+    "₹2.80 – 2.99 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com."
+ },
+ "Ramshanti Apartments": {
+  "place": "Sector 52, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.85 Cr",
+  "rate": "about ₹10,600 to 13,900 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,050",
+    "₹2.85 Cr"
+   ]
+  ],
+  "source": "Size and price from a Housing.com listing of May 2025."
  }
 }
