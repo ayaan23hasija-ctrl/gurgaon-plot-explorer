@@ -13803,5 +13803,232 @@
    ]
   ],
   "source": "Carpet area. Sizes and prices from Housing.com."
+ },
+ "BPTP Freedom Park Life": {
+  "place": "Sector 57, Gurugram",
+  "status": "Ready to move",
+  "developer": "BPTP",
+  "dev": "bptp",
+  "price": "₹2.18 – 3.35 Cr",
+  "rate": "about ₹14,900 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,446",
+    "₹2.18 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,250",
+    "₹3.25 – 3.35 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Address of Choice and Dwello, 2026."
+ },
+ "Satya The Legend": {
+  "place": "Sector 57, Gurugram",
+  "status": "Ready to move",
+  "developer": "Satya Developers",
+  "dev": "satya",
+  "price": "₹3.02 – 5.26 Cr",
+  "rate": "about ₹15,700 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,233",
+    "₹3.02 – 3.36 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,370",
+    "₹3.20 – 4.00 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,862",
+    "₹5.05 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,982",
+    "₹5.26 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Houssed, Address of Choice and Housing.com."
+ },
+ "M2K The White House": {
+  "place": "Sector 57, Gurugram",
+  "status": "Ready to move",
+  "developer": "M2K Group",
+  "dev": "m2k",
+  "price": "₹1.91 – 3.60 Cr",
+  "rate": "about ₹15,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,350",
+    "₹2.10 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,550",
+    "₹2.39 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com and Address of Choice. The range is from Ghar.tv."
+ },
+ "AEZ Aloha": {
+  "place": "Sector 57, Gurugram",
+  "status": "Ready to move",
+  "developer": "AEZ Group",
+  "dev": "aez",
+  "price": "₹2.72 – 4.50 Cr",
+  "rate": "about ₹12,200 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,231",
+    "₹2.72 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,700",
+    "₹4.50 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com."
+ },
+ "Ansal Harmony Homes": {
+  "place": "Sector 57, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ansal Buildwell",
+  "dev": "ansb",
+  "price": "₹2.20 – 2.65 Cr",
+  "rate": "about ₹14,250 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,401",
+    "₹2.20 – 2.35 Cr"
+   ],
+   [
+    "4 BHK",
+    "1,600",
+    "₹2.65 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com and JLL Homes."
+ },
+ "Rail Vihar, IRWO Classic Apartments": {
+  "place": "Sector 57, Gurugram",
+  "status": "Ready to move",
+  "developer": "IRWO",
+  "dev": "irwo",
+  "price": "₹1.35 Cr",
+  "rate": "about ₹18,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "750",
+    "₹1.35 Cr"
+   ]
+  ],
+  "source": "Size and price from one resale listing on Housing.com."
+ },
+ "Sushant Lok III": {
+  "place": "Sector 57, Gurugram",
+  "status": "Plots",
+  "developer": "Ansal Buildwell",
+  "dev": "ansb",
+  "price": "₹3.50 – 8.40 Cr",
+  "rate": "about ₹2.60 to 3.20 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "120 sq yd",
+    "₹3.50 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "300 sq yd",
+    "₹7.80 – 8.40 Cr",
+    1
+   ]
+  ],
+  "source": "Prices from NoBroker and Square Yards, 2026."
+ },
+ "M3M Paragon57": {
+  "place": "Sector 57, Gurugram",
+  "status": "Ready",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹1.25 – 1.87 Cr",
+  "rate": "about ₹41,700 per sq ft for shops",
+  "units": [
+   [
+    "Shop",
+    "300",
+    "₹1.25 Cr"
+   ],
+   [
+    "Shop",
+    "450",
+    "₹1.87 Cr"
+   ],
+   [
+    "Studio",
+    "1,210",
+    "₹1.82 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Houssed and Address of Choice."
+ },
+ "M3M Atrium57": {
+  "place": "Sector 57, Gurugram",
+  "status": "Ready to move",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹90 lakh – 1.82 Cr",
+  "rate": "about ₹28,000 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "320",
+    "₹90 lakh"
+   ],
+   [
+    "Shop",
+    "650",
+    "₹1.82 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards."
+ },
+ "Ameya Sapphire 57": {
+  "place": "Sector 57, Gurugram",
+  "status": "Ready",
+  "developer": "Ameya Group",
+  "dev": "ameya",
+  "price": "₹1.92 – 6.14 Cr",
+  "rate": "about ₹35,000 to 50,000 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "520",
+    "₹2.60 Cr"
+   ],
+   [
+    "Shop",
+    "550",
+    "₹1.92 Cr"
+   ],
+   [
+    "Shop",
+    "1,229",
+    "₹6.14 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards. The 550 sq ft shop is on the second floor."
  }
 }
