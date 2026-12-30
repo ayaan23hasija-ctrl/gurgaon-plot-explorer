@@ -14264,5 +14264,325 @@
    ]
   ],
   "source": "Price from NStay Homes, 2026, for a Sushant Lok II plot in Sector 56."
+ },
+ "DLF The Dahlias": {
+  "place": "Sector 54, Gurugram",
+  "status": "Under construction",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹61.75 – 100 Cr",
+  "rate": "about ₹65,000 to 1,00,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "9,500",
+    "₹61.75 – 100 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, Buy or Lease and My Property Point, 2026."
+ },
+ "Godrej Astra": {
+  "place": "Sector 54, Gurugram",
+  "status": "Under construction",
+  "developer": "Godrej Properties",
+  "dev": "godrej",
+  "price": "₹10.34 – 14.53 Cr",
+  "rate": "about ₹34,800 to 36,900 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,970",
+    "₹10.34 – 10.95 Cr"
+   ],
+   [
+    "3 BHK",
+    "3,182",
+    "₹11.07 – 11.40 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,092",
+    "₹14.24 – 14.53 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Group3 Realtors, Invest Mango and Square Yards, 2026."
+ },
+ "DLF The Crest": {
+  "place": "Sector 54, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹14.60 – 22.00 Cr",
+  "rate": "about ₹54,500 to 62,900 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,678",
+    "₹14.60 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,787",
+    "₹16.50 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,116",
+    "₹16.98 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,500",
+    "₹22.00 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Group3 Realtors and Realty Hunting, 2026."
+ },
+ "DLF Park Place": {
+  "place": "Sector 54, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹6.12 – 9.87 Cr",
+  "rate": "about ₹36,500 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,677",
+    "₹6.12 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,975",
+    "₹7.21 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,311",
+    "₹8.44 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,704",
+    "₹9.87 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Group3 Realtors, Nov 2026."
+ },
+ "DLF The Belaire": {
+  "place": "Sector 54, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹10.57 – 17.21 Cr",
+  "rate": "about ₹37,000 to 42,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,867",
+    "₹10.61 – 12.04 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,500",
+    "₹12.75 Cr"
+   ],
+   [
+    "4 BHK",
+    "4,098",
+    "₹15.16 – 17.21 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Group3 Realtors and Square Yards, 2026."
+ },
+ "DLF The Summit": {
+  "place": "Sector 54, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹9.44 – 11.20 Cr",
+  "rate": "about ₹32,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,950",
+    "₹9.44 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,300",
+    "₹10.56 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,500",
+    "₹11.20 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Group3 Realtors, Sep 2026."
+ },
+ "DLF The Grove, DLF 5 Block B": {
+  "place": "Sector 54, Gurugram",
+  "status": "Floors and plots",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹7.75 – 15.38 Cr",
+  "rate": "about ₹27,100 per sq ft for floors",
+  "units": [
+   [
+    "4 BHK floor",
+    "2,422",
+    "₹7.75 Cr"
+   ],
+   [
+    "5 BHK floor",
+    "5,760",
+    "₹15.38 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Mega Realty Max and Luxury Residences India."
+ },
+ "Emaar The Palm Springs": {
+  "place": "Sector 54, Gurugram",
+  "status": "Ready to move",
+  "developer": "Emaar India",
+  "dev": "emaar",
+  "price": "₹9.34 – 45.37 Cr",
+  "rate": "about ₹35,000 to 38,700 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,560",
+    "₹9.34 Cr"
+   ],
+   [
+    "5 BHK",
+    "4,950",
+    "₹17.33 Cr"
+   ],
+   [
+    "Villa",
+    "4,900",
+    "₹45.37 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Group3 Realtors and Square Yards, 2026."
+ },
+ "Salcon The Verandas": {
+  "place": "Sector 54, Gurugram",
+  "status": "Ready to move",
+  "developer": "Salcon",
+  "dev": "salcon",
+  "price": "₹14.83 – 24.09 Cr",
+  "rate": "about ₹33,000 to 38,200 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "4,495",
+    "₹14.83 – 16.85 Cr"
+   ],
+   [
+    "5 BHK",
+    "5,330",
+    "₹17.59 – 19.99 Cr"
+   ],
+   [
+    "6 BHK",
+    "6,425",
+    "₹21.20 – 24.09 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Upscale Residences, Square Yards and Group3 Realtors."
+ },
+ "La Lagune": {
+  "place": "Sector 54, Gurugram",
+  "status": "Ready to move",
+  "developer": "Suncity Projects",
+  "dev": "suncity",
+  "price": "₹8.75 – 9.25 Cr",
+  "rate": "about ₹27,700 to 29,300 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,160",
+    "₹8.75 – 9.25 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards listings."
+ },
+ "Vipul Orchid Gardens": {
+  "place": "Sector 54, Gurugram",
+  "status": "Ready to move",
+  "developer": "Vipul",
+  "dev": "vipul",
+  "price": "₹3.00 – 9.75 Cr",
+  "rate": "about ₹19,000 to 32,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,575",
+    "₹3.00 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,100",
+    "₹5.15 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,050",
+    "₹9.75 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards and JLL Homes."
+ },
+ "Suncity Heights": {
+  "place": "Sector 54, Gurugram",
+  "status": "Ready to move",
+  "developer": "Suncity Projects",
+  "dev": "suncity",
+  "price": "₹4.30 – 11.85 Cr",
+  "rate": "about ₹18,400 to 23,700 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,341",
+    "₹4.30 – 5.55 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,830",
+    "₹5.20 – 6.71 Cr"
+   ],
+   [
+    "5 BHK",
+    "5,033",
+    "₹9.24 – 11.85 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from BigEstate and Square Yards."
+ },
+ "Suncity, Sector 54": {
+  "place": "Sector 54, Gurugram",
+  "status": "Plots",
+  "developer": "Suncity Projects",
+  "dev": "suncity",
+  "price": "₹10.50 – 19.50 Cr",
+  "rate": "about ₹3.90 to 4.10 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "256 sq yd",
+    "₹10.50 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "500 sq yd",
+    "₹19.50 Cr",
+    1
+   ]
+  ],
+  "source": "Prices from Square Yards and Real Advisory."
  }
 }
