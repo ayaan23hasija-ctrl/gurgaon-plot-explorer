@@ -22871,5 +22871,51 @@
    ]
   ],
   "source": "Asking prices from NoBroker and Square Yards, seen 1 Jan 2027. Some may be old."
+ },
+ "Gurudwara Road block, Sector 11A": {
+  "place": "Sector 11A, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹45 to 50 lakh shops",
+  "rate": "",
+  "units": [
+   [
+    "Shop",
+    "Size not given",
+    "₹45 Lakh",
+    1
+   ],
+   [
+    "Shop",
+    "Size not given",
+    "₹50 Lakh",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker, seen 1 Jan 2027."
+ },
+ "Rajiv Chowk block, Civil Lines": {
+  "place": "Sector 11A, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹65 lakh to ₹1.60 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK house",
+    "Size not given",
+    "₹1.60 Cr",
+    1
+   ],
+   [
+    "1 RK flat",
+    "Size not given",
+    "₹65 Lakh",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker, seen 1 Jan 2027. The house advert is from Jul 2025."
  }
 }
