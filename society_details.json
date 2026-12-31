@@ -22392,5 +22392,40 @@
    ]
   ],
   "source": "Asking price from Square Yards, seen 1 Jan 2027."
+ },
+ "Sector 5 plots": {
+  "place": "Sector 5, Gurugram",
+  "status": "Plots and floors",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹5.10 – 12 Cr plots",
+  "rate": "₹1.70 to 2.40 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "230 sq yd",
+    "₹5.10 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "423 sq yd",
+    "₹7.90 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "500 sq yd",
+    "₹8.50–12 Cr",
+    1
+   ],
+   [
+    "4 BHK floor",
+    "3,150 sq ft",
+    "₹2.80 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards (plots) and Housing (floor), seen 1 Jan 2027."
  }
 }
