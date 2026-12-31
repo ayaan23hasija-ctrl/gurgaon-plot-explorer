@@ -18648,5 +18648,22 @@
    ]
   ],
   "source": "Asking prices from RealEstateIndia. One listing is dated Sep 2026 and the others give no date."
+ },
+ "Sector 34 industrial plots": {
+  "place": "Sector 34, Gurugram",
+  "status": "Plots",
+  "developer": "HSIIDC",
+  "dev": "hsiidc",
+  "price": "₹8.50 – 20 Cr plots",
+  "rate": "about ₹71,000 to 1.67 lakh per sq yd",
+  "units": [
+   [
+    "Industrial plot",
+    "1,196 sq yd",
+    "₹8.50–20 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from RealEstateIndia, Om Shiv International and Intel Realty. The listings give no date."
  }
 }
