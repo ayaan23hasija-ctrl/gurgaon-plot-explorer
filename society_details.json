@@ -21281,5 +21281,91 @@
    ]
   ],
   "source": "Plot price from Housing, seen 1 Jan 2027. Flat and house prices from Housing, March 2026. Rent from NoBroker, February 2026."
+ },
+ "Brahma Bestech Athena": {
+  "place": "Sector 16, Gurugram",
+  "status": "Built",
+  "developer": "Brahma City",
+  "dev": "brahma",
+  "price": "₹1.65 – 5.70 Cr",
+  "rate": "₹25,000 per sq ft",
+  "units": [
+   [
+    "Smallest unit",
+    "660 sq ft",
+    "₹1.65 Cr",
+    1
+   ],
+   [
+    "Largest unit",
+    "2,280 sq ft",
+    "₹5.70 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards, seen 1 Jan 2027. Rate from Housing, April 2024."
+ },
+ "Vatika One On One": {
+  "place": "Sector 16, Gurugram",
+  "status": "Ready",
+  "developer": "Vatika Group",
+  "dev": "vatika",
+  "price": "₹1.22 Cr for 500 sq ft",
+  "rate": "₹24,400 per sq ft",
+  "units": [
+   [
+    "Leased office",
+    "500 sq ft",
+    "₹1.22 Cr",
+    1
+   ],
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹120",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing, May 2024. Rent from Dwello, seen 1 Jan 2027."
+ },
+ "TDI Palm Court": {
+  "place": "Sector 16, Gurugram",
+  "status": "Ready",
+  "developer": "TDI Infratech",
+  "dev": "tdi",
+  "price": "₹15,227 per sq ft",
+  "rate": "asking rate for offices",
+  "units": [
+   [
+    "Office sale",
+    "per sq ft",
+    "₹15,227",
+    1
+   ],
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹60–80",
+    1
+   ]
+  ],
+  "source": "Sale rate from Square Yards. Rent from myHQ and Realty Hunting. Seen 1 Jan 2027."
+ },
+ "Industrial Development Colony, IDC": {
+  "place": "Sector 16, Gurugram",
+  "status": "In use",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹11.00 Cr for 1,000 sq yd",
+  "rate": "₹1.10 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "1,000 sq yd",
+    "₹11.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing, April 2024. No newer plot price was found."
  }
 }
