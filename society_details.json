@@ -23033,5 +23033,103 @@
    ]
   ],
   "source": "Asking prices from RealEstateIndia, seen 1 Jan 2027. The rate uses the two 2,100 sq m adverts."
+ },
+ "Madanpuri, Sector 8": {
+  "place": "Sector 8, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹1.10 – 2.80 Cr",
+  "rate": "₹1.42–1.46 lakh per sq yd",
+  "units": [
+   [
+    "3 BHK house",
+    "83 sq yd built up",
+    "₹1.10 Cr",
+    1
+   ],
+   [
+    "3 BHK house",
+    "88 sq yd plot",
+    "₹1.25 Cr",
+    1
+   ],
+   [
+    "3 BHK house",
+    "192 sq yd",
+    "₹2.80 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards and Housing, seen 1 Jan 2027."
+ },
+ "Arjun Nagar, Sector 8": {
+  "place": "Sector 8, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹80 lakh – 1.35 Cr",
+  "rate": "₹1.03–1.69 lakh per sq yd",
+  "units": [
+   [
+    "3 BHK house",
+    "700 sq ft plot",
+    "₹80 lakh",
+    1
+   ],
+   [
+    "3 BHK house",
+    "80 sq yd",
+    "₹1.35 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards, seen 1 Jan 2027."
+ },
+ "Pratap Nagar, Sector 8": {
+  "place": "Sector 8, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹1.00 – 1.40 Cr",
+  "rate": "₹1.00 lakh per sq yd (one plot)",
+  "units": [
+   [
+    "Plot",
+    "900 sq ft",
+    "₹1.00 Cr",
+    1
+   ],
+   [
+    "3.5 BHK house",
+    "810 sq ft",
+    "₹1.35 Cr",
+    1
+   ],
+   [
+    "3 BHK house",
+    "800 sq ft",
+    "₹1.40 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, seen 1 Jan 2027."
+ },
+ "Vijay Park, Sector 8": {
+  "place": "Sector 8, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹6.00 Cr for a 300 sq yd floor",
+  "rate": "₹2.00 lakh per sq yd (one floor)",
+  "units": [
+   [
+    "4 BHK builder floor",
+    "300 sq yd",
+    "₹6.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Square Yards, seen 1 Jan 2027."
  }
 }
