@@ -18665,5 +18665,139 @@
    ]
   ],
   "source": "Asking prices from RealEstateIndia, Om Shiv International and Intel Realty. The listings give no date."
+ },
+ "Uniworld Resorts": {
+  "place": "Sector 33, Gurugram",
+  "status": "Plots and villas",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹6.60 – 11.04 Cr plots",
+  "rate": "₹2.20 to 2.75 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "240 sq yd",
+    "₹6.60 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "360 sq yd",
+    "₹9.36 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "502 sq yd",
+    "₹11.04 Cr",
+    1
+   ],
+   [
+    "Villa",
+    "4,518 sq ft up",
+    "From ₹13.50 Cr",
+    1
+   ]
+  ],
+  "source": "Plot rates from Dwello and villa price from JLL Homes. Totals worked out from the rate. The listings give no exact date."
+ },
+ "Unitech The Residences": {
+  "place": "Sector 33, Gurugram",
+  "status": "Part ready",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹1.33 – 3.02 Cr",
+  "rate": "₹16,150 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "825 sq ft",
+    "From ₹1.33 Cr",
+    1
+   ],
+   [
+    "2 BHK",
+    "1,060–1,125 sq ft",
+    "₹1.71–1.82 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "1,505 sq ft",
+    "₹2.43 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "1,870 sq ft",
+    "₹3.02 Cr",
+    1
+   ]
+  ],
+  "source": "Square Yards average rate of ₹16,150 per sq ft. The 2 and 3 BHK prices are worked out from that rate."
+ },
+ "JMD Gardens": {
+  "place": "Sector 33, Gurugram",
+  "status": "Ready to move",
+  "developer": "JMD Ltd",
+  "dev": "jmd",
+  "price": "₹2.70 – 3.34 Cr",
+  "rate": "about ₹14,400 to 15,200 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,875 sq ft",
+    "₹2.70–2.85 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "2,020 sq ft",
+    "₹2.91 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "2,315 sq ft",
+    "₹3.34 Cr",
+    1
+   ],
+   [
+    "Penthouse",
+    "4,328–5,324 sq ft",
+    "₹6.24–7.67 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing.com (Nov 2025) and Houssed (no date)."
+ },
+ "Central Avenue": {
+  "place": "Sector 33, Gurugram",
+  "status": "Under construction",
+  "developer": "Antriksh Group",
+  "dev": "ant",
+  "price": "₹3.65 – 5.80 Cr",
+  "rate": "about ₹17,600 to 19,900 per sq ft",
+  "units": [
+   [
+    "3.5 BHK",
+    "2,075 sq ft",
+    "₹3.65 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "2,365 sq ft",
+    "₹4.70 Cr",
+    1
+   ],
+   [
+    "4.5 BHK",
+    "3,250 sq ft",
+    "₹5.80 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from RealEstateIndia. The listings give no date."
  }
 }
