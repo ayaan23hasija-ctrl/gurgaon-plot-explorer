@@ -17097,5 +17097,152 @@
    ]
   ],
   "source": "Built-up size and rate from NoBroker."
+ },
+ "HSVP plots, Sector 56": {
+  "place": "Sector 56, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹6.50 – 14.00 Cr",
+  "rate": "about ₹2.40 to 4.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "161 sq yd",
+    "₹6.50 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "485 sq yd",
+    "₹14.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "500 sq yd",
+    "₹12.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards, NoBroker (Mar 2026) and Chetna Realtors."
+ },
+ "Paarth Apartments": {
+  "place": "Sector 55, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.80 – 3.00 Cr",
+  "rate": "about ₹12,400 to 18,200 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,650",
+    "₹3.00 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,250",
+    "₹2.80 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from NoBroker and BigEstate."
+ },
+ "Surya Apartments": {
+  "place": "Sector 55, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.40 Cr",
+  "rate": "about ₹13,300 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,800",
+    "₹2.40 Cr"
+   ]
+  ],
+  "source": "Size and asking price from a Square Yards listing."
+ },
+ "City Cooperative Society": {
+  "place": "Sector 55, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.20 – 2.75 Cr",
+  "rate": "about ₹12,400 to 13,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,780",
+    "₹2.20 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,000",
+    "₹2.75 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from BigEstate."
+ },
+ "Karam Hi Dharam Apartments": {
+  "place": "Sector 55, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.55 – 2.70 Cr",
+  "rate": "about ₹13,500 to 15,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,650",
+    "₹2.55 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,000",
+    "₹2.70 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from BigEstate."
+ },
+ "Sagavi Apartments": {
+  "place": "Sector 55, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.70 Cr",
+  "rate": "about ₹17,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,550",
+    "₹2.70 Cr"
+   ]
+  ],
+  "source": "Size and asking price from a Square Yards listing."
+ },
+ "HSVP plots, Sector 55": {
+  "place": "Sector 55, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹6.20 – 8.20 Cr",
+  "rate": "about ₹2.73 to 3.44 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "180 sq yd",
+    "₹6.20 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "300 sq yd",
+    "₹8.20 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards listings."
  }
 }
