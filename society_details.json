@@ -21147,5 +21147,69 @@
    ]
   ],
   "source": "Sale rate from Housing, rent from Realty Hunting and myHQ, seen 1 Jan 2027."
+ },
+ "Udyog Vihar Phase 4, Sector 18": {
+  "place": "Sector 18, Gurugram",
+  "status": "Plots",
+  "developer": "HSIIDC",
+  "dev": "hsiidc",
+  "price": "₹13.00 – 35.00 Cr",
+  "rate": "₹1.99 to 2.93 lakh per sq yd",
+  "units": [
+   [
+    "Factory building",
+    "538 sq yd plot",
+    "₹13.00 Cr",
+    1
+   ],
+   [
+    "Industrial plot",
+    "904 sq yd",
+    "₹18.00 Cr",
+    1
+   ],
+   [
+    "Industrial plot",
+    "1,196 sq yd",
+    "₹35.00 Cr",
+    1
+   ],
+   [
+    "Office rent",
+    "per sq ft a month",
+    "About ₹80",
+    1
+   ],
+   [
+    "Government rate",
+    "Industrial, per sq yd",
+    "₹1.08 lakh",
+    1
+   ]
+  ],
+  "source": "Asks from Dheeraj Property and RealEstateIndia, no date shown. Rent from myHQ. Government rate for 2026-27 from Property Point. Seen 1 Jan 2027."
+ },
+ "Sarhaul village": {
+  "place": "Sector 18, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹55 lakh for a 50 sq yd plot",
+  "rate": "about ₹1.10 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "50 sq yd",
+    "₹55 lakh",
+    1
+   ],
+   [
+    "Government rate",
+    "per sq yd",
+    "₹48,200",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing, June 2025. Government rate for 2026-27 from Property Point."
  }
 }
