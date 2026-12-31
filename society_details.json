@@ -18104,5 +18104,161 @@
    ]
   ],
   "source": "Portal starting price, 2026. It does not say which unit it is for."
+ },
+ "Experion One42": {
+  "place": "Sector 42, Gurugram",
+  "status": "Under construction",
+  "developer": "Experion Developers",
+  "dev": "exp",
+  "price": "₹24.50 – 36.00 Cr",
+  "rate": "about ₹35,000 to 45,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "7,000",
+    "₹24.50 Cr"
+   ],
+   [
+    "5 BHK",
+    "8,000",
+    "₹36.00 Cr"
+   ]
+  ],
+  "source": "Prices from Square Yards and Savills. The pages give no date."
+ },
+ "DLF The Camellias": {
+  "place": "Sector 42, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹80.00 – 99.00 Cr",
+  "rate": "about ₹90,000 to 1,08,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "7,415",
+    "₹80.00 Cr"
+   ],
+   [
+    "5 BHK",
+    "9,000",
+    "₹81.00 Cr"
+   ],
+   [
+    "5 BHK",
+    "11,000",
+    "₹99.00 Cr"
+   ]
+  ],
+  "source": "Asking prices from Housing.com. The listings give no date."
+ },
+ "DLF The Magnolias": {
+  "place": "Sector 42, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹42.00 – 85.00 Cr",
+  "rate": "about ₹66,000 to 86,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "6,350–6,400",
+    "₹42.00–55.00 Cr"
+   ],
+   [
+    "5 BHK",
+    "9,800",
+    "₹67.00 Cr"
+   ],
+   [
+    "5 BHK",
+    "11,500",
+    "₹85.00 Cr"
+   ]
+  ],
+  "source": "Asking prices from Housing.com and Dwello, 2026."
+ },
+ "DLF The Aralias": {
+  "place": "Sector 42, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹36.00 – 45.00 Cr",
+  "rate": "about ₹64,000 to 78,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "5,600",
+    "₹36.00 Cr"
+   ],
+   [
+    "4 BHK",
+    "5,800",
+    "₹45.00 Cr"
+   ]
+  ],
+  "source": "Asking prices from Housing.com and Dwello, 2026."
+ },
+ "Central Park I": {
+  "place": "Sector 42, Gurugram",
+  "status": "Ready to move",
+  "developer": "Central Park",
+  "dev": "cpark",
+  "price": "₹4.80 – 5.50 Cr",
+  "rate": "about ₹24,000 to 28,200 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,950",
+    "₹5.50 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,000",
+    "₹4.80 Cr"
+   ]
+  ],
+  "source": "Asking prices from Square Yards, Jun 2026."
+ },
+ "HSVP plots, Sector 42": {
+  "place": "Sector 42, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹6.00 – 12.62 Cr plots",
+  "rate": "about ₹3.33 to 4.18 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "180 sq yd",
+    "₹6.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "204 sq yd",
+    "₹8.55 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "232 sq yd",
+    "₹7.89 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "360 sq yd",
+    "₹12.62 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "1,750–2,000 sq ft",
+    "₹2.05–2.63 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing.com, Dwello and RealtyHunting, 2026."
  }
 }
