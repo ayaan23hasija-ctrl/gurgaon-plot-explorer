@@ -22139,5 +22139,131 @@
    ]
   ],
   "source": "Asking price from Housing for Devilal Colony, seen 1 Jan 2027."
+ },
+ "Sector 9A plots": {
+  "place": "Sector 9A, Gurugram",
+  "status": "Plots and floors",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹7.10 – 9.64 Cr plots",
+  "rate": "₹1.92 to 2.69 lakh per sq yd",
+  "units": [
+   [
+    "Corner plot",
+    "264 sq yd",
+    "₹7.10 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "502 sq yd",
+    "₹9.64 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "on 200 sq yd",
+    "₹2.15 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "on 263 sq yd",
+    "₹2.65 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing (plots) and Square Yards (floors), seen 1 Jan 2027."
+ },
+ "Oriental Valley, Sector 9A": {
+  "place": "Sector 9A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹1.80 – 2.25 Cr for 4 BHK",
+  "rate": "₹7,500 to 8,500 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,400 sq ft",
+    "₹1.80–1.85 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "2,650 sq ft",
+    "₹2.25 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker, 2025 and 2026, seen 1 Jan 2027."
+ },
+ "Khushboo Apartments, Sector 9A": {
+  "place": "Sector 9A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹1.65 Cr for 1,800 sq ft",
+  "rate": "about ₹9,200 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,800 sq ft",
+    "₹1.65 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from RealBetter, seen 1 Jan 2027."
+ },
+ "Dron Kunj Apartments, Sector 9A": {
+  "place": "Sector 9A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹1.25 Cr for 1,475 sq ft",
+  "rate": "about ₹8,475 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,475 sq ft",
+    "₹1.25 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from NoBroker, seen 1 Jan 2027. It may be old."
+ },
+ "RPF Officers Apartments, Sector 9A": {
+  "place": "Sector 9A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹1.69 Cr for 2,600 sq ft",
+  "rate": "about ₹6,500 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,600 sq ft",
+    "₹1.69 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing, seen 1 Jan 2027. It may be old."
+ },
+ "IFCI Apartments, Sector 9A": {
+  "place": "Sector 9A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹1.25 Cr for 2,500 sq ft",
+  "rate": "about ₹5,000 per sq ft",
+  "units": [
+   [
+    "Flat",
+    "2,500 sq ft",
+    "₹1.25 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing, seen 1 Jan 2027. It may be old."
  }
 }
