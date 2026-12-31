@@ -18578,5 +18578,52 @@
    ]
   ],
   "source": "Asking prices from Square Yards. The pages give no date."
+ },
+ "HSVP plots, Sector 38": {
+  "place": "Sector 38, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹5.57 – 12.50 Cr plots",
+  "rate": "about ₹2.49 to 3.46 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "161 sq yd",
+    "₹5.57 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "263 sq yd",
+    "₹7.76 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "340 sq yd",
+    "₹10.10 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "502 sq yd",
+    "₹12.50 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "1,836–2,367 sq ft",
+    "₹2.40–2.60 Cr",
+    1
+   ],
+   [
+    "4 BHK floor",
+    "2,610 sq ft",
+    "₹3.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing.com and RealEstateIndia. The listings give no date."
  }
 }
