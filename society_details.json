@@ -18828,5 +18828,212 @@
    ]
   ],
   "source": "Sale asks from RealEstateIndia (no date) and Think4BuySale (Nov 2026). Rent guide from AIHP, 2026."
+ },
+ "Birla Arika": {
+  "place": "Sector 31, Gurugram",
+  "status": "Under construction",
+  "developer": "Birla Estates",
+  "dev": "birla",
+  "price": "₹10.42 Cr onwards",
+  "rate": "about ₹24,200 to 26,300 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "4,300 sq ft",
+    "₹10.42 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "4,900 sq ft",
+    "₹12.90 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Triverse Homes (Phase 2, Dec 2026) and Rathi Global Realty (Jul 2026)."
+ },
+ "Raheja Atlantis": {
+  "place": "Sector 31, Gurugram",
+  "status": "Ready to move",
+  "developer": "Raheja Developers",
+  "dev": "rahe",
+  "price": "₹4.42 – 6 Cr",
+  "rate": "about ₹20,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,168 sq ft",
+    "₹4.42 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "2,311 sq ft",
+    "₹4.71 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "2,944 sq ft",
+    "₹6.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards, mid 2026."
+ },
+ "Housing Board Colony, Sector 31": {
+  "place": "Sector 31, Gurugram",
+  "status": "Ready to move",
+  "developer": "Haryana Housing Board",
+  "dev": "hhb",
+  "price": "₹2 Cr",
+  "rate": "₹20,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,000 sq ft",
+    "₹2.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from NoBroker, no date."
+ },
+ "HEWO Apartments, Sector 31": {
+  "place": "Sector 31, Gurugram",
+  "status": "Ready to move",
+  "developer": "HEWO",
+  "dev": "hewo",
+  "price": "₹50 – 98 lakh",
+  "rate": "about ₹9,400 to 12,500 per sq ft",
+  "units": [
+   [
+    "1 room",
+    "400 sq ft",
+    "₹50 lakh",
+    1
+   ],
+   [
+    "2 BHK",
+    "1,040 sq ft",
+    "₹98 lakh",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker (Feb 2026) and BigEstate (no date)."
+ },
+ "Narkanda Apartments": {
+  "place": "Sector 31, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹1.65 Cr",
+  "rate": "₹16,500 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,000 sq ft",
+    "₹1.65 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from NoBroker, no date."
+ },
+ "Shashi Apartments": {
+  "place": "Sector 31, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹8 Cr",
+  "rate": "₹26,144 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,060 sq ft",
+    "₹8.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from NoBroker, no date."
+ },
+ "The Peach Jasmine": {
+  "place": "Sector 31, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2 Cr",
+  "rate": "about ₹9,500 to 15,600 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,283 sq ft",
+    "₹2.00 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "2,100 sq ft",
+    "₹2.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker, Jan and Nov 2026."
+ },
+ "Sector 31 plots": {
+  "place": "Sector 31, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹5.50 – 12.55 Cr plots",
+  "rate": "₹2.50 to 3.42 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "161 sq yd",
+    "₹5.50 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "263 sq yd",
+    "₹8.10 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "342 sq yd",
+    "₹11.12 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "502 sq yd",
+    "₹12.55 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Royal Nivas, Nestoria and NStay Homes, seen 31 Dec 2026."
+ },
+ "Sector 31 main market": {
+  "place": "Sector 31, Gurugram",
+  "status": "Ready",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹4 – 7 Cr SCO plots",
+  "rate": "about ₹5 to 7 lakh per sq yd",
+  "units": [
+   [
+    "SCO plot",
+    "80–100 sq yd",
+    "₹4–7 Cr",
+    1
+   ],
+   [
+    "SCO building",
+    "5,000 sq ft",
+    "₹14.35 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from commercial-property.in (Aug 2026) and Qwikk Returns (no date)."
  }
 }
