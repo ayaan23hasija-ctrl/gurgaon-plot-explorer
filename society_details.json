@@ -19266,5 +19266,279 @@
    ]
   ],
   "source": "Asking prices from ZYN33 and Blue Ladder Group, seen 31 Dec 2026."
+ },
+ "DLF The Virmont": {
+  "place": "Sector 28, Gurugram",
+  "status": "Coming soon",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "From about ₹22 Cr (not official)",
+  "rate": "",
+  "units": [
+   [
+    "4 and 5 BHK",
+    "5,500 to 12,000 sq ft",
+    "From ₹22 Cr",
+    1
+   ]
+  ],
+  "source": "Pre-launch figures from broker sites. DLF has not published a price."
+ },
+ "Silverglades Hightown": {
+  "place": "Sector 28, Gurugram",
+  "status": "Under construction",
+  "developer": "Silverglades",
+  "dev": "silver",
+  "price": "₹5.80 – 8.91 Cr",
+  "rate": "about ₹27,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,150 sq ft",
+    "₹5.80 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "2,500 sq ft",
+    "₹6.75 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "3,300 sq ft",
+    "₹8.91 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards and Housing, seen 31 Dec 2026."
+ },
+ "Ananta Vilasa 2.0": {
+  "place": "Sector 28, Gurugram",
+  "status": "Under construction",
+  "developer": "MNB Buildfab",
+  "dev": "mnb",
+  "price": "₹9.00 – 9.38 Cr",
+  "rate": "about ₹25,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,600 sq ft",
+    "₹9.00 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "3,750 sq ft",
+    "₹9.38 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Dwello, seen 31 Dec 2026. Carpet area from Square Yards."
+ },
+ "Lodha Pantheon": {
+  "place": "Sector 28, Gurugram",
+  "status": "Under construction",
+  "developer": "Lodha",
+  "dev": "lodha",
+  "price": "From ₹60 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Office floor",
+    "11,000 to 30,000 sq ft",
+    "From ₹60 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price and floor sizes from broker sites, seen 31 Dec 2026."
+ },
+ "Essel Towers": {
+  "place": "Sector 28, Gurugram",
+  "status": "Ready to move",
+  "developer": "Suncity Projects",
+  "dev": "suncity",
+  "price": "₹1.94 – 4.33 Cr",
+  "rate": "",
+  "units": [
+   [
+    "2 BHK",
+    "1,087 sq ft",
+    "₹1.94 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "1,800 sq ft",
+    "₹2.10–2.90 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards and Address of Choice, no date."
+ },
+ "The Laburnum": {
+  "place": "Sector 28, Gurugram",
+  "status": "Ready to move",
+  "developer": "Silverglades",
+  "dev": "silver",
+  "price": "₹7.10 Cr onwards",
+  "rate": "about ₹25,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "Size varies",
+    "₹7.10–8.37 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "3,850 sq ft",
+    "₹9.76 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, no date."
+ },
+ "Jan Pratinidhi Apartments": {
+  "place": "Sector 28, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹4.50 Cr",
+  "rate": "about ₹16,200 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,770 sq ft",
+    "₹4.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from one listing, Dec 2025."
+ },
+ "Sushant Lok I, Sector 28 part": {
+  "place": "Sector 28, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Ansal Properties and Infrastructure",
+  "dev": "api",
+  "price": "₹35 Cr for 1,022 sq yd",
+  "rate": "₹3.00 to 4.50 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "1,022 sq yd",
+    "₹35.00 Cr",
+    1
+   ]
+  ],
+  "source": "Rate from a broker rate list. The plot was listed in May 2026."
+ },
+ "DLF Phase 1, Sector 28 part": {
+  "place": "Sector 28, Gurugram",
+  "status": "Plots and floors",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹13 – 23 Cr plots",
+  "rate": "₹3.80 to 6.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "316 sq yd",
+    "₹13.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "500 sq yd",
+    "₹23.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices and rate from broker sites, no date."
+ },
+ "HSVP plots, Sector 28": {
+  "place": "Sector 28, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹11.31 Cr for 263 sq yd",
+  "rate": "₹4.30 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "263 sq yd",
+    "₹11.31 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from one broker listing, seen 31 Dec 2026."
+ },
+ "Time Tower": {
+  "place": "Sector 28, Gurugram",
+  "status": "Ready",
+  "developer": "Suncity Projects",
+  "dev": "suncity",
+  "price": "",
+  "rate": "₹23,100 to 24,900 per sq ft",
+  "units": [
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹150",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ and sale rates from broker listings, seen 31 Dec 2026."
+ },
+ "Sahara Mall": {
+  "place": "Sector 28, Gurugram",
+  "status": "Ready",
+  "developer": "Sahara India",
+  "dev": "sahara",
+  "price": "",
+  "rate": "₹16,000 to 22,000 per sq ft",
+  "units": [
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹70–110",
+    1
+   ]
+  ],
+  "source": "Rates from broker listings, seen 31 Dec 2026."
+ },
+ "MGF Mega City Mall": {
+  "place": "Sector 28, Gurugram",
+  "status": "Ready",
+  "developer": "MGF",
+  "dev": "mgf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹65–100",
+    1
+   ]
+  ],
+  "source": "Rent from broker listings, seen 31 Dec 2026."
+ },
+ "Vatika Triangle": {
+  "place": "Sector 28, Gurugram",
+  "status": "Ready",
+  "developer": "Vatika Group",
+  "dev": "vatika",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹105",
+    1
+   ]
+  ],
+  "source": "Rent from a broker listing, seen 31 Dec 2026."
  }
 }
