@@ -17424,5 +17424,44 @@
    ]
   ],
   "source": "Sizes and asking prices from Square Yards and NoBroker."
+ },
+ "Aravali Homes": {
+  "place": "Sector 54, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹4.00 Cr",
+  "rate": "about ₹17,100 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,340",
+    "₹4.00 Cr"
+   ]
+  ],
+  "source": "Size and asking price from a NoBroker owner listing."
+ },
+ "HSVP plots, Sector 57": {
+  "place": "Sector 57, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹3.30 – 17.60 Cr",
+  "rate": "about ₹2.20 to 3.35 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "100 sq yd",
+    "₹3.30 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "791 sq yd",
+    "₹17.60 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Property Nivesh, Sep to Dec 2026."
  }
 }
