@@ -18799,5 +18799,34 @@
    ]
   ],
   "source": "Asking prices from RealEstateIndia. The listings give no date."
+ },
+ "Institutional Area, Sector 32": {
+  "place": "Sector 32, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹36 – 65 Cr with building",
+  "rate": "about ₹1.49 to 2.45 lakh per sq yd, with building",
+  "units": [
+   [
+    "Office building",
+    "2,422 sq yd plot",
+    "₹36 Cr",
+    1
+   ],
+   [
+    "Office building",
+    "2,648 sq yd plot",
+    "₹65 Cr",
+    1
+   ],
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹95–115",
+    1
+   ]
+  ],
+  "source": "Sale asks from RealEstateIndia (no date) and Think4BuySale (Nov 2026). Rent guide from AIHP, 2026."
  }
 }
