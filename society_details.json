@@ -16747,5 +16747,26 @@
    ]
   ],
   "source": "Asking prices from Housing.com (Nov 2025) and JLL Homes. The top price is from Square Yards."
+ },
+ "Eros City Square": {
+  "place": "Sector 49, Gurugram",
+  "status": "Ready to move",
+  "developer": "Eros Group",
+  "dev": "eros",
+  "price": "₹1.13 – 1.35 Cr",
+  "rate": "about ₹15,000 per sq ft",
+  "units": [
+   [
+    "Shop or office",
+    "750",
+    "₹1.13 Cr"
+   ],
+   [
+    "Shop or office",
+    "900",
+    "₹1.35 Cr"
+   ]
+  ],
+  "source": "Built-up sizes and prices from Housing.com, Mar 2024."
  }
 }
