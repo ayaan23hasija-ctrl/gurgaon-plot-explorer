@@ -22767,5 +22767,109 @@
    ]
   ],
   "source": "Asking prices from NoBroker, seen 1 Jan 2027."
+ },
+ "Shivaji Nagar, Sector 11": {
+  "place": "Sector 11, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹3.75 to 4.80 Cr houses",
+  "rate": "",
+  "units": [
+   [
+    "4+ BHK house",
+    "1,980 sq ft built",
+    "₹3.75 Cr",
+    1
+   ],
+   [
+    "3 BHK house",
+    "2,000 sq ft built",
+    "₹4.80 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker, seen 1 Jan 2027. The plot sizes were not given."
+ },
+ "Heera Nagar, Sector 11": {
+  "place": "Sector 11, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹2.40 Cr for 150 sq yd",
+  "rate": "₹1.60 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "150 sq yd",
+    "₹2.40 Cr",
+    1
+   ],
+   [
+    "3 BHK house",
+    "780 sq ft built",
+    "₹1.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker, seen 1 Jan 2027."
+ },
+ "Om Nagar and Shanti Nagar, Sector 11": {
+  "place": "Sector 11, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹5.33 Cr for 351 sq yd",
+  "rate": "₹1.52 lakh per sq yd",
+  "units": [
+   [
+    "Om Nagar plot",
+    "351 sq yd",
+    "₹5.33 Cr",
+    1
+   ],
+   [
+    "Om Nagar house",
+    "2,670 sq ft built",
+    "₹2.50 Cr",
+    1
+   ],
+   [
+    "Shanti Nagar house",
+    "1,560 sq ft built",
+    "₹2.20 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker, seen 1 Jan 2027."
+ },
+ "Gandhi Nagar and Laxmi Garden, Sector 11": {
+  "place": "Sector 11, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹3.00 Cr for 198 sq yd",
+  "rate": "₹1.51 lakh per sq yd",
+  "units": [
+   [
+    "Gandhi Nagar plot",
+    "198 sq yd",
+    "₹3.00 Cr",
+    1
+   ],
+   [
+    "Gandhi Nagar house",
+    "900 sq ft built",
+    "₹2.40 Cr",
+    1
+   ],
+   [
+    "Laxmi Garden house",
+    "82 sq yd built",
+    "₹90 Lakh",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker and Square Yards, seen 1 Jan 2027. Some may be old."
  }
 }
