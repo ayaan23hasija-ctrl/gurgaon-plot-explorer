@@ -21367,5 +21367,323 @@
    ]
   ],
   "source": "Asking price from Housing, April 2024. No newer plot price was found."
+ },
+ "Sector 15 Part 2 plots": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Plots and floors",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹5.70 – 15.00 Cr plots",
+  "rate": "₹2.60 to 3.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "204 sq yd",
+    "₹5.70 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "263 sq yd",
+    "₹6.84–7.85 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "502 sq yd",
+    "₹15.00 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "1,800–2,000 sq ft",
+    "₹2.45–2.49 Cr",
+    1
+   ],
+   [
+    "4 BHK floor",
+    "4,300–4,500 sq ft",
+    "₹5.48–5.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, seen 1 Jan 2027. The listings date from 2024 to March 2026."
+ },
+ "Alpha Corp Sky1, Pocket A": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Under construction",
+  "developer": "Alpha Corp",
+  "dev": "alpha",
+  "price": "₹4.86 – 7.94 Cr",
+  "rate": "about ₹21,500 to 22,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,261 sq ft",
+    "₹4.86–4.98 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "2,432 sq ft",
+    "₹5.36 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "2,593 sq ft",
+    "₹5.71 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "3,235 sq ft",
+    "₹7.13 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "3,605 sq ft",
+    "₹7.75–7.94 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards, Housing and Houssed, seen 1 Jan 2027."
+ },
+ "Ameya Sapphire Residences": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Under construction",
+  "developer": "Ameya Group",
+  "dev": "ameya",
+  "price": "₹3.95 – 3.99 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "1,248 sq ft carpet",
+    "₹3.95–3.99 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing, seen 1 Jan 2027."
+ },
+ "Maxworth Premier Urban": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Ready to move",
+  "developer": "Maxworth Group",
+  "dev": "",
+  "price": "₹70 lakh – 2.50 Cr",
+  "rate": "₹12,730 to 17,540 per sq ft",
+  "units": [
+   [
+    "1 BHK",
+    "550 sq ft",
+    "₹70 lakh",
+    1
+   ],
+   [
+    "2 BHK",
+    "1,055–1,250 sq ft",
+    "₹1.70–1.90 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "1,570 sq ft",
+    "₹2.40 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "1,800 sq ft",
+    "₹2.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, June 2025 to January 2027. Home count from Square Yards."
+ },
+ "Rail Vihar, Sector 15 Part 2": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹1.10 – 2.52 Cr",
+  "rate": "₹14,100 to 19,350 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "750–800 sq ft",
+    "₹1.10–1.55 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "1,300 sq ft",
+    "₹2.52 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices and home count from Square Yards and Housing, seen 1 Jan 2027."
+ },
+ "AWHO Vijay Rattan Vihar": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Ready to move",
+  "developer": "Army Welfare Housing Organisation",
+  "dev": "awho",
+  "price": "₹2.40 Cr for 3 BHK",
+  "rate": "about ₹18,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,275 sq ft",
+    "₹2.40 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from NoBroker, August 2026."
+ },
+ "HEWO Apartments, Sector 15 Part 2": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹1.50 Cr for 2 BHK",
+  "rate": "about ₹18,750 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "800 sq ft",
+    "₹1.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Square Yards, seen 1 Jan 2027."
+ },
+ "Hope Apartments": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.40 Cr for 3.5 BHK",
+  "rate": "about ₹12,000 per sq ft",
+  "units": [
+   [
+    "3.5 BHK",
+    "2,000 sq ft",
+    "₹2.40 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing, seen 1 Jan 2027."
+ },
+ "Experion Milestone Centre": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Ready",
+  "developer": "Experion Developers",
+  "dev": "exp",
+  "price": "₹6.73 – 12.98 Cr",
+  "rate": "about ₹13,500 per sq ft",
+  "units": [
+   [
+    "Office",
+    "4,992 sq ft",
+    "₹6.73 Cr",
+    1
+   ],
+   [
+    "Office",
+    "8,446 sq ft",
+    "₹11.40 Cr",
+    1
+   ],
+   [
+    "Office",
+    "9,619 sq ft",
+    "₹12.98 Cr",
+    1
+   ],
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹125",
+    1
+   ]
+  ],
+  "source": "Asking prices from Houssed. Rent from myHQ. Seen 1 Jan 2027."
+ },
+ "32nd Avenue": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Ready",
+  "developer": "Milestone Ventures",
+  "dev": "",
+  "price": "₹90 lakh – 6.00 Cr",
+  "rate": "about ₹64,000 to 1.20 lakh per sq ft",
+  "units": [
+   [
+    "Shop",
+    "140 sq ft",
+    "₹90 lakh",
+    1
+   ],
+   [
+    "Shop",
+    "200 sq ft carpet",
+    "₹2.40 Cr",
+    1
+   ],
+   [
+    "Shop",
+    "500 sq ft carpet",
+    "₹6.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards, seen 1 Jan 2027. The 140 sq ft shop is a built-up size."
+ },
+ "Unitech Signature Towers III": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Ready",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹170",
+    1
+   ]
+  ],
+  "source": "Asking rent for Building A from myHQ, seen 1 Jan 2027."
+ },
+ "Patel Nagar and Housing Board Colony": {
+  "place": "Sector 15 Part II, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹95 lakh – 1.80 Cr",
+  "rate": "about ₹94,000 to 1.06 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "133 sq yd",
+    "₹1.25 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "170 sq yd",
+    "₹1.80 Cr",
+    1
+   ],
+   [
+    "3 BHK flat",
+    "1,350–1,400 sq ft",
+    "₹95 lakh",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing for Patel Nagar, seen 1 Jan 2027."
  }
 }
