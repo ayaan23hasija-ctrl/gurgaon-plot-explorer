@@ -17403,5 +17403,26 @@
    ]
   ],
   "source": "Size and asking price from BigEstate."
+ },
+ "Manmeet Apartments": {
+  "place": "Sector 51, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹3.30 – 3.60 Cr",
+  "rate": "about ₹13,750 to 16,350 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,400",
+    "₹3.30 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,200",
+    "₹3.60 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from Square Yards and NoBroker."
  }
 }
