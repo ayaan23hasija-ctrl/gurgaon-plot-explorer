@@ -19994,5 +19994,275 @@
    ]
   ],
   "source": "Asking price from Square Yards, no date. Size from Cushman and Wakefield."
+ },
+ "Heritage City": {
+  "place": "Sector 25, Gurugram",
+  "status": "Ready to move",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹3.10 – 5.92 Cr",
+  "rate": "about ₹18,000 to 20,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,554 sq ft",
+    "₹3.10 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "1,900 sq ft",
+    "₹3.80 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "3,250 sq ft",
+    "₹5.92 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, seen 31 Dec 2026."
+ },
+ "DLF Beverly Park II": {
+  "place": "Sector 25, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹3.61 – 6.39 Cr",
+  "rate": "about ₹21,280 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "3,000 sq ft",
+    "₹6.39 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "1,696–1,718 sq ft",
+    "₹3.61–3.66 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, June 2025. Its pages mix Beverly Park I and II."
+ },
+ "MGF The Vilas": {
+  "place": "Sector 25, Gurugram",
+  "status": "Ready to move",
+  "developer": "MGF",
+  "dev": "mgf",
+  "price": "₹12.00 – 18.50 Cr",
+  "rate": "",
+  "units": [
+   [
+    "4 BHK flat",
+    "3,900 sq ft",
+    "₹12.50 Cr",
+    1
+   ],
+   [
+    "4 BHK villa",
+    "4,500 sq ft",
+    "₹12.00 Cr",
+    1
+   ],
+   [
+    "5 BHK villa",
+    "Size varies",
+    "₹18.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing. The 4 BHK villa price is from April 2025."
+ },
+ "DLF Oakwood Estate": {
+  "place": "Sector 25, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹2.87 – 3.33 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "About 1,400 sq ft",
+    "₹2.87–2.95 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "Size varies",
+    "₹3.09–3.33 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, no date."
+ },
+ "DLF Phase 2, Sector 25": {
+  "place": "Sector 25, Gurugram",
+  "status": "Plots and floors",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹5.00 – 23.00 Cr plots",
+  "rate": "₹3.33 to 4.98 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "150 sq yd",
+    "₹5.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "300 sq yd",
+    "₹12.10–13.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "500 sq yd",
+    "₹23.00 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "1,800 sq ft",
+    "₹2.70–3.70 Cr",
+    1
+   ],
+   [
+    "4 BHK floor",
+    "2,700 sq ft",
+    "₹4.25–6.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards and Housing, seen 31 Dec 2026."
+ },
+ "M3M Jewel": {
+  "place": "Sector 25, Gurugram",
+  "status": "Nearly ready",
+  "developer": "M3M India",
+  "dev": "m3m",
+  "price": "₹1.80 – 9.00 Cr",
+  "rate": "about ₹60,000 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "300 sq ft",
+    "₹1.80 Cr",
+    1
+   ],
+   [
+    "Shop",
+    "1,500 sq ft",
+    "₹9.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards, seen 31 Dec 2026."
+ },
+ "Vatika City Point": {
+  "place": "Sector 25, Gurugram",
+  "status": "Ready",
+  "developer": "Vatika Group",
+  "dev": "vatika",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹105–135",
+    1
+   ]
+  ],
+  "source": "Rent from Realty Hunting, seen 31 Dec 2026."
+ },
+ "ABW Tower": {
+  "place": "Sector 25, Gurugram",
+  "status": "Ready",
+  "developer": "ABW Infrastructure",
+  "dev": "abw",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹90–130",
+    1
+   ]
+  ],
+  "source": "Rent from Realty Hunting, seen 31 Dec 2026."
+ },
+ "DLF Central Arcade": {
+  "place": "Sector 25, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "₹15,150 per sq ft",
+  "units": [
+   [
+    "Shop rent",
+    "About 124 to 600 sq ft",
+    "From ₹22,000 a month",
+    1
+   ]
+  ],
+  "source": "Rate from Square Yards and rent from Realty Hunting, no date."
+ },
+ "DLF Square": {
+  "place": "Sector 25, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹25.42 Cr for 8,906 sq ft",
+  "rate": "",
+  "units": [
+   [
+    "Office",
+    "8,906 sq ft",
+    "₹25.42 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Square Yards, June 2026."
+ },
+ "DLF Atria": {
+  "place": "Sector 25, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹150",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ, seen 31 Dec 2026."
+ },
+ "DLF Beverly Park I": {
+  "place": "Sector 28, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹6.25 – 6.39 Cr",
+  "rate": "about ₹20,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "3,000 sq ft",
+    "₹6.25–6.39 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, seen 31 Dec 2026."
  }
 }
