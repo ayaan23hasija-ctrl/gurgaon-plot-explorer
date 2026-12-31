@@ -22468,5 +22468,91 @@
    ]
   ],
   "source": "Asking prices from Square Yards, seen 1 Jan 2027. Some may be old."
+ },
+ "Palam Vihar plots, Sector 2": {
+  "place": "Sector 2, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Ansal Properties and Infrastructure",
+  "dev": "api",
+  "price": "₹3.82 – 6.00 Cr plots",
+  "rate": "₹2.13 to 2.28 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "173 sq yd",
+    "₹3.82–3.95 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "270 sq yd",
+    "₹5.75–6.00 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "on 273 sq yd",
+    "₹3.90 Cr",
+    1
+   ],
+   [
+    "4 BHK floor",
+    "on 520 sq yd",
+    "₹4.75 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards, seen 1 Jan 2027."
+ },
+ "Ansal Celebrity Homes, Palam Vihar": {
+  "place": "Sector 2, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ansal Properties and Infrastructure",
+  "dev": "api",
+  "price": "₹6.00 Cr for 3,750 sq ft",
+  "rate": "₹16,000 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,750 sq ft",
+    "₹6.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Square Yards, seen 1 Jan 2027."
+ },
+ "Cosmos Executive Apartments, Palam Vihar": {
+  "place": "Sector 2, Gurugram",
+  "status": "Ready to move",
+  "developer": "Mittal Group",
+  "dev": "",
+  "price": "Around ₹1.25 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Flat",
+    "size not given",
+    "Around ₹1.25 Cr",
+    1
+   ]
+  ],
+  "source": "Price from Prooperty, 2026, seen 1 Jan 2027."
+ },
+ "Palam Vyapar Kendra, Sector 2": {
+  "place": "Sector 2, Gurugram",
+  "status": "Ready",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "Offices around ₹1 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Office",
+    "size not given",
+    "Around ₹1 Cr",
+    1
+   ]
+  ],
+  "source": "Price from Prooperty, 2026, seen 1 Jan 2027."
  }
 }
