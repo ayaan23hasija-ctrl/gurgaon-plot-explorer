@@ -17463,5 +17463,225 @@
    ]
   ],
   "source": "Asking prices from Property Nivesh, Sep to Dec 2026."
+ },
+ "Ayachi Apartments": {
+  "place": "Sector 45, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹1.82 – 2.14 Cr",
+  "rate": "about ₹10,700 to 12,600 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,700",
+    "₹1.82–2.14 Cr"
+   ]
+  ],
+  "source": "Asking prices from Housing.com. The listing gives no date."
+ },
+ "Jai Shree Ganesh Apartments": {
+  "place": "Sector 45, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹1.74 – 1.80 Cr",
+  "rate": "about ₹11,600 to 12,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,496",
+    "₹1.74–1.80 Cr"
+   ]
+  ],
+  "source": "Asking prices from Housing.com. The listing gives no date."
+ },
+ "Apex Apartments": {
+  "place": "Sector 45, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.52 Cr",
+  "rate": "about ₹13,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,875",
+    "₹2.52 Cr"
+   ]
+  ],
+  "source": "Asking price from JLL Homes. The listing gives no date."
+ },
+ "Jasminium Apartments": {
+  "place": "Sector 45, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.95 – 3.60 Cr",
+  "rate": "about ₹9,500 to 14,050 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,100",
+    "₹2.95 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,030",
+    "₹3.60 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,750",
+    "₹3.55 Cr"
+   ]
+  ],
+  "source": "Asking prices from Square Yards and Housing.com, Dec 2025 to Jun 2026."
+ },
+ "San Marino Apartments": {
+  "place": "Sector 45, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.55 Cr",
+  "rate": "about ₹12,750 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,000",
+    "₹2.55 Cr"
+   ]
+  ],
+  "source": "Asking price from Housing.com, Jun 2025."
+ },
+ "The Royal Residency": {
+  "place": "Sector 45, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.47 Cr",
+  "rate": "about ₹9,900 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,500",
+    "₹2.47 Cr"
+   ]
+  ],
+  "source": "Price from Square Yards, Jun 2026."
+ },
+ "Antriksh Greens": {
+  "place": "Sector 45, Gurugram",
+  "status": "Ready to move",
+  "developer": "Antriksh Group",
+  "dev": "ant",
+  "price": "₹3.25 Cr",
+  "rate": "about ₹13,300 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,450",
+    "₹3.25 Cr"
+   ]
+  ],
+  "source": "Asking price from Housing.com, Oct 2025."
+ },
+ "Doordarshan Apartments": {
+  "place": "Sector 45, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹3.10 Cr",
+  "rate": "about ₹9,700 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,200",
+    "₹3.10 Cr"
+   ]
+  ],
+  "source": "Asking price from Square Yards, 2026."
+ },
+ "HSVP plots, Sector 45": {
+  "place": "Sector 45, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹4.82 – 12.70 Cr",
+  "rate": "about ₹2.29 to 3.53 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "160 sq yd",
+    "₹4.82–5.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "204 sq yd",
+    "₹5.75 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "342 sq yd",
+    "₹11.13–11.97 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "360 sq yd",
+    "₹12.70 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "502 sq yd",
+    "₹11.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Property Nivesh, Square Yards, Housing.com and RealEstateIndia. Some listings give no date."
+ },
+ "Greenwood City, Sector 45 part": {
+  "place": "Sector 45, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹12.50 – 32.00 Cr plots",
+  "rate": "about ₹3.15 to 3.47 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "360 sq yd",
+    "₹12.50 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "500 sq yd",
+    "₹15.75–16.25 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "1,000 sq yd",
+    "₹32.00 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "on 180 sq yd",
+    "₹2.35 Cr",
+    1
+   ],
+   [
+    "4 BHK floor",
+    "on 275 sq yd",
+    "₹4.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Dwello, RealEstateIndia, Housing.com and PropertyWala. The Dwello ones are Sep to Oct 2026."
  }
 }
