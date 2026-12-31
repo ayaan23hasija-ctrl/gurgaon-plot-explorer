@@ -117,7 +117,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/protomaps-leaflet@5.1.0/dist/protomaps-leaflet.js"></script>
 <script src="society-cards.js?v=2718q"></script>
-<script src="portals.js?v=3112b"></script>
+<script src="portals.js?v=3112c"></script>
 <script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-polishedData.js"></script>
 <script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase2Data.js"></script>
 <script src="https://gurgaon-plot-explorer.awakewood4096.chatgpt.site/data-phase3Data.js"></script>
@@ -596,7 +596,7 @@ fetch('dlf_streets.json').then(r=>r.ok?r.json():{}).then(S=>{for(const nm in ARE
   {for(let i=1;i<13;i++){const s='Pataudi Sector '+i;if(AREAS[s])WIN['P'+i]=WIN['Sector P'+i]=WIN['Pataudi '+i]=WIN['Pataudi P'+i]=WIN['Pataudi Sector P'+i]=s}}
   const ol=n=>ord(LAB[n]);const names=Object.keys(LAB).sort((a,b)=>ol(a)<ol(b)?-1:ol(a)>ol(b)?1:0);
   setTimeout(()=>{try{fillSugg()}catch(e){}},0);{const op=n=>'<option value="'+esc(n)+'">'+esc(LAB[n].replace(/^Pataudi Sector (\d+)$/,'Pataudi Sector P$1'))+'</option>',pt=names.filter(n=>/^Pataudi Sector \d+$/.test(LAB[n]));$('area').innerHTML='<option value="__all">All areas</option>'+(pt.length?'<optgroup label="Pataudi">'+pt.map(op).join('')+'</optgroup><optgroup label="Gurgaon">':'')+names.filter(n=>!pt.includes(n)).map(op).join('')+(pt.length?'</optgroup>':'')}
-  let h=decodeURIComponent((location.hash||'').slice(1));h=WIN[h]||WIN[BASE(h)]||h;const start=(AREAS[h]||h==='__all')?h:'__all';$('area').value=start;if(window.Lst)Lst.init({map,box:bbOf,sizes:n=>((AREAS[n]||{}).feats||[]).filter(f=>f.p.L==='plots'&&f.p.a>0).map(f=>f.p.a),shapes:async()=>BND||(BND=await fetch('boundaries.json?v=2718q').then(r=>r.ok?r.json():{}).catch(()=>({}))),canon:n=>WIN[n]||n,name:n=>LAB[n]||n,sel:()=>$('area').value});show(start);
+  let h=decodeURIComponent((location.hash||'').slice(1));h=WIN[h]||WIN[BASE(h)]||h;const start=(AREAS[h]||h==='__all')?h:'__all';$('area').value=start;if(window.Lst)Lst.init({map,box:bbOf,sizes:n=>[n,...(PART[n]||[])].flatMap(k=>(AREAS[k]||{}).feats||[]).filter(f=>f.p.L==='plots'&&f.p.a>0).map(f=>f.p.a),shapes:async()=>BND||(BND=await fetch('boundaries.json?v=2718q').then(r=>r.ok?r.json():{}).catch(()=>({}))),canon:n=>WIN[n]||n,name:n=>LAB[n]||n,sel:()=>$('area').value});show(start);
 });
 /* 25 Dec: whole-city plots from one PMTiles file, drawn at every zoom; click loads that area's full data */
 try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=380;map.getPane('pmt').style.pointerEvents='none';
