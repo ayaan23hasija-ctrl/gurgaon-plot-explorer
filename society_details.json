@@ -18409,5 +18409,174 @@
    ]
   ],
   "source": "Asking prices from Dwello, Jun to Sep 2026, and Housing.com."
+ },
+ "Godrej Alira": {
+  "place": "Sector 39, Gurugram",
+  "status": "Under construction",
+  "developer": "Godrej Properties",
+  "dev": "godrej",
+  "price": "₹6.28 – 8.18 Cr",
+  "rate": "about ₹37,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "from 1,682",
+    "₹6.28–6.68 Cr"
+   ],
+   [
+    "4 BHK",
+    "size not listed",
+    "₹7.96–8.18 Cr",
+    1
+   ]
+  ],
+  "source": "Portal prices from Housing.com, 2026. Another portal shows ₹6.50 to 8.75 Cr in October 2026."
+ },
+ "Royal Court": {
+  "place": "Sector 39, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹3.00 – 7.73 Cr",
+  "rate": "about ₹9,400 to 10,300 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "3,200",
+    "₹3.00 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,219",
+    "₹3.32 Cr"
+   ],
+   [
+    "4 BHK",
+    "7,500",
+    "₹7.73 Cr"
+   ]
+  ],
+  "source": "Asking price from Housing.com. The listing gives no date."
+ },
+ "City Heights": {
+  "place": "Sector 39, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.42 – 2.72 Cr",
+  "rate": "about ₹10,800 to 12,100 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,250",
+    "₹2.42–2.72 Cr"
+   ]
+  ],
+  "source": "Asking price from Housing.com. The listing gives no date."
+ },
+ "Urban Green (New Paradise society)": {
+  "place": "Sector 39, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹3.00 – 3.06 Cr",
+  "rate": "about ₹11,600 per sq ft",
+  "units": [
+   [
+    "4 BHK",
+    "2,600",
+    "₹3.00–3.06 Cr"
+   ]
+  ],
+  "source": "Asking price from Housing.com. The listing gives no date."
+ },
+ "Milan Apartments": {
+  "place": "Sector 39, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.10 – 2.32 Cr",
+  "rate": "about ₹8,900 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,350",
+    "₹2.10 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,600",
+    "₹2.32 Cr"
+   ]
+  ],
+  "source": "Asking prices from Housing.com, Dec 2025."
+ },
+ "HSVP plots, Sector 39": {
+  "place": "Sector 39, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹4.55 – 12.50 Cr plots",
+  "rate": "about ₹2.28 to 2.75 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "183 sq yd",
+    "₹4.55 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "190 sq yd",
+    "₹4.84 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "342 sq yd",
+    "₹9.40 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "360 sq yd",
+    "₹8.20 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "500 sq yd",
+    "₹12.50 Cr",
+    1
+   ],
+   [
+    "4 BHK floor",
+    "3,200 sq ft",
+    "₹3.90 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Dwello, Jul to Aug 2026, and Housing.com."
+ },
+ "Unitech Cyber Park": {
+  "place": "Sector 39, Gurugram",
+  "status": "Ready",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹4.50 – 5.80 Cr",
+  "rate": "about ₹14,500 to 16,700 per sq ft",
+  "units": [
+   [
+    "Office",
+    "2,700",
+    "₹4.50 Cr"
+   ],
+   [
+    "Office",
+    "4,000",
+    "₹5.80 Cr"
+   ]
+  ],
+  "source": "Asking prices from Square Yards. The pages give no date."
  }
 }
