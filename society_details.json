@@ -20551,5 +20551,194 @@
    ]
   ],
   "source": "Rent from myHQ, seen 31 Dec 2026. These are quoted rates and can be negotiated."
+ },
+ "Ambience Caitriona": {
+  "place": "Sector 24, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ambience Group",
+  "dev": "ambience",
+  "price": "₹16.00 – 25.75 Cr",
+  "rate": "about ₹22,860 to 31,530 per sq ft",
+  "units": [
+   [
+    "Flat",
+    "7,000 sq ft",
+    "₹16.00 Cr",
+    1
+   ],
+   [
+    "Flat",
+    "8,167 sq ft",
+    "₹25.75 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, seen 31 Dec 2026."
+ },
+ "Ambience Lagoon": {
+  "place": "Sector 24, Gurugram",
+  "status": "Ready to move",
+  "developer": "Ambience Group",
+  "dev": "ambience",
+  "price": "₹4.00 – 6.60 Cr",
+  "rate": "about ₹17,730 to 24,850 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,200 sq ft",
+    "₹4.00 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "3,300 sq ft",
+    "₹5.85 Cr",
+    1
+   ],
+   [
+    "3.5 BHK",
+    "2,656 sq ft",
+    "₹6.60 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, June and October 2025."
+ },
+ "DLF Phase 3, other blocks": {
+  "place": "Sector 24, Gurugram",
+  "status": "Plots and floors",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹8.30 – 19.00 Cr plots",
+  "rate": "₹2.80 to 5.09 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "163 sq yd",
+    "₹8.30 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "500 sq yd",
+    "₹14.00–19.00 Cr",
+    1
+   ],
+   [
+    "4 BHK DLF floor",
+    "Size varies",
+    "₹5.63–8.17 Cr",
+    1
+   ],
+   [
+    "Siris Estate, 4 BHK",
+    "3,268–4,521 sq ft",
+    "₹6.54–9.04 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards, Dwello and Housing, seen 31 Dec 2026. Floor prices are from 2025."
+ },
+ "DLF Phase 3, U Block": {
+  "place": "Sector 24, Gurugram",
+  "status": "Plots and rental buildings",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹2.25 – 3.00 Cr plots",
+  "rate": "₹3.75 to 5.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "60 sq yd",
+    "₹2.25–3.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Dwello and Square Yards for DLF Phase 3, seen 31 Dec 2026."
+ },
+ "DLF Phase 3, S Block": {
+  "place": "Sector 24, Gurugram",
+  "status": "Plots and rental buildings",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹2.25 – 3.00 Cr plots",
+  "rate": "₹3.75 to 5.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "60 sq yd",
+    "₹2.25–3.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Dwello and Square Yards for DLF Phase 3, seen 31 Dec 2026."
+ },
+ "DLF Pink Town House": {
+  "place": "Sector 24, Gurugram",
+  "status": "Plots with town houses",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹1.74 – 2.20 Cr",
+  "rate": "₹15,160 to 16,300 per sq ft",
+  "units": [
+   [
+    "3 BHK floor",
+    "1,350 sq ft",
+    "₹2.20 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing, June 2025."
+ },
+ "Ambience Corporate Tower 1": {
+  "place": "Sector 24, Gurugram",
+  "status": "Ready",
+  "developer": "Ambience Group",
+  "dev": "ambience",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "per sq ft a month",
+    "₹115",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ and Realty Hunting, seen 31 Dec 2026."
+ },
+ "Ambience Corporate Tower 2": {
+  "place": "Sector 24, Gurugram",
+  "status": "Ready",
+  "developer": "Ambience Group",
+  "dev": "ambience",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "per sq ft a month",
+    "About ₹115",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ and Realty Hunting, seen 31 Dec 2026."
+ },
+ "DLF Corporate Park": {
+  "place": "Sector 24, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "₹16,000 per sq ft",
+  "units": [
+   [
+    "Office rent",
+    "Tower 1, per sq ft a month",
+    "₹160",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ and sale rate from Realty Hunting, seen 31 Dec 2026."
  }
 }
