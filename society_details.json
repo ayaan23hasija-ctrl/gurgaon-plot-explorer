@@ -16768,5 +16768,121 @@
    ]
   ],
   "source": "Built-up sizes and prices from Housing.com, Mar 2024."
+ },
+ "The Dualis": {
+  "place": "Sector 46, Gurugram",
+  "status": "Under construction",
+  "developer": "Shapoorji Pallonji",
+  "dev": "shap",
+  "price": "₹7.27 – 9.19 Cr",
+  "rate": "about ₹25,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,852",
+    "₹7.27 Cr"
+   ],
+   [
+    "3 BHK",
+    "3,010",
+    "₹7.68 Cr"
+   ],
+   [
+    "4 BHK",
+    "3,605",
+    "₹9.19 Cr"
+   ]
+  ],
+  "source": "Super area sizes and base prices from broker price lists, Sep to Dec 2026."
+ },
+ "HSVP plots, Sector 46": {
+  "place": "Sector 46, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹3.25 – 12.91 Cr",
+  "rate": "about ₹2.00 to 4.10 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "99 sq yd",
+    "₹4.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "172 sq yd",
+    "₹3.80 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "204 sq yd",
+    "₹7.75 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "263 sq yd",
+    "₹9.20 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "342 sq yd",
+    "₹9.58 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "535 sq yd",
+    "₹12.91 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices collected by Property Nivesh and Square Yards, Aug to Oct 2026."
+ },
+ "Greenwood City, Sector 46 part": {
+  "place": "Sector 46, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹6.25 Cr",
+  "rate": "about ₹1.58 lakh per sq yd collector rate",
+  "units": [
+   [
+    "4 BHK floor",
+    "on 361 sq yd",
+    "₹6.25 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from a Square Yards listing."
+ },
+ "Unitech Vista Villas": {
+  "place": "Sector 46, Gurugram",
+  "status": "Villas",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹8.22 – 19.50 Cr",
+  "rate": "about ₹20,000 to 32,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,530",
+    "₹8.22 Cr"
+   ],
+   [
+    "4 BHK",
+    "5,300",
+    "₹17.23 Cr"
+   ],
+   [
+    "5 BHK",
+    "6,000",
+    "₹19.50 Cr"
+   ]
+  ],
+  "source": "Sizes and asking prices from BigEstate."
  }
 }
