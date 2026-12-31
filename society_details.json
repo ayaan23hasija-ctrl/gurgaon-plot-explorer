@@ -18260,5 +18260,72 @@
    ]
   ],
   "source": "Asking prices from Housing.com, Dwello and RealtyHunting, 2026."
+ },
+ "The Palms": {
+  "place": "Sector 41, Gurugram",
+  "status": "Ready to move",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹1.94 – 4.66 Cr",
+  "rate": "about ₹16,000 to 19,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,150",
+    "₹1.94–2.65 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,500",
+    "₹2.85 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,265",
+    "₹3.60 Cr"
+   ]
+  ],
+  "source": "Asking prices from Housing.com, RealEstateIndia and Square Yards. Most listings give no date."
+ },
+ "South City I, Sector 41 part": {
+  "place": "Sector 41, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹9.35 – 15.50 Cr plots",
+  "rate": "about ₹2.50 to 4.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "283 sq yd",
+    "₹11.32 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "360 sq yd",
+    "₹9.35–12.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "500 sq yd",
+    "₹12.50–15.50 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "size varies",
+    "₹2.30–3.70 Cr",
+    1
+   ],
+   [
+    "4 BHK floor",
+    "size varies",
+    "₹3.85–5.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Dwello and Housing.com. The Dwello ones are Apr to Sep 2026."
  }
 }
