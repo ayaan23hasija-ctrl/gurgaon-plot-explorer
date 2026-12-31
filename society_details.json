@@ -22917,5 +22917,57 @@
    ]
   ],
   "source": "Asking prices from NoBroker, seen 1 Jan 2027. The house advert is from Jul 2025."
+ },
+ "Vasant Apartments": {
+  "place": "Sector 13, Gurugram",
+  "status": "Ready to move",
+  "developer": "Not confirmed",
+  "dev": "",
+  "price": "₹56.6 lakh to 1.31 Cr",
+  "rate": "₹5,800 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "977 sq ft",
+    "₹56.6 Lakh",
+    1
+   ],
+   [
+    "3 BHK",
+    "1,839 sq ft",
+    "₹1.07 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "2,260 sq ft",
+    "₹1.31 Cr",
+    1
+   ]
+  ],
+  "source": "Guide prices from Square Yards, seen 1 Jan 2027. They may be old."
+ },
+ "Rajiv Nagar, Sector 13": {
+  "place": "Sector 13, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹1.25 Cr for 125 sq yd",
+  "rate": "₹1.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "125 sq yd",
+    "₹1.25 Cr",
+    1
+   ],
+   [
+    "6+ BHK house",
+    "100 sq yd",
+    "₹1.22 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker and Square Yards, seen 1 Jan 2027."
  }
 }
