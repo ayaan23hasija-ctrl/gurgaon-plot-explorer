@@ -1,18 +1,13 @@
-# HRERA watch 30 Dec 2026 07:52 IST
+# HRERA watch 31 Dec 2026 16:08 IST
 
-Register rows: 1070. Website projects checked: 682. Project pages not read: 2.
+Register rows: 1072. Website projects checked: 784. Project pages not read: 2.
 
-## Projects on the website: status, orders, certificates (0)
+## Projects on the website: status, orders, certificates (1)
+- Sector 103: HCBS Auroville [GGM/499/231/2021/67 DATED 12.10.2021]: status mark changed from "" to "Lapsed Project" https://haryanarera.gov.in/view_project/project_preview_open/1697
 
-## Rest of Gurugram: new registrations and status (1)
-- NEW REGISTRATION MARBELLA NORTH (EMAAR INDIA LIMITED, SECTOR 66) [HARERA/GGM/1114/846/2026/86 DATED 16.12.2026], valid to 31/12/2031 https://haryanarera.gov.in/view_project/project_preview_open/4299
+## Rest of Gurugram: new registrations and status (2)
+- NEW REGISTRATION ASHIANA AAROHAM PHASE III (ASHIANA HOUSING LIMITED, REVENUE ESTATE OF VILLAGE- HS IIDC PLOT NO GH-04 SECTOR 80 IMT MANESAR GURUGRAM HARYANA) [GGM/1083/815/2026/55 DATED 19.08.2026], valid to 31/01/2032 https://haryanarera.gov.in/view_project/project_preview_open/4162
+- NEW REGISTRATION MARBELLA WEST (EMAAR INDIA LIMITED, REVENUE ESTATE, VILLAGE-MAIDA WAS, SECTOR 65 AND 66, GURUGRAM-MANESAR URBAN COMPLEX, HARYANA) [GGM/1115/847/2026/87 DATED 16.12.2026], valid to 31/12/2031 https://haryanarera.gov.in/view_project/project_preview_open/4312
 
-## New documents and quarterly reports (8)
-- Sector 88A: Cocoa County [GGM/1086/818/2026/58 DATED 11.09.2026]: quarterly report now "QPR not Uploaded"
-- Sector 88A: Cocoa County [GGM/1087/819/2026/59 DATED 11.09.2026]: quarterly report now "QPR not Uploaded"
-- Sector 88A: Cocoa County [GGM/1088/820/2026/60 DATED 11.09.2026]: quarterly report now "QPR not Uploaded"
-- DIVINE KAIROS (SYNERGY REALTECH PRIVATE LIMITED, THE REVENUE VILLAGE OF SILOKH ERA, SECTOR-30, GURUGRAM, HARYANA) [GGM/1093/825/2026/65 DATED 17.09.2026]: quarterly report now "QPR not Uploaded"
-- LODHA GOLF COURSE ROAD (LODHA DEVELOPERS LIMITED, SECTOR 28) [GGM/1090/822/2026/62 DATED 11.09.2026]: quarterly report now "QPR not Uploaded"
-- Sector M14: M9 Square [GGM/1089/821/2026/61 DATED 11.09.2026]: quarterly report now "QPR not Uploaded"
-- Sohna Sector 4: IREO Pride Park Phase 2 [GGM/1091/823/2026/63 DATED 11.09.2026]: quarterly report now "QPR not Uploaded"
-- Sector 63: DLF The Aureva [GGM/1092/824/2026/64 DATED 14.09.2026]: quarterly report now "QPR not Uploaded"
+## New documents and quarterly reports (1)
+- GANESH COMPLEX (GANESH COMPLEX, VILLAGE KHATRIKA) [GGM/1067/799/2026/39 DATED 25.06.2026]: quarterly report now "View"
