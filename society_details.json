@@ -19191,5 +19191,80 @@
    ]
   ],
   "source": "Asking prices from Prithvi Estates (2026) and LeasingNCR (no date). Rate from Realty Hunting."
+ },
+ "Sector 29 market": {
+  "place": "Sector 29, Gurugram",
+  "status": "Ready",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹70 Cr building",
+  "rate": "",
+  "units": [
+   [
+    "Leased building",
+    "658 sq yd plot",
+    "₹70 Cr",
+    1
+   ],
+   [
+    "Ground floor rent",
+    "per sq ft a month",
+    "₹180–200",
+    1
+   ]
+  ],
+  "source": "Asking price from Yards and Sqft (Apr 2025). Rent from Cushman and Wakefield, Q2 2026."
+ },
+ "Empty commercial plots, Sector 29": {
+  "place": "Sector 29, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹20.67 – 22.41 Cr opening bid (2024)",
+  "rate": "₹6.28 to 6.81 lakh per sq yd opening bid",
+  "units": [
+   [
+    "3 storey plot",
+    "329 sq yd",
+    "₹20.67 Cr",
+    1
+   ],
+   [
+    "5 storey plot",
+    "329 sq yd",
+    "₹22.41 Cr",
+    1
+   ]
+  ],
+  "source": "Reserve prices from the HSVP auction list, 16 Aug 2024."
+ },
+ "The Dome Centre": {
+  "place": "Sector 29, Gurugram",
+  "status": "Under construction",
+  "developer": "iThum World",
+  "dev": "ithum",
+  "price": "₹1.24 – 4.40 Cr",
+  "rate": "₹56,000 to 80,000 per sq ft",
+  "units": [
+   [
+    "Shop, ground floor",
+    "155 sq ft",
+    "₹1.24 Cr",
+    1
+   ],
+   [
+    "Shop, ground floor",
+    "300 sq ft",
+    "₹2.40 Cr",
+    1
+   ],
+   [
+    "First floor",
+    "785 sq ft",
+    "₹4.40 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from ZYN33 and Blue Ladder Group, seen 31 Dec 2026."
  }
 }
