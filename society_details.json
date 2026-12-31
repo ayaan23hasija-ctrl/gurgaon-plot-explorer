@@ -23004,5 +23004,34 @@
    ]
   ],
   "source": "Asking prices from NoBroker and RealEstateIndia, seen 1 Jan 2027. The office adverts say Sector 19, not Phase V."
+ },
+ "Udyog Vihar Phases I and II, Sector 20": {
+  "place": "Sector 20, Gurugram",
+  "status": "Industrial and office area",
+  "developer": "HSIIDC",
+  "dev": "hsiidc",
+  "price": "₹12.0 – 65.0 Cr",
+  "rate": "₹1.79–2.59 lakh per sq yd",
+  "units": [
+   [
+    "Factory building, Phase I",
+    "16,500 sq ft",
+    "₹12.0 Cr",
+    1
+   ],
+   [
+    "Factory, Phase I",
+    "2,100 sq m",
+    "₹45.0 Cr",
+    1
+   ],
+   [
+    "Commercial land, Phase I",
+    "2,100 sq m",
+    "₹65.0 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from RealEstateIndia, seen 1 Jan 2027. The rate uses the two 2,100 sq m adverts."
  }
 }
