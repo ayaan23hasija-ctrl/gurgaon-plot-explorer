@@ -1,0 +1,52 @@
+/* 31 Dec user: click an outline, get buttons that open that place on the property sites. Links only: no listings or prices are kept here. */
+(function(){
+let C=null,layer=null,cur=null,gen=0;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* colony: [99acres, Square Yards, Housing] addresses; 0 = that site has no page for it, so its sector or city page is used */
+const COL={'DLF Phase 1':['dlf-phase-1','dlf-phase-i','dlf_phase_1'],'DLF Phase 2':['dlf-phase-2','dlf-phase-ii','dlf_phase_2'],'DLF Phase 3':['dlf-phase-3',0,'dlf_phase_3'],'DLF Phase 4':['dlf-phase-4','dlf-phase-iv','dlf_phase_4'],'DLF Phase 5':['dlf-phase-5','dlf-phase-v','dlf_phase_5'],'Sushant Lok I':['sushant-lok-phase-1','sushant-lok-i','sushant_lok_i_sector_43'],'Sushant Lok 2':['sushant-lok-phase-2','sushant-lok-ii',0],'Sushant Lok 3':['sushant-lok-phase-3','sushant-lok-iii',0],'South City I':['south-city-1','south-city-1',0],'South City 2':['south-city-2','south-city-2',0],'Malibu Town':['malibu-town','malibu-town','malibu_town'],'Palam Vihar':['palam-vihar','palam-vihar','palam_vihar']};
+/* plot sizes (sq yd, middle 90% of the plots on this map), most common middle size, asking rate in lakh per sq yd (2026 broker and portal pages, checked 31 Dec 2026) */
+const INFO={'DLF Phase 1':[150,500,500,3.8,6],'DLF Phase 2':[200,682,300,4,5.5],'DLF Phase 3':[60,500,60,3.5,4.5],'DLF Phase 4':[60,500,315,3.5,5],'DLF Phase 5':[60,500,269],'Sushant Lok I':[61,528,300,3,4.5],'Sushant Lok 2':[60,500,372,2.25,3.5],'Sushant Lok 3':[180,728,300,2.6,3.5],'South City I':[60,500,360,3,4],'South City 2':[60,500,275,2.6,3.85],'Malibu Town':[60,1005,275,2.4,3],'Palam Vihar':[66,622,265,2.08,2.6]};
+const n1=x=>String(+x.toFixed(1)),n2=x=>String(+x.toFixed(2));
+function strip(a,s){if(s){const m=x=>x>=1e7?'₹'+n2(x/1e7)+' Cr':'₹'+n1(x/1e5)+' lakh';const c=[];if(s.price_min)c.push(['Asking price',m(s.price_min)+(s.price_max&&s.price_max!==s.price_min?' to '+m(s.price_max):''),s.psf_now?'About ₹'+Number(s.psf_now).toLocaleString('en-IN')+' per sq ft':'']);if(s.config_text)c.push(['Homes',s.config_text,'']);return tiles(c)}
+ let i=INFO[a];if(!i){const v=C.sizes(a).sort((x,y)=>x-y);if(v.length<10)return '';const q=p=>Math.round(v[Math.floor(p*(v.length-1))]*1.19599);i=[q(.05),q(.95)]}
+ const c=[];if(i[3])c.push(['Asking price','₹'+n1(i[2]*i[3]/100)+' to '+n1(i[2]*i[4]/100)+' Cr','for a '+i[2]+' sq yd plot']);c.push(['Plot sizes',i[0]===i[1]?i[0]+' sq yd':i[0]+' to '+i[1]+' sq yd',i[3]?'₹'+n2(i[3])+' to '+n2(i[4])+' lakh per sq yd':'']);
+ return tiles(c)+(i[3]?'<div class="pwn">Asking rates seen online in 2026, not sale prices. Each site shows its own.</div>':'')}
+const tiles=c=>c.length?'<div class="pwt">'+c.map(x=>'<div><small>'+x[0]+'</small><b>'+esc(x[1])+'</b><small>'+esc(x[2])+'</small></div>').join('')+'</div>':'';
+const NO99=new Set(['19','20']),OK99=new Set(['3a','9a','10a','12a','23a','36a','37c','37d']);
+const A99=s=>'https://www.99acres.com/property-in-'+s+'-gurgaon-ffid',SY=s=>'https://www.squareyards.com/sale/property-for-sale-in-'+(s?s+'-':'')+'gurgaon',HS=s=>'https://housing.com/in/buy/gurgaon/'+s;
+const ALL='All of Gurgaon';
+function rows(name,sec){const c=COL[name]||[],n=sec?sec.toLowerCase():'',b=n.replace(/[a-z]+$/,''),S=x=>'Sector '+x.toUpperCase();
+ const sy=c[1]?[SY(c[1]),name]:n?[SY('sector-'+n),S(n)]:[SY(''),ALL];
+ const n9=!n?'':OK99.has(n)?n:b;const a=c[0]?[A99(c[0]),name]:n9&&!NO99.has(n9)?[A99('sector-'+n9),S(n9)]:['https://www.99acres.com/property-in-gurgaon-ffid',ALL];
+ const h=c[2]?[HS(c[2]),name]:b?[HS('sector_'+b+'_gurgaon'),S(b)]:[HS(''),ALL];
+ return[['99acres','99','#1a56b0',...a],['MagicBricks','M','#c8232c','https://www.magicbricks.com/property-for-sale-in-gurgaon-pppfs',ALL],['Housing.com','H','#5b21c9',...h],['Square Yards','SY','#1c1c1c',...sy],['PropTiger','P','#0d5c8c','https://www.proptiger.com/gurgaon/property-sale',ALL]]}
+const block=(name,sec)=>'<div class="pwb"><h4>See properties for sale</h4><div class="pw">'+rows(name,sec).map(r=>'<a href="'+esc(r[3])+'" target="_blank" rel="noopener noreferrer"><i class="lg" style="background:'+r[2]+'" aria-hidden="true">'+r[1]+'</i><span><b>View on '+r[0]+'</b><small>'+esc(C.name(r[4]))+'</small></span><em>Continue</em></a>').join('')+'</div></div>';
+const css=document.createElement('style');css.textContent=`
+#lst{display:none;position:fixed;z-index:1150;right:16px;top:12px;width:370px;max-width:calc(100vw - 20px);max-height:calc(100vh - 24px);box-sizing:border-box;background:#fff;color:#18283b;border-radius:16px;box-shadow:0 14px 44px rgba(10,23,40,.38);overflow:auto;font-size:13px;padding:15px 16px 16px}
+#lst.on{display:block}body.lst-on #rcard{display:none!important}#lst .lh{font-size:18px;font-weight:700;padding-right:40px}#lst .lx{position:absolute;right:12px;top:12px;width:32px;height:32px;border:0;border-radius:50%;background:#eef2f8;font-size:19px;cursor:pointer}
+.pwt{display:flex;gap:8px;margin-top:11px}.pwt div{flex:1;min-width:0;background:#f2f6fe;border-radius:10px;padding:9px 11px}.pwt small{display:block;color:#5b6b86;font-size:11.5px}.pwt b{display:block;font-size:14.5px;margin:1px 0}.pwn{color:#5b6b86;font-size:11.5px;margin-top:6px}
+.pwb h4{margin:12px 0 8px;font-size:13px;color:#46546b}.pw{border:1px solid #d9e0ea;border-radius:12px;overflow:hidden;background:#fff}
+.pw a{display:flex;align-items:center;gap:9px;padding:11px 10px;color:#18283b;text-decoration:none;border-top:1px solid #d9e0ea}.pw a:first-child{border-top:0}.pw a:hover{background:#f5f7fb}.pw a:focus-visible{outline:3px solid #9dbcff;outline-offset:-3px}
+.pw .lg{flex:none;width:32px;height:32px;border-radius:8px;display:grid;place-items:center;color:#fff;font:800 13px/1 system-ui,-apple-system,sans-serif}.pw span{flex:1;min-width:0}.pw b{display:block;white-space:nowrap;font-size:13px;font-weight:600;color:#18283b}.pw small{color:#5b6b86;font-size:11.5px}.pw em{flex:none;font-style:normal;font-weight:650;font-size:12.5px;color:#235ed8;border:1px solid #a9bfe8;border-radius:18px;padding:6px 11px}
+.pwb{margin-bottom:12px}#lst .pwb{margin-bottom:0}
+@media(max-width:700px){#lst{left:0;right:0;top:auto;bottom:0;width:100%;max-width:none;max-height:58%;border-radius:16px 16px 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}body.lst-on .panel{display:none}}`;
+document.head.appendChild(css);
+const el=document.createElement('aside');el.id='lst';el.setAttribute('aria-label','Property sites');document.body.appendChild(el);
+const inR=(x,y,r)=>{let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++)if((r[i][1]>y)!==(r[j][1]>y)&&x<(r[j][0]-r[i][0])*(y-r[i][1])/(r[j][1]-r[i][1])+r[i][0])c=!c;return c};
+const inG=(p,g)=>(g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[]).some(q=>inR(p.lng,p.lat,q[0])&&!q.slice(1).some(h=>inR(p.lng,p.lat,h)));
+const num=s=>(String(s).match(/^Sectors? (\d+[A-Z]?)\b/)||[])[1]||'';
+const secAt=(p,B)=>{for(const k in B)if(num(k)&&inG(p,B[k]))return num(k);return ''};
+const mid=a=>{const b=C.box(a);return b?{lng:(b[0]+b[2])/2,lat:(b[1]+b[3])/2}:null};
+async function outline(){const g=++gen;if(layer){layer.remove();layer=null}if(!cur||C.sel()===cur)return;const a=cur,B=await C.shapes();if(g!==gen||!B[a])return;layer=L.geoJSON({type:'Feature',geometry:B[a],properties:{}},{interactive:false,style:()=>({color:'#2f7bff',weight:4,fill:true,fillColor:'#2f7bff',fillOpacity:.1})}).addTo(C.map)}
+/* e: the map click, if there was one */
+async function open(a,e,soc){if(!C)return;if(!soc)a=C.canon(a);cur=a;const B=await C.shapes();if(cur!==a)return;const p=(e&&e.latlng)||mid(a);const s=num(a)||(p?secAt(p,B):'')||num(soc&&soc.sec);
+ el.innerHTML='<div class="lh">'+esc(C.name(a))+'</div><button type="button" class="lx" aria-label="Close">&times;</button>'+strip(a,soc)+block(a,s);el.querySelector('.lx').onclick=close;el.scrollTop=0;el.classList.add('on');document.body.classList.add('lst-on');outline();
+ /* zoomed out, a click means the colony, not one plot */
+ if(e&&!soc&&C.map.getZoom()<17)C.map.closePopup()}
+function close(){cur=null;el.classList.remove('on');document.body.classList.remove('lst-on');if(C)outline()}
+/* open ground or a road inside a colony outline counts as a click on it */
+async function onMap(e){const B=await C.shapes();for(const a in COL)if(B[a]&&inG(e.latlng,B[a]))return open(a,e)}
+function put(box,before,name,sec){if(!box||box.querySelector('.pwb'))return;const d=document.createElement('div');d.innerHTML=block(name,num(sec));const x=before&&box.querySelector(before);x&&x.parentNode===box?box.insertBefore(d,x):box.appendChild(d)}
+window.Lst={open,close,inCard(name,sec){close();setTimeout(()=>put(document.querySelector('#soccard .bd'),'.fx,.nt',name,sec),0)},inSector(sec){close();put(document.getElementById('scard'),'h4',sec,sec)},
+ area(sel,card){sel==='__all'||card?close():open(sel)},init(c){C=c;C.map.on('click',onMap)}};
+})();
