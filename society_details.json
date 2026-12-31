@@ -23131,5 +23131,45 @@
    ]
   ],
   "source": "Asking price from Square Yards, seen 1 Jan 2027."
+ },
+ "Dayanand Colony, Sector 6": {
+  "place": "Sector 6, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹96 lakh – 1.20 Cr",
+  "rate": "₹1.20 lakh per sq yd (one plot)",
+  "units": [
+   [
+    "Plot",
+    "about 80 sq yd",
+    "₹96 lakh",
+    1
+   ],
+   [
+    "3 BHK flat",
+    "1,288 sq ft",
+    "₹1.20 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing (Nov 2025) and Square Yards, seen 1 Jan 2027."
+ },
+ "Sanjay Colony, Sector 6": {
+  "place": "Sector 6, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹4.13 Cr for about 330 sq yd",
+  "rate": "₹1.25 lakh per sq yd (one plot)",
+  "units": [
+   [
+    "Plot",
+    "about 330 sq yd",
+    "₹4.13 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing, updated Mar 2026, seen 1 Jan 2027."
  }
 }
