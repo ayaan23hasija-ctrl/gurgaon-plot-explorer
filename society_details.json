@@ -20264,5 +20264,292 @@
    ]
   ],
   "source": "Asking prices from Housing, seen 31 Dec 2026."
+ },
+ "DLF Phase 2, Cyber City side": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Plots and houses",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹21.50 Cr for 502 sq yd",
+  "rate": "₹4.28 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "502 sq yd",
+    "₹21.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing for DLF Cyber City, seen 31 Dec 2026."
+ },
+ "DLF Belvedere Towers": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹2.68 – 4.80 Cr",
+  "rate": "about ₹19,150 to 20,750 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,400 sq ft",
+    "₹2.68 Cr",
+    1
+   ],
+   [
+    "3 BHK",
+    "1,770 sq ft",
+    "₹3.39 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "2,250 sq ft",
+    "₹4.32 Cr",
+    1
+   ],
+   [
+    "4 BHK",
+    "2,500 sq ft",
+    "₹4.80 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards, updated June 2026."
+ },
+ "DLF Belvedere Park": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready to move",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "₹3.00 – 3.75 Cr",
+  "rate": "about ₹15,500 to 25,000 per sq ft",
+  "units": [
+   [
+    "Flat",
+    "1,500 sq ft",
+    "₹3.75 Cr",
+    1
+   ],
+   [
+    "Flat",
+    "1,750 sq ft",
+    "₹3.50 Cr",
+    1
+   ],
+   [
+    "Flat",
+    "1,935 sq ft",
+    "₹3.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Housing, seen 31 Dec 2026."
+ },
+ "National Media Centre": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹8.00 Cr",
+  "rate": "about ₹33,170 per sq ft",
+  "units": [
+   [
+    "4 BHK house",
+    "2,412 sq ft",
+    "₹8.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing, October 2024."
+ },
+ "DLF Building 10, Cyber City": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Tower B",
+    "50,359 sq ft floor, per month",
+    "₹135 per sq ft",
+    1
+   ],
+   [
+    "Tower C",
+    "59,688 sq ft floor, per month",
+    "₹135 per sq ft",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ, seen 31 Dec 2026. These are quoted rates and can be negotiated."
+ },
+ "DLF Building 8, Cyber City": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Tower A",
+    "54,126 sq ft floor, per month",
+    "₹130 per sq ft",
+    1
+   ],
+   [
+    "Tower B",
+    "54,126 sq ft floor, per month",
+    "₹130 per sq ft",
+    1
+   ],
+   [
+    "Tower C",
+    "55,356 sq ft floor, per month",
+    "₹130 per sq ft",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ, seen 31 Dec 2026. These are quoted rates and can be negotiated."
+ },
+ "DLF Infinity Towers": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Tower A",
+    "36,411 sq ft floor, per month",
+    "₹175 per sq ft",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ, seen 31 Dec 2026. These are quoted rates and can be negotiated."
+ },
+ "DLF Epitome, Building 5": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Tower B",
+    "49,532 sq ft floor, per month",
+    "₹130 per sq ft",
+    1
+   ],
+   [
+    "Tower C",
+    "49,020 sq ft floor, per month",
+    "₹130 per sq ft",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ, seen 31 Dec 2026. These are quoted rates and can be negotiated."
+ },
+ "DLF Building 14, Cyber City": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Tower B",
+    "37,650 sq ft floor, per month",
+    "₹150 per sq ft",
+    1
+   ],
+   [
+    "Tower D",
+    "64,811 sq ft floor, per month",
+    "₹120 per sq ft",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ, seen 31 Dec 2026. These are quoted rates and can be negotiated."
+ },
+ "DLF Cyber Greens": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Tower B",
+    "11,203 sq ft floor, per month",
+    "₹130 per sq ft",
+    1
+   ],
+   [
+    "Tower C",
+    "18,734 sq ft floor, per month",
+    "₹130 per sq ft",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ, seen 31 Dec 2026. These are quoted rates and can be negotiated."
+ },
+ "DLF Building 9A, Cyber City": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "47,286 sq ft floor, per month",
+    "₹125 per sq ft",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ, seen 31 Dec 2026. These are quoted rates and can be negotiated."
+ },
+ "DLF Building 7A, Cyber City": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "46,000 sq ft floor, per month",
+    "₹130 per sq ft",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ, seen 31 Dec 2026. These are quoted rates and can be negotiated."
+ },
+ "DLF Building 7B, Cyber City": {
+  "place": "Sector 25A, Gurugram",
+  "status": "Ready",
+  "developer": "DLF",
+  "dev": "dlf",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "Office rent",
+    "15,500 sq ft floor, per month",
+    "₹130 per sq ft",
+    1
+   ]
+  ],
+  "source": "Rent from myHQ, seen 31 Dec 2026. These are quoted rates and can be negotiated."
  }
 }
