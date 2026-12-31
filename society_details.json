@@ -18327,5 +18327,87 @@
    ]
   ],
   "source": "Asking prices from Dwello and Housing.com. The Dwello ones are Apr to Sep 2026."
+ },
+ "HSVP plots, Sector 40": {
+  "place": "Sector 40, Gurugram",
+  "status": "Plots",
+  "developer": "HSVP",
+  "dev": "hsvp",
+  "price": "₹4.00 – 14.81 Cr plots",
+  "rate": "about ₹2.44 to 4.00 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "120 sq yd",
+    "₹4.25 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "266 sq yd",
+    "₹9.65 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "360 sq yd",
+    "₹8.80 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "502 sq yd",
+    "₹14.81 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "1,900 sq ft",
+    "₹2.50 Cr",
+    1
+   ],
+   [
+    "4 BHK floor",
+    "2,160–2,600 sq ft",
+    "₹3.30–3.60 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Dwello, Housing.com and RealEstateIndia, 2026. Some listings give no date."
+ },
+ "South City I, Sector 40 part": {
+  "place": "Sector 40, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Unitech",
+  "dev": "unitech",
+  "price": "₹11.66 – 12.00 Cr plots",
+  "rate": "about ₹3.25 to 3.33 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "359 sq yd",
+    "₹11.66 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "360 sq yd",
+    "₹12.00 Cr",
+    1
+   ],
+   [
+    "3 BHK floor",
+    "1,700 sq ft",
+    "₹2.70 Cr",
+    1
+   ],
+   [
+    "4 BHK floor",
+    "3,250 sq ft",
+    "₹4.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Dwello, Jun to Sep 2026, and Housing.com."
  }
 }
