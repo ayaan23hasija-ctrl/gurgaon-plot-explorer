@@ -16884,5 +16884,218 @@
    ]
   ],
   "source": "Sizes and asking prices from BigEstate."
+ },
+ "Medinova Apartments": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹3.00 Cr",
+  "rate": "about ₹16,700 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,800",
+    "₹3.00 Cr"
+   ]
+  ],
+  "source": "Asking price from NoBroker, Jun 2026. Size from a Square Yards listing."
+ },
+ "Srishti Apartments": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.62 Cr",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "size not given",
+    "₹2.62 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from a Square Yards listing at this address."
+ },
+ "Jawahar Apartments": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.50 Cr",
+  "rate": "about ₹20,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,250",
+    "₹2.50 Cr"
+   ]
+  ],
+  "source": "Built-up size and asking price from NoBroker."
+ },
+ "Intelligentsia Apartments": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.20 Cr",
+  "rate": "about ₹11,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,870",
+    "₹2.20 Cr"
+   ]
+  ],
+  "source": "Size and asking price from a Square Yards listing. Recent asks nearby are higher."
+ },
+ "Park Royal Apartments": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹3.00 Cr",
+  "rate": "about ₹14,300 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,100",
+    "₹3.00 Cr"
+   ]
+  ],
+  "source": "Built-up size and asking price from NoBroker."
+ },
+ "Bhagwanti Apartments": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.25 – 2.80 Cr",
+  "rate": "about ₹11,700 to 14,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,923",
+    "₹2.25 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,950",
+    "₹2.80 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,100",
+    "₹2.80 Cr"
+   ]
+  ],
+  "source": "Built-up sizes and asking prices from NoBroker. The lowest is from Sep 2024."
+ },
+ "Gracious Tower (PNACO)": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.00 – 2.45 Cr",
+  "rate": "about ₹13,100 to 14,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,523",
+    "₹2.00 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,700",
+    "₹2.45 Cr"
+   ]
+  ],
+  "source": "Asking prices from NoBroker and Square Yards."
+ },
+ "Technocrat Apartments": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.35 – 2.65 Cr",
+  "rate": "about ₹12,400 to 13,300 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,900",
+    "₹2.35 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,000",
+    "₹2.65 Cr"
+   ]
+  ],
+  "source": "Asking prices from NoBroker (May 2026) and Square Yards."
+ },
+ "Vigyan Vihar Apartments": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹3.00 Cr",
+  "rate": "about ₹17,600 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,700",
+    "₹3.00 Cr"
+   ]
+  ],
+  "source": "Built-up size and asking price from NoBroker."
+ },
+ "Shivalaya Apartments": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.60 Cr",
+  "rate": "about ₹10,400 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,500",
+    "₹2.60 Cr"
+   ]
+  ],
+  "source": "Built-up size and asking price from NoBroker."
+ },
+ "C Dot Apartments": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹2.50 Cr",
+  "rate": "about ₹16,700 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,500",
+    "₹2.50 Cr"
+   ]
+  ],
+  "source": "Asking price from NoBroker. Size worked out from its per sq ft rate."
+ },
+ "HUDA CGHS": {
+  "place": "Sector 56, Gurugram",
+  "status": "Ready to move",
+  "developer": "Cooperative housing societies",
+  "dev": "coop",
+  "price": "₹3.30 Cr",
+  "rate": "about ₹17,800 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,850",
+    "₹3.30 Cr"
+   ]
+  ],
+  "source": "Built-up size and rate from NoBroker."
  }
 }
