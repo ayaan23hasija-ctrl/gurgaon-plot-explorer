@@ -18625,5 +18625,28 @@
    ]
   ],
   "source": "Asking prices from Housing.com and RealEstateIndia. The listings give no date."
+ },
+ "Pace City 2 and Udyog Vihar Phase VI": {
+  "place": "Sector 37, Gurugram",
+  "status": "Plots",
+  "developer": "HSIIDC",
+  "dev": "hsiidc",
+  "price": "₹5.00 – 9.00 Cr plots",
+  "rate": "about ₹1.39 to 1.90 lakh per sq yd",
+  "units": [
+   [
+    "Industrial plot",
+    "300 sq yd",
+    "₹5.25–5.70 Cr",
+    1
+   ],
+   [
+    "Industrial plot",
+    "538 sq yd",
+    "₹7.50–9.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from RealEstateIndia. One listing is dated Sep 2026 and the others give no date."
  }
 }
