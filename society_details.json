@@ -23675,5 +23675,22 @@
    ]
   ],
   "source": "Asking prices from NoBroker for two plots in Darbaripur near Jaat Farm House, posted 3 Jan 2026, seen 1 Jan 2027."
+ },
+ "Hospital site, Sector 52A": {
+  "place": "Sector 52A, Gurugram",
+  "status": "For auction",
+  "developer": "HSVP (government)",
+  "dev": "hsvp",
+  "price": "₹196.72 Cr reserve",
+  "rate": "about ₹76,250 per sq yd reserve",
+  "units": [
+   [
+    "Hospital site",
+    "5.33 acres, 21,570.5 sq m",
+    "₹196.72 Cr reserve",
+    1
+   ]
+  ],
+  "source": "HSVP e-auction list for 31 Jan 2026, seen 1 Jan 2027. The reserve price is where bidding starts."
  }
 }
