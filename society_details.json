@@ -24569,5 +24569,222 @@
    ]
   ],
   "source": "Monthly asking rents from Daftar and myHQ, 2026."
+ },
+ "IREO Pride Park Phase 2": {
+  "place": "Sohna Sector 4, Gurugram",
+  "status": "New launch",
+  "developer": "IREO",
+  "dev": "ireo",
+  "price": "₹1.57 – 2.33 Cr",
+  "rate": "₹1.30 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "121 sq yd",
+    "₹1.57 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "126 sq yd",
+    "₹1.64 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "166 sq yd",
+    "₹2.16 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹2.33 Cr",
+    1
+   ]
+  ],
+  "source": "Rate from NC Realty. Plot sizes from the approved layout plan."
+ },
+ "IREO Pride Park": {
+  "place": "Sohna Sector 4, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "IREO",
+  "dev": "ireo",
+  "price": "₹1.06 – 2.24 Cr",
+  "rate": "₹1.25 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "85 sq yd",
+    "₹1.06 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "118 sq yd",
+    "₹1.48 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "161 sq yd",
+    "₹2.01 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹2.24 Cr",
+    1
+   ]
+  ],
+  "source": "Rate from NC Realty. Plot sizes from the approved layout plan."
+ },
+ "Meffier Golden Park, Sohna": {
+  "place": "Sohna Sector 4, Gurugram",
+  "status": "Plots being sold",
+  "developer": "Goel and Sons Developers (Meffier Golden Park)",
+  "dev": "goel",
+  "price": "₹1.46 – 2.69 Cr",
+  "rate": "₹1.38 to 1.50 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "106 sq yd",
+    "₹1.46 – 1.59 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "126 sq yd",
+    "₹1.74 – 1.89 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "145 sq yd",
+    "₹2.00 – 2.18 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹2.47 – 2.69 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from 2026 asking rates on Housing.com and Group 3 Realtors."
+ },
+ "GLS Arawali City, Sohna": {
+  "place": "Sohna Sector 4, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "GLS Infraprojects",
+  "dev": "gls",
+  "price": "₹1.50 – 2.33 Cr",
+  "rate": "₹1.10 to 1.30 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "137 sq yd",
+    "₹1.50 – 1.78 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "167 sq yd",
+    "₹1.84 – 2.17 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "173 sq yd",
+    "₹1.90 – 2.25 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹1.97 – 2.33 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from October 2026 asking rates on Dwello and Housing.com."
+ },
+ "Sohna Greens": {
+  "place": "Sohna Sector 4, Gurugram",
+  "status": "HRERA date passed",
+  "developer": "Avani Ventures (earlier V K Developers)",
+  "dev": "avani",
+  "price": "₹93 lakh – 2.35 Cr",
+  "rate": "₹1.10 to 1.36 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "85 sq yd",
+    "₹93 lakh – 1.16 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "126 sq yd",
+    "₹1.39 – 1.71 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "144 sq yd",
+    "₹1.58 – 1.96 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "173 sq yd",
+    "₹1.90 – 2.35 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from 2026 resale asking rates listed on Gajwise."
+ },
+ "GLS Arawali Homes, Sohna": {
+  "place": "Sohna Sector 4, Gurugram",
+  "status": "Ready to move",
+  "developer": "GLS Infraprojects",
+  "dev": "gls",
+  "price": "₹35 – 70 lakh",
+  "rate": "",
+  "units": [
+   [
+    "2 BHK",
+    "576 – 800",
+    "₹46.37 – 64.40 lakh"
+   ],
+   [
+    "3 BHK",
+    "645 – 713",
+    "₹45.95 – 65.08 lakh"
+   ]
+  ],
+  "source": "Sizes and asking prices from Square Yards, 2026."
+ },
+ "Sriflex City, Sohna": {
+  "place": "Sohna Sector 4, Gurugram",
+  "status": "Under construction",
+  "developer": "Sriflex Projects",
+  "dev": "sriflex",
+  "price": "₹29.78 – 30.21 lakh",
+  "rate": "about ₹4,680 per sq ft carpet",
+  "units": [
+   [
+    "2 BHK",
+    "637 carpet",
+    "₹29.78 lakh"
+   ],
+   [
+    "2 BHK",
+    "645 carpet",
+    "₹30.21 lakh"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, 2026. Some portals ask ₹37 lakh and more."
  }
 }
