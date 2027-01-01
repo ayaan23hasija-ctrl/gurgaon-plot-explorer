@@ -24947,5 +24947,127 @@
    ]
   ],
   "source": "Two plot adverts on Square Yards, 2026."
+ },
+ "Central Park Flower Valley, Sohna Sector 32": {
+  "place": "Sohna Sector 32, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Central Park",
+  "dev": "cpark",
+  "price": "₹1.55 – 9.38 Cr",
+  "rate": "₹2.50 lakh per sq yd for plots",
+  "units": [
+   [
+    "Plot",
+    "300 sq yd",
+    "₹7.50 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "375 sq yd",
+    "₹9.38 Cr",
+    1
+   ],
+   [
+    "Cerise Floors 2 BHK",
+    "1,210",
+    "₹1.55 – 1.74 Cr"
+   ]
+  ],
+  "source": "Plots from Group3 Realtors, September 2026. Cerise Floors from Property Point, November 2026."
+ },
+ "Central Park The Orchard": {
+  "place": "Sohna Sector 32, Gurugram",
+  "status": "Ready or nearly ready",
+  "developer": "Central Park",
+  "dev": "cpark",
+  "price": "₹2.77 – 8.58 Cr",
+  "rate": "about ₹20,670 per sq ft",
+  "units": [
+   [
+    "3 BHK floor",
+    "1,340",
+    "₹2.77 Cr"
+   ],
+   [
+    "3 BHK floor",
+    "2,327",
+    "₹4.81 Cr"
+   ],
+   [
+    "4 BHK duplex",
+    "4,150",
+    "₹8.58 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Group3 Realtors, September 2026."
+ },
+ "Central Park Aqua Front Towers": {
+  "place": "Sohna Sector 32, Gurugram",
+  "status": "Ready to move",
+  "developer": "Central Park",
+  "dev": "cpark",
+  "price": "₹2.18 – 3.17 Cr",
+  "rate": "about ₹12,180 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,789",
+    "₹2.18 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,407",
+    "₹2.93 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,600",
+    "₹3.17 Cr"
+   ]
+  ],
+  "source": "Resale prices from Group3 Realtors, September 2026."
+ },
+ "Central Park Bignonia Towers": {
+  "place": "Sohna Sector 32, Gurugram",
+  "status": "Under construction",
+  "developer": "Central Park",
+  "dev": "cpark",
+  "price": "₹6.85 – 10.05 Cr",
+  "rate": "about ₹18,000 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "3,805",
+    "₹6.85 Cr"
+   ],
+   [
+    "4 BHK",
+    "5,581",
+    "₹10.05 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Group3 Realtors, September 2026."
+ },
+ "The Selene Tower, Central Park": {
+  "place": "Sohna Sector 32, Gurugram",
+  "status": "Under construction",
+  "developer": "Central Park",
+  "dev": "cpark",
+  "price": "₹2.40 Cr onwards",
+  "rate": "",
+  "units": [
+   [
+    "Studio",
+    "1,050 – 1,300",
+    "₹2.40 Cr onwards"
+   ],
+   [
+    "1 BHK",
+    "1,400 – 1,600",
+    "On request"
+   ]
+  ],
+  "source": "Sizes and price from Axiom Plus, 2026."
  }
 }
