@@ -131,6 +131,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 <script src="house-page.js?v=2"></script>
 <script src="for-sale.js?v=1"></script>
 <script src="saved.js?v=1"></script>
+<script src="search.js?v=1"></script>
 <script src="portals.js?v=0102fs"></script>
 <script>
 {
@@ -208,7 +209,7 @@ const style=(ft)=>{const pl=ft&&ft.properties&&ft.properties.L;if(pl&&pl!=='plot
 function areaCell(a){const id='ar'+Math.random().toString(36).slice(2,8);const cur=window._pu||'m2';
   return '<span id="'+id+'v">'+fmt(+(a*U[cur]).toFixed(1))+'</span> <select class="pu" onchange="window._pu=this.value;document.getElementById(\''+id+'v\').textContent=fmt(+('+a+'*U[this.value]).toFixed(1))">'+
    ['m2','sqft','sqyd'].map(k=>'<option value="'+k+'"'+(k===cur?' selected':'')+'>'+UN[k]+'</option>').join('')+'</select>'}
-window.U=U;window.fmt=fmt;window.Share&&Share.init(map,goProj);window.Saved&&Saved.init(map,{go:goProj,show:ll=>HousePage.show(ll)});window.ForSale&&ForSale.init(map,{projects:async()=>{await projs('');return SPJ},go:goProj,mid:a=>{const b=bbOf(a);return b?{lng:(b[0]+b[2])/2,lat:(b[1]+b[3])/2}:null}});map.on('popupopen',e=>{HC.fill(e.popup.getElement());HP.fill(e.popup.getElement(),e.popup)});
+window.U=U;window.fmt=fmt;window.Share&&Share.init(map,goProj);window.Sug&&Sug.init({projects:async()=>{await projs('');return SPJ},go:goProj});window.Saved&&Saved.init(map,{go:goProj,show:ll=>HousePage.show(ll)});window.ForSale&&ForSale.init(map,{projects:async()=>{await projs('');return SPJ},go:goProj,mid:a=>{const b=bbOf(a);return b?{lng:(b[0]+b[2])/2,lat:(b[1]+b[3])/2}:null}});map.on('popupopen',e=>{HC.fill(e.popup.getElement());HP.fill(e.popup.getElement(),e.popup)});
 function nearRoad(c,area,filt){const lg=layers[area];if(!lg||!c)return null;let best=1e18,bp=null,br=null;const kx=Math.cos(c.lat*Math.PI/180);
   lg.eachLayer(l=>{if(!l._p||l._p.L!=='roads'||!l.getLatLngs)return;if(filt&&!filt(l._p))return;let pts=l.getLatLngs();const lines=Array.isArray(pts[0])?pts:[pts];
     for(const ln of lines)for(let i=0;i<ln.length-1;i++){const a=ln[i],b=ln[i+1];const ax=(a.lng-c.lng)*kx,ay=a.lat-c.lat,bx=(b.lng-c.lng)*kx,by=b.lat-c.lat;const dx=bx-ax,dy=by-ay;const L2=dx*dx+dy*dy||1e-18;let t=-(ax*dx+ay*dy)/L2;t=Math.max(0,Math.min(1,t));const px=ax+t*dx,py=ay+t*dy;const d=px*px+py*py;if(d<best){best=d;bp=[px,py];br=l._p}}});
