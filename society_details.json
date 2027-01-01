@@ -23171,5 +23171,40 @@
    ]
   ],
   "source": "Asking price from Housing, updated Mar 2026, seen 1 Jan 2027."
+ },
+ "Laxman Vihar, Phases 1 and 2": {
+  "place": "Sector 3A, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹78 lakh – 2.00 Cr",
+  "rate": "₹1.00 lakh per sq yd (one plot)",
+  "units": [
+   [
+    "Plot",
+    "200 sq yd",
+    "₹2.00 Cr",
+    1
+   ],
+   [
+    "6 BHK house, Phase 2",
+    "200 sq yd",
+    "₹1.75 Cr",
+    1
+   ],
+   [
+    "3 BHK house",
+    "675 sq ft",
+    "₹1.00 Cr",
+    1
+   ],
+   [
+    "3 BHK house",
+    "450 sq ft",
+    "₹78 lakh",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards (Jul 2026) and Housing (Jan 2026), seen 1 Jan 2027."
  }
 }
