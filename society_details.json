@@ -23808,5 +23808,28 @@
    ]
   ],
   "source": "Asking prices from NoBroker for plots on Hayatpur Road and near Hayatpur Chowk, Sector 94, posted Mar to Jul 2026, seen 1 Jan 2027."
+ },
+ "Basai Enclave, Sector 9B": {
+  "place": "Sector 9B, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹37 lakh – 63 lakh",
+  "rate": "about ₹28,500 – 56,700 per sq yd asking",
+  "units": [
+   [
+    "Plot",
+    "130 sq yd",
+    "₹37 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "111 sq yd",
+    "₹63 lakh",
+    1
+   ]
+  ],
+  "source": "Satellite photo, OpenStreetMap and local addresses. Prices: Housing.com adverts, May 2025 and Jan 2026. Regularisation list: The Pioneer, 2018"
  }
 }
