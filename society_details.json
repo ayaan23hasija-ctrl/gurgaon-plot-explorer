@@ -25079,5 +25079,116 @@
    ]
   ],
   "source": "Sizes and price from Axiom Plus, 2026."
+ },
+ "Silverglades The Melia": {
+  "place": "Sohna Sector 35, Gurugram",
+  "status": "Ready",
+  "developer": "Silverglades",
+  "dev": "silver",
+  "price": "₹1.60 – 2.73 Cr",
+  "rate": "about ₹11,200 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,425",
+    "₹1.60 Cr"
+   ],
+   [
+    "4 BHK",
+    "2,435",
+    "₹2.73 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, 2026."
+ },
+ "IREO Savannah": {
+  "place": "Sohna Sector 35, Gurugram",
+  "status": "Plots",
+  "developer": "IREO",
+  "dev": "ireo",
+  "price": "₹1.60 – 2.36 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "128 sq yd",
+    "₹1.60 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "165 sq yd",
+    "₹2.06 Cr",
+    1
+   ]
+  ],
+  "source": "Prices from My Property Point and dwello adverts, late 2026."
+ },
+ "Ganga Tathastu 35": {
+  "place": "Sohna Sector 35, Gurugram",
+  "status": "Under construction",
+  "developer": "Ganga Realty",
+  "dev": "ganga",
+  "price": "₹30 – 55 lakh",
+  "rate": "",
+  "units": [
+   [
+    "2 BHK",
+    "646 sq ft carpet",
+    "₹30 – 55 lakh",
+    1
+   ]
+  ],
+  "source": "From Housing.com and Square Yards, 2025 and 2026."
+ },
+ "Adore Prosperity Homes": {
+  "place": "Sohna Sector 35, Gurugram",
+  "status": "Under construction",
+  "developer": "Adore",
+  "dev": "adore",
+  "price": "₹21 – 44 lakh",
+  "rate": "",
+  "units": [
+   [
+    "1 BHK",
+    "326 sq ft carpet",
+    "₹21.10 lakh",
+    1
+   ],
+   [
+    "2 BHK",
+    "672 sq ft carpet",
+    "₹36.47 lakh",
+    1
+   ],
+   [
+    "3 BHK",
+    "812 sq ft carpet",
+    "₹44.10 lakh",
+    1
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, 2026."
+ },
+ "Lion Green Valley, Sohna Sector 35": {
+  "place": "Sohna Sector 35, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Lion Infradevelopers",
+  "dev": "lion",
+  "price": "₹1.35 – 1.85 Cr",
+  "rate": "about ₹11,000 per sq ft for floors",
+  "units": [
+   [
+    "3 BHK floor",
+    "1,300",
+    "₹1.40 Cr"
+   ],
+   [
+    "3 BHK floor",
+    "1,350",
+    "₹1.85 Cr"
+   ]
+  ],
+  "source": "Floor prices from Square Yards, 2026."
  }
 }
