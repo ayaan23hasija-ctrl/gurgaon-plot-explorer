@@ -20,7 +20,7 @@ function calc({yd,r,f,y,plus,kind}){const mid=(r.lo+r.hi)/2,ref=clamp(r.ref||250
  const s=(r.hi-r.lo)/2/mid,w=Math.sqrt((.7*s)**2+.1**2+(kind===2?.1:0)**2+(kind===5?.1:0)**2+(r.off?.15:0)**2);
  return{land,bld,tot,lo:tot*(1-w),hi:tot*(1+w),sqft}}
 const cr=(x,d)=>x>=100?'₹'+String(+(x/100).toFixed(d??(x>=1000?1:2)))+' Cr':'₹'+Math.round(x)+' lakh';
-const T={};const tile=(i,j)=>T[i+'_'+j]||(T[i+'_'+j]=fetch('house_est/'+i+'_'+j+'.json?v=1').then(r=>r.ok?r.json():[]).catch(()=>{delete T[i+'_'+j];return[]}));
+const T={};const tile=(i,j)=>T[i+'_'+j]||(T[i+'_'+j]=fetch('house_est/'+i+'_'+j+'.json?v=1a').then(r=>r.ok?r.json():[]).catch(()=>{delete T[i+'_'+j];return[]}));
 async function facts(la,ln){const q=new Set();for(const a of[-5e-5,5e-5])for(const b of[-5e-5,5e-5])q.add(Math.floor((la+a)/.02+1e-9)+'_'+Math.floor((ln+b)/.02+1e-9));let best=null,bd=5;
  for(const k of q)for(const x of await tile(...k.split('_'))){const d=Math.hypot((x[0]/1e5-la)*110850,(x[1]/1e5-ln)*97799);if(d<bd){bd=d;best=x}}return best?{f:best[2],y:best[3],kind:best[4]}:null}
 const FL=['No house','1 floor','2 floors','3 floors','4 floors'],YR=[[2026,'New'],[2022,'2 to 6 years'],[2015,'7 to 15 years'],[2005,'16 to 25 years'],[1995,'26 to 35 years'],[1985,'Over 35 years']];
