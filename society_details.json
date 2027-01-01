@@ -23374,5 +23374,57 @@
    ]
   ],
   "source": "Asking prices from Square Yards and Housing (Nov 2025), seen 1 Jan 2027."
+ },
+ "Dharam Colony, Palam Vihar Extension": {
+  "place": "Palam Vihar Extension, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹60 Lakh",
+  "rate": "one advert, Oct 2025",
+  "units": [
+   [
+    "3 BHK house",
+    "53 sq yd plot",
+    "₹60 Lakh",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing (Oct 2025), seen 1 Jan 2027."
+ },
+ "Om Vihar, Palam Vihar Extension": {
+  "place": "Palam Vihar Extension, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹40 Lakh – 2.50 Cr",
+  "rate": "floors and houses",
+  "units": [
+   [
+    "2 BHK floor",
+    "700 – 1,250 sq ft",
+    "₹40 – 59 Lakh",
+    1
+   ],
+   [
+    "5 BHK floor",
+    "3,200 sq ft",
+    "₹2.50 Cr",
+    1
+   ],
+   [
+    "4 BHK house",
+    "900 sq ft",
+    "₹1.70 Cr",
+    1
+   ],
+   [
+    "6 BHK house",
+    "3,000 sq ft",
+    "₹2.00 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices for Om Vihar from Housing, page updated 30 Dec 2026, seen 1 Jan 2027."
  }
 }
