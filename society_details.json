@@ -23831,5 +23831,22 @@
    ]
   ],
   "source": "Satellite photo, OpenStreetMap and local addresses. Prices: Housing.com adverts, May 2025 and Jan 2026. Regularisation list: The Pioneer, 2018"
+ },
+ "Surat Nagar Phase 2, Sector 104": {
+  "place": "Sector 104, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹45 lakh for 50 sq yd",
+  "rate": "about ₹90,000 per sq yd asking",
+  "units": [
+   [
+    "Plot",
+    "50 sq yd",
+    "₹45 lakh",
+    1
+   ]
+  ],
+  "source": "Asking price from Square Yards, seen 1 Jan 2027."
  }
 }
