@@ -88,6 +88,14 @@ body.soc-hover .leaflet-tooltip{display:none}
     // the headline price follows the homes actually listed
     const crs = live.map(x => parseFloat(x[2].replace(/[^\d.]/g, ''))).filter(v => v > 0), lo = Math.min(...crs), hi = Math.max(...crs);
     if (crs.length && live.every(x => /Cr$/.test(x[2]))) d = {...d, price: '₹' + lo.toFixed(2) + (hi > lo ? ' – ' + hi.toFixed(2) : '') + ' Cr'};
+    // 2 Jan 2027: and so does the rate under it; an earlier rate that is far off stays beside it, so the buyer can ask why
+    if (crs.length && live.every(x => /Cr$/.test(x[2]))) {
+      const yd = live.every(x => /^[\d,.]+ sq yd/.test(x[1])), rs = yd || live.every(x => /^[\d,.]+ sq ft/.test(x[1])) ? live.map(x => parseFloat(x[2].replace(/[^\d.]/g, '')) * (yd ? 100 : 1e7) / parseFloat(x[1].replace(/,/g, ''))) : [];
+      if (rs.length && rs.every(v => v > 0 && isFinite(v))) {
+        const r2 = v => yd ? v.toFixed(2) : (Math.round(v / 100) * 100).toLocaleString('en-IN'), a = r2(Math.min(...rs)), b = r2(Math.max(...rs)), old = String(d.rate || ''), on = (old.match(/\d[\d,]*\.?\d*/g) || []).map(x => parseFloat(x.replace(/,/g, ''))).slice(0, 2), same = on.length && /lakh/.test(old) === yd && (yd ? /sq yd/ : /sq ft/).test(old), far = same && (Math.min(...on) > Math.max(...rs) * 1.15 || Math.min(...rs) > Math.max(...on) * 1.15);
+        d = {...d, rate: '₹' + a + (b !== a ? ' to ' + b : '') + (yd ? ' lakh per sq yd' : ' per sq ft') + (live.length > 1 ? ' in the homes listed now' : ' in the home listed now') + (far ? '. Earlier rate: ' + old : '')};
+      }
+    }
     const pics = d.photos || [];
     const unit = u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])}${u[3] ? '' : ' sq ft'}</small></div>`;
     const note = d.photoNote || (!d.photo && d.rings && d.rings.length ? 'Satellite photo' : '');
