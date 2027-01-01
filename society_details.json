@@ -25633,5 +25633,88 @@
    ]
   ],
   "source": "Sizes and prices from Square Yards, seen January 2027."
+ },
+ "Our Homes 3 (The Courtyards), Sohna Sector 6": {
+  "place": "Sohna Sector 6, Gurugram",
+  "status": "Ready to move",
+  "developer": "Trisara Group (Arete India)",
+  "dev": "trisara",
+  "price": "₹26.25 – 48 lakh",
+  "rate": "",
+  "units": [
+   [
+    "1 BHK",
+    "376",
+    "₹26.25 lakh"
+   ],
+   [
+    "1 BHK",
+    "390",
+    "₹27.31 lakh"
+   ],
+   [
+    "2 BHK",
+    "674",
+    "₹45.93 lakh"
+   ],
+   [
+    "2 BHK",
+    "696",
+    "₹48.00 lakh"
+   ]
+  ],
+  "source": "Sizes and asking prices from Square Yards, seen January 2027."
+ },
+ "Lion Green Valley 2, Sohna Sector 6": {
+  "place": "Sohna Sector 6, Gurugram",
+  "status": "Plots",
+  "developer": "Lion Infradevelopers",
+  "dev": "lion",
+  "price": "₹1 Cr – 1.36 Cr",
+  "rate": "₹80,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "125 sq yd",
+    "₹1.00 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "170 sq yd",
+    "₹1.36 Cr",
+    1
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com. The approved plan has plots of 126 to 170 sq yd."
+ },
+ "Vilasa, Sohna Sector 6": {
+  "place": "Sohna Sector 6, Gurugram",
+  "status": "Plots",
+  "developer": "Greenfield Infraprojects",
+  "dev": "greenf",
+  "price": "From ₹1.20 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "123 sq yd",
+    "On request",
+    1
+   ],
+   [
+    "Plot",
+    "158 sq yd",
+    "On request",
+    1
+   ],
+   [
+    "Plot",
+    "172 sq yd",
+    "On request",
+    1
+   ]
+  ],
+  "source": "Sizes from the HRERA plot table. Starting price from Broker Saathi."
  }
 }
