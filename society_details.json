@@ -25190,5 +25190,179 @@
    ]
   ],
   "source": "Floor prices from Square Yards, 2026."
+ },
+ "Signature Global Park IV and V": {
+  "place": "Sohna Sector 36, Gurugram",
+  "status": "Floors built",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹0.98 – 1.34 Cr",
+  "rate": "",
+  "units": [
+   [
+    "2 and 3 BHK floor",
+    "745 – 1,210",
+    "₹0.98 – 1.34 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Realty Hunting, August 2026, for all Signature Global Park phases together."
+ },
+ "Signature Global Park II and III": {
+  "place": "Sohna Sector 36, Gurugram",
+  "status": "Lived in",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹0.98 – 1.34 Cr",
+  "rate": "",
+  "units": [
+   [
+    "2 and 3 BHK floor",
+    "745 – 1,210",
+    "₹0.98 – 1.34 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Realty Hunting, August 2026, for all Signature Global Park phases together."
+ },
+ "Signature Global Park I": {
+  "place": "Sohna Sector 36, Gurugram",
+  "status": "Under construction",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹0.98 – 1.34 Cr",
+  "rate": "",
+  "units": [
+   [
+    "2 and 3 BHK floor",
+    "745 – 1,210",
+    "₹0.98 – 1.34 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from Realty Hunting, August 2026, for all Signature Global Park phases together."
+ },
+ "Signature Global The Serenas": {
+  "place": "Sohna Sector 36, Gurugram",
+  "status": "Ready to move",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹44 – 59 lakh",
+  "rate": "about ₹9,160 per sq ft of carpet",
+  "units": [
+   [
+    "1, 2 and 2.5 BHK",
+    "481 – 645 sq ft carpet",
+    "₹44 – 59 lakh",
+    1
+   ]
+  ],
+  "source": "Sizes and prices from Housing.com, September 2024, so check today’s price."
+ },
+ "Signature Global Infinity Mall": {
+  "place": "Sohna Sector 36, Gurugram",
+  "status": "Under construction",
+  "developer": "Signature Global",
+  "dev": "sig",
+  "price": "₹44 lakh onwards",
+  "rate": "",
+  "units": [
+   [
+    "Shop",
+    "300 – 528 sq ft",
+    "₹44.25 lakh onwards",
+    1
+   ]
+  ],
+  "source": "From Realty Hunting, August 2026."
+ },
+ "ROF Normanton Park": {
+  "place": "Sohna Sector 36, Gurugram",
+  "status": "HRERA date passed",
+  "developer": "ROF Group",
+  "dev": "rof",
+  "price": "₹2.50 – 2.95 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "150 sq yd",
+    "₹2.50 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "177 sq yd",
+    "₹2.95 Cr",
+    1
+   ]
+  ],
+  "source": "Prices from Square Yards, 2026."
+ },
+ "Advik by ROF": {
+  "place": "Sohna Sector 36, Gurugram",
+  "status": "New launch",
+  "developer": "ROF Group",
+  "dev": "rof",
+  "price": "₹1.55 Cr onwards",
+  "rate": "about ₹10,400 to 10,900 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "1,480",
+    "₹1.55 Cr onwards"
+   ],
+   [
+    "4 BHK",
+    "1,950",
+    "On request"
+   ]
+  ],
+  "source": "Sizes from Square Yards, price from Realty Hunting, 2026."
+ },
+ "4S Aster Avenue 36": {
+  "place": "Sohna Sector 36, Gurugram",
+  "status": "Under construction",
+  "developer": "4S Developers",
+  "dev": "fours",
+  "price": "₹30 – 36 lakh",
+  "rate": "",
+  "units": [
+   [
+    "3 BHK",
+    "645 sq ft carpet",
+    "₹30 – 36 lakh",
+    1
+   ]
+  ],
+  "source": "From Broker Saathi and Square Yards, 2026."
+ },
+ "J 36 by J Estates": {
+  "place": "Sohna Sector 36, Gurugram",
+  "status": "New launch",
+  "developer": "Fantasy Exim",
+  "dev": "fant",
+  "price": "₹2.52 – 4.28 Cr",
+  "rate": "about ₹12,500 per sq ft",
+  "units": [
+   [
+    "3 BHK",
+    "2,016",
+    "₹2.52 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,189",
+    "₹2.73 Cr"
+   ],
+   [
+    "3 BHK",
+    "2,533",
+    "₹3.16 Cr"
+   ],
+   [
+    "4 BHK duplex",
+    "3,431",
+    "₹4.28 Cr"
+   ]
+  ],
+  "source": "Sizes and prices from houssed, 2026."
  }
 }
