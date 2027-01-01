@@ -14,4 +14,4 @@ async function open(){const pj=(new URLSearchParams(location.search).get('p')||'
  /* the page sets its own first view and the plot drawings load in pieces, so keep to the house until its card opens; any touch by the visitor ends that */
  let mine=true;const stop=()=>{mine=false};for(const e of['pointerdown','wheel','keydown'])addEventListener(e,stop,{once:true,capture:true});
  for(let i=0;i<18&&mine;i++){if(document.querySelector('.hc'))return;if(M.getZoom()!==18||!M.getBounds().pad(-.2).contains(ll))M.setView(ll,18,{animate:false});await new Promise(r=>setTimeout(r,900));if(mine&&window.mbHit)await mbHit({latlng:ll})}}
-return{card,init(m,go){M=m;GO=go;m.on('popupopen',e=>add(e.popup));open()},link}})();
+return{card,btn,init(m,go){M=m;GO=go;m.on('popupopen',e=>add(e.popup));open()},link}})();

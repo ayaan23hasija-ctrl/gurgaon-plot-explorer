@@ -127,7 +127,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 <script src="society-cards.js?v=s0102hl"></script>
 <script src="house-card.js?v=0102h"></script>
 <script src="house-price.js?v=7"></script>
-<script src="share.js?v=2"></script>
+<script src="share.js?v=3"></script>
+<script src="house-page.js?v=1"></script>
 <script src="portals.js?v=0102h"></script>
 <script>
 {
@@ -662,6 +663,11 @@ try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=
    const f=(await A.raw||[]).find(f=>inRing(ll,f.geometry.coordinates[0].map(c=>({lng:c[0],lat:c[1]}))));if(f){const p=norm(f.properties);p.L='plots';p._g=f.geometry;const r=f.geometry.coordinates[0];p._c=L.latLngBounds(r.map(c=>[c[1],c[0]])).getCenter();return{p,n}}}
   return best}
  map.on('click',e=>{if(map.getZoom()>=16)mbHit(e)});
+ /* the full house page: plot under a point, and houses of a like size close by in the colonies already loaded */
+ const ringOf=p=>{const g=p._g,c=g&&(g.type==='MultiPolygon'?g.coordinates[0][0]:g.coordinates[0]);return c&&c.map(q=>[q[1],q[0]])};
+ window.HousePage&&HousePage.init(map,{projects:async()=>{await projs('');return SPJ},at:async ll=>{const k=await plotAt(ll);if(!k)return null;if(k.l)return{ring:k.l.getLatLngs()[0]};return{ring:ringOf(k.p),p:k.p,n:k.n}},
+  near:async(ll,yd)=>{const k=await plotAt(ll);if(!k||!k.n)return[];const o=[];for(const f of(AREAS[k.n]&&AREAS[k.n].feats)||[]){const p=f.p;if(p.L!=='plots'||p===k.p||!p.a||!String(p.n||'').trim())continue;const y=p.a*1.19599;if(Math.abs(y/yd-1)>.12)continue;const r=ringOf({_g:p._g||f.g});if(!r)continue;const s=r.slice(0,-1),c={lat:s.reduce((a,q)=>a+q[0],0)/s.length,lng:s.reduce((a,q)=>a+q[1],0)/s.length},d=Math.hypot((c.lat-ll.lat)*110850,(c.lng-ll.lng)*97799);if(d<9)continue;o.push({...c,d,yd:y,area:k.n,n:addrOf(p,k.n).split(', ')[0]})}return o.sort((a,b)=>a.d-b.d).slice(0,14)},
+  show:async ll=>{map.closePopup();map.setView(ll,18,{animate:false});await new Promise(r=>setTimeout(r,600));for(let i=0;i<8&&!document.querySelector('.leaflet-popup .hc');i++){await mbHit({latlng:ll});await new Promise(r=>setTimeout(r,500))}}});
 }}catch(e){console.warn('pmtiles layer',e)}
 }
 </script>
