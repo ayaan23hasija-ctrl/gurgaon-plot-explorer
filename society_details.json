@@ -24116,5 +24116,39 @@
    ]
   ],
   "source": "Asking prices from NoBroker (Kankrola and Sector 87), seen 1 Jan 2027. The adverts do not give the exact spot."
+ },
+ "IMT Manesar Sector 2 and 2A industrial plots": {
+  "place": "Sector M2, Gurugram",
+  "status": "In use",
+  "developer": "HSIIDC (government)",
+  "dev": "hsiidc",
+  "price": "₹18 Cr",
+  "rate": "about ₹1.5 lakh per sq yd with the building, asking",
+  "units": [
+   [
+    "Built factory",
+    "1,196 sq yd plot",
+    "₹18 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from RealEstateIndia (Sector 2A, 1,000 sq m plot, 18,000 sq ft built), seen 1 Jan 2027."
+ },
+ "Eros Corporate Park, IMT Manesar": {
+  "place": "Sector M2, Gurugram",
+  "status": "In use",
+  "developer": "Eros Group",
+  "dev": "",
+  "price": "₹70 Lakh",
+  "rate": "about ₹7,035 per sq ft asking",
+  "units": [
+   [
+    "Office",
+    "995 sq ft",
+    "₹70 Lakh",
+    1
+   ]
+  ],
+  "source": "Asking price from NoBroker, posted 31 Aug 2026, seen 1 Jan 2027."
  }
 }
