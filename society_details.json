@@ -23426,5 +23426,34 @@
    ]
   ],
   "source": "Asking prices for Om Vihar from Housing, page updated 30 Dec 2026, seen 1 Jan 2027."
+ },
+ "Saraswati Enclave, Blocks B and C": {
+  "place": "Sector 37A, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹60 Lakh – 5.50 Cr",
+  "rate": "size not given in the adverts",
+  "units": [
+   [
+    "2 BHK, standalone building",
+    "size not given",
+    "₹60 Lakh",
+    1
+   ],
+   [
+    "3 BHK house",
+    "size not given",
+    "₹1.40 Cr",
+    1
+   ],
+   [
+    "4+ BHK building",
+    "size not given",
+    "₹1.60 – 5.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker, no date or size shown, seen 1 Jan 2027."
  }
 }
