@@ -23750,5 +23750,34 @@
    ]
   ],
   "source": "Asking prices from Square Yards (two Bhangrola plots) and NoBroker (Bhangrola, IMT Manesar), seen 1 Jan 2027. The adverts do not give the exact spot."
+ },
+ "Garhi Harsaru colony, Sector 89B side": {
+  "place": "Sector 89B, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹35 Lakh – 1.75 Cr",
+  "rate": "about ₹33,000 to 91,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "106 sq yd",
+    "₹35 Lakh",
+    1
+   ],
+   [
+    "Plot",
+    "135 sq yd",
+    "₹74.25 Lakh",
+    1
+   ],
+   [
+    "Plot",
+    "192 sq yd",
+    "₹1.75 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker for three plots in Garhi Harsaru, seen 1 Jan 2027. The adverts do not say if the plot is inside Sector 89B."
  }
 }
