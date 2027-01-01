@@ -57,7 +57,7 @@ body.soc-hover .leaflet-tooltip{display:none}
   const h = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const api = {};
   let raw = window.SOC_DATA || {}, data = {...raw}, cur = null, was = null, pinned = false, timer;
-  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2718zzzh').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
+  const ready = window.SOC_DATA ? Promise.resolve() : fetch('society_details.json?v=2718zzzi').then(r => r.ok ? r.json() : {}).then(d => { raw = d; data = Object.assign({}, d, data); }).catch(() => {});
 
   const get = k => typeof data[k] === 'function' ? (data[k] = data[k]()) : data[k];
   // small satellite photo of the land with its outline, from the same photo tiles as the map
