@@ -331,9 +331,9 @@ function othGate(){secFar();if($('area').value!=='__all')return;const on=map.get
 map.on('zoomend',()=>{try{othGate()}catch(e){console.warn(e)}});
 async function othersPlan(sel){if(sel==='__all'&&map.getZoom()<OTHZ)return;try{if(!SPL)SPL=await fetch('sector_plans.json?v=2718zzzzzybabcdefggggi').then(r=>r.ok?r.json():{}).catch(()=>({}));if(!BND)BND=await fetch('boundaries.json?v=2718zzzzzybabcdefggggi').then(r=>r.ok?r.json():{}).catch(()=>({}));await projs(sel);if($('area').value!==sel||othSel===sel)return;othSel=sel;if(othLayer)map.removeLayer(othLayer);othLayer=L.layerGroup();const flip=c=>c.map(p=>[p[1],p[0]]),seen=new Set(),R=[];if(SPL[sel])for(const f of SPL[sel].features)if(f.properties.sh)seen.add(JSON.stringify(f.properties.sh));
   for(const s in SPL){if(s===sel)continue;const go=()=>{$('area').value=s;show(s)};
-    if(BND[s])othLayer.addLayer(L.geoJSON({type:'Feature',geometry:BND[s],properties:{}},{style:()=>({color:'#ffffff',weight:2.5,opacity:1,fill:true,fillColor:'#ffffff',fillOpacity:.03})}).bindTooltip(esc(s),{sticky:true}).on('click',e=>{L.DomEvent.stop(e);go()}));
+    if(BND[s])othLayer.addLayer(L.geoJSON({type:'Feature',geometry:BND[s],properties:{}},{style:()=>({color:'#ffffff',weight:2.5,opacity:1,fill:true,fillColor:'#ffffff',fillOpacity:.03})}).bindTooltip(esc(s),{sticky:true}).on('click',e=>{L.DomEvent.stop(e);mbHit(e,go,1)}));
     for(const f of SPL[s].features){const p=f.properties,c=f.geometry.coordinates;if(p.k==='road'){if(p.sh){const k=JSON.stringify(p.sh);if(seen.has(k))continue;seen.add(k);othLayer.addLayer(L.polygon(flip(p.sh),{color:'#ffffff',weight:1,opacity:.85,fill:true,fillColor:'#ffffff',fillOpacity:.22,interactive:false}))}else if(p.w>=24)othLayer.addLayer(L.polyline(flip(c),{color:'#ffffff',weight:1.2,opacity:.7,dashArray:'7 7',interactive:false}))}
-      else if(['grid','mur','hatch','num'].includes(p.k))continue;else othLayer.addLayer(L.polygon(c.map(flip),{stroke:false,fill:true,fillColor:PCOL[p.k]||'#ffffff',fillOpacity:p.k==='pu'?.42:.26}).bindTooltip(esc(s+': '+p.name),{sticky:true}).on('click',e=>{L.DomEvent.stop(e);go()}))}
+      else if(['grid','mur','hatch','num'].includes(p.k))continue;else othLayer.addLayer(L.polygon(c.map(flip),{stroke:false,fill:true,fillColor:PCOL[p.k]||'#ffffff',fillOpacity:p.k==='pu'?.42:.26}).bindTooltip(esc(s+': '+p.name),{sticky:true}).on('click',e=>{L.DomEvent.stop(e);mbHit(e,go,1)}))}
     for(const p of [...(SPJ[s]||[])].sort((a,b)=>(b.bg||0)-(a.bg||0)))for(const r of p.shape)othLayer.addLayer(hoverName(L.polygon(r,{color:'#ffffff',weight:p.est?1.6:2,opacity:1,lineJoin:'miter',smoothFactor:0,dashArray:p.est?'9 7':null,fill:true,fillColor:p.est?'#ffffff':pCol(p),fillOpacity:p.est?.05:.42,interactive:true}).on('click',e=>{L.DomEvent.stop(e);mbHit(e,()=>goProj(s,p.id))}),s,p,r))}
   if(sel==='__all'&&map.getZoom()<OTHZ)return;othLayer.addTo(map);othLayer.eachLayer(l=>l.options.fillOpacity<.3&&l.options.interactive!==false&&!l.options.dashArray&&l.options.fillColor!=='#1f6bff'&&l.options.fillColor!=='#8b3dff'&&l.bringToBack&&l.bringToBack());if(planLayer)planLayer.eachLayer(l=>!l._zn&&!l._bg&&l.bringToFront&&l.bringToFront());othLabels();patLabel();soloApply();projNames();roadWidths()}catch(e){console.warn('other sectors',e)}}
 /* name goes inside the sector: middle if it is inside, else the roomiest inside point */
@@ -638,15 +638,29 @@ try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=
   {dataLayer:'plots',minzoom:16,filter:(z,f)=>chip('plot')&&!window.SOLSL&&!ON.has(f.props.a)&&!(window.HIDSL&&HIDSL.has(f.props.a)),symbolizer:poly('rgba(255,255,255,0)',1,'#ffffff',.8)},
   /* 30 Dec: an opened plotted project keeps its own plots visible */
   {dataLayer:'plots',minzoom:14,filter:(z,f)=>!!window.SOLSL&&SOLSL.has(f.props.a),symbolizer:poly('rgba(255,255,255,0)',1,'#ffffff',.9)}]});
- PM.addTo(map);window.PMT=PM;window.mbHit=(e,go)=>{const t=e.latlng;if(map.getZoom()<16||t.lat<28.379||t.lat>28.384||t.lng<76.878||t.lng>76.914)return go();(async()=>{try{for(const n of ['IMT Manesar Sector M9 (strip plots)','IMT Manesar Sector M14 (strip plots)'])if(AREAS[n]){await ensure(n);let k=null;layerFor(n).eachLayer(l=>{if(l._p&&l._p.L==='plots'&&inPoly([t.lng,t.lat],l.getLatLngs()[0].map(c=>[c.lng,c.lat])))k=l});if(k){L.popup().setLatLng(t).setContent(popup(k._p,n)).openOn(map);return}}}catch(_){}go()})()};/*MB tiles*/{const M2=PS.leafletLayer({url:'mapbook.pmtiles?v=2718zzzzzybabcdefggggime5218emb8f95e',pane:'pmt',maxDataZoom:16,labelRules:[],paintRules:PM.paintRules});M2.addTo(map);const rr=PM.rerenderTiles.bind(PM),qf=PM.queryTileFeaturesDebug.bind(PM);PM.rerenderTiles=()=>{rr();try{M2.rerenderTiles()}catch(_){}};PM.queryTileFeaturesDebug=(...a)=>{const o=[];for(const f of[qf,M2.queryTileFeaturesDebug.bind(M2)])try{o.push(...f(...a))}catch(_){}return o}}
+ PM.addTo(map);window.PMT=PM;window.mbHit=async(e,go,far)=>{/* 2 Jan 2027 user: a click on a plot opens the plot; the colony or sector opens only when there is no plot under the click */
+ const z=map.getZoom();if(z<16)return go&&go();const my=mbHit.n=(mbHit.n||0)+1;let h=null;try{h=await plotAt(e.latlng)}catch(err){console.warn('plot click',err)}if(my!==mbHit.n)return;
+ if(h){if(h.l){h.l.openPopup(e.latlng);return}L.popup().setLatLng(e.latlng).setContent(popup(h.p,h.n)).openOn(map);return}
+ if(go&&!(far&&z>=17))go()};
+/*MB tiles*/{const M2=PS.leafletLayer({url:'mapbook.pmtiles?v=2718zzzzzybabcdefggggime5218emb8f95e',pane:'pmt',maxDataZoom:16,labelRules:[],paintRules:PM.paintRules});M2.addTo(map);const rr=PM.rerenderTiles.bind(PM),qf=PM.queryTileFeaturesDebug.bind(PM);PM.rerenderTiles=()=>{rr();try{M2.rerenderTiles()}catch(_){}};PM.queryTileFeaturesDebug=(...a)=>{const o=[];for(const f of[qf,M2.queryTileFeaturesDebug.bind(M2)])try{o.push(...f(...a))}catch(_){}return o}}
  let onT=0;map.on('layeradd layerremove',()=>{clearTimeout(onT);onT=setTimeout(()=>{const n=new Set();for(const nm in layers)if(map.hasLayer(layers[nm])&&AREAS[nm]&&AREAS[nm].file)n.add(SLUG(AREAS[nm].file));if(n.size===ON.size&&[...n].every(x=>ON.has(x)))return;ON.clear();n.forEach(x=>ON.add(x));try{PM.rerenderTiles()}catch(_){}},250)});
  const nameOf=slug=>Object.keys(AREAS).find(n=>AREAS[n].file&&SLUG(AREAS[n].file)===slug);
  const inRing=(pt,r)=>{let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const a=r[i],b=r[j];if(((a.lat>pt.lat)!==(b.lat>pt.lat))&&(pt.lng<(b.lng-a.lng)*(pt.lat-a.lat)/(b.lat-a.lat)+a.lng))c=!c}return c};
- map.on('click',async e=>{try{if(map.getZoom()<14)return;const q=PM.queryTileFeaturesDebug(e.latlng.lng,e.latlng.lat,4);const slugs=new Set();for(const [,arr] of q)for(const x of arr)if(x.layerName==='plots'&&x.feature.props.a)slugs.add(x.feature.props.a);
-  for(const slug of slugs){const nm=nameOf(slug);if(!nm)continue;const lg=layers[nm];if(lg&&map.hasLayer(lg))continue;
-   await ensure(nm);layerFor(nm).addTo(map);AUTO.add(nm);try{applyKind()}catch(_){}
-   let hit=null;layers[nm].eachLayer(l=>{if(hit||!l._p||l._p.L!=='plots'||!l.getLatLngs)return;let r=l.getLatLngs();while(Array.isArray(r[0]))r=r[0];if(inRing(e.latlng,r))hit=l});
-   if(hit){hit.fire('click',{latlng:e.latlng});break}}}catch(err){console.warn('pmt click',err)}});
+ async function plotAt(ll){const ring=l=>{let r=l.getLatLngs();while(Array.isArray(r[0]))r=r[0];return r};
+  if(typeof pltLayer!=='undefined'&&pltLayer&&map.hasLayer(pltLayer))for(const k in PLT)if(inRing(ll,ring(PLT[k])))return{l:PLT[k]};
+  if(!chip('plot'))return null;
+  const names=new Set();for(const [,arr] of PM.queryTileFeaturesDebug(ll.lng,ll.lat,12))for(const x of arr)if(x.layerName==='plots'&&x.feature.props.a&&!(window.HIDSL&&HIDSL.has(x.feature.props.a))){const n=nameOf(x.feature.props.a);if(n)names.add(n)}
+  for(const n in layers)if(map.hasLayer(layers[n])&&!names.has(n))names.add(n);
+  /* inside a plot wins; else the nearest plot edge within a few pixels, so a tap on a boundary or a finger's width off still works */
+  const P=map.latLngToLayerPoint(ll);let best=null,bd=L.Browser.mobile?12:5;
+  await Promise.all([...names].map(async n=>{try{await ensure(n)}catch(_){}}));
+  for(const n of names){const lg=layerFor(n);let hit=null;lg.eachLayer(l=>{if(hit||!l._p||l._p.L!=='plots'||!l.getLatLngs)return;if(!l.getBounds().pad(.6).contains(ll))return;const r=ring(l);if(inRing(ll,r)){hit=l;return}for(let i=0,j=r.length-1;i<r.length;j=i++){const d=L.LineUtil.pointToSegmentDistance(P,map.latLngToLayerPoint(r[j]),map.latLngToLayerPoint(r[i]));if(d<bd){bd=d;best={p:l._p,n}}}});if(hit)return{p:hit._p,n}}
+  if(!best)for(const n of names){const A=AREAS[n];if(!A||!A.np||!A.file)continue;/* drawn from a draft map: read that file once and look there */
+   const sl=SLUG(A.file);if(!PM.queryTileFeaturesDebug(ll.lng,ll.lat,1).some(([,arr])=>arr.some(x=>x.layerName==='plots'&&x.feature.props.a===sl)))continue;
+   if(!A.raw)A.raw=fetch(A.file).then(r=>r.json()).then(g=>{const hs=__HS(A.file);return (g.features||[]).filter((f,i)=>!hs.has(i)&&!(A.hp&&A.hp.has(i))&&f.geometry&&f.geometry.type==='Polygon'&&(!f.properties.layer||f.properties.layer==='plots'))}).catch(()=>{A.raw=null;return[]});
+   const f=(await A.raw||[]).find(f=>inRing(ll,f.geometry.coordinates[0].map(c=>({lng:c[0],lat:c[1]}))));if(f){const p=norm(f.properties);p.L='plots';p._g=f.geometry;const r=f.geometry.coordinates[0];p._c=L.latLngBounds(r.map(c=>[c[1],c[0]])).getCenter();return{p,n}}}
+  return best}
+ map.on('click',e=>{if(map.getZoom()>=16)mbHit(e)});
 }}catch(e){console.warn('pmtiles layer',e)}
 }
 </script>
