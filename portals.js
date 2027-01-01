@@ -31,8 +31,9 @@ const EX={'DLF Phase 1':[['Square Yards','Plot','400 sq yd','₹13.51 Cr','https
 'Sushant Lok I':[['Square Yards','Plot','222 sq yd','₹7.95 Cr','https://www.squareyards.com/resale-222-sq-yd-plot-in-sushant-lok-i/10898010','2026-12-31'],['Housing.com','3 BHK floor, C Block','1,930 sq ft','₹2.45 Cr','https://housing.com/in/buy/resale/page/21505487-3-bhk-independent-floor-in-sushant-lok-i-for-rs-24500000','2026-12-31']]};
 const LG={'Square Yards':['SY','#1c1c1c'],'Housing.com':['H','#5b21c9'],'99acres':['99','#1a56b0'],'MagicBricks':['M','#c8232c'],'PropTiger':['P','#0d5c8c']};
 const age=d=>Math.floor((Date.now()-Date.parse(d+'T00:00:00+05:30'))/864e5);
-const exact=name=>{const l=(EX[name]||EX[C.name(name)]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7);return l.length?'<div class="pwb"><h4>Listings for sale</h4><div class="pw px">'+l.map(x=>'<a href="'+esc(x[4])+'" target="_blank" rel="noopener noreferrer"><i class="lg" style="background:'+LG[x[0]][1]+'" aria-hidden="true">'+LG[x[0]][0]+'</i><span><b>'+esc(x[2])+'</b><small>'+esc(x[1])+'</small><small>'+esc(x[0])+', checked '+(age(x[5])?age(x[5])+(age(x[5])>1?' days':' day')+' ago':'today')+'</small></span><strong>'+esc(x[3])+'</strong><em>Continue</em></a>').join('')+'</div></div>':''};
-const block=(name,sec)=>exact(name)+'<div class="pwb"><details class="pwd"><summary>See homes for sale on 5 property sites</summary><div class="pw">'+rows(name,sec).map(r=>'<a href="'+esc(r[3])+'" target="_blank" rel="noopener noreferrer"><i class="lg" style="background:'+r[2]+'" aria-hidden="true">'+r[1]+'</i><span><b>View on '+r[0]+'</b><small>'+esc(C.name(r[4]))+'</small></span><em>Continue</em></a>').join('')+'</div></details></div>';
+const exact=name=>{const l=(EX[name]||EX[C.name(name)]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7);return l.length?'<div class="pwb"><h4>Listings for sale</h4><div class="pw px">'+l.map(x=>'<a href="'+esc(x[4])+'" target="_blank" rel="noopener noreferrer"><i class="lg" style="background:'+LG[x[0]][1]+'" aria-hidden="true">'+LG[x[0]][0]+'</i><span><b>'+esc(x[2])+'</b><small>'+esc(x[1])+'</small><small>'+esc(x[0])+', checked '+(age(x[5])?age(x[5])+(age(x[5])>1?' days':' day')+' ago':'today')+'</small></span><strong>'+esc(x[3])+'</strong><em>View home</em></a>').join('')+'</div></div>':''};
+/* 2 Jan 2027 user: no general 'see homes on 5 sites' button. Only links that open one exact home at its exact price */
+const block=name=>exact(name);
 /* asking rate of an area, in lakh per sq yd */
 const rate=a=>{if(!C)return'';const i=INFO[a]||INFO[C.name(a)],r=i?[i[3],i[4]]:RATE[a]||RATE[C.name(a)];return r?(r[0]===r[1]?'About ₹'+n2(r[0]):'₹'+n2(r[0])+' to '+n2(r[1])):''};
 const css=document.createElement('style');css.textContent=`
@@ -55,16 +56,17 @@ const mid=a=>{const b=C.box(a);return b?{lng:(b[0]+b[2])/2,lat:(b[1]+b[3])/2}:nu
 async function outline(){const g=++gen;if(layer){layer.remove();layer=null}if(!cur||C.sel()===cur)return;const a=cur,B=await C.shapes();if(g!==gen||!B[a])return;layer=L.geoJSON({type:'Feature',geometry:B[a],properties:{}},{interactive:false,style:()=>({color:'#2f7bff',weight:4,fill:true,fillColor:'#2f7bff',fillOpacity:.1})}).addTo(C.map)}
 /* e: the map click, if there was one */
 async function open(a,e,soc){if(!C)return;if(!soc)a=C.canon(a);cur=a;const B=await C.shapes();if(cur!==a)return;const p=(e&&e.latlng)||mid(a);const s=num(a)||(p?secAt(p,B):'')||num(soc&&soc.sec);
- el.innerHTML='<div class="lh">'+esc(C.name(a))+'</div><button type="button" class="lx" aria-label="Close">&times;</button>'+strip(a,soc)+block(a,s);el.querySelector('.lx').onclick=close;el.scrollTop=0;el.classList.add('on');document.body.classList.add('lst-on');outline();
+ const inner=strip(a,soc)+block(a);if(!inner)return close();
+ el.innerHTML='<div class="lh">'+esc(C.name(a))+'</div><button type="button" class="lx" aria-label="Close">&times;</button>'+inner;el.querySelector('.lx').onclick=close;el.scrollTop=0;el.classList.add('on');document.body.classList.add('lst-on');outline();
  /* zoomed out, a click means the colony, not one plot */
  if(e&&!soc&&C.map.getZoom()<17)C.map.closePopup()}
 function close(){cur=null;el.classList.remove('on');document.body.classList.remove('lst-on');if(C)outline()}
 /* open ground or a road inside a colony outline counts as a click on it */
 async function onMap(e){const B=await C.shapes();for(const a in COL)if(B[a]&&inG(e.latlng,B[a]))return open(a,e)}
-function put(box,before,name,sec){if(!box||box.querySelector('.pwb'))return;const d=document.createElement('div');d.innerHTML=block(name,num(sec));const x=before&&box.querySelector(before);x&&x.parentNode===box?box.insertBefore(d,x):box.appendChild(d)}
+function put(box,before,name,sec){if(!box||box.querySelector('.pwb'))return;const d=document.createElement('div');d.innerHTML=block(name,num(sec));if(!d.innerHTML)return;const x=before&&box.querySelector(before);x&&x.parentNode===box?box.insertBefore(d,x):box.appendChild(d)}
 /* 2 Jan 2027 user: the size buttons on a project card open the exact home at the exact price. home_ads.json: 'Project|Sector' -> [what, size, price, page, site, date checked]. An ad drops off after 7 days unless it is checked again */
 let HA={};fetch('home_ads.json?d='+new Date().toISOString().slice(0,10)).then(r=>r.ok?r.json():{}).then(d=>{HA=d}).catch(()=>{});
-const homes=(n,place)=>(HA[n+'|'+String(place||'').split(',')[0]]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7).slice(0,6);
+const homes=(n,place)=>(HA[n+'|'+String(place||'').split(',')[0]]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7).slice(0,8);
 window.Lst={homes,open,close,rate,inCard(name,sec){close();setTimeout(()=>put(document.querySelector('#soccard .bd'),'.fx,.wn,.bt',name,sec),0)},inSector(sec){close();put(document.getElementById('scard'),'h4',sec,sec)},
  area(sel,card){sel==='__all'||card?close():open(sel)},init(c){C=c;C.map.on('click',onMap)}};
 })();
