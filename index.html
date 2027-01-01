@@ -570,7 +570,7 @@ window.render=function(){const ms=[...document.querySelectorAll('.panel-body sel
   for(const nm of shown){const lg=layers[nm];if(showPlots&&!map.hasLayer(lg))lg.addTo(map);if(!showPlots&&map.hasLayer(lg))map.removeLayer(lg)}};
 
 /* PC ID 81: DLF street + house_no (A-29/20) keyed by plot_id */
-fetch('hide_plots.json').then(r=>r.ok?r.json():{}).then(h=>{window.__HP=h}).catch(()=>{}).then(()=>fetch('index.json?v=2718zzzzzyame5218emb7a251')).then(r=>r.json()).then(ix=>{
+fetch('hide_plots.json').then(r=>r.ok?r.json():{}).then(h=>{window.__HP=h}).catch(()=>{}).then(()=>fetch('index.json?v=2718zzzzzyame5218emb418fa')).then(r=>r.json()).then(ix=>{
   const HP=window.__HP||{};window.HIDSL=new Set(ix.filter(c=>c.hidden||c.pmhide).map(c=>c.slug));try{window.PMT&&PMT.rerenderTiles()}catch(_){}
   for(const c of ix){if(SKIP.has(c.slug)||c.extra||c.hidden)continue;const nm=CLEAN(c.name);if(AREAS[nm])continue;AREAS[nm]={pl:c.plots||0,feats:[],file:c.slug+'.json',bbox:c.bbox,empty:c.status==='empty',np:!!c.plots_hidden||c.status==='draft'||c.status==='gmda_draft',hp:new Set(HP[c.slug]||[])}}
   /* PC ID 72/73: extra layer files (roads, sites, apartments) for areas whose plots come from elsewhere */
@@ -606,7 +606,7 @@ try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=
   {dataLayer:'plots',minzoom:16,filter:(z,f)=>chip('plot')&&!window.SOLSL&&$('area').value!=='__all'&&!ON.has(f.props.a)&&!(window.HIDSL&&HIDSL.has(f.props.a)),symbolizer:poly('rgba(255,255,255,0)',1,'#ffffff',.8)},
   /* 30 Dec: an opened plotted project keeps its own plots visible */
   {dataLayer:'plots',minzoom:14,filter:(z,f)=>!!window.SOLSL&&SOLSL.has(f.props.a),symbolizer:poly('rgba(255,255,255,0)',1,'#ffffff',.9)}]});
- PM.addTo(map);window.PMT=PM;/*MB tiles*/{const M2=PS.leafletLayer({url:'mapbook.pmtiles?v=2718zzzzzyame5218emb7a251',pane:'pmt',maxDataZoom:16,labelRules:[],paintRules:PM.paintRules});M2.addTo(map);const rr=PM.rerenderTiles.bind(PM),qf=PM.queryTileFeaturesDebug.bind(PM);PM.rerenderTiles=()=>{rr();try{M2.rerenderTiles()}catch(_){}};PM.queryTileFeaturesDebug=(...a)=>{const o=[];for(const f of[qf,M2.queryTileFeaturesDebug.bind(M2)])try{o.push(...f(...a))}catch(_){}return o}}
+ PM.addTo(map);window.PMT=PM;/*MB tiles*/{const M2=PS.leafletLayer({url:'mapbook.pmtiles?v=2718zzzzzyame5218emb418fa',pane:'pmt',maxDataZoom:16,labelRules:[],paintRules:PM.paintRules});M2.addTo(map);const rr=PM.rerenderTiles.bind(PM),qf=PM.queryTileFeaturesDebug.bind(PM);PM.rerenderTiles=()=>{rr();try{M2.rerenderTiles()}catch(_){}};PM.queryTileFeaturesDebug=(...a)=>{const o=[];for(const f of[qf,M2.queryTileFeaturesDebug.bind(M2)])try{o.push(...f(...a))}catch(_){}return o}}
  let onT=0;map.on('layeradd layerremove',()=>{clearTimeout(onT);onT=setTimeout(()=>{const n=new Set();for(const nm in layers)if(map.hasLayer(layers[nm])&&AREAS[nm]&&AREAS[nm].file)n.add(SLUG(AREAS[nm].file));if(n.size===ON.size&&[...n].every(x=>ON.has(x)))return;ON.clear();n.forEach(x=>ON.add(x));try{PM.rerenderTiles()}catch(_){}},250)});
  const nameOf=slug=>Object.keys(AREAS).find(n=>AREAS[n].file&&SLUG(AREAS[n].file)===slug);
  const inRing=(pt,r)=>{let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const a=r[i],b=r[j];if(((a.lat>pt.lat)!==(b.lat>pt.lat))&&(pt.lng<(b.lng-a.lng)*(pt.lat-a.lat)/(b.lat-a.lat)+a.lng))c=!c}return c};
