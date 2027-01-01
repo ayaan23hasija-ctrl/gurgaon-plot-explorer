@@ -68,6 +68,6 @@ function put(box,before,name,sec){if(!box||box.querySelector('.pwb'))return;cons
 /* 2 Jan 2027 user: the size buttons on a project card open the exact home at the exact price. home_ads.json: 'Project|Sector' -> [what, size, price, page, site, date checked]. An ad drops off after 7 days unless it is checked again */
 let HA={};fetch('home_ads.json?d='+new Date().toISOString().slice(0,10)).then(r=>r.ok?r.json():{}).then(d=>{HA=d}).catch(()=>{});
 const homes=(n,place)=>(HA[n+'|'+String(place||'').split(',')[0]]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7).slice(0,8);
-window.Lst={rateNum,nameOf,homes,open,close,rate,inCard(name,sec){close();setTimeout(()=>put(document.querySelector('#soccard .bd'),'.fx,.wn,.bt',name,sec),0)},inSector(sec){close();put(document.getElementById('scard'),'h4',sec,sec)},
+window.Lst={ads:()=>EX,rateNum,nameOf,homes,open,close,rate,inCard(name,sec){close();setTimeout(()=>put(document.querySelector('#soccard .bd'),'.fx,.wn,.bt',name,sec),0)},inSector(sec){close();put(document.getElementById('scard'),'h4',sec,sec)},
  area(sel,card){sel==='__all'||card?close():open(sel)},init(c){C=c;C.map.on('click',onMap)}};
 })();
