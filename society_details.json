@@ -23779,5 +23779,34 @@
    ]
   ],
   "source": "Asking prices from NoBroker for three plots in Garhi Harsaru, seen 1 Jan 2027. The adverts do not say if the plot is inside Sector 89B."
+ },
+ "Hayatpur Road houses and shops, Sector 94": {
+  "place": "Sector 94, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹45 Lakh – 5.95 Cr",
+  "rate": "about ₹48,000 to 1.25 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "79 sq yd",
+    "₹45 Lakh",
+    1
+   ],
+   [
+    "Plot",
+    "100 sq yd",
+    "₹48 Lakh",
+    1
+   ],
+   [
+    "Plot",
+    "477 sq yd",
+    "₹5.95 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker for plots on Hayatpur Road and near Hayatpur Chowk, Sector 94, posted Mar to Jul 2026, seen 1 Jan 2027."
  }
 }
