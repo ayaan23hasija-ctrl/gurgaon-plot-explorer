@@ -25589,5 +25589,49 @@
    ]
   ],
   "source": "2 BHK size from Square Yards and 3 BHK size and price from Houssed, 2026."
+ },
+ "Raheja Aranya City, Sohna Sector 11": {
+  "place": "Sohna Sector 11, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Raheja Developers",
+  "dev": "rahe",
+  "price": "₹69.30 lakh – 3.71 Cr",
+  "rate": "₹42,000 to ₹99,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "140 sq yd",
+    "₹69.30 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "750 sq yd",
+    "₹3.71 Cr",
+    1
+   ]
+  ],
+  "source": "Prices from Square Yards (Aranya Phase 2), seen January 2027."
+ },
+ "Global Hill View, Sohna Sector 11": {
+  "place": "Sohna Sector 11, Gurugram",
+  "status": "Ready to move",
+  "developer": "Breez",
+  "dev": "breez",
+  "price": "₹37.88 – 40 lakh",
+  "rate": "about ₹6,840 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "554",
+    "₹37.88 lakh"
+   ],
+   [
+    "2 BHK",
+    "585",
+    "₹40 lakh"
+   ]
+  ],
+  "source": "Sizes and prices from Square Yards, seen January 2027."
  }
 }
