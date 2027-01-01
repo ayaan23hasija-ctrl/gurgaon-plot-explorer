@@ -25505,5 +25505,89 @@
    ]
   ],
   "source": "Sizes read from the approved zoning plan on HRERA."
+ },
+ "Gokulam, Sohna Sector 7": {
+  "place": "Sohna Sector 7, Gurugram",
+  "status": "Plots",
+  "developer": "NB Buildcon",
+  "dev": "nbbuild",
+  "price": "₹87.19 lakh – 1.26 Cr",
+  "rate": "₹70,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "125 sq yd",
+    "₹87.19 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹1.26 Cr",
+    1
+   ]
+  ],
+  "source": "Plot prices from Square Yards, seen January 2027."
+ },
+ "Precore City, Sohna Sector 7": {
+  "place": "Sohna Sector 7, Gurugram",
+  "status": "Plots",
+  "developer": "MV Buildcon",
+  "dev": "mvbuild",
+  "price": "₹1 Cr for 112 sq yd",
+  "rate": "₹89,300 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "112 sq yd",
+    "₹1.00 Cr",
+    1
+   ]
+  ],
+  "source": "One plot advert on Housing.com, August 2025."
+ },
+ "Precore Greens, Sohna Sector 7": {
+  "place": "Sohna Sector 7, Gurugram",
+  "status": "New launch",
+  "developer": "MV Buildcon",
+  "dev": "mvbuild",
+  "price": "On request",
+  "rate": "₹1.17 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "92 sq yd",
+    "On request",
+    1
+   ],
+   [
+    "Plot",
+    "148 sq yd",
+    "On request",
+    1
+   ]
+  ],
+  "source": "Sizes from Ghar.tv and average rate (₹13,000 per sq ft) from Aurum PropTech, 2026."
+ },
+ "ROF Antares, Sohna Sector 7": {
+  "place": "Sohna Sector 7, Gurugram",
+  "status": "New launch",
+  "developer": "ROF Group",
+  "dev": "rof",
+  "price": "₹36.43 lakh for 645 sq ft",
+  "rate": "",
+  "units": [
+   [
+    "2 BHK",
+    "537",
+    "On request"
+   ],
+   [
+    "3 BHK",
+    "645",
+    "₹36.43 lakh"
+   ]
+  ],
+  "source": "2 BHK size from Square Yards and 3 BHK size and price from Houssed, 2026."
  }
 }
