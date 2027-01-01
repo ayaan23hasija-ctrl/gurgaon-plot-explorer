@@ -25716,5 +25716,111 @@
    ]
   ],
   "source": "Sizes from the HRERA plot table. Starting price from Broker Saathi."
+ },
+ "Raheja Aranya City, Sohna Sector 14": {
+  "place": "Sohna Sector 14, Gurugram",
+  "status": "HRERA lapsed",
+  "developer": "Raheja Developers",
+  "dev": "rahe",
+  "price": "₹69.30 lakh – 3.71 Cr",
+  "rate": "₹42,000 to ₹99,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "140 sq yd",
+    "₹69.30 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "750 sq yd",
+    "₹3.71 Cr",
+    1
+   ]
+  ],
+  "source": "Prices from Square Yards (Aranya Phase 2), seen January 2027."
+ },
+ "Raheja Akshara, Sohna Sector 14": {
+  "place": "Sohna Sector 14, Gurugram",
+  "status": "Plots",
+  "developer": "Raheja Developers",
+  "dev": "rahe",
+  "price": "₹43.45 – 79.88 lakh",
+  "rate": "₹64,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "68 sq yd",
+    "₹43.45 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "125 sq yd",
+    "₹79.88 lakh",
+    1
+   ]
+  ],
+  "source": "Prices from Square Yards. Sizes on the approved plan run from 68 to 141 sq yd."
+ },
+ "Raheja Akshara 2, Sohna Sector 14": {
+  "place": "Sohna Sector 14, Gurugram",
+  "status": "Plots",
+  "developer": "Raheja Developers",
+  "dev": "rahe",
+  "price": "On request",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "69 sq yd",
+    "On request",
+    1
+   ],
+   [
+    "Plot",
+    "115 sq yd",
+    "On request",
+    1
+   ],
+   [
+    "Plot",
+    "125 sq yd",
+    "On request",
+    1
+   ]
+  ],
+  "source": "Sizes from the HRERA plot table."
+ },
+ "Raheja Krishna Housing Scheme, Sohna Sector 14": {
+  "place": "Sohna Sector 14, Gurugram",
+  "status": "Stalled",
+  "developer": "Raheja Developers",
+  "dev": "rahe",
+  "price": "",
+  "rate": "",
+  "units": [
+   [
+    "1 BHK",
+    "345",
+    "On request"
+   ],
+   [
+    "1 BHK",
+    "414",
+    "On request"
+   ],
+   [
+    "2 BHK",
+    "452",
+    "On request"
+   ],
+   [
+    "2 BHK",
+    "641",
+    "On request"
+   ]
+  ],
+  "source": "Carpet areas from the HRERA page."
  }
 }
