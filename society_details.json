@@ -24815,5 +24815,137 @@
    ]
   ],
   "source": "Asking price from one NoBroker advert, August 2026."
+ },
+ "Flora Avenue 33 by Breez": {
+  "place": "Sohna Sector 33, Gurugram",
+  "status": "Part ready",
+  "developer": "Breez",
+  "dev": "breez",
+  "price": "₹1.07 – 2.31 Cr",
+  "rate": "",
+  "units": [
+   [
+    "2 and 3 BHK floor",
+    "1,000 – 1,616",
+    "₹1.07 – 1.74 Cr"
+   ],
+   [
+    "Polo Reserve 3 BHK",
+    "1,386",
+    "₹1.97 Cr"
+   ],
+   [
+    "Polo Reserve 3 BHK",
+    "1,503",
+    "₹2.15 Cr"
+   ],
+   [
+    "Polo Reserve 3 BHK",
+    "1,611",
+    "₹2.31 Cr"
+   ]
+  ],
+  "source": "Ready floors from Square Yards, Polo Reserve from Invest Mango, 2026."
+ },
+ "Ashiana Anmol, Sohna": {
+  "place": "Sohna Sector 33, Gurugram",
+  "status": "Part ready",
+  "developer": "Ashiana Housing",
+  "dev": "ashi",
+  "price": "₹1.37 – 2.55 Cr",
+  "rate": "about ₹11,000 to 13,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,275",
+    "₹1.66 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,366",
+    "₹1.78 Cr"
+   ],
+   [
+    "3 BHK",
+    "1,960",
+    "₹2.55 Cr"
+   ],
+   [
+    "2 BHK, Phase 3",
+    "1,205",
+    "₹1.37 Cr"
+   ],
+   [
+    "3 BHK, Phase 3",
+    "1,884",
+    "₹2.15 Cr"
+   ]
+  ],
+  "source": "Group3 Realtors for the ready towers and Square Yards for Phase 3, 2026."
+ },
+ "Breez Global Heights, Sohna": {
+  "place": "Sohna Sector 33, Gurugram",
+  "status": "Ready to move",
+  "developer": "Breez",
+  "dev": "breez",
+  "price": "₹35.85 – 56.69 lakh",
+  "rate": "about ₹9,100 per sq ft carpet",
+  "units": [
+   [
+    "1 BHK",
+    "337 – 394",
+    "₹35.85 lakh"
+   ],
+   [
+    "2 BHK",
+    "561 – 623",
+    "₹56.69 lakh"
+   ]
+  ],
+  "source": "Sizes and asking prices from Square Yards, 2026."
+ },
+ "Godrej Nature Plus, Sohna": {
+  "place": "Sohna Sector 33, Gurugram",
+  "status": "Part ready",
+  "developer": "Godrej Properties",
+  "dev": "godrej",
+  "price": "₹1.52 – 2.18 Cr",
+  "rate": "about ₹11,000 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "1,385",
+    "₹1.52 Cr onwards"
+   ],
+   [
+    "3 BHK",
+    "1,979",
+    "₹2.18 Cr onwards"
+   ]
+  ],
+  "source": "Resale prices from Group3 Realtors, October 2026."
+ },
+ "Central Park Flower Valley, Sohna Sector 33": {
+  "place": "Sohna Sector 33, Gurugram",
+  "status": "Plots and floors",
+  "developer": "Central Park",
+  "dev": "cpark",
+  "price": "₹8.30 – 9.50 Cr",
+  "rate": "₹2.53 to 2.75 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "302 sq yd",
+    "₹8.30 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "375 sq yd",
+    "₹9.50 Cr",
+    1
+   ]
+  ],
+  "source": "Two plot adverts on Square Yards, 2026."
  }
 }
