@@ -41,6 +41,7 @@ async function fill(el){const v=el&&el.querySelector('.hv');if(!v||!keyed())retu
 const go=f=>'https://www.google.com/maps/dir/?api=1&destination='+f.lat.toFixed(6)+','+f.lng.toFixed(6);
 function card(d){const f=d.front,yd=d.sqm*1.19599;return '<div class="hc">'+(f?'<div class="hv" data-lat="'+f.lat+'" data-lng="'+f.lng+'" data-head="'+(f.head==null?'':f.head)+'"></div>':'')+'<div class="hb"><h3>'+esc(d.title)+'</h3><div class="hs">'+esc(d.sub)+'</div>'
  +(d.sqm||d.rate?'<div class="hk">'+(d.sqm?'<div><small>Plot size</small><b>'+n0(yd)+' sq yd</b><small>'+n0(d.sqm)+' sq m &middot; '+n0(d.sqm*10.7639)+' sq ft</small></div>':'')+(d.rate?'<div><small>Asked in this area</small><b>'+esc(d.rate)+'</b><small>lakh per sq yd</small></div>':'')+'</div>':'')
+ +(d.est||'')
  +(d.chips.length?'<div class="hp">'+d.chips.map(c=>'<span>'+esc(c)+'</span>').join('')+'</div>':'')
  +(f?'<div class="ha"><a class="go" href="'+svLink(f)+'" target="_blank" rel="noopener">See front view</a><a href="'+go(f)+'" target="_blank" rel="noopener">Directions</a></div>'+'<div class="hq">Opens on Google. Some lanes have no photo there yet.</div>':'')
  +(d.warn?'<div class="hw">'+esc(d.warn)+'</div>':'')

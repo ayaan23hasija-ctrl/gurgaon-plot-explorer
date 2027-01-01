@@ -36,6 +36,7 @@ const exact=name=>{const l=(EX[name]||EX[C.name(name)]||[]).filter(x=>age(x[5])>
 const block=name=>exact(name);
 /* asking rate of an area, in lakh per sq yd */
 const rate=a=>{if(!C)return'';const i=INFO[a]||INFO[C.name(a)],r=i?[i[3],i[4]]:RATE[a]||RATE[C.name(a)];return r?(r[0]===r[1]?'About ₹'+n2(r[0]):'₹'+n2(r[0])+' to '+n2(r[1])):''};
+const rateNum=a=>{if(!C)return null;const i=INFO[a]||INFO[C.name(a)],r=i?[i[3],i[4]]:RATE[a]||RATE[C.name(a)];return r?{lo:r[0],hi:r[1],ref:i?i[2]:0}:null},nameOf=a=>C?C.name(a):a;
 const css=document.createElement('style');css.textContent=`
 #lst{display:none;position:fixed;z-index:1150;right:16px;top:12px;width:370px;max-width:calc(100vw - 20px);max-height:calc(100vh - 24px);box-sizing:border-box;background:#fff;color:#18283b;border-radius:16px;box-shadow:0 14px 44px rgba(10,23,40,.38);overflow:auto;font-size:13px;padding:15px 16px 16px}
 #lst.on{display:block}body.lst-on #rcard{display:none!important}#lst .lh{font-size:18px;font-weight:700;padding-right:40px}#lst .lx{position:absolute;right:12px;top:12px;width:32px;height:32px;border:0;border-radius:50%;background:#eef2f8;font-size:19px;cursor:pointer}
@@ -67,6 +68,6 @@ function put(box,before,name,sec){if(!box||box.querySelector('.pwb'))return;cons
 /* 2 Jan 2027 user: the size buttons on a project card open the exact home at the exact price. home_ads.json: 'Project|Sector' -> [what, size, price, page, site, date checked]. An ad drops off after 7 days unless it is checked again */
 let HA={};fetch('home_ads.json?d='+new Date().toISOString().slice(0,10)).then(r=>r.ok?r.json():{}).then(d=>{HA=d}).catch(()=>{});
 const homes=(n,place)=>(HA[n+'|'+String(place||'').split(',')[0]]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7).slice(0,8);
-window.Lst={homes,open,close,rate,inCard(name,sec){close();setTimeout(()=>put(document.querySelector('#soccard .bd'),'.fx,.wn,.bt',name,sec),0)},inSector(sec){close();put(document.getElementById('scard'),'h4',sec,sec)},
+window.Lst={rateNum,nameOf,homes,open,close,rate,inCard(name,sec){close();setTimeout(()=>put(document.querySelector('#soccard .bd'),'.fx,.wn,.bt',name,sec),0)},inSector(sec){close();put(document.getElementById('scard'),'h4',sec,sec)},
  area(sel,card){sel==='__all'||card?close():open(sel)},init(c){C=c;C.map.on('click',onMap)}};
 })();
