@@ -23722,35 +23722,6 @@
   ],
   "source": "Asking prices from NoBroker: plot near DPG college (9 Sep 2026), house on NKV Residency Road (30 Jul 2026) and building in NKV Residency (3 Oct 2026), seen 1 Jan 2027."
  },
- "Bhangrola village, Sector 87 side": {
-  "place": "Sector 87, Gurugram",
-  "status": "Plots",
-  "developer": "Many owners",
-  "dev": "",
-  "price": "₹27 Lakh – 1.05 Cr",
-  "rate": "about ₹27,000 to 52,500 per sq yd",
-  "units": [
-   [
-    "Plot",
-    "100 sq yd",
-    "₹27 Lakh",
-    1
-   ],
-   [
-    "Plot",
-    "200 sq yd",
-    "₹65 Lakh",
-    1
-   ],
-   [
-    "Plot",
-    "200 sq yd",
-    "₹1.05 Cr",
-    1
-   ]
-  ],
-  "source": "Asking prices from Square Yards (two Bhangrola plots) and NoBroker (Bhangrola, IMT Manesar), seen 1 Jan 2027. The adverts do not give the exact spot."
- },
  "Garhi Harsaru colony, Sector 89B side": {
   "place": "Sector 89B, Gurugram",
   "status": "Plots",
@@ -24070,5 +24041,80 @@
    ]
   ],
   "source": "Asking price from RealEstateIndia, seen 1 Jan 2027."
+ },
+ "Kankrola south-west lanes, Sector M15": {
+  "place": "Sector M15, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹21 Lakh to 3.6 Cr",
+  "rate": "about ₹46,000 to 1.5 lakh per sq yd asking",
+  "units": [
+   [
+    "Plot",
+    "46 sq yd",
+    "₹21 Lakh",
+    1
+   ],
+   [
+    "Plot",
+    "240 sq yd",
+    "₹3.6 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker (Kankrola and Sector 87), seen 1 Jan 2027."
+ },
+ "Bhangrola village, Sector M12A": {
+  "place": "Sector M12A, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹27 Lakh – 1.05 Cr",
+  "rate": "about ₹27,000 to 52,500 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "100 sq yd",
+    "₹27 Lakh",
+    1
+   ],
+   [
+    "Plot",
+    "200 sq yd",
+    "₹65 Lakh",
+    1
+   ],
+   [
+    "Plot",
+    "200 sq yd",
+    "₹1.05 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from Square Yards (two Bhangrola plots) and NoBroker (Bhangrola, IMT Manesar), seen 1 Jan 2027. The adverts do not give the exact spot."
+ },
+ "Kankrola village, Sector 87 side": {
+  "place": "Sector 87, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹21 Lakh – 3.6 Cr",
+  "rate": "about ₹46,000 to 1.5 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "46 sq yd",
+    "₹21 Lakh",
+    1
+   ],
+   [
+    "Plot",
+    "240 sq yd",
+    "₹3.6 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker (Kankrola and Sector 87), seen 1 Jan 2027. The adverts do not give the exact spot."
  }
 }
