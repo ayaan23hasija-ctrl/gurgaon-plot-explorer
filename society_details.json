@@ -23652,5 +23652,28 @@
    ]
   ],
   "source": "Asking prices from Square Yards for New Palam Vihar, page updated 29 Dec 2026, seen 1 Jan 2027."
+ },
+ "Darbaripur village, Sector 75 side": {
+  "place": "Sector 75, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹1.30 – 2.60 Cr",
+  "rate": "about ₹65,700 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "about 198 sq yd",
+    "₹1.30 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "about 396 sq yd",
+    "₹2.60 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker for two plots in Darbaripur near Jaat Farm House, posted 3 Jan 2026, seen 1 Jan 2027."
  }
 }
