@@ -13762,9 +13762,19 @@
   "status": "New launch",
   "developer": "Max Estates",
   "dev": "maxe",
-  "price": "₹6.33 – 9.59 Cr",
+  "price": "₹2.50 – 9.59 Cr",
   "rate": "about ₹23,500 per sq ft",
   "units": [
+   [
+    "1.5 BHK, The Terraces",
+    "1,100",
+    "₹2.50 – 2.70 Cr"
+   ],
+   [
+    "2 BHK, The Terraces",
+    "1,500",
+    "Up to ₹3.60 Cr"
+   ],
    [
     "3 BHK",
     "2,693",
@@ -13781,7 +13791,7 @@
     "₹9.59 Cr"
    ]
   ],
-  "source": "Sizes and prices from Square Yards, late 2026."
+  "source": "3 and 4 BHK from Square Yards, late 2026. The Terraces from Symbiosis Infra and HomeBazaar, 2026."
  },
  "AVL 36": {
   "place": "Sector 36A, Gurugram",
