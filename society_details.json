@@ -23848,5 +23848,22 @@
    ]
   ],
   "source": "Asking price from Square Yards, seen 1 Jan 2027."
+ },
+ "Daultabad village, Sector 103": {
+  "place": "Sector 103, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹56 lakh for 100 sq yd",
+  "rate": "about ₹56,000 per sq yd asking",
+  "units": [
+   [
+    "Plot",
+    "100 sq yd",
+    "₹56 lakh",
+    1
+   ]
+  ],
+  "source": "Asking price from Housing.com, seen 1 Jan 2027."
  }
 }
