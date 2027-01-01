@@ -24527,5 +24527,47 @@
    ]
   ],
   "source": "Starting price from 100acress. Shop sizes, prices and rate from Square Yards, Oct 2026."
+ },
+ "Tata Intellion Park": {
+  "place": "Behrampur office area, Gurugram",
+  "status": "In use",
+  "developer": "Tata Realty",
+  "dev": "tata",
+  "price": "₹54.5 – 84 per sq ft a month",
+  "rate": "",
+  "units": [
+   [
+    "Office lease",
+    "230,378",
+    "₹54.5 per sq ft"
+   ],
+   [
+    "Office lease",
+    "278,249",
+    "₹84 per sq ft"
+   ]
+  ],
+  "source": "Monthly rents from lease papers reported by Business Standard, Jan 2026."
+ },
+ "International Tech Park Gurgaon": {
+  "place": "Behrampur office area, Gurugram",
+  "status": "In use",
+  "developer": "CapitaLand India",
+  "dev": "capitaland",
+  "price": "₹60 – 90 per sq ft a month",
+  "rate": "",
+  "units": [
+   [
+    "Office floor",
+    "15,942",
+    "₹60 per sq ft"
+   ],
+   [
+    "Office floor",
+    "49,991",
+    "₹90 per sq ft"
+   ]
+  ],
+  "source": "Monthly asking rents from Daftar and myHQ, 2026."
  }
 }
