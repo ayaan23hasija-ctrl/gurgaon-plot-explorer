@@ -128,13 +128,15 @@ const map=L.map('map',{minZoom:10,preferCanvas:true,renderer:rend,zoomControl:tr
 /* 27 Dec: after a zoom, move or new layer, draw every outline again (a partial redraw could leave the map empty until it was moved) */
 let fdT=0;function fullDraw(){clearTimeout(fdT);fdT=setTimeout(()=>{if(map._animatingZoom)return fullDraw();try{rend._redrawBounds=null;rend._update()}catch(e){}},160)}
 map.on('zoomend moveend resize layeradd layerremove',fullDraw);
-const satL=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers'});
-const mapL=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,className:'strm',attribution:'Map &copy; Esri, OpenStreetMap contributors'});
+let satL=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'Tiles &copy; Esri and imagery providers'});
+let mapL=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,className:'strm',attribution:'Map &copy; Esri, OpenStreetMap contributors'});
 const roadsRef=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,opacity:0.45,className:'roadsref',attribution:'Roads &copy; Esri'});
 /* 1 Jan 2027 user: like Zillow - a normal map first; zoom in for satellite, outlines and plots. The button fixes one kind of map */
-let BASEM='auto',OTHZ=14;const satOn=()=>{const z=map.getZoom(),a=document.getElementById('area'),p=a&&a.value&&a.value!=='__all';return BASEM==='sat'||BASEM==='auto'&&(z>=15||p&&z>=13)};
-function baseSet(){const s=satOn(),add=s?satL:mapL,rem=s?mapL:satL;if(!map.hasLayer(add)){add.addTo(map);add.bringToBack()}if(map.hasLayer(rem))map.removeLayer(rem);const rr=document.getElementById('roadsref'),ro=s&&(!rr||rr.checked);if(ro&&!map.hasLayer(roadsRef))roadsRef.addTo(map);if(!ro&&map.hasLayer(roadsRef))map.removeLayer(roadsRef);map.getContainer().classList.toggle('mapmode',!s);const b=document.getElementById('bsw');if(b)b.textContent=s?'Map':'Satellite'}
+let GM=null,BASEM='auto',OTHZ=14;const satOn=()=>{const z=map.getZoom(),a=document.getElementById('area'),p=a&&a.value&&a.value!=='__all';return BASEM==='sat'||BASEM==='auto'&&(z>=15||p&&z>=13)};
+function baseSet(){if(GM){const q=document.getElementById('roadsref'),n=!q||q.checked?GM.hyb:GM.sat;if(n!==satL){if(map.hasLayer(satL))map.removeLayer(satL);satL=n}}const s=satOn(),add=s?satL:mapL,rem=s?mapL:satL;if(!map.hasLayer(add)){add.addTo(map);add.bringToBack()}if(map.hasLayer(rem))map.removeLayer(rem);const rr=document.getElementById('roadsref'),ro=s&&!GM&&(!rr||rr.checked);if(ro&&!map.hasLayer(roadsRef))roadsRef.addTo(map);if(!ro&&map.hasLayer(roadsRef))map.removeLayer(roadsRef);map.getContainer().classList.toggle('mapmode',!s);const b=document.getElementById('bsw');if(b)b.textContent=s?'Map':'Satellite'}
 map.on('zoomend',baseSet);baseSet();window._baseSet=baseSet;
+/* Google Maps background (google-map.js); falls back to the usual map if Google refuses the key */
+{const e0=[mapL,satL],sw=(m,s)=>{[mapL,satL].forEach(l=>map.hasLayer(l)&&map.removeLayer(l));mapL=m;satL=s;baseSet()};window._gOn=(m,h,s)=>{GM={hyb:h,sat:s};sw(m,h)};window._gOff=()=>{if(GM){GM=null;sw(e0[0],e0[1])}}}
 {const C=L.control({position:innerWidth>700?'bottomright':'topleft'});C.onAdd=()=>{const b=L.DomUtil.create('button','bsw');b.type='button';b.id='bsw';b.textContent='Satellite';b.title='Switch between map and satellite';L.DomEvent.disableClickPropagation(b);b.onclick=()=>{BASEM=satOn()?'map':'sat';baseSet();farStyle()};return b};C.addTo(map)}
 const labels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19});
 
@@ -633,4 +635,5 @@ document.getElementById('ddpvil').onchange=e=>{if(e.target.checked&&!o2){o2=1;ld
 (function(){try{const SOC=L.layerGroup();const ld=()=>fetch('osm_societies.json').then(r=>r.json()).then(g=>{L.geoJSON(g,{style:()=>({color:'#2f6fe4',weight:1.6,opacity:.9,fill:true,fillOpacity:.04}),onEachFeature:(f,l)=>SocCard.attach(l.bindTooltip(f.properties.name+'<br><small>Society outline from OpenStreetMap</small>',{sticky:true}),f.properties.name)}).addTo(SOC)}).catch(()=>{});
 let o=0;document.getElementById('osmsoc').onchange=e=>{if(e.target.checked&&!o){o=1;ld()}e.target.checked?SOC.addTo(map):map.removeLayer(SOC)}}catch(e){console.warn('osm soc',e)}})();
 </script>
+<script src="google-map.js?v=1"></script>
 </body></html>
