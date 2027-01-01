@@ -33,6 +33,10 @@ window.SocCard = (() => {
 #soccard .fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(60px,1fr));margin:9px 0;padding:8px 0;border-top:1px solid #e8edf4;border-bottom:1px solid #e8edf4;text-align:center}
 #soccard .fx b{display:block;font-size:14px}#soccard .fx span{font-size:11px;color:#5b6b86}
 #soccard .nt{font-size:12px;color:#40516a}
+#soccard .gal{height:auto}#soccard .gal:after{display:none}#soccard .gs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#soccard .gs::-webkit-scrollbar{display:none}#soccard .gs figure{flex:0 0 100%;margin:0;position:relative;scroll-snap-align:start}#soccard .gs img{display:block;width:100%;height:200px;object-fit:cover}#soccard .gs figcaption{position:absolute;right:9px;bottom:9px;padding:2px 8px;border-radius:7px;background:rgba(9,18,32,.72);color:#fff;font-size:11.5px}
+#soccard .ga{position:absolute;z-index:2;top:82px;width:34px;height:34px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#18283b;font-size:22px;line-height:1;cursor:pointer}#soccard .gp{left:8px}#soccard .gn{right:8px}#soccard .gal .nm{position:static;padding:12px 15px 0;background:#fff;color:#18283b}#soccard .gal .nm span{color:#5b6b86}
+#soccard .uh{margin:11px 0 6px}#soccard .un a{display:block;padding:9px 4px 8px;border:1.5px solid #235ed8;border-radius:10px;background:#fff;text-align:center;text-decoration:none;color:inherit}#soccard .un a:hover{background:#eef4ff}#soccard .un a:focus-visible{outline:3px solid #9dbcff;outline-offset:2px}#soccard .un a em{display:block;margin-top:5px;font-style:normal;font-size:12px;font-weight:700;color:#235ed8}#soccard .un.flat div{border-color:transparent;background:#f4f6fa}#soccard .un.flat span{color:#40516a}#soccard .uc{margin-top:6px;font-size:11.5px;color:#5b6b86}
+#soccard .wn{margin:9px 0;padding:9px 11px;border-radius:10px;background:#fff7e3;color:#5f4300;font-size:12.5px}#soccard .wn b{display:block;margin-bottom:2px;color:#7a5200}#soccard .md{margin:10px 0 0;padding-top:9px;border-top:1px solid #e8edf4}#soccard .md summary{color:#235ed8;font-size:12.5px;font-weight:650}#soccard .md .un{margin:8px 0}#soccard .md .nt{margin:6px 0}
 #soccard .bt{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 8px}
 #soccard .bt a{flex:1 1 44%;box-sizing:border-box;text-align:center;padding:9px 8px;border-radius:9px;font-weight:650;text-decoration:none;border:1px solid #235ed8;color:#235ed8}
 #soccard .bt a:first-child{background:#235ed8;color:#fff}
@@ -73,17 +77,23 @@ body.soc-hover .leaflet-tooltip{display:none}
       s += `<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${k}/${i}" style="left:${(i * t - ox).toFixed(1)}px;top:${(k * t - oy).toFixed(1)}px;width:${(t + .6).toFixed(1)}px;height:${(t + .6).toFixed(1)}px">`;
     return `<div class="sat">${s}<svg viewBox="0 0 ${W} ${H}">${P.map(r => `<polygon points="${r.map(p => (p[0] * sc - ox).toFixed(1) + ',' + (p[1] * sc - oy).toFixed(1)).join(' ')}" fill="rgba(255,255,255,.08)" stroke="#fff" stroke-width="2"/>`).join('')}</svg></div>`;
   }
+  // the middle of the land's biggest outline; Google then opens its nearest street photo
+  const midRing = R => { const r = R.slice().sort((a, b) => b.length - a.length)[0]; let y = 0, x = 0; for (const p of r) { y += p[0]; x += p[1]; } return {lat: y / r.length, lng: x / r.length, head: null}; };
   function html(n, d) {
     n = d.title || n;
+    // buyer first: three sizes and the warnings in view, everything else one tap away
+    const nt = window.HC ? HC.split(d.note) : {risk: '', rest: d.note}, live = window.Lst && Lst.homes ? Lst.homes(n, d.place) : [], more = live.length ? d.units || [] : (d.units || []).slice(3), fv = window.HC && d.rings && d.rings.length ? midRing(d.rings) : null;
+    const pics = d.photos || [];
+    const unit = u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])}${u[3] ? '' : ' sq ft'}</small></div>`;
     const note = d.photoNote || (!d.photo && d.rings && d.rings.length ? 'Satellite photo' : '');
-    return `<div class="ph"${d.photo ? ` style="background-image:url('${h(d.photo)}')"` : ''}>${!d.photo && d.rings ? sat(d.rings) : ''}${note ? `<small>${h(note)}</small>` : ''}<button class="x" type="button" aria-label="Close">&times;</button><div class="nm"><b>${h(n)}</b><span>${h(d.place)}</span></div></div>
+    return `<div class="ph${pics.length ? ' gal' : ''}"${!pics.length && d.photo ? ` style="background-image:url('${h(d.photo)}')"` : ''}>${pics.length ? `<div class="gs" tabindex="0" aria-label="Photos">${pics.map((p, i) => `<figure><img src="${h(p[0])}" alt="${h(p[1])}"${i ? ' loading="lazy"' : ''}><figcaption>${h(p[1])} &middot; ${i + 1} of ${pics.length}</figcaption></figure>`).join('')}</div><button type="button" class="ga gp" aria-label="Previous photo">&lsaquo;</button><button type="button" class="ga gn" aria-label="Next photo">&rsaquo;</button>` : !d.photo && d.rings ? sat(d.rings) : ''}${note ? `<small>${h(note)}</small>` : ''}<button class="x" type="button" aria-label="Close">&times;</button><div class="nm"><b>${h(n)}</b><span>${h(d.place)}</span></div></div>
 <div class="bd">${d.back ? `<button type="button" class="bk2">&larr; ${h(d.back)}</button>` : ''}<div class="pr"><b${d.price ? (d.price.length > 18 ? ' class="lg"' : '') : ' class="np"'}>${d.price ? d.price.split(/, (?=[a-z])/).map(x => d.price.length > 18 ? `<span>${h(x[0].toUpperCase() + x.slice(1))}</span>` : h(x)).join('') : 'Price not published'}</b>${d.status && d.status.length <= 20 ? `<i>${h(d.status)}</i>` : ''}</div>${d.status && d.status.length > 20 ? `<div class="pr" style="margin-top:4px"><i class="fw" style="text-align:left">${h(d.status)}</i></div>` : ''}${d.rate ? `<div class="rt">${h(d.rate)}</div>` : ''}
 ${!d.developer ? '<div class="dv" style="display:none">' : d.dev && api.devInfo ? '<button type="button" class="dv">' : '<div class="dv">'}${d.developerLogo ? `<img src="${h(d.developerLogo)}" alt="${h(d.developer)} logo">` : ''}<div><span>Developer</span><b>${h(d.developer)}</b></div>${d.developer && d.dev && api.devInfo ? '<em>All projects &rsaquo;</em></button>' : '</div>'}
-${(d.units || []).length ? '<div class="un">' : '<div>'}${(d.units || []).map(u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])}${u[3] ? '' : ' sq ft'}</small></div>`).join('')}</div>
+${live.length ? `<h5 class="uh">Homes for sale now</h5><div class="un">${live.map(x => `<a href="${h(x[3])}" target="_blank" rel="noopener noreferrer" aria-label="Open this ${h(x[0])} at ${h(x[2])} on ${h(x[4])}"><span>${h(x[0])}</span><b>${h(x[2])}</b><small>${h(x[1])}</small><em>View home</em></a>`).join('')}</div><div class="uc">Each opens that home's ad on ${h([...new Set(live.map(x => x[4]))].join(' or '))}.</div>` : (d.units || []).length ? `<h5 class="uh">Guide prices</h5><div class="un flat">${(d.units || []).slice(0, 3).map(unit).join('')}</div>` : ''}
 ${d.facts && d.facts.length ? `<div class="fx">${d.facts.map(f => `<div><b>${h(f[0])}</b><span>${h(f[1])}</span></div>`).join('')}</div>` : ''}
-${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
-<div class="bt">${d.brochure ? `<a href="${h(d.brochure)}" target="_blank" rel="noopener">View brochure</a>` : ''}${(d.links || []).map(l => `<a href="${h(l[1])}" target="_blank" rel="noopener">${h(l[0])}</a>`).join('')}</div>
-<div class="sf">${h(d.source)}</div></div>`;
+${nt.risk ? `<div class="wn"><b>Check before you buy</b>${h(nt.risk)}</div>` : ''}
+<div class="bt">${fv ? `<a href="${h(HC.svLink(fv))}" target="_blank" rel="noopener">See street view</a>` : ''}${d.brochure ? `<a href="${h(d.brochure)}" target="_blank" rel="noopener">View brochure</a>` : ''}${(d.links || []).map(l => `<a href="${h(l[1])}" target="_blank" rel="noopener">${h(l[0])}</a>`).join('')}</div>
+${nt.rest || d.source || more.length ? `<details class="md"><summary>More details</summary>${more.length ? `<h5 class="uh">${live.length ? 'Guide prices, not single homes' : 'More guide prices'}</h5><div class="un flat">${more.map(unit).join('')}</div>` : ''}${nt.rest ? `<div class="nt">${h(nt.rest)}</div>` : ''}<div class="sf">${h(d.source)}</div></details>` : ''}</div>`;
   }
   function place(x, y) {
     const w = el.offsetWidth, t = el.offsetHeight;
@@ -93,7 +103,7 @@ ${d.note ? `<div class="nt">${h(d.note)}</div>` : ''}
   }
   function show(n, x, y) {
     clearTimeout(timer);
-    if (cur !== n) { cur = n; const d = get(n); el.innerHTML = html(n, d); el.setAttribute('aria-label', d.title || n); const b2 = el.querySelector('.bk2'); if (b2) b2.onclick = close; el.querySelector('.x').onclick = close; const dv = el.querySelector('button.dv'); if (dv) dv.onclick = () => openDev(get(n).dev, n); el.scrollTop = 0; }
+    if (cur !== n) { cur = n; const d = get(n); el.innerHTML = html(n, d); el.setAttribute('aria-label', d.title || n); const b2 = el.querySelector('.bk2'); if (b2) b2.onclick = close; el.querySelector('.x').onclick = close; const gs = el.querySelector('.gs'); if (gs) { const go = k => gs.scrollBy({left: k * gs.clientWidth, behavior: 'smooth'}); el.querySelector('.gp').onclick = () => go(-1); el.querySelector('.gn').onclick = () => go(1); } const dv = el.querySelector('button.dv'); if (dv) dv.onclick = () => openDev(get(n).dev, n); el.scrollTop = 0; }
     if (!el.classList.contains('on')) place(x, y);
     el.classList.add('on');
   }

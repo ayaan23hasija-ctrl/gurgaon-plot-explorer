@@ -6,7 +6,7 @@ window.GOOGLE_MAPS_KEY='';
 const test=['localhost','127.0.0.1'].includes(location.hostname)&&/[?&]gtest/.test(location.search);
 const key=window.GOOGLE_MAPS_KEY;if(!key&&!test)return;
 const add=src=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.async=true;s.onload=ok;s.onerror=no;document.head.appendChild(s)});
-window.gm_authFailure=()=>{if(window._gOff)window._gOff()};
+window.gm_authFailure=()=>{window.GON=0;if(window._gOff)window._gOff()};
 const ready=new Promise(ok=>{window._gReady=ok});
 Promise.all([add('https://maps.googleapis.com/maps/api/js?v=weekly&loading=async&callback=_gReady&region=IN&language=en'+(key?'&key='+encodeURIComponent(key):'')),add('https://unpkg.com/leaflet.gridlayer.googlemutant@0.15.0/dist/Leaflet.GoogleMutant.js'),ready])
 .then(()=>new Promise(ok=>{const w=()=>window._gOn?ok():setTimeout(w,50);w()}))
@@ -16,5 +16,5 @@ const OFF=[[28.473,77.0975,4.7,1.6],[28.4355,77.061,5.3,-2.6],[28.472,77.045,4.2
 const nudge=l=>{const m=l._map,c=l._container;if(!m||!c)return;const p=m.getCenter(),z=m.getZoom(),mpp=156543.034*Math.cos(p.lat*Math.PI/180)/2**z;let w=0,x=0,y=0;for(const o of OFF){const k=1/(((p.lat-o[0])*111)**2+((p.lng-o[1])*98)**2+.05)**2;w+=k;x+=k*o[2];y+=k*o[3]}c.style.transform=z<15?'':`translate(${(-x/w/mpp).toFixed(1)}px,${(-y/w/mpp).toFixed(1)}px)`};
 const mk=(type,styles)=>{const l=L.gridLayer.googleMutant({type,maxZoom:20,...(styles?{styles}:{})}),f=()=>nudge(l);l.on('add',()=>{f();l._map.on('zoomend moveend',f);l._nm=l._map}).on('remove',()=>l._nm&&l._nm.off('zoomend moveend',f));return l};
 /* on satellite, shop pins are off so they don't cover the plots */
-window._gOn(mk('roadmap'),mk('hybrid',[{featureType:'poi',stylers:[{visibility:'off'}]},{featureType:'transit',stylers:[{visibility:'off'}]}]),mk('satellite'))}).catch(()=>{});
+window.GON=1;window._gOn(mk('roadmap'),mk('hybrid',[{featureType:'poi',stylers:[{visibility:'off'}]},{featureType:'transit',stylers:[{visibility:'off'}]}]),mk('satellite'))}).catch(()=>{});
 })();

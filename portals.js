@@ -32,7 +32,9 @@ const EX={'DLF Phase 1':[['Square Yards','Plot','400 sq yd','₹13.51 Cr','https
 const LG={'Square Yards':['SY','#1c1c1c'],'Housing.com':['H','#5b21c9'],'99acres':['99','#1a56b0'],'MagicBricks':['M','#c8232c'],'PropTiger':['P','#0d5c8c']};
 const age=d=>Math.floor((Date.now()-Date.parse(d+'T00:00:00+05:30'))/864e5);
 const exact=name=>{const l=(EX[name]||EX[C.name(name)]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7);return l.length?'<div class="pwb"><h4>Listings for sale</h4><div class="pw px">'+l.map(x=>'<a href="'+esc(x[4])+'" target="_blank" rel="noopener noreferrer"><i class="lg" style="background:'+LG[x[0]][1]+'" aria-hidden="true">'+LG[x[0]][0]+'</i><span><b>'+esc(x[2])+'</b><small>'+esc(x[1])+'</small><small>'+esc(x[0])+', checked '+(age(x[5])?age(x[5])+(age(x[5])>1?' days':' day')+' ago':'today')+'</small></span><strong>'+esc(x[3])+'</strong><em>Continue</em></a>').join('')+'</div></div>':''};
-const block=(name,sec)=>exact(name)+'<div class="pwb"><h4>See all properties for sale</h4><div class="pw">'+rows(name,sec).map(r=>'<a href="'+esc(r[3])+'" target="_blank" rel="noopener noreferrer"><i class="lg" style="background:'+r[2]+'" aria-hidden="true">'+r[1]+'</i><span><b>View on '+r[0]+'</b><small>'+esc(C.name(r[4]))+'</small></span><em>Continue</em></a>').join('')+'</div></div>';
+const block=(name,sec)=>exact(name)+'<div class="pwb"><details class="pwd"><summary>See homes for sale on 5 property sites</summary><div class="pw">'+rows(name,sec).map(r=>'<a href="'+esc(r[3])+'" target="_blank" rel="noopener noreferrer"><i class="lg" style="background:'+r[2]+'" aria-hidden="true">'+r[1]+'</i><span><b>View on '+r[0]+'</b><small>'+esc(C.name(r[4]))+'</small></span><em>Continue</em></a>').join('')+'</div></details></div>';
+/* asking rate of an area, in lakh per sq yd */
+const rate=a=>{if(!C)return'';const i=INFO[a]||INFO[C.name(a)],r=i?[i[3],i[4]]:RATE[a]||RATE[C.name(a)];return r?(r[0]===r[1]?'About ₹'+n2(r[0]):'₹'+n2(r[0])+' to '+n2(r[1])):''};
 const css=document.createElement('style');css.textContent=`
 #lst{display:none;position:fixed;z-index:1150;right:16px;top:12px;width:370px;max-width:calc(100vw - 20px);max-height:calc(100vh - 24px);box-sizing:border-box;background:#fff;color:#18283b;border-radius:16px;box-shadow:0 14px 44px rgba(10,23,40,.38);overflow:auto;font-size:13px;padding:15px 16px 16px}
 #lst.on{display:block}body.lst-on #rcard{display:none!important}#lst .lh{font-size:18px;font-weight:700;padding-right:40px}#lst .lx{position:absolute;right:12px;top:12px;width:32px;height:32px;border:0;border-radius:50%;background:#eef2f8;font-size:19px;cursor:pointer}
@@ -40,6 +42,7 @@ const css=document.createElement('style');css.textContent=`
 .pwb h4{margin:12px 0 8px;font-size:13px;color:#46546b}.pw{border:1px solid #d9e0ea;border-radius:12px;overflow:hidden;background:#fff}
 .pw a{display:flex;align-items:center;gap:9px;padding:11px 10px;color:#18283b;text-decoration:none;border-top:1px solid #d9e0ea}.pw a:first-child{border-top:0}.pw a:hover{background:#f5f7fb}.pw a:focus-visible{outline:3px solid #9dbcff;outline-offset:-3px}
 .pw .lg{flex:none;width:32px;height:32px;border-radius:8px;display:grid;place-items:center;color:#fff;font:800 13px/1 system-ui,-apple-system,sans-serif}.pw span{flex:1;min-width:0}.pw b{display:block;white-space:nowrap;font-size:13px;font-weight:600;color:#18283b}.pw small{display:block;color:#5b6b86;font-size:11.5px}.pw strong{flex:none;color:#17734a;font-size:14.5px}.pw em{flex:none;font-style:normal;font-weight:650;font-size:12.5px;color:#235ed8;border:1px solid #a9bfe8;border-radius:18px;padding:6px 11px}
+.pwd{border:0!important;margin:12px 0 0!important;padding:0!important}.pwd summary{list-style:none;text-align:center;padding:10px;border:1px solid #235ed8;border-radius:10px;color:#235ed8;font-weight:650;font-size:13px;cursor:pointer}.pwd summary::-webkit-details-marker{display:none}.pwd[open] summary{margin-bottom:9px}
 .pwb{margin-bottom:12px}#lst .pwb{margin-bottom:0}
 @media(max-width:700px){#lst{left:0;right:0;top:auto;bottom:0;width:100%;max-width:none;max-height:58%;border-radius:16px 16px 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}body.lst-on .panel{display:none}}`;
 document.head.appendChild(css);
@@ -59,6 +62,9 @@ function close(){cur=null;el.classList.remove('on');document.body.classList.remo
 /* open ground or a road inside a colony outline counts as a click on it */
 async function onMap(e){const B=await C.shapes();for(const a in COL)if(B[a]&&inG(e.latlng,B[a]))return open(a,e)}
 function put(box,before,name,sec){if(!box||box.querySelector('.pwb'))return;const d=document.createElement('div');d.innerHTML=block(name,num(sec));const x=before&&box.querySelector(before);x&&x.parentNode===box?box.insertBefore(d,x):box.appendChild(d)}
-window.Lst={open,close,inCard(name,sec){close();setTimeout(()=>put(document.querySelector('#soccard .bd'),'.fx,.nt',name,sec),0)},inSector(sec){close();put(document.getElementById('scard'),'h4',sec,sec)},
+/* 2 Jan 2027 user: the size buttons on a project card open the exact home at the exact price. home_ads.json: 'Project|Sector' -> [what, size, price, page, site, date checked]. An ad drops off after 7 days unless it is checked again */
+let HA={};fetch('home_ads.json?d='+new Date().toISOString().slice(0,10)).then(r=>r.ok?r.json():{}).then(d=>{HA=d}).catch(()=>{});
+const homes=(n,place)=>(HA[n+'|'+String(place||'').split(',')[0]]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7).slice(0,6);
+window.Lst={homes,open,close,rate,inCard(name,sec){close();setTimeout(()=>put(document.querySelector('#soccard .bd'),'.fx,.wn,.bt',name,sec),0)},inSector(sec){close();put(document.getElementById('scard'),'h4',sec,sec)},
  area(sel,card){sel==='__all'||card?close():open(sel)},init(c){C=c;C.map.on('click',onMap)}};
 })();
