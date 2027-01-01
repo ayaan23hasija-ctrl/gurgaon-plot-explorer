@@ -14968,17 +14968,29 @@
   "status": "Plots",
   "developer": "HSVP",
   "dev": "hsvp",
-  "price": "₹3.53 – 3.85 Cr",
-  "rate": "about ₹1.77 to 1.98 lakh per sq yd",
+  "price": "₹3.12 – 4.25 Cr",
+  "rate": "about ₹1.61 to 1.98 lakh per sq yd",
   "units": [
+   [
+    "Plot",
+    "194 sq yd",
+    "₹3.12 Cr",
+    1
+   ],
    [
     "Plot",
     "199 sq yd",
     "₹3.53 – 3.85 Cr",
     1
+   ],
+   [
+    "Plot",
+    "264 sq yd",
+    "₹4.25 Cr",
+    1
    ]
   ],
-  "source": "HSVP auction starting prices, March 2026, from My Property Point."
+  "source": "HSVP auction starting prices, March 2026, from HSVP and My Property Point."
  },
  "Ardee Palm Grove Heights": {
   "place": "Sector 52, Gurugram",
@@ -24786,5 +24798,22 @@
    ]
   ],
   "source": "Sizes and prices from Square Yards, 2026. Some portals ask ₹37 lakh and more."
+ },
+ "Indira Colony, Sector 52": {
+  "place": "Sector 52, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹2.50 Cr for 103 sq yd",
+  "rate": "about ₹2.43 lakh per sq yd asking",
+  "units": [
+   [
+    "Plot",
+    "103 sq yd",
+    "₹2.50 Cr",
+    1
+   ]
+  ],
+  "source": "Asking price from one NoBroker advert, August 2026."
  }
 }
