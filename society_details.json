@@ -25482,5 +25482,28 @@
    ]
   ],
   "source": "Floor prices from Square Yards, 2026."
+ },
+ "Central Park Flower Valley, Block K": {
+  "place": "Sohna Sector 30, Gurugram",
+  "status": "Plots",
+  "developer": "Central Park",
+  "dev": "cpark",
+  "price": "On request",
+  "rate": "",
+  "units": [
+   [
+    "Plot",
+    "about 60 sq yd",
+    "On request",
+    1
+   ],
+   [
+    "Plot",
+    "about 165 sq yd",
+    "On request",
+    1
+   ]
+  ],
+  "source": "Sizes read from the approved zoning plan on HRERA."
  }
 }
