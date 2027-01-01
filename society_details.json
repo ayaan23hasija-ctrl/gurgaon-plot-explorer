@@ -24506,5 +24506,26 @@
    ]
   ],
   "source": "Sizes and asking prices from Square Yards, 2026."
+ },
+ "AIPL Joy District": {
+  "place": "Sector 88, Gurugram",
+  "status": "Under construction",
+  "developer": "AIPL",
+  "dev": "aipl",
+  "price": "From ₹83 lakh",
+  "rate": "about ₹24,500 per sq ft",
+  "units": [
+   [
+    "Shop",
+    "600",
+    "₹1.47 Cr"
+   ],
+   [
+    "Shop",
+    "1,200",
+    "₹2.94 Cr"
+   ]
+  ],
+  "source": "Starting price from 100acress. Shop sizes, prices and rate from Square Yards, Oct 2026."
  }
 }
