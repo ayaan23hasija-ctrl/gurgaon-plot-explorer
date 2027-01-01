@@ -24247,5 +24247,26 @@
    ]
   ],
   "source": "From one resale listing on NoBroker, seen 1 Jan 2027."
+ },
+ "TLC The First Acre (Supertech The Valley)": {
+  "place": "Sector 78, Gurugram",
+  "status": "Under construction",
+  "developer": "The Land Company",
+  "dev": "super",
+  "price": "₹67.5 – 93 lakh",
+  "rate": "about ₹12,250 per sq ft",
+  "units": [
+   [
+    "2 BHK",
+    "551 – 639",
+    "₹67.5 – 78.3 lakh"
+   ],
+   [
+    "3 BHK",
+    "740 – 745",
+    "₹92.5 – 93.1 lakh"
+   ]
+  ],
+  "source": "Sizes and prices from Superarea, seen 1 Jan 2027, before extra charges."
  }
 }
