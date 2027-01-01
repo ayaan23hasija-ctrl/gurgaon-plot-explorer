@@ -1,6 +1,6 @@
 """2 Jan 2027: floors and build year for every plot, for the estimated price on the house card.
 Reads building_age (Google Open Buildings 2.5D 2016-2023 heights, DLR settlement years) and the Dec 2011 / Sep 2017 photo checks stored on the plots.
-Writes house_est/<i>_<j>.json (0.02 degree squares): [lat5, lng5, floors, year, kind]
+Writes house_est/<i>_<j>.json (0.02 degree squares): [lat5, lng5, floors, year, kind, road width in front m (0 = not known), direction the plot faces in degrees (0 = not known, 360 = north)]
 kind: 1 measured here, 2 taken from neighbouring houses, 3 no house seen in 2023, 4 no house in the Sep 2017 photo and nothing newer to go by, 5 tall house that replaced or joined an older one"""
 import json,glob,os,math,collections,shutil
 import numpy as np
@@ -74,8 +74,11 @@ for n in range(len(K)):
     if len(near)<3:out[n]=None;na+=1;continue
     f=int(np.median([out[q][0] for q in near]));y=o[1] if o and o[1] else int(np.median([out[q][1] for q in near]))
     out[n]=(f,y,2)
+import sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import plot_position
+POS,REF=plot_position.table();print('usual road width by area',REF)
 shutil.rmtree('house_est',ignore_errors=True);os.makedirs('house_est');B=collections.defaultdict(list)
 for k,o in zip(K,out):
-    if o:B[(math.floor(k[0]/.02+1e-9),math.floor(k[1]/.02+1e-9))].append([round(k[0]*1e5),round(k[1]*1e5),*o])
+    if o:B[(math.floor(k[0]/.02+1e-9),math.floor(k[1]/.02+1e-9))].append([round(k[0]*1e5),round(k[1]*1e5),*o,*POS.get(k,(0,0))])
 for (i,j),v in B.items():json.dump(sorted(v),open(f'house_est/{i}_{j}.json','w'),separators=(',',':'))
 print(len(K),'plots; not known',na,collections.Counter(o[2] if o else None for o in out),collections.Counter(o[0] for o in out if o and o[2]!=3));print(len(B),'files',sum(os.path.getsize(f) for f in glob.glob('house_est/*'))//1024,'KB, largest',max(os.path.getsize(f) for f in glob.glob('house_est/*'))//1024)
