@@ -23455,5 +23455,115 @@
    ]
   ],
   "source": "Asking prices from NoBroker, no date or size shown, seen 1 Jan 2027."
+ },
+ "Kherki Daula village": {
+  "place": "Kherki Daula and Sihi, Gurugram",
+  "status": "Plots",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹2.60 – 3.12 Cr",
+  "rate": "₹61,000 to 65,000 per sq yd",
+  "units": [
+   [
+    "Plot",
+    "400 sq yd",
+    "₹2.60 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "about 514 sq yd",
+    "₹3.12 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from NoBroker adverts for Kherki Daula, posted Dec 2025 to Jan 2026, seen 1 Jan 2027."
+ },
+ "Kherki Daula warehouses": {
+  "place": "Kherki Daula and Sihi, Gurugram",
+  "status": "Industrial",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹1.00 – 7.00 Lakh a month",
+  "rate": "about ₹20 to 25 per sq ft a month",
+  "units": [
+   [
+    "Warehouse rent",
+    "4,500 sq ft",
+    "₹1.00 Lakh a month",
+    1
+   ],
+   [
+    "Warehouse rent",
+    "11,000 sq ft",
+    "₹2.40 Lakh a month",
+    1
+   ],
+   [
+    "Warehouse rent",
+    "35,000 sq ft",
+    "₹7.00 Lakh a month",
+    1
+   ]
+  ],
+  "source": "Rent adverts on RealEstateIndia, posted Aug to Nov 2026, seen 1 Jan 2027. They name Kherki Daula, not an exact site."
+ },
+ "Warehouses south of Sihi Road": {
+  "place": "Kherki Daula and Sihi, Gurugram",
+  "status": "Industrial",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹1.00 – 7.00 Lakh a month",
+  "rate": "about ₹20 to 25 per sq ft a month",
+  "units": [
+   [
+    "Warehouse rent",
+    "4,500 sq ft",
+    "₹1.00 Lakh a month",
+    1
+   ],
+   [
+    "Warehouse rent",
+    "11,000 sq ft",
+    "₹2.40 Lakh a month",
+    1
+   ],
+   [
+    "Warehouse rent",
+    "35,000 sq ft",
+    "₹7.00 Lakh a month",
+    1
+   ]
+  ],
+  "source": "Rent adverts on RealEstateIndia, posted Aug to Nov 2026, seen 1 Jan 2027. They name Kherki Daula, not an exact site."
+ },
+ "Large warehouses, Sihi": {
+  "place": "Kherki Daula and Sihi, Gurugram",
+  "status": "Industrial",
+  "developer": "Many owners",
+  "dev": "",
+  "price": "₹1.00 – 7.00 Lakh a month",
+  "rate": "about ₹20 to 25 per sq ft a month",
+  "units": [
+   [
+    "Warehouse rent",
+    "4,500 sq ft",
+    "₹1.00 Lakh a month",
+    1
+   ],
+   [
+    "Warehouse rent",
+    "11,000 sq ft",
+    "₹2.40 Lakh a month",
+    1
+   ],
+   [
+    "Warehouse rent",
+    "35,000 sq ft",
+    "₹7.00 Lakh a month",
+    1
+   ]
+  ],
+  "source": "Rent adverts on RealEstateIndia, posted Aug to Nov 2026, seen 1 Jan 2027. They name Kherki Daula, not an exact site."
  }
 }
