@@ -24268,5 +24268,243 @@
    ]
   ],
   "source": "Sizes and prices from Superarea, seen 1 Jan 2027, before extra charges."
+ },
+ "JMS Mega City, Sohna": {
+  "place": "Sohna Sector 5, Gurugram",
+  "status": "Plots being sold",
+  "developer": "JMS Group",
+  "dev": "jms",
+  "price": "₹1.21 – 1.87 Cr",
+  "rate": "₹1.10 to 1.27 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "110 sq yd",
+    "₹1.21 – 1.40 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "124 sq yd",
+    "₹1.36 – 1.57 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "142 sq yd",
+    "₹1.56 – 1.80 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "147 sq yd",
+    "₹1.62 – 1.87 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on Gajwise, Sep to Nov 2026."
+ },
+ "JMS Elegante": {
+  "place": "Sohna Sector 5, Gurugram",
+  "status": "New launch",
+  "developer": "JMS Group",
+  "dev": "jms",
+  "price": "₹45 lakh – 1.05 Cr",
+  "rate": "",
+  "units": [
+   [
+    "Shop or studio",
+    "size not confirmed",
+    "₹45 lakh onwards",
+    1
+   ],
+   [
+    "Larger unit",
+    "990 – 1,280 sq ft",
+    "₹81 lakh – 1.05 Cr",
+    1
+   ]
+  ],
+  "source": "Asking prices from RealEstateIndia and RealOne Assets, 2026. Sizes differ between portals."
+ },
+ "Corona Greens, Sohna": {
+  "place": "Sohna Sector 5, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "Rambha Construction",
+  "dev": "rambha",
+  "price": "₹83 lakh – 1.84 Cr",
+  "rate": "₹95,000 to 1.05 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "87 sq yd",
+    "₹83 – 91 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "122 sq yd",
+    "₹1.16 – 1.28 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "148 sq yd",
+    "₹1.41 – 1.55 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "175 sq yd",
+    "₹1.66 – 1.84 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from 2026 asking rates on property portals."
+ },
+ "Paras Ekam Homes, Sohna": {
+  "place": "Sohna Sector 5, Gurugram",
+  "status": "Completion certificate issued",
+  "developer": "Paras Buildtech",
+  "dev": "paras",
+  "price": "₹74 lakh – 2.33 Cr",
+  "rate": "₹1.00 to 1.30 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "74 sq yd",
+    "₹74 – 96 lakh",
+    1
+   ],
+   [
+    "Plot",
+    "119 sq yd",
+    "₹1.19 – 1.55 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "156 sq yd",
+    "₹1.56 – 2.03 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "179 sq yd",
+    "₹1.79 – 2.33 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from 2026 asking rates on property portals."
+ },
+ "Aqva The Reserve": {
+  "place": "Sohna Sector 5, Gurugram",
+  "status": "New launch",
+  "developer": "Dreamways Infra Projects",
+  "dev": "dreamways",
+  "price": "₹1.97 – 2.40 Cr",
+  "rate": "₹1.34 lakh per sq yd",
+  "units": [
+   [
+    "Plot",
+    "147 sq yd",
+    "₹1.97 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "172 sq yd",
+    "₹2.30 Cr",
+    1
+   ],
+   [
+    "Plot",
+    "178 sq yd",
+    "₹2.38 Cr",
+    1
+   ]
+  ],
+  "source": "Plot sizes from the approved plan. Prices are worked out from the asking rate on My Property Point, 2026."
+ },
+ "Meffier Garden Avenue and Garden Residency": {
+  "place": "Sohna Sector 5, Gurugram",
+  "status": "New launch",
+  "developer": "Meffier Infra (Ekaakshara Builders)",
+  "dev": "meffier",
+  "price": "₹1.28 – 1.83 Cr for floors",
+  "rate": "about ₹11,400 per sq ft for floors",
+  "units": [
+   [
+    "2 or 3 BHK floor",
+    "1,122 – 1,600",
+    "₹1.28 – 1.83 Cr"
+   ],
+   [
+    "Plot",
+    "80 – 149 sq yd",
+    "price not found",
+    1
+   ],
+   [
+    "Plot",
+    "157 – 179 sq yd",
+    "price not found",
+    1
+   ]
+  ],
+  "source": "Floor prices from Group 3 Realtors, 2026. Plot sizes from the approved plan."
+ },
+ "Ganga Tathastu I": {
+  "place": "Sohna Sector 5, Gurugram",
+  "status": "Under construction",
+  "developer": "Ganga Realty",
+  "dev": "ganga",
+  "price": "₹56 – 68 lakh",
+  "rate": "about ₹8,700 to 10,500 per sq ft carpet",
+  "units": [
+   [
+    "2 BHK",
+    "645 carpet",
+    "₹56 – 68 lakh"
+   ]
+  ],
+  "source": "Asking prices from New Flat Sale and 100acress, 2026. Square Yards shows prices from ₹36 lakh."
+ },
+ "Ganga Tathastu II": {
+  "place": "Sohna Sector 5, Gurugram",
+  "status": "Under construction",
+  "developer": "Ganga Realty",
+  "dev": "ganga",
+  "price": "₹56 – 68 lakh",
+  "rate": "about ₹8,700 to 10,500 per sq ft carpet",
+  "units": [
+   [
+    "2 BHK",
+    "645 carpet",
+    "₹56 – 68 lakh"
+   ]
+  ],
+  "source": "Asking prices from New Flat Sale and 100acress, 2026. Square Yards shows prices from ₹36 lakh."
+ },
+ "MVN Athens, Sohna": {
+  "place": "Sohna Sector 5, Gurugram",
+  "status": "Ready to move",
+  "developer": "MVN Infrastructure",
+  "dev": "mvn",
+  "price": "₹32 – 45 lakh",
+  "rate": "about ₹9,400 per sq ft carpet",
+  "units": [
+   [
+    "1 BHK",
+    "340 carpet",
+    "₹31.96 lakh"
+   ],
+   [
+    "2 BHK",
+    "481 carpet",
+    "₹45.21 lakh"
+   ]
+  ],
+  "source": "Sizes and asking prices from Square Yards, 2026."
  }
 }
