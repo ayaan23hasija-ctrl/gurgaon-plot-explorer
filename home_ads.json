@@ -1,28 +1,54 @@
 {
-"DLF Trinity Towers|Sector 53": [
-[
-"4 BHK",
-"2,368 sq ft",
-"₹6.75 Cr",
-"https://www.squareyards.com/resale-4-bhk-servant-room-2368-sq-ft-apartment-in-dlf-trinity-towers/10604946",
-"Square Yards",
-"2027-01-02"
-],
-[
-"4 BHK",
-"2,558 sq ft",
-"₹6.81 Cr",
-"https://www.squareyards.com/resale-4-bhk-2558-sq-ft-apartment-in-dlf-trinity-towers/9666418",
-"Square Yards",
-"2027-01-02"
-],
-[
-"4 BHK",
-"2,400 sq ft",
-"₹7 Cr",
-"https://www.squareyards.com/resale-4-bhk-2400-sq-ft-apartment-in-dlf-trinity-towers/9925785",
-"Square Yards",
-"2027-01-02"
-]
-]
+ "DLF Trinity Towers|Sector 53": [
+  [
+   "4 BHK",
+   "2,368 sq ft",
+   "₹6.75 Cr",
+   "https://www.squareyards.com/resale-4-bhk-servant-room-2368-sq-ft-apartment-in-dlf-trinity-towers/10604946",
+   "Square Yards",
+   "2027-01-02"
+  ],
+  [
+   "4 BHK",
+   "2,558 sq ft",
+   "₹6.81 Cr",
+   "https://www.squareyards.com/resale-4-bhk-2558-sq-ft-apartment-in-dlf-trinity-towers/9666418",
+   "Square Yards",
+   "2027-01-02"
+  ],
+  [
+   "4 BHK",
+   "2,400 sq ft",
+   "₹7 Cr",
+   "https://www.squareyards.com/resale-4-bhk-2400-sq-ft-apartment-in-dlf-trinity-towers/9925785",
+   "Square Yards",
+   "2027-01-02"
+  ]
+ ],
+ "Kashish Manor One|Sector 111": [
+  [
+   "1 BHK",
+   "895 sq ft",
+   "₹1.25 Cr",
+   "https://www.squareyards.com/resale-1-bhk-store-room-895-sq-ft-apartment-in-kashish-manor-one/10493285",
+   "Square Yards",
+   "2027-01-02"
+  ],
+  [
+   "2 BHK",
+   "1,455 sq ft",
+   "₹1.99 Cr",
+   "https://www.squareyards.com/resale-2-bhk-pooja-room-1455-sq-ft-apartment-in-kashish-manor-one/8938204",
+   "Square Yards",
+   "2027-01-02"
+  ],
+  [
+   "3 BHK",
+   "1,715 sq ft",
+   "₹2.15 Cr",
+   "https://www.squareyards.com/resale-3-bhk-pooja-room-1715-sq-ft-apartment-in-kashish-manor-one/10497897",
+   "Square Yards",
+   "2027-01-02"
+  ]
+ ]
 }
