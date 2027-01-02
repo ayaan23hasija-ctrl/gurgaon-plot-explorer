@@ -11,7 +11,15 @@
 #uxw .uxt i{flex:none;font-style:normal;font-size:12.5px;font-weight:650;color:#45556f}
 #uxw .uxt button{flex:none;min-height:40px;padding:0 13px;border:1px solid #b9cdf3;border-radius:20px;background:#f3f7ff;color:#1d4fb8;font:650 13.5px system-ui,-apple-system,sans-serif;cursor:pointer}#uxw .uxt button:active{background:#dfeaff}
 @media(max-width:700px){.panel:not(.min) #uxw{display:none}.panel.min #uxw{margin:0 0 10px}}
-@media(min-width:701px){#uxw .uxt{flex-wrap:wrap;overflow:visible;margin-right:0;padding-right:0}#uxw .uxt button{min-height:34px}}`;
+@media(min-width:701px){#uxw .uxt{flex-wrap:wrap;overflow:visible;margin-right:0;padding-right:0}#uxw .uxt button{min-height:34px}}
+/* easy to read: nothing smaller than 12px */
+html #scard .tg,html #scard .mu,html #scard .pr i,html #scard .sf,html #soccard .pr i,html #soccard figcaption,html #soccard .gal>small,html #soccard .fx span,html #lst small,html #lst .pwn,html .pw small,html #szlbl,html .brand small,html .pp .n{font-size:12.5px}
+html #soccard figcaption,html #soccard div[style*="11.5px"]{font-size:12.5px!important}
+/* easy to tap on phones: 44px for every button a thumb has to hit */
+@media(max-width:700px){html #scard .dv{min-height:44px;align-items:center}html .seg.cat button{min-height:44px;min-width:48px;justify-content:center}html .panel details>summary{padding:13px 0}html .szh select{height:40px}
+html .panel details label{min-height:40px;margin:0}html .panel details input[type=checkbox]{width:20px;height:20px}
+html #soccard .ga{width:44px;height:44px}html #soccard .x{width:44px;height:44px}html #soccard .bt a{padding-top:13px;padding-bottom:13px}html #soccard .svb,html #soccard .hsr,html .hc .hfull,html .hc .svb,html .hc .hsr{min-height:44px}
+html #soccard .md>summary,html .hc details>summary{padding-top:13px;padding-bottom:13px}html .hc .hf select{min-height:44px}}`;
   document.head.appendChild(Object.assign(document.createElement('style'), {textContent: css}));
 
   /* 1. first visit: what this is, and four real places to try. Not shown when the link already points at a house or an area */
