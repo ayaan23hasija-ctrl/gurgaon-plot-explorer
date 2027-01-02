@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Gurgaon · Plot explorer</title>
+<meta name="theme-color" content="#ffffff"><link rel="preconnect" href="https://unpkg.com"><link rel="preconnect" href="https://server.arcgisonline.com">
 <meta name="description" content="Every house plot, apartment project and plotted colony in Gurgaon on one map, with plot sizes and asking prices. Search a sector, a project or a house number.">
 <script>/* 27 Dec: when a newer site version is out, load it by itself (on opening the page and on coming back to the tab) */
 (()=>{const chk=async()=>{try{const r=await fetch(location.pathname+'?n='+Date.now(),{method:'HEAD',cache:'no-store'});const t=Date.parse(r.headers.get('last-modified'))/1000|0,q=new URLSearchParams(location.search);
@@ -797,5 +798,5 @@ document.getElementById('ddpvil').onchange=e=>{if(e.target.checked&&!o2){o2=1;ld
 let o=0;document.getElementById('osmsoc').onchange=e=>{if(e.target.checked&&!o){o=1;ld()}e.target.checked?SOC.addTo(map):map.removeLayer(SOC)}}catch(e){console.warn('osm soc',e)}})();
 </script>
 <script src="google-map.js?v=c65670c7"></script>
-<script src="ux.js?v=3"></script>
+<script src="ux.js?v=4"></script>
 </body></html>

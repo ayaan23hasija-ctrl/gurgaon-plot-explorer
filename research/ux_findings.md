@@ -27,3 +27,5 @@ Walked the live site as four people on an iPhone-size screen (Chromium with iPho
 - A search that finds nothing now leaves a note that stays, with four searches that work.
 - After Residential, Commercial or Land is picked while zoomed out, the folded phone panel says "Zoom in to see projects and plots".
 - The Filters panel keeps its name and close button in view while it scrolls.
+- One look for every card on phones: the area price sheet floats like the other cards, and every card has the same round grey close button.
+- Web design guidelines pass on index.html, society-cards.js, area-picker.js, phone.js: taps answer without the double-tap delay, a card's scroll no longer drags the map page, browser bar colour set, map servers connected early. Images have alt text, focus rings are in place, no blocked zoom. Left alone: no h1 on the page (brand is an h2), placeholder has no example.

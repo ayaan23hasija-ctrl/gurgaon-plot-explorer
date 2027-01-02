@@ -13,12 +13,18 @@
 @media(max-width:700px){.panel:not(.min) #uxw{display:none}.panel.min #uxw{margin:0 0 10px}}
 @media(min-width:701px){#uxw .uxt{flex-wrap:wrap;overflow:visible;margin-right:0;padding-right:0}#uxw .uxt button{min-height:34px}}
 #uxw .uxt button.go{border-color:#c8372d;background:#c8372d;color:#fff}#uxw .uxt button.go:active{background:#9f261e}
-.bsw[aria-pressed=true]{background:#c8372d;color:#fff}#uxb[hidden]{display:none}.leaflet-top.leaflet-left .bsw{display:block;clear:both}
+.bsw[aria-pressed=true]{background:#c8372d;color:#fff}#uxb[hidden]{display:none}.leaflet-container:has(.leaflet-popup) #uxs,.leaflet-container:has(.leaflet-popup) #uxb{display:none}.leaflet-top.leaflet-left .bsw{display:block;clear:both}
 #uxn{margin:0;padding:11px 12px 12px;border-top:1px solid #e1e7ef;font-size:14px;line-height:1.45;color:#18283b}#uxn[hidden]{display:none}#uxn b{display:block;margin-bottom:3px}#uxn span{color:#45556f}
 #uxn div{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}#uxn button{min-height:40px;padding:0 13px;border:1px solid #b9cdf3;border-radius:20px;background:#f3f7ff;color:#1d4fb8;font:650 13.5px system-ui,-apple-system,sans-serif;cursor:pointer}
 @media(min-width:701px){#uxn{margin:-4px 0 10px;border:1px solid #d5deec;border-radius:12px}#uxn button{min-height:34px}}
 @media(max-width:700px){html .panel:not(.min) .hd{position:sticky;top:-12px;z-index:5;background:#fff;margin:-12px -12px 4px;padding:12px 12px 8px}}
 html.ph .panel.min .body>#cnt.uxz{display:block!important;margin:9px 0 0;font-size:13px;color:#45556f}
+/* taps answer at once, and a card's scroll never drags the page behind it */
+button,a,summary,select,input,label{touch-action:manipulation;-webkit-tap-highlight-color:rgba(35,94,216,.14)}#rcard,#soccard,#lst,.panel{overscroll-behavior:contain}
+/* one look for every card on phones: same floating sheet, same round close button */
+@media(max-width:700px){html #lst{left:10px;right:10px;bottom:10px;width:auto;border-radius:16px;padding-bottom:16px;max-height:58dvh}
+html #lst .lx,html #rcard .rx{width:40px;height:40px;border:0;border-radius:50%;background:#eef2f8;color:#18283b;font-size:20px;line-height:1}
+html.ph .leaflet-container a.leaflet-popup-close-button{top:7px;right:7px;width:40px;height:40px;line-height:38px;border-radius:50%;background:#eef2f8;color:#18283b;font-size:20px;text-align:center;padding:0}}
 /* easy to read: nothing smaller than 12px */
 html #scard .tg,html #scard .mu,html #scard .pr i,html #scard .sf,html #soccard .pr i,html #soccard figcaption,html #soccard .gal>small,html #soccard .fx span,html #lst small,html #lst .pwn,html .pw small,html #szlbl,html .brand small,html .pp .n{font-size:12.5px}
 html #soccard figcaption,html #soccard div[style*="11.5px"]{font-size:12.5px!important}
@@ -53,7 +59,7 @@ html #soccard .md>summary,html .hc details>summary{padding-top:13px;padding-bott
   const ld = $('load');
   if (ld) { const n = document.createElement('div'); n.id = 'uxn'; n.hidden = true; n.setAttribute('role', 'status'); q.parentElement.appendChild(n);
     const off = () => { n.hidden = true; };
-    new MutationObserver(() => { const t = ld.textContent.trim(); if (!/^(Nothing found|No house|No plot)/.test(t)) return;
+    new MutationObserver(() => { const t = ld.textContent.trim(); if (!/^Nothing found/.test(t)) return;
       const m = /^Nothing found for "(.*?)"/.exec(t), e = x => x.replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
       n.innerHTML = '<b>' + e(m ? 'Nothing found for "' + m[1] + '"' : t) + '</b><span>Check the spelling, or search one of these ways:</span><div>' + ['Sector 57', 'DLF Phase 1', 'M3M Golf Estate', '1204 Sector 45'].map(x => '<button type="button">' + x + '</button>').join('') + '</div>';
       n.hidden = false; ld.style.display = 'none'; }).observe(ld, {childList: true, characterData: true, subtree: true});
