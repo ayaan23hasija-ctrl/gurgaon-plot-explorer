@@ -1,0 +1,9 @@
+# Heights and ages, version 2 (test only, nothing here feeds the site)
+
+Started 2 Jan 2027. `house_est/`, `house_est.py` and `house-price.js` are not touched.
+
+- `truth.json`: 323 houses with a dated occupation certificate on haryanarera.gov.in, matched to our plots by plot number and plot area. `set` = `tune` (163) or `test` (160). The split was fixed before any method was tried. `test` houses are for the final table only.
+- `truth.py`: how that list was made. Papers with no date, a clashing number, or a plot area more than 10% off our map were left out.
+- `floors` are living floors; an open parking level (stilt) is not counted.
+- Lean of the papers: built 2016 to 2025, all 3 or 4 floors, all in private colonies. They say little about old HSVP houses or 1 and 2 floor houses.
+- `heights.py`, `reread.py`: download and re-read the Google 2.5D heights with today's outlines. `wayback.py`: dated satellite photos.
