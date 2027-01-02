@@ -45,3 +45,9 @@ Walked the live site as four people on an iPhone-size screen (Chromium with iPho
 ## Cards (6 pm queue)
 - House card: the estimate now reads as a range first ("₹1.6 Cr to ₹2.7 Cr"), then "Most likely ₹2.17 Cr". Same figures as before; saved houses and the full page still read them.
 - Project card: price, then project size (acres, towers, floors, open area), then "Check before you buy", then developer, then homes for sale. "View home" links that open another site are quiet outline buttons; the source line stays small and grey.
+
+## Walk at 6:30 pm on the live site (iPhone, 360px Android, desktop sizes; Chromium)
+- Nobody got stuck. House and project cards open, close and go Back on all three sizes; no page errors.
+- Desktop fixed: the first-visit line pushed the search box down and the panel off the screen. Search now stays on top, the line is compact under it, and the second Homes for sale button is gone there.
+- Still open, for the search chat: "3 crore plot" offers "Find house 3 crore plot"; "flat in sector 57" says "No house flat in found in Sector 57" although Sector 57 opens; suggestions still list sheds, trees, site yards and worker rooms.
+- Still open, mine: desktop house card is a small map bubble rather than a side card like the project card; to look at next.

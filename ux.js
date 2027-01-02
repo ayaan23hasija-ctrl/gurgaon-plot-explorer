@@ -11,7 +11,7 @@
 #uxw .uxt i{flex:none;font-style:normal;font-size:12.5px;font-weight:650;color:#45556f}
 #uxw .uxt button{flex:none;min-height:40px;padding:0 13px;border:1px solid #b9cdf3;border-radius:20px;background:#f3f7ff;color:#1d4fb8;font:650 13.5px system-ui,-apple-system,sans-serif;cursor:pointer}#uxw .uxt button:active{background:#dfeaff}
 @media(max-width:700px){.panel:not(.min) #uxw{display:none}.panel.min #uxw{margin:0 0 10px}}
-@media(min-width:701px){#uxw .uxt{flex-wrap:wrap;overflow:visible;margin-right:0;padding-right:0}#uxw .uxt button{min-height:34px}}
+@media(min-width:701px){#uxw{margin:0 0 12px;font-size:13px}#uxw .uxt{flex-wrap:wrap;overflow:visible;margin-right:0;padding-right:0}#uxw .uxt button{min-height:30px;padding:0 10px;font-size:12.5px}}
 #uxw .uxt button.go{border-color:#c8372d;background:#c8372d;color:#fff}#uxw .uxt button.go:active{background:#9f261e}
 .bsw[aria-pressed=true]{background:#c8372d;color:#fff}#uxb[hidden]{display:none}.leaflet-container:has(.leaflet-popup) #uxs,.leaflet-container:has(.leaflet-popup) #uxb{display:none}.leaflet-top.leaflet-left .bsw{display:block;clear:both}
 #uxn{margin:0;padding:11px 12px 12px;border-top:1px solid #e1e7ef;font-size:14px;line-height:1.45;color:#18283b}#uxn[hidden]{display:none}#uxn b{display:block;margin-bottom:3px}#uxn span{color:#45556f}
@@ -45,8 +45,8 @@ html #soccard .md>summary,html .hc details>summary{padding-top:13px;padding-bott
   const bye = () => { if (w) { w.hidden = true; w = null; } };
   if (!deep) {
     w = document.createElement('div'); w.id = 'uxw';
-    w.innerHTML = '<p><b>Find any home, plot or project in Gurgaon.</b> <span>Search a name or a house number, or zoom in and tap the map.</span></p><div class="uxt"><button type="button" class="go" data-sale="1">Homes for sale</button><i>or try</i>' + TRY.map(t => '<button type="button">' + t + '</button>').join('') + '</div>';
-    const hd = panel.querySelector('.hd'); if (hd) hd.after(w); else panel.prepend(w);
+    w.innerHTML = '<p><b>Find any home, plot or project in Gurgaon.</b> <span>Search a name or a house number, or zoom in and tap the map.</span></p><div class="uxt">' + (innerWidth > 700 ? '<i>Try</i>' : '<button type="button" class="go" data-sale="1">Homes for sale</button><i>or try</i>') + TRY.map(t => '<button type="button">' + t + '</button>').join('') + '</div>';
+    const hd = panel.querySelector('.hd'); /* desktop: the search box stays on top, the line sits under it */ if (innerWidth > 700 && panel.contains(q)) ($('sgx') || q).after(w); else if (hd) hd.after(w); else panel.prepend(w);
     w.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const t = b.textContent; bye(); if (b.dataset.sale) { const f = document.querySelector('.fsb'); if (f && f.getAttribute('aria-pressed') !== 'true') f.click(); return; } q.value = t; q.dispatchEvent(new KeyboardEvent('keydown', {key: 'Enter', bubbles: true})); });
     q.addEventListener('input', bye);
     document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#seg,#rchips,#min,#sgx')) bye(); }, true);
