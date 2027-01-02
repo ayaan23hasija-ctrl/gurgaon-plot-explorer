@@ -24,11 +24,12 @@ def price(p):
     return row(p,'Asking price') or p.get('price') or ''
 
 # ---------- kind of home ----------
-KINDS=[('flat','Flats'),('aff','Affordable housing flats'),('floor','Builder floors'),('villa','Villas and houses'),('plot','Plots'),('mix','Plots and floors together')]
+KINDS=[('flat','Flats'),('aff','Affordable housing flats'),('floor','Builder floors'),('villa','Villas and houses'),('plot','Plots'),('mix','Plots and floors together'),('old','Village and colony homes with no housing licence found')]
 def kind(s,p):
     o=N.get(s,{}).get('kind',{}).get(p['id'])
     if o:return o
     t=row(p,'Type').lower();pr=price(p).lower();rt=row(p,'Rate').lower()
+    if p.get('c')=='res' and re.search(r'plots with|rental buildings',t) and not re.search(r'not found|village area',row(p,'Licence'),re.I) and 'many owners' not in row(p,'Developer').lower():return 'plot'
     if p.get('c')not in('res',None) and not re.search(r'apartment|bhk|residential|builder floor|houses|villa',t):return 'com'
     if re.search(r'shop|office|sco\b|industrial|warehouse|factor|commercial|hotel|studio|serviced|mall|farm|school|hospital|land$|depot|temple|park$',t) and not re.search(r'bhk|houses|residential plot|builder floor',t):return 'com'
     if 'many owners' in row(p,'Developer').lower() or re.search(r'rental|plots with (village )?houses',t):return 'vill'
@@ -71,8 +72,8 @@ def when(p):
     return ', '.join([' and '.join(sites[:2]) if sites else ('Broker sites' if 'broker' in t.lower() else 'Price seen'),w or 'date not given'])
 def acres(p):
     m=re.search(r'([\d.,]+) acre',row(p,'Land'));return float(m.group(1).replace(',','').rstrip('.')) if m else 0
-NOSALE=re.compile(r'licensed land|licence ended|licence refused|licensed, not|not launched|new licence|no launch|future phase|licensed, no|building plan approved|^planned|empty land',re.I)
-STOP=re.compile(r'^not complete|^stopped|^blocked|^replaced|^not built, hrera|^unfinished|in insolvency|^(?!part).*stalled|cancel|demolish|unsafe|suspended|do not sell|^on hold',re.I)
+NOSALE=re.compile(r'licensed land|licence ended|licence refused|licensed, not|not launched|new licence|no launch|^vacant|^empty plot|^mostly empty$|future phase|licensed, no|building plan approved|^planned|empty land',re.I)
+STOP=re.compile(r'^not complete|^stopped|^blocked|^replaced|^not built, hrera|^unfinished|^abandoned|^not built, land|^in insolvency|project in insolvency|^(?!part).*stalled(?! builder)|cancel|demolish|unsafe|suspended|do not sell|^on hold',re.I)
 NOREG=re.compile(r'^not confirmed|^coming soon|not registered|^announced|not on hrera$',re.I)
 def parts(k,p):
     """one card can price plots, floors and villas apart: split them so each goes to its own row"""
@@ -99,8 +100,9 @@ def note(p):
     q=[x for x in re.split(r'(?<=[.!])\s+(?=[A-Z])',p['note']) if x and 'this month' not in x and not x.startswith('Resale before possession') and not re.search(r'99acres',x)]
     return ' '.join(q[:3])
 def names(s,l,n=6):
-    a=['<a href="'+link(s,p)+'">'+e(p['name'])+'</a>' for p in l[:n]]
-    r=len(l)-len(a);t=('; ' if any(',' in p['name'] for p in l[:n]) else ', ').join(a)
+    short=lambda x:re.sub(r',? \(?'+re.escape(s)+r'( side| part)?\)?$','',x) or x
+    a=['<a href="'+link(s,p)+'">'+e(short(p['name']))+'</a>' for p in l[:n]]
+    r=len(l)-len(a);t=('; ' if any(',' in p['name'] for p in [dict(name=short(p['name'])) for p in l[:n]]) else ', ').join(a)
     return t+(' and '+str(r)+' more' if r>0 else '')
 
 # ---------- where ----------
@@ -144,6 +146,7 @@ PL=[]
 for s in P:
     for p in P[s]:
         nm=re.sub(r', (Sohna |Pataudi )?Sector [\w-]+.*$|, Palam Vihar.*$','',p['name'])
+        nm=re.sub(r'(\bSchool), .*$',r'\1',nm)
         if not p['shape'] or NOT.search(nm) or re.search(r'under|plan|being|land|lapsed|auction|empty',p['st'],re.I):continue
         if re.search(r'\b(school|vidyalaya)$',nm,re.I):PL.append(('School',nm,mid(p),s))
         elif re.search(r'\bhospital$|^Medanta|^Civil Hospital|Healthcare hospital$|^Shalby',nm,re.I):PL.append(('Hospital',nm,mid(p),s))
@@ -182,6 +185,7 @@ for(const a of A){const L=(H[a.dataset.k]||[]).filter(x=>age(x[5])>=0&&age(x[5])
 const v=L.map(x=>parseFloat(x[2].replace(/[^\\d.]/g,''))).filter(x=>x>0);if(!v.length)continue;const lo=Math.min(...v),hi=Math.max(...v),s=document.createElement('small');s.className='now';
 s.textContent='Listed now: ₹'+lo.toFixed(2)+(hi>lo?' to '+hi.toFixed(2):'')+' Cr ('+L.length+(L.length===1?' home)':' homes)');a.appendChild(s)}})();
 '''
+def disp(s):return s+', Manesar' if re.match(r'Sector M\d',s) else s
 def page(t,desc,body,top):
     return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>'+e(t)+'</title><meta name="description" content="'+e(desc)+'"><link rel="stylesheet" href="guide.css"></head><body><nav class="top" aria-label="Pages">'+top+'</nav><main>'+body+'</main><script src="guide.js" defer></script></body></html>\n'
 def card(s,k,p):
@@ -189,7 +193,7 @@ def card(s,k,p):
     ty=row(p,'Type')
     return '<li><a href="'+link(s,p)+'" data-k="'+e(p['name']+'|'+s)+'"><b>'+e(p['name'])+'</b><span class="d">'+e(row(p,'Developer'))+'. '+e(ty)+'</span><span class="m">'+('<strong>'+e(pr)+'</strong>' if pr else '<span class="np">No clear price</span>')+'<i'+(' class="w"' if w else '')+'>'+e(p['st'])+'</i></span>'+('<small>'+e(when(p))+'</small>' if when(p) else '')+'</a></li>'
 def build(s,prev,nxt):
-    c=C[s];n=N[s];H=homes(s);dead=lambda k,p:k=='land' or NOSALE.search(p['st']);ok=lambda p:not STOP.search(p['st']) and not NOREG.search(p['st']);sell=[(k,p) for k,p in H if not dead(k,p) and ok(p)];land=[p for k,p in H if dead(k,p) and not STOP.search(p['st'])];stop=[p for k,p in H if STOP.search(p['st'])];noreg=[p for k,p in H if NOREG.search(p['st']) and p not in stop and not dead(k,p)]
+    c=C[s];n=N[s];H=homes(s);dead=lambda k,p:k=='land' or NOSALE.search(p['st']);isstop=lambda p:bool(STOP.search(p['st'])) or p['id'] in n.get('stop',[]);ok=lambda p:not isstop(p) and not NOREG.search(p['st']);sell=[(k,p) for k,p in H if not dead(k,p) and ok(p)];land=[p for k,p in H if dead(k,p) and not isstop(p)];stop=[p for k,p in H if isstop(p)];noreg=[p for k,p in H if NOREG.search(p['st']) and p not in stop and not dead(k,p)]
     top=sorted([x for x in sell if not x[1].get('within') or price(x[1])],key=lambda x:((n.get('first',[])+[x[1]['id']]).index(x[1]['id']) if x[1]['id'] in n.get('first',[]) else 99,not price(x[1]),bool(x[1].get('within')),-acres(x[1])))
     main,more=top[:6],top[6:]
     # price table
@@ -199,6 +203,7 @@ def build(s,prev,nxt):
         for k,p in sell:
             if p['id'] in n.get('nop',[]):continue
             z=parts(k,p);l+=[(p,r) for a,r in z if a==key] or ([(p,None)] if k==key and not z else [])
+        if key=='old':l=[(p,rng(price(p))) for p in P[s] if kind(s,p)=='vill' and rng(price(p))]
         q=[(p,r) for p,r in l if r]
         if not l:continue
         if q:
@@ -206,6 +211,7 @@ def build(s,prev,nxt):
             txt=('From ' if op else '')+(cr(lo) if lo==hi else cr(lo)+' to '+cr(hi))
             sub=(str(len(q))+' of '+str(len(l))+' projects with a price') if len(q)<len(l) else str(len(l))+(' project' if len(l)==1 else ' projects')
         else:txt='No clear price';sub=str(len(l))+(' project' if len(l)==1 else ' projects')
+        if key=='old':sub=names(s,[p for p,r in l],3)+'. Check the title first'
         if q and not op and any(r[2] for p,r in q):sub+='. Some give only a starting price'
         T+='<div class="r"><span>'+lab+'<small>'+sub+'</small></span><span>'+txt+'</span></div>';log.append((lab,sub,txt))
     com=[p for p in P[s] if kind(s,p)=='com' and price(p)]
@@ -215,7 +221,7 @@ def build(s,prev,nxt):
     fx=''.join('<li><a href="'+link(s,p)+'">'+e(p['name'])+'</a>: '+e(p['st'])+(', HRERA date '+e(row(p,'HRERA valid till')) if row(p,'HRERA valid till') else '')+(', HRERA no. '+e(row(p,'HRERA no.')) if re.search('lapsed|passed|suspend',row(p,'HRERA no.'),re.I) else '')+'. '+e(note(p))+'</li>' for p in fl)
     lic=[p for k,p in sell if p not in fl and (re.search(r'\bended\b',row(p,'Licence')) or (dates(row(p,'Licence')) and max(dates(row(p,'Licence')))<TODAY)) and not re.search(r'completion certificate',re.sub(r'part completion','',row(p,'Progress'),flags=re.I),re.I)]
     if lic:ck.append('Licence dates on the card have passed, fully or in part, for '+names(s,lic)+'. Ask for the renewal or the completion certificate.')
-    if land:ck.append('Licensed land or expired licences with no live sale: '+names(s,land)+'. Do not pay a booking amount until an HRERA number is shown.')
+    if land:ck.append('Land with no live sale (open, licensed or with an expired licence): '+names(s,land)+'. Do not pay a booking amount until an HRERA number is shown.')
     if any(k=='aff' for k,p in sell):ck.append('Affordable housing flats have resale rules. Check them before any deal.')
     vill=[p for p in P[s] if kind(s,p)=='vill' and re.search('not found',row(p,'Licence'),re.I) and acres(p)>=3 and re.search(r'\b(village|vihar|kunj|nagar|dhani|colony|enclave|houses|basti|abadi)\b',p['name'],re.I) and not re.search(r'warehouse|workshop|yard|worker|shed',p['name'],re.I)]
     if vill:ck.append('No housing licence was found for '+names(s,vill,4)+'. Check the title and registry papers carefully.')
@@ -227,21 +233,21 @@ def build(s,prev,nxt):
     srcs=sorted(set(x for k,p in sell for x in re.split(' and ',when(p).split(',')[0]) if when(p) and 'not given' not in x and not re.match(r'20|Price seen|\d|(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|late|Broker)',x)))
     W={}
     for a,w,*_ in [x for x in c['roads'] if 'green belt' not in x[1]]:W.setdefault(w,[]).append(a)
-    roads=''.join('<div class="r"><span>'+e(w)+'</span><span>'+e(', '.join(re.sub(' side$','',x) if i<len(l)-1 and l[-1].endswith(' side') else x for i,x in enumerate(l)))+'</span></div>' for w,l in W.items())
-    b='<span class="draft">Draft for review</span><h1>'+e(s)+', Gurgaon</h1><p class="sub">'+e(c['place'])+'. About '+format(round(ac),',')+' acres, planned as '+e(c['tag'][0].lower()+c['tag'][1:])+'.</p><div class="two"><div>'+sat(s)+'<p>'+n['intro']+'</p></div><div class="pt"><h2>Homes and asking prices</h2>'+T+'<p class="n">Guide asking prices on our project cards, read '+DAY+'. Not sale prices, and extra charges are not included. “Listed now” on a project is the range of this week’s ads, which can be higher or lower.</p></div></div>'
+    roads=''.join('<div class="r"><span>'+e(w)+'</span><span>'+e(', '.join(re.sub(' side$','',x) if i<len(l)-1 and l[-1].endswith(' side') else x for i,x in enumerate(l)))+'</span></div>' for w,l in sorted(W.items(),key=lambda z:-float((re.findall(r'\d+',z[0])or[0])[0]))[:5])
+    b='<span class="draft">Draft for review</span><h1>'+e(disp(s))+('' if re.match('Sohna|Pataudi|Sector M',s) else ', Gurgaon')+'</h1><p class="sub">'+e(c['place'])+'. About '+format(round(ac),',')+' acres, planned as '+e({'Mixed':'mixed use','Homes':'residential'}.get(c['tag'],c['tag'][0].lower()+c['tag'][1:]))+'.</p><div class="two"><div>'+sat(s)+'<p>'+n['intro']+'</p></div><div class="pt"><h2>Homes and asking prices</h2>'+T+'<p class="n">Guide asking prices on our project cards, read '+DAY+'. Not sale prices, and extra charges are not included. “Listed now” on a project is the range of this week’s ads, which can be higher or lower.</p></div></div>'
     b+='<h2>Main projects</h2><ul class="pl">'+''.join(card(s,k,p) for k,p in main)+'</ul>'+('<details><summary>'+str(len(more))+' more</summary><ul class="pl">'+''.join(card(s,k,p) for k,p in more)+'</ul></details>' if more else '')+('<p class="n">Shops and offices: '+names(s,sorted(com,key=lambda p:-acres(p)),3)+'.</p>' if com else '')
     b+='<div class="two"><div><h2>Check before buying</h2><ul class="g c">'+('<li><b>Do not book:</b> '+', '.join(names(s,[p])+' ('+e(p['st'][0].lower()+p['st'][1:] if not re.match('HRERA|NB',p['st']) else p['st'])+')' for p in stop)+'.</li>' if stop else '')+('<li><b>Advertised, but no HRERA number found:</b> '+names(s,noreg)+'. Take no booking money.</li>' if noreg else '')+''.join('<li>'+x+'</li>' for x in n['check'])+'</ul>'+('<details><summary>HRERA date lapsed or passed: '+str(len(fl))+'</summary><ul class="g c">'+fx+'</ul></details>' if fl else '')+('<details><summary>More checks: licences, land and roads</summary><ul class="g c">'+''.join('<li>'+x+'</li>' for x in ck)+'</ul></details>' if ck else '')+'</div><div><h2>What is good</h2><ul class="g">'+''.join('<li>'+x+'</li>' for x in n['good'])+'</ul></div></div>'
     b+='<div class="two"><div><h2>Nearby</h2>'+''.join('<div class="r"><span>'+k+'</span><span>'+e(a)+' <small>'+d+'</small></span></div>' for k,a,d in nr)+'<p class="n">Straight line from the middle of the sector. There may be closer places that are not on our map.</p></div><div><h2>Roads and widths</h2>'+roads+'</div></div>'
     b+='<div class="src"><p><b>Sources.</b> '+e(re.sub(r'\s*Blocks without a project:.*','',c['src']))+' Prices: '+(e(', '.join(srcs)) if srcs else 'our project cards')+', as noted on each project. Metro: OpenStreetMap, 27 Dec 2026.'+(' '+n['src'] if n.get('src') else '')+'</p><p>Ask for the current licence, HRERA page and occupation certificate before you pay.</p></div>'
     b+='<div class="nx"><span>'+('<a href="'+slug(prev)+'.html">&larr; '+e(prev)+'</a>' if prev else '')+'</span><span>'+('<a href="'+slug(nxt)+'.html">'+e(nxt)+' &rarr;</a>' if nxt else '')+'</span></div>'
-    open(os.path.join(G,slug(s)+'.html'),'w',encoding='utf-8').write(page(s+' Gurgaon guide',c['place'],b,'<a href="./">&larr; All guides</a><a href="../">Open the map</a>'))
+    open(os.path.join(G,slug(s)+'.html'),'w',encoding='utf-8').write(page(disp(s)+(' Gurgaon' if s.startswith('Sector') and not re.match('Sector M',s) else '')+' guide',c['place'],b,'<a href="./">&larr; All guides</a><a href="../">Open the map</a>'))
     return log,nr,len(top),len(fl)
 def rep(n,s):
     """{id} in a note becomes a link to that card, {id:price} its price"""
     by={p['id']:p for p in P[s]}
     def f(m):
         p=by[m.group(1)]
-        return e(price(p)) if m.group(2) else '<a href="'+link(s,p)+'">'+e(p['name'])+'</a>'
+        return e(price(p)) if m.group(2) else names(s,[p])
     g=lambda t:re.sub(r'\{([\w-]+)(:price)?\}',f,t)
     n['intro']=g(n['intro']);n['good']=[g(x) for x in n['good']];n['check']=[g(x) for x in n['check']]
 BELTS=N.pop('_belts')
@@ -254,7 +260,7 @@ def main():
         r=build(s,order[i-1] if i else None,order[i+1] if i+1<len(order) else None);print(s,r)
     for name,l in BELTS:
         l=[s for s in l if s in N]
-        if l:L+='<section><h2>'+e(name)+'</h2><ul class="pl">'+''.join('<li><a href="'+slug(s)+'.html"><b>'+e(s)+'</b><span class="d">'+e(C[s]['place'])+'</span></a></li>' for s in l)+'</ul></section>'
+        if l:L+='<section><h2>'+e(name)+'</h2><ul class="pl">'+''.join('<li><a href="'+slug(s)+'.html"><b>'+e(disp(s))+'</b><span class="d">'+e(C[s]['place'])+'</span></a></li>' for s in l)+'</ul></section>'
     b='<span class="draft">Draft for review</span><h1>Gurgaon sector guides</h1><p class="sub">'+str(len(order))+' sectors so far. Homes, asking prices, projects and what to check, one page each.</p>'+L+'<div class="src"><p>Built from the project cards on the map, read '+DAY+'. Prices are asking prices.</p></div>'
     open(os.path.join(G,'index.html'),'w',encoding='utf-8').write(page('Gurgaon sector guides','Short guides to Gurgaon sectors',b,'<span><b>Sector guides</b></span><a href="../">Open the map</a>'))
 if __name__=='__main__':main()

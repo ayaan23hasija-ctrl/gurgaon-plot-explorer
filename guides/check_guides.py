@@ -9,7 +9,7 @@ for f in sorted(glob.glob('guides/*.html')):
         s,i=u.unquote(html.unescape(h)).split('|');p=next((p for p in P.get(s,[]) if p['id']==i),None);n+=1
         if not p:print('NO CARD',f,h);bad+=1;continue
         b=html.unescape(body)
-        if p['name'] not in b:print('NAME',f,p['name'],b[:60]);bad+=1
+        if p['name'] not in b and not (len(b)>3 and p['name'].startswith(b)):print('NAME',f,p['name'],b[:60]);bad+=1
         m=re.search('<strong>(.*?)</strong>',b)
         want=S.get(p['name'],{}).get('price') or dict(map(tuple,(r[:2] for r in p['rows']))).get('Asking price') or p.get('price')
         q=lambda x:re.sub('[–—]|to|₹| ','',x or '')

@@ -151,6 +151,43 @@
     "Sector 23",
     "Sector 23A"
    ]
+  ],
+  [
+   "Manesar",
+   [
+    "Sector M1",
+    "Sector M1A",
+    "Sector M1D",
+    "Sector M11",
+    "Sector M14"
+   ]
+  ],
+  [
+   "Sohna",
+   [
+    "Sohna Sector 2",
+    "Sohna Sector 4",
+    "Sohna Sector 5",
+    "Sohna Sector 6",
+    "Sohna Sector 7",
+    "Sohna Sector 11",
+    "Sohna Sector 14",
+    "Sohna Sector 30",
+    "Sohna Sector 32",
+    "Sohna Sector 33",
+    "Sohna Sector 35",
+    "Sohna Sector 36"
+   ]
+  ],
+  [
+   "Pataudi",
+   [
+    "Pataudi Sector 1",
+    "Pataudi Sector 2",
+    "Pataudi Sector 3",
+    "Pataudi Sector 4",
+    "Pataudi Sector 5"
+   ]
   ]
  ],
  "Sector 58": {
@@ -1770,8 +1807,9 @@
    "cai",
    "lag",
    "d3p",
-   "ptn",
-   "gde"
+   "ubk",
+   "sbk",
+   "ptn"
   ],
   "nop": [],
   "intro": "Cyber City’s neighbour on the north side of MG Road. DLF Phase 3 makes up the plots and builder floors, and Ambience has two gated societies, {cai} and {lag}, near Ambience Mall. Nathupur village sits in the middle.",
@@ -1783,7 +1821,7 @@
   "check": [
    "{ptn} homes are often sold floor by floor. Check whether the price is for one floor or the whole house.",
    "{cai} and {lag} are older than HRERA. Ask for the occupation certificate, society no-objection letter and dues.",
-   "U Block and S Block plots are small, at about 60 sq yd. Check floor approvals on each.",
+   "{ubk} and {sbk} have small plots of about 60 sq yd. Check floor approvals on each.",
    "{rgh}: a DLF licence covers this land, but no project was found on HRERA."
   ]
  },
@@ -1932,9 +1970,9 @@
   "first": [
    "ari",
    "atl",
+   "plo",
    "hbc",
    "nar",
-   "pea",
    "hew"
   ],
   "intro": "A central sector by NH-48 at Jharsa Chowk. {ari} is the large new launch, with 512 homes. {atl} is the best-known ready society, and several small societies and a Housing Board colony stand around the main market.",
@@ -2443,6 +2481,446 @@
    "{mds}: carpet areas are 1,250 and 1,294 sq ft. Ask for the carpet area in writing.",
    "The plot rate comes from one listing.",
    "{pvp}: the layout is marked likely. Confirm the plot number on the sale papers."
+  ]
+ },
+ "Sector M1": {
+  "first": [
+   "eg",
+   "ar",
+   "rp",
+   "crew",
+   "sid",
+   "grc"
+  ],
+  "intro": "The main housing sector of IMT Manesar, on the east side of NH-48. More than 30 cooperative societies stand on HSIIDC plots, next to {eg} and {ar}. {rp} are the government house plots, and most have houses on them.",
+  "good": [
+   "Ready 3 BHK society flats cost less than in most of Gurgaon: {sid} asks {sid:price}.",
+   "All 544 HSIIDC house plots are on our map with their numbers.",
+   "Bal Bharati Public School and three other schools are inside the sector."
+  ],
+  "check": [
+   "{eg}: a 2018 Supreme Court ruling moved this land to HSIIDC, and the HRERA date passed on 31 Dec 2026. Check the seller’s title and the tower’s certificate.",
+   "Society flats need the share certificate, no-dues letter and HSIIDC’s transfer permission.",
+   "Many society names are not confirmed. Check the name at the gate.",
+   "Some house plots run as guest houses or clinics, so check the permitted use."
+  ]
+ },
+ "Sector M1A": {
+  "first": [
+   "ega"
+  ],
+  "intro": "One real choice for a home here: {ega}, built by DLF and now held by HSIIDC, with 656 homes in Towers A to H. The rest is Manesar village side land, and the other tower projects in the sector have failed.",
+  "good": [
+   "Towers A to H of {ega} have an occupation certificate (28 May 2014).",
+   "Deepika and J.D. public schools are inside the sector.",
+   "IMT Manesar’s factories and offices are next door."
+  ],
+  "check": [
+   "{ega}: no certificate was found for the townhouses and floors, and the HRERA date passed on 31 Dec 2026.",
+   "{ega}: the Supreme Court told HSIIDC in 2022 to finish the pending sale deeds. Check that the seller’s deed is done.",
+   "{mad}: portals still list it, but the land is with HSIIDC and buyers were sent to claim refunds."
+  ]
+ },
+ "Sector M1D": {
+  "first": [
+   "shiv",
+   "sbr",
+   "gh5",
+   "gh4"
+  ],
+  "intro": "A small sector of about 80 acres at the north end of IMT Manesar Sector 1. {shiv} is the main society, with 12 towers, and a few cooperative societies stand beside it.",
+  "good": [
+   "{shiv} is lived in, with 2 and 3 BHK flats at {shiv:price}.",
+   "{sbr} is a lower-priced ready option, at {sbr:price}.",
+   "NH-48 runs along the sector."
+  ],
+  "check": [
+   "{shiv}: no occupation certificate was found online. Ask for it, and for HSIIDC’s transfer permission.",
+   "{akme}: portals call it ready, but the towers are unfinished. HRERA ordered a refund to a buyer in 2024.",
+   "Society flats need the share certificate, no-dues letter and transfer rules."
+  ]
+ },
+ "Sector M11": {
+  "first": [
+   "fw",
+   "fe",
+   "nc"
+  ],
+  "intro": "A new-launch sector at the west end of IMT Manesar, by the KMP Expressway. M3M and Smartworld launched {fw}, {fe} and {nc} here, inside an industrial colony. Nothing is ready to live in yet.",
+  "good": [
+   "All three projects have HRERA numbers, with dates in 2033 and 2034.",
+   "{nc} has 1 and 2 BHK flats at {nc:price}.",
+   "The KMP Expressway and the new rail line pass beside the sector."
+  ],
+  "check": [
+   "These are homes inside an industrial colony. Read the allotment and resale rules before any booking.",
+   "HRERA’s public notice describes {fw} as affordable group housing.",
+   "Completion is planned for 2033 and 2034, so this is a long wait."
+  ]
+ },
+ "Sector M14": {
+  "first": [
+   "mj",
+   "mf",
+   "gr",
+   "ma",
+   "gr2",
+   "mh"
+  ],
+  "intro": "Builder floors are the only homes here. JMS has the Majestic group, {mj}, {mf}, {ma} and {mh}, and {gr} is the other project. They stand inside an industrial area by Baans Khusla village.",
+  "good": [
+   "3 BHK floors at moderate prices: {gr} asks {gr:price} and {mj} asks {mj:price}.",
+   "Every project here has an HRERA number.",
+   "The IMT Manesar factories and offices are close for work."
+  ],
+  "check": [
+   "{mf}: portals call it ready to move, but the HRERA date is June 2028.",
+   "{gr} was first registered as The Golden City Floors. Match the HRERA number.",
+   "The surroundings are industrial, so visit on a working day.",
+   "Four separate projects share the Majestic name. Match the floor with its own HRERA number."
+  ]
+ },
+ "Sohna Sector 2": {
+  "first": [
+   "eld",
+   "ash",
+   "sgt",
+   "ank",
+   "mks",
+   "vrd"
+  ],
+  "intro": "At the foot of the Aravalli hills, around GD Goenka Education City. {eld} and {ash} are the lived-in flats. Most other projects are plot colonies, and several of them have lapsed on HRERA, so check every name.",
+  "good": [
+   "Ready or part-ready flats at lower prices than in the city: {ash} asks {ash:price}.",
+   "{mks} got an extension and its HRERA date is now 23 Aug 2027.",
+   "GD Goenka Education City is inside the sector."
+  ],
+  "check": [
+   "{sgt}: Supertech is in a long insolvency case, and the licence date passed in August 2019.",
+   "{hvw}: the towers stand unfinished. Take no booking until a new date is on HRERA.",
+   "{hes}, {vrd} and {so2}: HRERA lists all three as lapsed.",
+   "{eld}: lapsed on HRERA since 30 Jun 2025. Ask for the certificate of the exact tower.",
+   "In {mks}, check whether a price is for a plot or for one floor."
+  ]
+ },
+ "Sohna Sector 4": {
+  "first": [
+   "pp1",
+   "ara",
+   "gold",
+   "pp2",
+   "sgr",
+   "alh"
+  ],
+  "intro": "A plots sector on the Damdama Lake road near Khaika village. {pp1}, {ara} and {gold} have their roads built, and {pp2} is the new launch. {alh} is the lived-in affordable society.",
+  "good": [
+   "Completion certificates are issued for {pp1} (19 Dec 2025) and {ara}.",
+   "Plot prices start at about {pp1:price} in {pp1}.",
+   "Plot numbers of {ara} are on our map."
+  ],
+  "check": [
+   "{sgr}: HRERA lapsed on 30 Apr 2025. Ask for the new date first.",
+   "{srf}: 270 flats and the shops were frozen when HRERA registered it. Match the flat number with the release letter.",
+   "{gold}: some portals say ready, but no completion certificate was seen.",
+   "Small plots under the Deen Dayal scheme have their own resale and floor rules.",
+   "The 60 m roads on the edges are only planned."
+  ]
+ },
+ "Sohna Sector 5": {
+  "first": [
+   "ekam",
+   "cor",
+   "mega",
+   "aqva",
+   "gar",
+   "tat1"
+  ],
+  "intro": "Plots and affordable flats on the Sohna to Baluda road. {ekam} and {cor} are complete, {mega} has its roads built, and {aqva} and {gar} are new. {tat1}, {tat2} and {mvn} are the affordable flats.",
+  "good": [
+   "{ekam} and {cor} are both marked complete on HRERA.",
+   "Plots start below ₹1 Cr in {ekam} and {cor}.",
+   "{mvn} is a lived-in affordable society at {mvn:price}."
+  ],
+  "check": [
+   "{aqva}: 22 of the 78 plots lie under a 66 kV power line and are frozen until it is moved.",
+   "{tat1} and {tat2}: affordable flats cannot be resold until one year after possession.",
+   "{mvn2}: the HRERA extension ended on 29 Sep 2026.",
+   "{gar}: floors are registered one by one. Match the number to the exact plot.",
+   "Small plots under the Deen Dayal scheme have their own resale and floor rules."
+  ]
+ },
+ "Sohna Sector 6": {
+  "first": [
+   "lgv",
+   "vil",
+   "oh3"
+  ],
+  "intro": "A small sector between the Alwar road and the Damdama road. {lgv} and {vil} are the two plot colonies, and {oh3} is the lived-in affordable society.",
+  "good": [
+   "Both plot colonies have HRERA numbers, {vil} to 30 Sep 2027 and {lgv} to 30 Jun 2028.",
+   "{oh3} is built, with 866 flats at {oh3:price}.",
+   "Plots here start at about ₹1 Cr."
+  ],
+  "check": [
+   "{lgv}: high-voltage lines cross the north corner, and plots 1 to 12 back on to the drain.",
+   "{vil}: a 66 kV line and a planned 24 m road cut the colony into two parts. Check which side a plot is on.",
+   "{oh3}: check the transfer conditions of the affordable scheme.",
+   "Access today is by the narrow Sohna to Damdama road."
+  ]
+ },
+ "Sohna Sector 7": {
+  "first": [
+   "gok",
+   "pcc",
+   "pcg",
+   "old",
+   "rof"
+  ],
+  "intro": "Old Sohna town fills the west side, and small plot colonies stand in the middle. {gok}, {pcc} and {pcg} are the named ones. {rof} is the affordable launch of 2026. The east is farm land.",
+  "good": [
+   "{pcc} has a completion file on HRERA, and its concrete roads are built.",
+   "Plots start under ₹1 Cr in {gok}.",
+   "{rof} is registered with HRERA until 31 May 2032."
+  ],
+  "check": [
+   "{gok}: HRERA marks the plot registration as lapsed. Ask for the completion papers or renewal.",
+   "{pcc}: the plots lie in four separate pieces. Check which one before a visit.",
+   "{pcg}: a gas pipeline and its no-build strip cross the east piece.",
+   "{rof}: flats go by draw at a fixed rate. Do not promise one or take extra money.",
+   "Small plots under the Deen Dayal scheme have their own resale and floor rules."
+  ]
+ },
+ "Sohna Sector 11": {
+  "first": [
+   "ghv"
+  ],
+  "stop": [
+   "ran"
+  ],
+  "intro": "South of Sohna town on the Alwar road, around Raipur village. {ghv} is the one lived-in project. {ran} is large but caught in Raheja’s insolvency cases.",
+  "good": [
+   "{ghv} is lived in, with 750 affordable 2 BHK flats at {ghv:price}.",
+   "HRERA has a completion file for {ghv}.",
+   "The Alwar road runs along the west side."
+  ],
+  "check": [
+   "{ran}: roads and some villas are built, but HRERA marks Phase II as lapsed. Let a lawyer check the plot papers first.",
+   "{ghv}: the licence date passed in June 2024, and a freight railway runs about 200 m to the north.",
+   "Resale of affordable flats follows government rules."
+  ]
+ },
+ "Sohna Sector 14": {
+  "first": [
+   "ak1",
+   "ak2"
+  ],
+  "stop": [
+   "ran"
+  ],
+  "intro": "The colonies on our map here are all by Raheja Developers, which has insolvency cases running against it. {ak1} and {ak2} have lanes built but no houses. Treat this as a papers-first sector.",
+  "good": [
+   "Plot prices are among the lowest on our map: {ak1} asks {ak1:price}.",
+   "The lanes of both Akshara colonies are built.",
+   "The Alwar road runs along the west side."
+  ],
+  "check": [
+   "{ak1} and {ak2}: both licences ended in 2022. Check the registry, dues and possession papers first.",
+   "{kri}: the company law tribunal admitted this project into insolvency on 21 Aug 2025.",
+   "{ran}: HRERA marks Phase II as lapsed.",
+   "Raheja Maheshwara and Arabella Sohna City are on HRERA as lapsed, and no plan shows where they stand."
+  ]
+ },
+ "Sohna Sector 30": {
+  "first": [
+   "fvk"
+  ],
+  "intro": "Mostly farm land around Berka village, beside the Delhi Mumbai expressway. The one project is {fvk}, where roads are still earth tracks and no houses are up.",
+  "good": [
+   "It is part of the Central Park Flower Valley township, whose older blocks are lived in.",
+   "The approved plan has 446 plots in this block.",
+   "The government plan sets aside 174 acres for homes and 99 acres for shops and offices."
+  ],
+  "check": [
+   "No price is published. Ask for it in writing.",
+   "The HRERA dates differ by part: one passed on 9 Dec 2026 and another ends on 31 Jan 2027.",
+   "The roads around the sector are only planned.",
+   "Most of the land around Berka is planned as open space, not for homes."
+  ]
+ },
+ "Sohna Sector 32": {
+  "first": [
+   "fvp",
+   "aqf",
+   "orc",
+   "big",
+   "sel"
+  ],
+  "intro": "Central Park’s township fills the sector. {fvp} has plots, villas and floors, {aqf} is the ready tower project, and {orc} has low-rise floors. {big} and {sel} are being built.",
+  "good": [
+   "A lived-in township, with roads and parks built.",
+   "{aqf} is ready, with about 504 homes at {aqf:price}.",
+   "Our map shows 1,182 plots of the township here."
+  ],
+  "check": [
+   "{sel} is on a commercial licence. It is a serviced unit, not a normal flat, so ask about loan, power tariff and GST.",
+   "{big}: sellers quote from ₹5.85 Cr to ₹7.61 Cr for the same 3 BHK. Get the price in writing.",
+   "{orc}: the HRERA date passed on 30 Jun 2026, and work was still going on in the satellite photo.",
+   "{aqf}: the licence date passed on 8 Aug 2026.",
+   "{fvp}: the HRERA date of Phase 3 passed on 9 Dec 2026."
+  ]
+ },
+ "Sohna Sector 33": {
+  "first": [
+   "ash",
+   "god",
+   "flo",
+   "cps",
+   "bre"
+  ],
+  "intro": "On the Gurgaon-Sohna Road beside Dhunela village. {ash} and {god} are the main flats, {flo} has floors on small plots, and {cps} is the older side of the Central Park township.",
+  "good": [
+   "Flats with many towers already up: {god} asks {god:price} and {ash} asks {ash:price}.",
+   "{bre} is a lived-in affordable society of 1,604 flats.",
+   "The main road to Gurgaon runs along the west side."
+  ],
+  "check": [
+   "{god}: the HRERA date is 29 Jan 2027, and an extension was applied for. Ask for the certificate of the exact tower.",
+   "{ash}: Phase 3 is the newest, with a later date. Ask which phase and tower.",
+   "{flo}: ready floors and new floors have different HRERA numbers.",
+   "{ild}: lapsed on HRERA since July 2022, with an insolvency case.",
+   "Do not mix this up with Sector 33 in Gurgaon."
+  ]
+ },
+ "Sohna Sector 35": {
+  "first": [
+   "mel",
+   "sav",
+   "bon",
+   "spr",
+   "grv",
+   "nkv"
+  ],
+  "intro": "The widest choice in Sohna, opposite Central Park Flower Valley. {mel} is the main flats project. {sav} is the biggest plot colony, with 549 plots, and {bon}, {spr}, {grv} and {nkv} are close by.",
+  "good": [
+   "{sav} has its completion certificate, dated 16 Sep 2024.",
+   "{spr}, {grv} and {nkv} have completion files on HRERA.",
+   "Affordable flats are being built at {tat} and {pro}."
+  ],
+  "check": [
+   "{mel}: two towers near the clubhouse were still being built. Ask for the certificate of the exact tower.",
+   "{som} and {jbp}: HRERA lists both as lapsed.",
+   "{ein}: portals call it ready, but no occupation certificate was found.",
+   "{spr}: portals show very different rates for the same plot.",
+   "{tat} and {pro}: flats go by draw at a government price, and resale rules apply."
+  ]
+ },
+ "Sohna Sector 36": {
+  "first": [
+   "p23",
+   "p45",
+   "p1",
+   "ser",
+   "j36",
+   "adv"
+  ],
+  "intro": "Beside the Delhi-Mumbai Expressway loop. Signature Global leads with its Park floors, {p23}, {p45} and {p1}, and {ser} is its lived-in affordable society. {j36} and {adv} are new senior living projects.",
+  "good": [
+   "Builder floors at lower prices: the Park floors ask {p23:price}.",
+   "HRERA has completion files for {p23} and {p45}.",
+   "The Delhi-Mumbai Expressway loop is beside the sector."
+  ],
+  "check": [
+   "{p1}: the HRERA date of the first part passed on 29 Oct 2026.",
+   "{nor}: both the HRERA and licence dates passed in late 2026.",
+   "{j36} and {adv} are on retirement housing licences. Check who may buy and live there.",
+   "{jbm}: HRERA lists it as lapsed.",
+   "{ast}: flats go by draw at a government price."
+  ]
+ },
+ "Pataudi Sector 1": {
+  "first": [
+   "one",
+   "spiti",
+   "hsv"
+  ],
+  "intro": "North of Pataudi town, with a large government sector and a few private plot colonies. {one} is complete and {spiti} is being developed. Our map shows 1,885 HSVP plots, many of them still empty.",
+  "good": [
+   "{one} has its completion certificate, dated 17 May 2023.",
+   "{spiti} is registered with HRERA until 30 Jun 2029.",
+   "The Civil Hospital and U S School are inside the sector."
+  ],
+  "check": [
+   "{mk}: the HRERA registration ended in 2021. Take no booking until it is renewed.",
+   "{spiti}: some sites say possession in 2026, but HRERA says 2029.",
+   "{hsv}: plot positions are approximate. Check the plot on the ground with HSVP.",
+   "Small plots under the Deen Dayal scheme have their own resale and floor rules."
+  ]
+ },
+ "Pataudi Sector 2": {
+  "first": [
+   "pd",
+   "pd2",
+   "pf"
+  ],
+  "intro": "Three projects by one builder, VKS, on mostly farm land east of the old Gurgaon road. {pd} and {pd2} are plots, and {pf} has 3 BHK floors inside Palm Drive.",
+  "good": [
+   "All three projects have live HRERA dates, in 2029 and 2030.",
+   "3 BHK floors at a low entry price: {pf} asks {pf:price}.",
+   "The NH-352W bypass is on the east side."
+  ],
+  "check": [
+   "{pd} and {pd2}: no completion certificate yet, and a planned 30 m road cuts through both.",
+   "{pf}: HRERA lists the carpet area as about 714 sq ft. Compare on carpet area.",
+   "Small plots under the Deen Dayal scheme have their own resale and floor rules.",
+   "The sector roads are only planned, so check the approach road."
+  ]
+ },
+ "Pataudi Sector 3": {
+  "first": [
+   "js",
+   "yc"
+  ],
+  "intro": "Two projects beside Pataudi town: {js}, a plot colony on the Tauru road, and {yc}, affordable housing with 1,956 homes. Almost half the sector is the built-up town.",
+  "good": [
+   "{js} is close to the bypass and has a live HRERA date, 31 Mar 2030.",
+   "{yc} has 2 and 3 BHK flats at {yc:price}.",
+   "Town shops are close by."
+  ],
+  "check": [
+   "{yc}: homes went by government draw in September 2026. Be careful with anyone offering a resale flat now.",
+   "{js}: no completion certificate yet.",
+   "Small plots under the Deen Dayal scheme have their own resale and floor rules."
+  ]
+ },
+ "Pataudi Sector 4": {
+  "first": [
+   "g28",
+   "pg",
+   "aum"
+  ],
+  "intro": "South and west of Pataudi town, between the Rewari and Tauru roads. {g28}, {pg} and {aum} are the small-plot colonies on the west side. The rest is town or farm land.",
+  "good": [
+   "HRERA lists {g28} as complete.",
+   "Plots start at about ₹82 lakh in {aum}.",
+   "All three colonies have live HRERA dates."
+  ],
+  "check": [
+   "{g28}: its HRERA date is 2028. Ask to see the completion certificate itself.",
+   "{pg}: a planned 24 m road crosses the colony.",
+   "{jap}: no HRERA registration was found.",
+   "Small plots under the Deen Dayal scheme have their own resale and floor rules."
+  ]
+ },
+ "Pataudi Sector 5": {
+  "intro": "One licensed colony, {yv}, on the north side of the Rewari road. The rest of the sector is farm land.",
+  "good": [
+   "{yv} has its completion certificate, dated 3 Jan 2024.",
+   "Among the lowest plot prices on our map: {yv:price}."
+  ],
+  "check": [
+   "{yv}: the price is from an undated listing. Get a fresh quote.",
+   "The planned sector roads around it are not built. Check the approach road.",
+   "Small plots under the Deen Dayal scheme have their own resale and floor rules."
   ]
  }
 }
