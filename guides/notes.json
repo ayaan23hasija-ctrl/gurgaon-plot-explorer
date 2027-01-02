@@ -1,0 +1,192 @@
+{
+ "_belts": [
+  [
+   "Golf Course Extension Road",
+   [
+    "Sector 58",
+    "Sector 59",
+    "Sector 60",
+    "Sector 61",
+    "Sector 62",
+    "Sector 63",
+    "Sector 63A",
+    "Sector 65",
+    "Sector 66",
+    "Sector 67",
+    "Sector 67A"
+   ]
+  ],
+  [
+   "Golf Course Road",
+   [
+    "Sector 42",
+    "Sector 43",
+    "Sector 53",
+    "Sector 54"
+   ]
+  ]
+ ],
+ "Sector 58": {
+  "intro": "A flats sector with only two named projects so far: {gra}, finished in 2015, and {obe}, launched in 2026. Most of the rest is Ireo licensed land that is still open. Ghata village is on the north side, and the office park sits towards Sector 59.",
+  "good": [
+   "{gra} is finished and lived in. Its homes got the occupation certificate in December 2015.",
+   "The sector touches Golf Course Extension Road, which is planned 90 m wide here.",
+   "Grand Hyatt, the Ireo High Street shops and the IT park buildings (Magnum Global Park, Spectrum One, Good Earth Business Bay) are already open."
+  ],
+  "check": [
+   "The gap between old and new is large: {gra} asks {gra:price} and {obe} asks {obe:price}. Broker sites quote up to ₹45 Cr for the new one, so get the latest list.",
+   "In {obe} each tower has its own HRERA number. Tower D is not on the register."
+  ]
+ },
+ "Sector 59": {
+  "intro": "One of the newer flats sectors off the Extension Road, and most choices are 3 and 4 BHK. Elevate, Luminare and Raisina are built, while The Aurrum and The Bungalows are still to come. The middle of the sector is open Ireo land.",
+  "good": [
+   "{rai} has a completion certificate for its full 11.73 acres (27 May 2024) and the lowest entry price here for a regular flat.",
+   "{ele} got its occupation certificate in February 2024 for Towers A, B and C, and HRERA lists both phases as complete.",
+   "Different budgets in one sector: affordable 2 BHK flats in {mid}, floors in {flo}, and large flats in {bun}."
+  ],
+  "check": [
+   "HRERA has suspended the registration of {cza}. Take no booking until it shows as active again.",
+   "{bun} only starts work in January 2027, with completion planned for 30 May 2034.",
+   "In {lum}, ask which certificate covers Tower B."
+  ]
+ },
+ "Sector 60": {
+  "intro": "A small sector of about 90 acres, and most of it is taken. {sky} is the one big flats society. The rest is Ireo City plots and the M Block of Brahma City, where Adani built the Samsara floors around a lake.",
+  "good": [
+   "{sky} is ready, with 790 homes in 2, 3 and 4 BHK.",
+   "HRERA lists all four parts of {smf} as complete (192 floors on 64 plots).",
+   "Lemon Tree Hotel and the Miracle Mile shops are inside the sector."
+  ],
+  "check": [
+   "For {irc}, no completion certificate or approved layout was found on the Town Planning page. Ask for the papers of the exact plot.",
+   "In {sky}, the certificate found covers Blocks C, D and E. Ask for the one of the exact block.",
+   "{mbl}: all 74 plots were sold in the HRERA filing, so any deal is a resale."
+  ],
+  "kind": {
+   "sam": "plot"
+  }
+ },
+ "Sector 61": {
+  "intro": "Two lived-in projects on a sector that is still largely open. {pio} has the flats and {orc} has the low-rise floors. {pur} is being built. DLF and Ireo hold the big empty pieces.",
+  "good": [
+   "{orc} has a completion certificate (3 Sep 2025) for its 1,664 floors, so it is one of the lower-priced ready choices on this belt.",
+   "{pio} is a settled society of 887 homes on 24.59 acres, with certificates from 2016.",
+   "Land for a college, a fire station and a police station is marked on the sector plan."
+  ],
+  "check": [
+   "A large DLF launch is planned on {d61}, but no HRERA number was found. Do not collect booking money for it.",
+   "{orc} has two older HRERA numbers from 2021 that show as lapsed. Use the 2022 numbers.",
+   "For {pur}, go by the HRERA date of 30 Jun 2029. Some portals promise earlier."
+  ]
+ },
+ "Sector 62": {
+  "intro": "The sector with the widest spread on this belt: affordable flats under ₹1 Cr, family flats in {her} and {dig}, and the large homes of {ara}. Emaar is the biggest name here, with three flats projects and the {ehl} plots.",
+  "good": [
+   "Four towers of {ara} have their own occupation certificates, dated 2018 to 2022.",
+   "Real choice at different stages: {pre} and {dig} are ready, while {ama}, {urb} and {elr} are being built.",
+   "Pioneer’s Urban Square and AIPL Business Club give the sector offices and shops on the main road."
+  ],
+  "check": [
+   "Some plots in {bra} are marked as frozen by a Delhi High Court order of 2015. Check the plot number and whether the order still stands.",
+   "{ajs}: Town Planning refused to renew this licence in 2012, yet portals still advertise it as AJS Hill View Apartments.",
+   "Parts of {ehl} are planned to move to another licence type, so check that the plot is on the current layout.",
+   "{pip} is ready, with an occupation certificate of 19 Sep 2024, but its HRERA number has lapsed."
+  ]
+ },
+ "Sector 63": {
+  "intro": "A DLF and Brahma City sector. {arb} has five towers of 4 BHK flats under construction. Brahma City covers about a third of the land, with plots and Adani Samsara floors. Most homes here have 3 or 4 bedrooms.",
+  "good": [
+   "{vil} and {ava} are finished floors that HRERA lists as complete.",
+   "{brj} and {brk} are registered with HRERA until 30 Jun 2030.",
+   "Baani City Center, with shops and the Hilton hotel, has a completion certificate (29 Aug 2025)."
+  ],
+  "check": [
+   "Each Brahma City block has its own HRERA number. {br5} has lapsed, so match the plot with its block first.",
+   "{aur} is retirement housing with an age rule, reported as 55 and above. Read the rule before taking a client.",
+   "The market name and tower certificates of {emg} could not be confirmed.",
+   "{arb} is listed on HRERA as The Sixty Three. Its licence date passed on 19 Dec 2025."
+  ],
+  "kind": {
+   "bra": "plot"
+  }
+ },
+ "Sector 63A": {
+  "intro": "The busiest launch sector on this belt. The Anant Raj township is the heart of it, with plots, floors and {nav} inside. Around it, {ver}, {sob}, {ele} and {eon} were all registered in 2026, so buyers can compare several new flats projects side by side.",
+  "good": [
+   "Wide choice: plots in {anr}, ready floors in {tef}, and new flats from Godrej, Sobha, TARC, Silverglades and Conscient.",
+   "{sgp} has both its occupation certificate (23 Dec 2024) and completion certificate (5 Jun 2026).",
+   "Roads are laid in {anr}, and many houses are built."
+  ],
+  "check": [
+   "HRERA cancelled {mah} in March 2024. Do not sell or book there.",
+   "{gol}: HRERA has decided buyer complaints about late possession, and no occupation certificate was found.",
+   "In {nav} and {sgc}, every pocket has its own HRERA number and date. Match the exact floor.",
+   "{sob} has only Phase 1 registered so far.",
+   "Most new launches are due between 2033 and 2034 on HRERA, so this is a long wait."
+  ]
+ },
+ "Sector 65": {
+  "intro": "The best-known M3M and Emaar sector on the Extension Road. {golf}, {lat} and {tru} share one large site. Emaar has {est} and the {hil} plots. Shops and offices run along the main road.",
+  "good": [
+   "Many ready homes across budgets: {mlu} and {est} at the lower end, {golf} in the middle and {tru} at the top.",
+   "{est} got its completion certificate on 15 Apr 2026.",
+   "Daily needs are inside the sector: Joy Central, Route 65, 65th Avenue, and Pragyanam School."
+  ],
+  "check": [
+   "In {golf}, certificates were given tower by tower from 2017 to 2025. Ask for the one of the exact tower.",
+   "The completion certificate of {hil} covers 57.53 acres, which is only part of the colony.",
+   "Asking prices for {tru} differ a lot between sites. Look at recent resales.",
+   "Some plots in {bra} are marked as frozen by a Delhi High Court order of 2015."
+  ],
+  "kind": {
+   "hil": "plot"
+  }
+ },
+ "Sector 66": {
+  "intro": "An Emaar and BPTP sector wrapped around old Badshahpur village, where the Extension Road meets Sohna Road. {pd} and {mar} are lived in. {edi} and {dow} are the new towers coming up.",
+  "good": [
+   "{upt} got its completion certificate on 10 Nov 2026 and is the lowest-priced ready society here.",
+   "{pd} is a lived-in society on 45.48 acres, with certificates from 2015 to 2019.",
+   "Offices and shops are open on the main road: M3M IFC, Joy Gallery, Joy Street and Colonnade."
+  ],
+  "check": [
+   "Meffier Residence 66 (also The Centrale), Meffier Senior Living and Musk 66 are advertised here. No HRERA number was found for them on 1 Jan 2027.",
+   "For {bpt}, no occupation certificate is on the Town Planning list. Ask for the one of the exact tower.",
+   "Badshahpur village homes often have no registry. Check ownership papers and the property tax record."
+  ],
+  "kind": {
+   "mar": "villa"
+  }
+ },
+ "Sector 67": {
+  "intro": "On the east side of Sohna Road, and mostly ready. {vv}, {mer} and {bst} are the main flats societies. {ese} is the large plotted colony, with about 142 acres. Shops and offices run along Sohna Road.",
+  "good": [
+   "Three ready societies with certificates: {vv} (2016), {bst} (completion certificate 2019) and {mer} (2017).",
+   "{vv} has the widest choice of sizes, from 2 to 5 BHK, and its licence runs to 25 Oct 2027.",
+   "DLF Central 67, M3M Urbana and Elan Town Centre are close by for shops and offices."
+  ],
+  "check": [
+   "{ese}: the licences and both HRERA registrations have ended. Ask for plot papers, dues and the floor approval.",
+   "{ram} is an unfinished frame with lapsed papers. Take no bookings.",
+   "Shanti Kunj, Maruti Kunj and Ramgarh Dhani are outside the licensed projects. Ask for a licence number and check the title.",
+   "{man} has one more tower, Tower Q, planned for 31 Oct 2028."
+  ]
+ },
+ "Sector 67A": {
+  "intro": "South of Sector 67, with three main names. {cor} has the flats, {ver} has plots and floors, and {urb} has affordable flats. New Look and 4S also built inside the Versalia colony.",
+  "good": [
+   "{cor} has occupation certificates for Phase 1 (2019) and Phase 2 (2022), and its licence runs to 20 Feb 2031.",
+   "{urb} is ready, with 1,330 homes and an occupation certificate of 26 May 2022.",
+   "{gls} is registered with HRERA until 2 Feb 2028."
+  ],
+  "check": [
+   "{ver}: all phases are marked lapsed on HRERA and both licences have ended. Ask for the renewals, plot papers and dues.",
+   "No occupation certificate was found for Phase 3 of {cor}. Check the tower number.",
+   "The road on the Sector 64 side is not built yet, and the 90 m road on the south is only planned."
+  ],
+  "kind": {
+   "ara": "floor"
+  }
+ }
+}
