@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Gurgaon · Plot explorer</title>
+<meta name="description" content="Every house plot, apartment project and plotted colony in Gurgaon on one map, with plot sizes and asking prices. Search a sector, a project or a house number.">
 <script>/* 27 Dec: when a newer site version is out, load it by itself (on opening the page and on coming back to the tab) */
 (()=>{const chk=async()=>{try{const r=await fetch(location.pathname+'?n='+Date.now(),{method:'HEAD',cache:'no-store'});const t=Date.parse(r.headers.get('last-modified'))/1000|0,q=new URLSearchParams(location.search);
 if(r.ok&&t>(Date.parse(document.lastModified)/1000|0)+5&&+q.get('u')!==t&&!(Date.now()-(+sessionStorage.getItem('upd')||0)<18e5)){sessionStorage.setItem('upd',Date.now());q.set('u',t);location.replace(location.pathname+'?'+q+location.hash)}}catch(e){}};
@@ -275,7 +276,7 @@ async function show(sel){OTHZ=14;setTimeout(()=>{baseSet();secFar()},0);const tk
   const names=sel==='__all'?Object.keys(AREAS):[sel,...(PART[sel]||[])];let i=0;
   if(sel==='__all'){/* plots come from the tiles; an area's own file loads when it is opened or a plot is clicked */
     const ALLB=L.latLngBounds([]);for(const nm of names){const bb=bbOf(nm);if(bb)ALLB.extend([[bb[1],bb[0]],[bb[3],bb[2]]])}
-    if(!window._allFitted&&ALLB.isValid()){map.setView([innerWidth>700?28.44:28.32,innerWidth>700?77.0:77.04],innerWidth>700?12:11,{animate:false});window._allFitted=1}
+    if(!window._allFitted&&ALLB.isValid()){map.setView([innerWidth>700?28.44:28.45,innerWidth>700?77.0:77.066],12,{animate:false});window._allFitted=1}
     othGate();
   } else {
   for(const nm of names){i++;await ensure(nm);if(window._shTok!==tk_)return;layerFor(nm).addTo(map);if(!shown.includes(nm))shown.push(nm)}busy('');}
@@ -788,4 +789,5 @@ document.getElementById('ddpvil').onchange=e=>{if(e.target.checked&&!o2){o2=1;ld
 let o=0;document.getElementById('osmsoc').onchange=e=>{if(e.target.checked&&!o){o=1;ld()}e.target.checked?SOC.addTo(map):map.removeLayer(SOC)}}catch(e){console.warn('osm soc',e)}})();
 </script>
 <script src="google-map.js?v=c65670c7"></script>
+<script src="ux.js?v=1"></script>
 </body></html>
