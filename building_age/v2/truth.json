@@ -13,7 +13,9 @@
 "lng": 76.9825,
 "map_sqm": 200.2,
 "set": "test",
-"group": "westerlies|588/1"
+"group": "westerlies|588/1",
+"olat": 28.517211,
+"olng": 76.9825
 },
 {
 "area": "westerlies",
@@ -29,7 +31,9 @@
 "lng": 76.981103,
 "map_sqm": 173.9,
 "set": "tune",
-"group": "westerlies|588/3"
+"group": "westerlies|588/3",
+"olat": 28.518948,
+"olng": 76.981103
 },
 {
 "area": "westerlies",
@@ -45,7 +49,9 @@
 "lng": 76.982705,
 "map_sqm": 187.1,
 "set": "tune",
-"group": "westerlies|588/4"
+"group": "westerlies|588/4",
+"olat": 28.51701,
+"olng": 76.982705
 },
 {
 "area": "westerlies",
@@ -61,7 +67,9 @@
 "lng": 76.981887,
 "map_sqm": 362.2,
 "set": "test",
-"group": "westerlies|588/6"
+"group": "westerlies|588/6",
+"olat": 28.51696,
+"olng": 76.981887
 },
 {
 "area": "westerlies",
@@ -77,7 +85,9 @@
 "lng": 76.981796,
 "map_sqm": 362.5,
 "set": "tune",
-"group": "westerlies|588/9"
+"group": "westerlies|588/9",
+"olat": 28.517041,
+"olng": 76.981796
 },
 {
 "area": "westerlies",
@@ -93,7 +103,9 @@
 "lng": 76.982434,
 "map_sqm": 205.4,
 "set": "test",
-"group": "westerlies|588/11"
+"group": "westerlies|588/11",
+"olat": 28.517278,
+"olng": 76.982434
 },
 {
 "area": "westerlies",
@@ -109,7 +121,9 @@
 "lng": 76.982283,
 "map_sqm": 201.1,
 "set": "test",
-"group": "westerlies|588/13"
+"group": "westerlies|588/13",
+"olat": 28.517404,
+"olng": 76.982283
 },
 {
 "area": "westerlies",
@@ -125,7 +139,9 @@
 "lng": 76.982359,
 "map_sqm": 209.2,
 "set": "tune",
-"group": "westerlies|588/16"
+"group": "westerlies|588/16",
+"olat": 28.517344,
+"olng": 76.982359
 },
 {
 "area": "westerlies",
@@ -141,7 +157,9 @@
 "lng": 76.984121,
 "map_sqm": 222.0,
 "set": "tune",
-"group": "westerlies|588/18"
+"group": "westerlies|588/18",
+"olat": 28.514695,
+"olng": 76.984121
 },
 {
 "area": "westerlies",
@@ -157,7 +175,9 @@
 "lng": 76.983957,
 "map_sqm": 221.1,
 "set": "test",
-"group": "westerlies|588/20"
+"group": "westerlies|588/20",
+"olat": 28.514799,
+"olng": 76.983957
 },
 {
 "area": "emerald",
@@ -173,7 +193,9 @@
 "lng": 77.068499,
 "map_sqm": 224.3,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403435,
+"olng": 77.068499
 },
 {
 "area": "emerald",
@@ -189,7 +211,9 @@
 "lng": 77.068392,
 "map_sqm": 222.7,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403435,
+"olng": 77.068392
 },
 {
 "area": "emerald",
@@ -205,7 +229,9 @@
 "lng": 77.068286,
 "map_sqm": 222.5,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403433,
+"olng": 77.068286
 },
 {
 "area": "emerald",
@@ -221,7 +247,9 @@
 "lng": 77.068179,
 "map_sqm": 223.7,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403433,
+"olng": 77.068179
 },
 {
 "area": "emerald",
@@ -237,7 +265,9 @@
 "lng": 77.068072,
 "map_sqm": 221.7,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403433,
+"olng": 77.068072
 },
 {
 "area": "emerald",
@@ -253,7 +283,9 @@
 "lng": 77.067966,
 "map_sqm": 223.7,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403433,
+"olng": 77.067966
 },
 {
 "area": "emerald",
@@ -269,7 +301,9 @@
 "lng": 77.067859,
 "map_sqm": 223.7,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403431,
+"olng": 77.067859
 },
 {
 "area": "emerald",
@@ -285,7 +319,9 @@
 "lng": 77.067753,
 "map_sqm": 221.7,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403431,
+"olng": 77.067753
 },
 {
 "area": "emerald",
@@ -301,7 +337,9 @@
 "lng": 77.067646,
 "map_sqm": 223.9,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.40343,
+"olng": 77.067646
 },
 {
 "area": "emerald",
@@ -317,7 +355,9 @@
 "lng": 77.06754,
 "map_sqm": 223.3,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.40343,
+"olng": 77.06754
 },
 {
 "area": "emerald",
@@ -333,7 +373,9 @@
 "lng": 77.066147,
 "map_sqm": 222.6,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.404156,
+"olng": 77.066147
 },
 {
 "area": "emerald",
@@ -349,7 +391,9 @@
 "lng": 77.066147,
 "map_sqm": 222.6,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.404063,
+"olng": 77.066147
 },
 {
 "area": "emerald",
@@ -365,7 +409,9 @@
 "lng": 77.066148,
 "map_sqm": 222.6,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403968,
+"olng": 77.066148
 },
 {
 "area": "emerald",
@@ -381,7 +427,9 @@
 "lng": 77.066148,
 "map_sqm": 225.0,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403874,
+"olng": 77.066148
 },
 {
 "area": "emerald",
@@ -397,7 +445,9 @@
 "lng": 77.066149,
 "map_sqm": 222.6,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403779,
+"olng": 77.066149
 },
 {
 "area": "emerald",
@@ -413,7 +463,9 @@
 "lng": 77.066149,
 "map_sqm": 179.6,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403695,
+"olng": 77.066149
 },
 {
 "area": "emerald",
@@ -429,7 +481,9 @@
 "lng": 77.066367,
 "map_sqm": 180.0,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403695,
+"olng": 77.066367
 },
 {
 "area": "emerald",
@@ -445,7 +499,9 @@
 "lng": 77.066367,
 "map_sqm": 222.1,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.40378,
+"olng": 77.066367
 },
 {
 "area": "emerald",
@@ -461,7 +517,9 @@
 "lng": 77.066366,
 "map_sqm": 224.5,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403875,
+"olng": 77.066366
 },
 {
 "area": "emerald",
@@ -477,7 +535,9 @@
 "lng": 77.066366,
 "map_sqm": 222.1,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.40397,
+"olng": 77.066366
 },
 {
 "area": "emerald",
@@ -493,7 +553,9 @@
 "lng": 77.066365,
 "map_sqm": 222.1,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.404063,
+"olng": 77.066365
 },
 {
 "area": "emerald",
@@ -509,7 +571,9 @@
 "lng": 77.066365,
 "map_sqm": 223.8,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.404158,
+"olng": 77.066365
 },
 {
 "area": "emerald",
@@ -525,7 +589,9 @@
 "lng": 77.066364,
 "map_sqm": 223.8,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.404252,
+"olng": 77.066364
 },
 {
 "area": "emerald",
@@ -541,7 +607,9 @@
 "lng": 77.066364,
 "map_sqm": 222.6,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.404347,
+"olng": 77.066364
 },
 {
 "area": "emerald",
@@ -557,7 +625,9 @@
 "lng": 77.066364,
 "map_sqm": 179.6,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.404432,
+"olng": 77.066364
 },
 {
 "area": "emerald",
@@ -573,7 +643,9 @@
 "lng": 77.066699,
 "map_sqm": 180.0,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.40444,
+"olng": 77.066699
 },
 {
 "area": "emerald",
@@ -589,7 +661,9 @@
 "lng": 77.066696,
 "map_sqm": 222.1,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.404261,
+"olng": 77.066696
 },
 {
 "area": "emerald",
@@ -605,7 +679,9 @@
 "lng": 77.066692,
 "map_sqm": 223.3,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.404072,
+"olng": 77.066692
 },
 {
 "area": "emerald",
@@ -621,7 +697,9 @@
 "lng": 77.06669,
 "map_sqm": 222.6,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403884,
+"olng": 77.06669
 },
 {
 "area": "emerald",
@@ -637,7 +715,9 @@
 "lng": 77.066688,
 "map_sqm": 180.0,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403704,
+"olng": 77.066688
 },
 {
 "area": "emerald",
@@ -653,7 +733,9 @@
 "lng": 77.066923,
 "map_sqm": 179.4,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.403706,
+"olng": 77.066923
 },
 {
 "area": "emerald",
@@ -669,7 +751,9 @@
 "lng": 77.066922,
 "map_sqm": 222.6,
 "set": "tune",
-"group": "emerald|626/1"
+"group": "emerald|626/1",
+"olat": 28.40379,
+"olng": 77.066922
 },
 {
 "area": "emerald",
@@ -685,7 +769,9 @@
 "lng": 77.065709,
 "map_sqm": 224.2,
 "set": "tune",
-"group": "emerald|626/3"
+"group": "emerald|626/3",
+"olat": 28.404564,
+"olng": 77.065709
 },
 {
 "area": "emerald",
@@ -697,11 +783,13 @@
 "page": 5,
 "cert_sqm": null,
 "cert": "626/5",
-"lat": 28.406199,
-"lng": 77.073481,
+"lat": 28.406057,
+"lng": 77.073427,
 "map_sqm": 261.1,
 "set": "tune",
-"group": "emerald|626/5"
+"group": "emerald|626/5",
+"olat": 28.406199,
+"olng": 77.073481
 },
 {
 "area": "emerald",
@@ -713,11 +801,13 @@
 "page": 7,
 "cert_sqm": null,
 "cert": "626/7",
-"lat": 28.406199,
-"lng": 77.07359,
+"lat": 28.406057,
+"lng": 77.073536,
 "map_sqm": 261.7,
 "set": "tune",
-"group": "emerald|626/7"
+"group": "emerald|626/7",
+"olat": 28.406199,
+"olng": 77.07359
 },
 {
 "area": "emerald",
@@ -729,11 +819,13 @@
 "page": 7,
 "cert_sqm": null,
 "cert": "626/7",
-"lat": 28.406199,
-"lng": 77.073808,
+"lat": 28.406057,
+"lng": 77.073754,
 "map_sqm": 261.1,
 "set": "tune",
-"group": "emerald|626/7"
+"group": "emerald|626/7",
+"olat": 28.406199,
+"olng": 77.073808
 },
 {
 "area": "emerald",
@@ -745,11 +837,13 @@
 "page": 7,
 "cert_sqm": null,
 "cert": "626/7",
-"lat": 28.406199,
-"lng": 77.074026,
+"lat": 28.406057,
+"lng": 77.073972,
 "map_sqm": 261.7,
 "set": "tune",
-"group": "emerald|626/7"
+"group": "emerald|626/7",
+"olat": 28.406199,
+"olng": 77.074026
 },
 {
 "area": "emerald",
@@ -761,11 +855,13 @@
 "page": 9,
 "cert_sqm": null,
 "cert": "626/9",
-"lat": 28.406199,
-"lng": 77.073699,
+"lat": 28.406057,
+"lng": 77.073645,
 "map_sqm": 261.7,
 "set": "test",
-"group": "emerald|626/9"
+"group": "emerald|626/9",
+"olat": 28.406199,
+"olng": 77.073699
 },
 {
 "area": "emerald",
@@ -777,11 +873,13 @@
 "page": 9,
 "cert_sqm": null,
 "cert": "626/9",
-"lat": 28.406199,
-"lng": 77.073917,
+"lat": 28.406057,
+"lng": 77.073863,
 "map_sqm": 260.5,
 "set": "test",
-"group": "emerald|626/9"
+"group": "emerald|626/9",
+"olat": 28.406199,
+"olng": 77.073917
 },
 {
 "area": "emerald",
@@ -793,11 +891,13 @@
 "page": 9,
 "cert_sqm": null,
 "cert": "626/9",
-"lat": 28.406199,
-"lng": 77.074135,
+"lat": 28.406057,
+"lng": 77.074082,
 "map_sqm": 259.3,
 "set": "test",
-"group": "emerald|626/9"
+"group": "emerald|626/9",
+"olat": 28.406199,
+"olng": 77.074135
 },
 {
 "area": "emerald",
@@ -809,27 +909,13 @@
 "page": 11,
 "cert_sqm": null,
 "cert": "626/11",
-"lat": 28.406199,
-"lng": 77.074245,
+"lat": 28.406057,
+"lng": 77.074191,
 "map_sqm": 261.7,
 "set": "tune",
-"group": "emerald|626/11"
-},
-{
-"area": "emerald",
-"plot": "A-72",
-"floors": 3,
-"stilt": 0,
-"date": "2019-05-09",
-"link": "https://haryanarera.gov.in/assistancecontrol/view_corrigendum/NjI2",
-"page": 13,
-"cert_sqm": null,
-"cert": "626/13",
-"lat": 28.406043,
-"lng": 77.074193,
-"map_sqm": 216.8,
-"set": "tune",
-"group": "emerald|626/13"
+"group": "emerald|626/11",
+"olat": 28.406199,
+"olng": 77.074245
 },
 {
 "area": "emerald",
@@ -841,11 +927,13 @@
 "page": 15,
 "cert_sqm": null,
 "cert": "626/15",
-"lat": 28.405952,
-"lng": 77.074189,
+"lat": 28.405853,
+"lng": 77.074163,
 "map_sqm": 215.6,
 "set": "tune",
-"group": "emerald|626/15"
+"group": "emerald|626/15",
+"olat": 28.405952,
+"olng": 77.074189
 },
 {
 "area": "emerald",
@@ -857,11 +945,13 @@
 "page": 17,
 "cert_sqm": null,
 "cert": "626/17",
-"lat": 28.40586,
-"lng": 77.074186,
+"lat": 28.405761,
+"lng": 77.07416,
 "map_sqm": 216.8,
 "set": "test",
-"group": "emerald|626/17"
+"group": "emerald|626/17",
+"olat": 28.40586,
+"olng": 77.074186
 },
 {
 "area": "emerald",
@@ -873,11 +963,13 @@
 "page": 19,
 "cert_sqm": null,
 "cert": "626/19",
-"lat": 28.405769,
-"lng": 77.074184,
+"lat": 28.40567,
+"lng": 77.074157,
 "map_sqm": 216.8,
 "set": "test",
-"group": "emerald|626/19"
+"group": "emerald|626/19",
+"olat": 28.405769,
+"olng": 77.074184
 },
 {
 "area": "emerald",
@@ -889,11 +981,13 @@
 "page": 21,
 "cert_sqm": null,
 "cert": "626/21",
-"lat": 28.405677,
-"lng": 77.074181,
+"lat": 28.405578,
+"lng": 77.074154,
 "map_sqm": 216.2,
 "set": "test",
-"group": "emerald|626/21"
+"group": "emerald|626/21",
+"olat": 28.405677,
+"olng": 77.074181
 },
 {
 "area": "emerald",
@@ -905,11 +999,13 @@
 "page": 2,
 "cert_sqm": null,
 "cert": "627/2",
-"lat": 28.40442,
-"lng": 77.075309,
+"lat": 28.404342,
+"lng": 77.075282,
 "map_sqm": 334.2,
 "set": "tune",
-"group": "emerald|627/2"
+"group": "emerald|627/2",
+"olat": 28.40442,
+"olng": 77.075309
 },
 {
 "area": "emerald",
@@ -921,11 +1017,13 @@
 "page": 4,
 "cert_sqm": null,
 "cert": "627/4",
-"lat": 28.40453,
-"lng": 77.075311,
+"lat": 28.404452,
+"lng": 77.075285,
 "map_sqm": 334.5,
 "set": "tune",
-"group": "emerald|627/4"
+"group": "emerald|627/4",
+"olat": 28.40453,
+"olng": 77.075311
 },
 {
 "area": "emerald",
@@ -937,11 +1035,13 @@
 "page": 6,
 "cert_sqm": null,
 "cert": "627/6",
-"lat": 28.40464,
-"lng": 77.075314,
+"lat": 28.404562,
+"lng": 77.075287,
 "map_sqm": 334.3,
 "set": "test",
-"group": "emerald|627/6"
+"group": "emerald|627/6",
+"olat": 28.40464,
+"olng": 77.075314
 },
 {
 "area": "emerald",
@@ -953,11 +1053,13 @@
 "page": 8,
 "cert_sqm": null,
 "cert": "627/8",
-"lat": 28.40486,
-"lng": 77.07532,
+"lat": 28.404782,
+"lng": 77.075293,
 "map_sqm": 336.1,
 "set": "test",
-"group": "emerald|627/8"
+"group": "emerald|627/8",
+"olat": 28.40486,
+"olng": 77.07532
 },
 {
 "area": "emerald",
@@ -973,7 +1075,9 @@
 "lng": 77.074223,
 "map_sqm": 293.3,
 "set": "tune",
-"group": "emerald|627/10"
+"group": "emerald|627/10",
+"olat": 28.402189,
+"olng": 77.074223
 },
 {
 "area": "emerald",
@@ -989,7 +1093,9 @@
 "lng": 77.074529,
 "map_sqm": 292.8,
 "set": "tune",
-"group": "emerald|627/10"
+"group": "emerald|627/10",
+"olat": 28.402555,
+"olng": 77.074529
 },
 {
 "area": "emerald",
@@ -1005,7 +1111,9 @@
 "lng": 77.07426,
 "map_sqm": 290.5,
 "set": "test",
-"group": "emerald|627/12"
+"group": "emerald|627/12",
+"olat": 28.402099,
+"olng": 77.07426
 },
 {
 "area": "emerald",
@@ -1021,7 +1129,9 @@
 "lng": 77.074333,
 "map_sqm": 293.4,
 "set": "test",
-"group": "emerald|627/12"
+"group": "emerald|627/12",
+"olat": 28.401917,
+"olng": 77.074333
 },
 {
 "area": "emerald",
@@ -1037,7 +1147,9 @@
 "lng": 77.074487,
 "map_sqm": 292.8,
 "set": "test",
-"group": "emerald|627/12"
+"group": "emerald|627/12",
+"olat": 28.402644,
+"olng": 77.074487
 },
 {
 "area": "emerald",
@@ -1053,7 +1165,9 @@
 "lng": 77.074402,
 "map_sqm": 293.8,
 "set": "test",
-"group": "emerald|627/12"
+"group": "emerald|627/12",
+"olat": 28.402822,
+"olng": 77.074402
 },
 {
 "area": "emerald",
@@ -1069,7 +1183,9 @@
 "lng": 77.074319,
 "map_sqm": 293.7,
 "set": "test",
-"group": "emerald|627/12"
+"group": "emerald|627/12",
+"olat": 28.403,
+"olng": 77.074319
 },
 {
 "area": "emerald",
@@ -1085,7 +1201,9 @@
 "lng": 77.074039,
 "map_sqm": 294.3,
 "set": "test",
-"group": "emerald|627/12"
+"group": "emerald|627/12",
+"olat": 28.402585,
+"olng": 77.074039
 },
 {
 "area": "emerald",
@@ -1101,7 +1219,9 @@
 "lng": 77.074297,
 "map_sqm": 294.3,
 "set": "tune",
-"group": "emerald|627/14"
+"group": "emerald|627/14",
+"olat": 28.402008,
+"olng": 77.074297
 },
 {
 "area": "emerald",
@@ -1117,7 +1237,9 @@
 "lng": 77.07437,
 "map_sqm": 293.3,
 "set": "tune",
-"group": "emerald|627/14"
+"group": "emerald|627/14",
+"olat": 28.401826,
+"olng": 77.07437
 },
 {
 "area": "emerald",
@@ -1133,7 +1255,9 @@
 "lng": 77.074445,
 "map_sqm": 292.8,
 "set": "tune",
-"group": "emerald|627/14"
+"group": "emerald|627/14",
+"olat": 28.402733,
+"olng": 77.074445
 },
 {
 "area": "emerald",
@@ -1149,7 +1273,9 @@
 "lng": 77.07436,
 "map_sqm": 293.7,
 "set": "tune",
-"group": "emerald|627/14"
+"group": "emerald|627/14",
+"olat": 28.402911,
+"olng": 77.07436
 },
 {
 "area": "emerald",
@@ -1165,7 +1291,9 @@
 "lng": 77.074276,
 "map_sqm": 293.7,
 "set": "tune",
-"group": "emerald|627/14"
+"group": "emerald|627/14",
+"olat": 28.403089,
+"olng": 77.074276
 },
 {
 "area": "emerald",
@@ -1181,7 +1309,9 @@
 "lng": 77.074002,
 "map_sqm": 291.8,
 "set": "tune",
-"group": "emerald|627/14"
+"group": "emerald|627/14",
+"olat": 28.402676,
+"olng": 77.074002
 },
 {
 "area": "emerald",
@@ -1197,7 +1327,9 @@
 "lng": 77.074075,
 "map_sqm": 294.3,
 "set": "tune",
-"group": "emerald|627/14"
+"group": "emerald|627/14",
+"olat": 28.402494,
+"olng": 77.074075
 },
 {
 "area": "emerald",
@@ -1213,7 +1345,9 @@
 "lng": 77.074407,
 "map_sqm": 293.4,
 "set": "tune",
-"group": "emerald|627/16"
+"group": "emerald|627/16",
+"olat": 28.401735,
+"olng": 77.074407
 },
 {
 "area": "emerald",
@@ -1229,7 +1363,9 @@
 "lng": 77.074112,
 "map_sqm": 292.7,
 "set": "tune",
-"group": "emerald|627/18"
+"group": "emerald|627/18",
+"olat": 28.402403,
+"olng": 77.074112
 },
 {
 "area": "emerald",
@@ -1245,7 +1381,9 @@
 "lng": 77.07132,
 "map_sqm": 301.7,
 "set": "test",
-"group": "emerald|627/20"
+"group": "emerald|627/20",
+"olat": 28.405736,
+"olng": 77.07132
 },
 {
 "area": "emerald",
@@ -1261,7 +1399,9 @@
 "lng": 77.070454,
 "map_sqm": 250.0,
 "set": "tune",
-"group": "emerald|627/22"
+"group": "emerald|627/22",
+"olat": 28.405448,
+"olng": 77.070454
 },
 {
 "area": "emerald",
@@ -1277,7 +1417,9 @@
 "lng": 77.071319,
 "map_sqm": 301.7,
 "set": "tune",
-"group": "emerald|627/24"
+"group": "emerald|627/24",
+"olat": 28.405462,
+"olng": 77.071319
 },
 {
 "area": "emerald",
@@ -1293,7 +1435,9 @@
 "lng": 77.071541,
 "map_sqm": 297.8,
 "set": "tune",
-"group": "emerald|627/24"
+"group": "emerald|627/24",
+"olat": 28.405465,
+"olng": 77.071541
 },
 {
 "area": "emerald",
@@ -1309,7 +1453,9 @@
 "lng": 77.071764,
 "map_sqm": 301.1,
 "set": "tune",
-"group": "emerald|627/24"
+"group": "emerald|627/24",
+"olat": 28.40547,
+"olng": 77.071764
 },
 {
 "area": "emerald",
@@ -1325,7 +1471,9 @@
 "lng": 77.071987,
 "map_sqm": 299.0,
 "set": "tune",
-"group": "emerald|627/24"
+"group": "emerald|627/24",
+"olat": 28.405473,
+"olng": 77.071987
 },
 {
 "area": "emerald",
@@ -1341,7 +1489,9 @@
 "lng": 77.07143,
 "map_sqm": 298.4,
 "set": "tune",
-"group": "emerald|627/26"
+"group": "emerald|627/26",
+"olat": 28.405464,
+"olng": 77.07143
 },
 {
 "area": "emerald",
@@ -1357,7 +1507,9 @@
 "lng": 77.071652,
 "map_sqm": 298.3,
 "set": "tune",
-"group": "emerald|627/26"
+"group": "emerald|627/26",
+"olat": 28.405468,
+"olng": 77.071652
 },
 {
 "area": "emerald",
@@ -1373,7 +1525,9 @@
 "lng": 77.071876,
 "map_sqm": 299.0,
 "set": "tune",
-"group": "emerald|627/26"
+"group": "emerald|627/26",
+"olat": 28.405471,
+"olng": 77.071876
 },
 {
 "area": "emerald",
@@ -1389,7 +1543,9 @@
 "lng": 77.073083,
 "map_sqm": 418.3,
 "set": "test",
-"group": "emerald|627/30"
+"group": "emerald|627/30",
+"olat": 28.403446,
+"olng": 77.073083
 },
 {
 "area": "emerald",
@@ -1405,7 +1561,9 @@
 "lng": 77.072702,
 "map_sqm": 420.4,
 "set": "test",
-"group": "emerald|627/30"
+"group": "emerald|627/30",
+"olat": 28.404081,
+"olng": 77.072702
 },
 {
 "area": "emerald",
@@ -1421,7 +1579,9 @@
 "lng": 77.07022,
 "map_sqm": 219.9,
 "set": "test",
-"group": "emerald|627/34"
+"group": "emerald|627/34",
+"olat": 28.402896,
+"olng": 77.07022
 },
 {
 "area": "emerald",
@@ -1437,7 +1597,9 @@
 "lng": 77.072958,
 "map_sqm": 418.3,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.403697,
+"olng": 77.072958
 },
 {
 "area": "emerald",
@@ -1453,7 +1615,9 @@
 "lng": 77.070851,
 "map_sqm": 291.9,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.403419,
+"olng": 77.070851
 },
 {
 "area": "emerald",
@@ -1469,7 +1633,9 @@
 "lng": 77.070345,
 "map_sqm": 291.6,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.403242,
+"olng": 77.070345
 },
 {
 "area": "emerald",
@@ -1485,7 +1651,9 @@
 "lng": 77.070262,
 "map_sqm": 264.3,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.402844,
+"olng": 77.070262
 },
 {
 "area": "emerald",
@@ -1501,7 +1669,9 @@
 "lng": 77.070931,
 "map_sqm": 333.9,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.403027,
+"olng": 77.070931
 },
 {
 "area": "emerald",
@@ -1517,7 +1687,9 @@
 "lng": 77.071048,
 "map_sqm": 335.4,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.403064,
+"olng": 77.071048
 },
 {
 "area": "emerald",
@@ -1533,7 +1705,9 @@
 "lng": 77.072126,
 "map_sqm": 334.7,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.403166,
+"olng": 77.072126
 },
 {
 "area": "emerald",
@@ -1549,7 +1723,9 @@
 "lng": 77.072011,
 "map_sqm": 335.0,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.403125,
+"olng": 77.072011
 },
 {
 "area": "emerald",
@@ -1565,7 +1741,9 @@
 "lng": 77.070581,
 "map_sqm": 293.5,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.401474,
+"olng": 77.070581
 },
 {
 "area": "emerald",
@@ -1581,7 +1759,9 @@
 "lng": 77.070582,
 "map_sqm": 293.6,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.401378,
+"olng": 77.070582
 },
 {
 "area": "emerald",
@@ -1597,7 +1777,9 @@
 "lng": 77.07124,
 "map_sqm": 292.1,
 "set": "test",
-"group": "emerald|627/38"
+"group": "emerald|627/38",
+"olat": 28.401536,
+"olng": 77.07124
 },
 {
 "area": "emerald",
@@ -1613,7 +1795,9 @@
 "lng": 77.067326,
 "map_sqm": 223.7,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403428,
+"olng": 77.067326
 },
 {
 "area": "emerald",
@@ -1629,7 +1813,9 @@
 "lng": 77.067219,
 "map_sqm": 221.7,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403428,
+"olng": 77.067219
 },
 {
 "area": "emerald",
@@ -1645,7 +1831,9 @@
 "lng": 77.067113,
 "map_sqm": 223.7,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403427,
+"olng": 77.067113
 },
 {
 "area": "emerald",
@@ -1661,7 +1849,9 @@
 "lng": 77.067006,
 "map_sqm": 223.7,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403427,
+"olng": 77.067006
 },
 {
 "area": "emerald",
@@ -1677,7 +1867,9 @@
 "lng": 77.0669,
 "map_sqm": 221.6,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403427,
+"olng": 77.0669
 },
 {
 "area": "emerald",
@@ -1693,7 +1885,9 @@
 "lng": 77.066793,
 "map_sqm": 223.7,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403427,
+"olng": 77.066793
 },
 {
 "area": "emerald",
@@ -1709,7 +1903,9 @@
 "lng": 77.066687,
 "map_sqm": 222.7,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403425,
+"olng": 77.066687
 },
 {
 "area": "emerald",
@@ -1725,7 +1921,9 @@
 "lng": 77.066366,
 "map_sqm": 221.7,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403424,
+"olng": 77.066366
 },
 {
 "area": "emerald",
@@ -1741,7 +1939,9 @@
 "lng": 77.06626,
 "map_sqm": 224.1,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403424,
+"olng": 77.06626
 },
 {
 "area": "emerald",
@@ -1757,7 +1957,9 @@
 "lng": 77.066153,
 "map_sqm": 223.7,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403422,
+"olng": 77.066153
 },
 {
 "area": "emerald",
@@ -1773,7 +1975,9 @@
 "lng": 77.066046,
 "map_sqm": 221.7,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403422,
+"olng": 77.066046
 },
 {
 "area": "emerald",
@@ -1789,7 +1993,9 @@
 "lng": 77.06594,
 "map_sqm": 223.8,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403422,
+"olng": 77.06594
 },
 {
 "area": "emerald",
@@ -1805,7 +2011,9 @@
 "lng": 77.065833,
 "map_sqm": 223.3,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403422,
+"olng": 77.065833
 },
 {
 "area": "emerald",
@@ -1821,7 +2029,9 @@
 "lng": 77.065727,
 "map_sqm": 222.7,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403422,
+"olng": 77.065727
 },
 {
 "area": "emerald",
@@ -1837,7 +2047,9 @@
 "lng": 77.067626,
 "map_sqm": 222.6,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403882,
+"olng": 77.067626
 },
 {
 "area": "emerald",
@@ -1853,7 +2065,9 @@
 "lng": 77.067624,
 "map_sqm": 223.8,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403787,
+"olng": 77.067624
 },
 {
 "area": "emerald",
@@ -1869,7 +2083,9 @@
 "lng": 77.067843,
 "map_sqm": 224.5,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403785,
+"olng": 77.067843
 },
 {
 "area": "emerald",
@@ -1885,7 +2101,9 @@
 "lng": 77.067844,
 "map_sqm": 222.1,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.40388,
+"olng": 77.067844
 },
 {
 "area": "emerald",
@@ -1901,7 +2119,9 @@
 "lng": 77.067846,
 "map_sqm": 222.1,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.403974,
+"olng": 77.067846
 },
 {
 "area": "emerald",
@@ -1917,7 +2137,9 @@
 "lng": 77.067847,
 "map_sqm": 223.8,
 "set": "test",
-"group": "emerald|627/36"
+"group": "emerald|627/36",
+"olat": 28.404069,
+"olng": 77.067847
 },
 {
 "area": "emerald",
@@ -1933,7 +2155,9 @@
 "lng": 77.067432,
 "map_sqm": 222.7,
 "set": "test",
-"group": "emerald|627/40"
+"group": "emerald|627/40",
+"olat": 28.40343,
+"olng": 77.067432
 },
 {
 "area": "emerald",
@@ -1949,7 +2173,9 @@
 "lng": 77.066579,
 "map_sqm": 223.3,
 "set": "test",
-"group": "emerald|627/40"
+"group": "emerald|627/40",
+"olat": 28.403425,
+"olng": 77.066579
 },
 {
 "area": "emerald",
@@ -1965,7 +2191,9 @@
 "lng": 77.066473,
 "map_sqm": 223.7,
 "set": "test",
-"group": "emerald|627/40"
+"group": "emerald|627/40",
+"olat": 28.403424,
+"olng": 77.066473
 },
 {
 "area": "emerald",
@@ -1981,7 +2209,9 @@
 "lng": 77.067623,
 "map_sqm": 179.0,
 "set": "test",
-"group": "emerald|627/40"
+"group": "emerald|627/40",
+"olat": 28.403703,
+"olng": 77.067623
 },
 {
 "area": "emerald",
@@ -1997,7 +2227,9 @@
 "lng": 77.067841,
 "map_sqm": 178.0,
 "set": "test",
-"group": "emerald|627/40"
+"group": "emerald|627/40",
+"olat": 28.4037,
+"olng": 77.067841
 },
 {
 "area": "emerald",
@@ -2013,7 +2245,9 @@
 "lng": 77.067848,
 "map_sqm": 223.8,
 "set": "test",
-"group": "emerald|627/40"
+"group": "emerald|627/40",
+"olat": 28.404162,
+"olng": 77.067848
 },
 {
 "area": "emerald",
@@ -2029,7 +2263,9 @@
 "lng": 77.070774,
 "map_sqm": 293.0,
 "set": "test",
-"group": "emerald|627/42"
+"group": "emerald|627/42",
+"olat": 28.405735,
+"olng": 77.070774
 },
 {
 "area": "emerald",
@@ -2045,7 +2281,9 @@
 "lng": 77.070556,
 "map_sqm": 293.6,
 "set": "test",
-"group": "emerald|627/44"
+"group": "emerald|627/44",
+"olat": 28.405735,
+"olng": 77.070556
 },
 {
 "area": "emerald",
@@ -2061,7 +2299,9 @@
 "lng": 77.070463,
 "map_sqm": 294.4,
 "set": "tune",
-"group": "emerald|628/11"
+"group": "emerald|628/11",
+"olat": 28.405068,
+"olng": 77.070463
 },
 {
 "area": "emerald",
@@ -2077,7 +2317,9 @@
 "lng": 77.07199,
 "map_sqm": 293.6,
 "set": "test",
-"group": "emerald|628/12"
+"group": "emerald|628/12",
+"olat": 28.40507,
+"olng": 77.07199
 },
 {
 "area": "emerald",
@@ -2093,7 +2335,9 @@
 "lng": 77.071772,
 "map_sqm": 293.6,
 "set": "test",
-"group": "emerald|628/12"
+"group": "emerald|628/12",
+"olat": 28.40507,
+"olng": 77.071772
 },
 {
 "area": "emerald",
@@ -2109,7 +2353,9 @@
 "lng": 77.071554,
 "map_sqm": 293.8,
 "set": "test",
-"group": "emerald|628/12"
+"group": "emerald|628/12",
+"olat": 28.405069,
+"olng": 77.071554
 },
 {
 "area": "emerald",
@@ -2125,7 +2371,9 @@
 "lng": 77.071335,
 "map_sqm": 293.8,
 "set": "test",
-"group": "emerald|628/12"
+"group": "emerald|628/12",
+"olat": 28.405069,
+"olng": 77.071335
 },
 {
 "area": "emerald",
@@ -2141,7 +2389,9 @@
 "lng": 77.071117,
 "map_sqm": 293.6,
 "set": "test",
-"group": "emerald|628/12"
+"group": "emerald|628/12",
+"olat": 28.405069,
+"olng": 77.071117
 },
 {
 "area": "emerald",
@@ -2157,7 +2407,9 @@
 "lng": 77.070899,
 "map_sqm": 293.6,
 "set": "test",
-"group": "emerald|628/12"
+"group": "emerald|628/12",
+"olat": 28.405069,
+"olng": 77.070899
 },
 {
 "area": "emerald",
@@ -2173,7 +2425,9 @@
 "lng": 77.070681,
 "map_sqm": 292.4,
 "set": "test",
-"group": "emerald|628/12"
+"group": "emerald|628/12",
+"olat": 28.405068,
+"olng": 77.070681
 },
 {
 "area": "emerald",
@@ -2189,7 +2443,9 @@
 "lng": 77.071881,
 "map_sqm": 293.6,
 "set": "tune",
-"group": "emerald|628/13"
+"group": "emerald|628/13",
+"olat": 28.40507,
+"olng": 77.071881
 },
 {
 "area": "emerald",
@@ -2205,7 +2461,9 @@
 "lng": 77.071663,
 "map_sqm": 292.8,
 "set": "tune",
-"group": "emerald|628/13"
+"group": "emerald|628/13",
+"olat": 28.40507,
+"olng": 77.071663
 },
 {
 "area": "emerald",
@@ -2221,7 +2479,9 @@
 "lng": 77.071444,
 "map_sqm": 292.4,
 "set": "tune",
-"group": "emerald|628/13"
+"group": "emerald|628/13",
+"olat": 28.405069,
+"olng": 77.071444
 },
 {
 "area": "emerald",
@@ -2237,7 +2497,9 @@
 "lng": 77.071226,
 "map_sqm": 293.0,
 "set": "tune",
-"group": "emerald|628/13"
+"group": "emerald|628/13",
+"olat": 28.405069,
+"olng": 77.071226
 },
 {
 "area": "emerald",
@@ -2253,7 +2515,9 @@
 "lng": 77.071008,
 "map_sqm": 293.6,
 "set": "tune",
-"group": "emerald|628/13"
+"group": "emerald|628/13",
+"olat": 28.405069,
+"olng": 77.071008
 },
 {
 "area": "emerald",
@@ -2269,7 +2533,9 @@
 "lng": 77.07079,
 "map_sqm": 293.0,
 "set": "tune",
-"group": "emerald|628/13"
+"group": "emerald|628/13",
+"olat": 28.405069,
+"olng": 77.07079
 },
 {
 "area": "emerald",
@@ -2285,7 +2551,9 @@
 "lng": 77.070572,
 "map_sqm": 292.4,
 "set": "tune",
-"group": "emerald|628/13"
+"group": "emerald|628/13",
+"olat": 28.405068,
+"olng": 77.070572
 },
 {
 "area": "emerald",
@@ -2297,11 +2565,13 @@
 "page": 14,
 "cert_sqm": null,
 "cert": "628/14",
-"lat": 28.404944,
-"lng": 77.075961,
+"lat": 28.404849,
+"lng": 77.075944,
 "map_sqm": 223.8,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.404944,
+"olng": 77.075961
 },
 {
 "area": "emerald",
@@ -2313,11 +2583,13 @@
 "page": 14,
 "cert_sqm": null,
 "cert": "628/14",
-"lat": 28.405132,
-"lng": 77.075964,
+"lat": 28.405038,
+"lng": 77.075947,
 "map_sqm": 222.6,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.405132,
+"olng": 77.075964
 },
 {
 "area": "emerald",
@@ -2329,11 +2601,13 @@
 "page": 14,
 "cert_sqm": null,
 "cert": "628/14",
-"lat": 28.405509,
-"lng": 77.075968,
+"lat": 28.405415,
+"lng": 77.075952,
 "map_sqm": 222.6,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.405509,
+"olng": 77.075968
 },
 {
 "area": "emerald",
@@ -2345,11 +2619,13 @@
 "page": 14,
 "cert_sqm": null,
 "cert": "628/14",
-"lat": 28.405698,
-"lng": 77.075972,
+"lat": 28.405603,
+"lng": 77.075955,
 "map_sqm": 223.3,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.405698,
+"olng": 77.075972
 },
 {
 "area": "emerald",
@@ -2361,11 +2637,13 @@
 "page": 14,
 "cert_sqm": null,
 "cert": "628/14",
-"lat": 28.405954,
-"lng": 77.075396,
+"lat": 28.405838,
+"lng": 77.075393,
 "map_sqm": 222.5,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.405954,
+"olng": 77.075396
 },
 {
 "area": "emerald",
@@ -2377,11 +2655,13 @@
 "page": 14,
 "cert_sqm": null,
 "cert": "628/14",
-"lat": 28.405953,
-"lng": 77.075182,
+"lat": 28.405837,
+"lng": 77.075179,
 "map_sqm": 223.8,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.405953,
+"olng": 77.075182
 },
 {
 "area": "emerald",
@@ -2393,11 +2673,13 @@
 "page": 14,
 "cert_sqm": null,
 "cert": "628/14",
-"lat": 28.405953,
-"lng": 77.074969,
+"lat": 28.405837,
+"lng": 77.074966,
 "map_sqm": 222.9,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.405953,
+"olng": 77.074969
 },
 {
 "area": "emerald",
@@ -2409,11 +2691,13 @@
 "page": 14,
 "cert_sqm": null,
 "cert": "628/14",
-"lat": 28.405953,
-"lng": 77.074756,
+"lat": 28.405837,
+"lng": 77.074753,
 "map_sqm": 222.0,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.405953,
+"olng": 77.074756
 },
 {
 "area": "emerald",
@@ -2425,11 +2709,13 @@
 "page": 14,
 "cert_sqm": null,
 "cert": "628/14",
-"lat": 28.405952,
-"lng": 77.074542,
+"lat": 28.405837,
+"lng": 77.07454,
 "map_sqm": 223.2,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.405952,
+"olng": 77.074542
 },
 {
 "area": "emerald",
@@ -2441,11 +2727,13 @@
 "page": 14,
 "cert_sqm": null,
 "cert": "628/14",
-"lat": 28.405605,
-"lng": 77.075586,
+"lat": 28.405496,
+"lng": 77.075575,
 "map_sqm": 222.5,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.405605,
+"olng": 77.075586
 },
 {
 "area": "emerald",
@@ -2461,7 +2749,9 @@
 "lng": 77.074826,
 "map_sqm": 222.7,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.401885,
+"olng": 77.074826
 },
 {
 "area": "emerald",
@@ -2477,7 +2767,9 @@
 "lng": 77.074996,
 "map_sqm": 222.1,
 "set": "tune",
-"group": "emerald|628/14"
+"group": "emerald|628/14",
+"olat": 28.401999,
+"olng": 77.074996
 },
 {
 "area": "emerald",
@@ -2489,11 +2781,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.404849,
-"lng": 77.07596,
+"lat": 28.404755,
+"lng": 77.075943,
 "map_sqm": 222.6,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.404849,
+"olng": 77.07596
 },
 {
 "area": "emerald",
@@ -2505,11 +2799,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.405037,
-"lng": 77.075962,
+"lat": 28.404943,
+"lng": 77.075946,
 "map_sqm": 223.8,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.405037,
+"olng": 77.075962
 },
 {
 "area": "emerald",
@@ -2521,11 +2817,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.405226,
-"lng": 77.075964,
+"lat": 28.405132,
+"lng": 77.075948,
 "map_sqm": 223.8,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.405226,
+"olng": 77.075964
 },
 {
 "area": "emerald",
@@ -2537,11 +2835,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.405415,
-"lng": 77.075967,
+"lat": 28.405321,
+"lng": 77.075951,
 "map_sqm": 222.1,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.405415,
+"olng": 77.075967
 },
 {
 "area": "emerald",
@@ -2553,11 +2853,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.405603,
-"lng": 77.075969,
+"lat": 28.405509,
+"lng": 77.075953,
 "map_sqm": 223.3,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.405603,
+"olng": 77.075969
 },
 {
 "area": "emerald",
@@ -2569,11 +2871,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.405792,
-"lng": 77.075973,
+"lat": 28.405698,
+"lng": 77.075956,
 "map_sqm": 222.6,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.405792,
+"olng": 77.075973
 },
 {
 "area": "emerald",
@@ -2585,11 +2889,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.405954,
-"lng": 77.075502,
+"lat": 28.405838,
+"lng": 77.0755,
 "map_sqm": 223.2,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.405954,
+"olng": 77.075502
 },
 {
 "area": "emerald",
@@ -2601,11 +2907,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.405954,
-"lng": 77.075289,
+"lat": 28.405838,
+"lng": 77.075286,
 "map_sqm": 221.7,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.405954,
+"olng": 77.075289
 },
 {
 "area": "emerald",
@@ -2617,11 +2925,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.405953,
-"lng": 77.075076,
+"lat": 28.405837,
+"lng": 77.075073,
 "map_sqm": 223.7,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.405953,
+"olng": 77.075076
 },
 {
 "area": "emerald",
@@ -2633,11 +2943,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.405953,
-"lng": 77.074862,
+"lat": 28.405837,
+"lng": 77.07486,
 "map_sqm": 224.3,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.405953,
+"olng": 77.074862
 },
 {
 "area": "emerald",
@@ -2649,11 +2961,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.405952,
-"lng": 77.074649,
+"lat": 28.405837,
+"lng": 77.074646,
 "map_sqm": 222.8,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.405952,
+"olng": 77.074649
 },
 {
 "area": "emerald",
@@ -2665,11 +2979,13 @@
 "page": 16,
 "cert_sqm": null,
 "cert": "628/16",
-"lat": 28.40551,
-"lng": 77.075584,
+"lat": 28.405401,
+"lng": 77.075573,
 "map_sqm": 223.3,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.40551,
+"olng": 77.075584
 },
 {
 "area": "emerald",
@@ -2685,7 +3001,9 @@
 "lng": 77.074911,
 "map_sqm": 223.5,
 "set": "test",
-"group": "emerald|628/16"
+"group": "emerald|628/16",
+"olat": 28.401942,
+"olng": 77.074911
 },
 {
 "area": "emerald",
@@ -2697,11 +3015,13 @@
 "page": 18,
 "cert_sqm": null,
 "cert": "628/18",
-"lat": 28.404755,
-"lng": 77.075959,
+"lat": 28.404661,
+"lng": 77.075942,
 "map_sqm": 222.1,
 "set": "test",
-"group": "emerald|628/18"
+"group": "emerald|628/18",
+"olat": 28.404755,
+"olng": 77.075959
 },
 {
 "area": "emerald",
@@ -2713,11 +3033,13 @@
 "page": 18,
 "cert_sqm": null,
 "cert": "628/18",
-"lat": 28.405954,
-"lng": 77.075609,
+"lat": 28.405838,
+"lng": 77.075606,
 "map_sqm": 222.3,
 "set": "test",
-"group": "emerald|628/18"
+"group": "emerald|628/18",
+"olat": 28.405954,
+"olng": 77.075609
 },
 {
 "area": "emerald",
@@ -2729,11 +3051,13 @@
 "page": 18,
 "cert_sqm": null,
 "cert": "628/18",
-"lat": 28.405699,
-"lng": 77.075588,
+"lat": 28.40559,
+"lng": 77.075577,
 "map_sqm": 223.8,
 "set": "test",
-"group": "emerald|628/18"
+"group": "emerald|628/18",
+"olat": 28.405699,
+"olng": 77.075588
 },
 {
 "area": "emerald",
@@ -2749,7 +3073,9 @@
 "lng": 77.075082,
 "map_sqm": 223.3,
 "set": "test",
-"group": "emerald|628/20"
+"group": "emerald|628/20",
+"olat": 28.402055,
+"olng": 77.075082
 },
 {
 "area": "emerald",
@@ -2761,11 +3087,13 @@
 "page": 22,
 "cert_sqm": null,
 "cert": "628/22",
-"lat": 28.405416,
-"lng": 77.075581,
+"lat": 28.405307,
+"lng": 77.07557,
 "map_sqm": 222.5,
 "set": "test",
-"group": "emerald|628/22"
+"group": "emerald|628/22",
+"olat": 28.405416,
+"olng": 77.075581
 },
 {
 "area": "emerald",
@@ -2777,11 +3105,13 @@
 "page": 22,
 "cert_sqm": null,
 "cert": "628/22",
-"lat": 28.405228,
-"lng": 77.075577,
+"lat": 28.405119,
+"lng": 77.075566,
 "map_sqm": 222.6,
 "set": "test",
-"group": "emerald|628/22"
+"group": "emerald|628/22",
+"olat": 28.405228,
+"olng": 77.075577
 },
 {
 "area": "emerald",
@@ -2793,11 +3123,13 @@
 "page": 22,
 "cert_sqm": null,
 "cert": "628/22",
-"lat": 28.405039,
-"lng": 77.075572,
+"lat": 28.40493,
+"lng": 77.075562,
 "map_sqm": 222.7,
 "set": "test",
-"group": "emerald|628/22"
+"group": "emerald|628/22",
+"olat": 28.405039,
+"olng": 77.075572
 },
 {
 "area": "emerald",
@@ -2809,11 +3141,13 @@
 "page": 24,
 "cert_sqm": null,
 "cert": "628/24",
-"lat": 28.405322,
-"lng": 77.075579,
+"lat": 28.405214,
+"lng": 77.075568,
 "map_sqm": 223.8,
 "set": "tune",
-"group": "emerald|628/24"
+"group": "emerald|628/24",
+"olat": 28.405322,
+"olng": 77.075579
 },
 {
 "area": "emerald",
@@ -2825,11 +3159,13 @@
 "page": 24,
 "cert_sqm": null,
 "cert": "628/24",
-"lat": 28.405133,
-"lng": 77.075575,
+"lat": 28.405024,
+"lng": 77.075564,
 "map_sqm": 223.8,
 "set": "tune",
-"group": "emerald|628/24"
+"group": "emerald|628/24",
+"olat": 28.405133,
+"olng": 77.075575
 },
 {
 "area": "emerald",
@@ -2841,11 +3177,13 @@
 "page": 26,
 "cert_sqm": null,
 "cert": "628/26",
-"lat": 28.405638,
-"lng": 77.074686,
+"lat": 28.405518,
+"lng": 77.074657,
 "map_sqm": 293.6,
 "set": "tune",
-"group": "emerald|628/26"
+"group": "emerald|628/26",
+"olat": 28.405638,
+"olng": 77.074686
 },
 {
 "area": "emerald",
@@ -2857,11 +3195,13 @@
 "page": 26,
 "cert_sqm": null,
 "cert": "628/26",
-"lat": 28.405638,
-"lng": 77.074905,
+"lat": 28.405518,
+"lng": 77.074875,
 "map_sqm": 293.6,
 "set": "tune",
-"group": "emerald|628/26"
+"group": "emerald|628/26",
+"olat": 28.405638,
+"olng": 77.074905
 },
 {
 "area": "emerald",
@@ -2873,11 +3213,13 @@
 "page": 26,
 "cert_sqm": null,
 "cert": "628/26",
-"lat": 28.403117,
-"lng": 77.075463,
+"lat": 28.403143,
+"lng": 77.075331,
 "map_sqm": 293.5,
 "set": "tune",
-"group": "emerald|628/26"
+"group": "emerald|628/26",
+"olat": 28.403117,
+"olng": 77.075463
 },
 {
 "area": "emerald",
@@ -2889,11 +3231,13 @@
 "page": 26,
 "cert_sqm": null,
 "cert": "628/26",
-"lat": 28.402923,
-"lng": 77.075463,
+"lat": 28.402949,
+"lng": 77.075332,
 "map_sqm": 293.5,
 "set": "tune",
-"group": "emerald|628/26"
+"group": "emerald|628/26",
+"olat": 28.402923,
+"olng": 77.075463
 },
 {
 "area": "emerald",
@@ -2905,11 +3249,13 @@
 "page": 26,
 "cert_sqm": null,
 "cert": "628/26",
-"lat": 28.403309,
-"lng": 77.075499,
-"map_sqm": 312.8,
+"lat": 28.403336,
+"lng": 77.07533,
+"map_sqm": 293.5,
 "set": "tune",
-"group": "emerald|628/26"
+"group": "emerald|628/26",
+"olat": 28.403309,
+"olng": 77.075499
 },
 {
 "area": "emerald",
@@ -2922,10 +3268,12 @@
 "cert_sqm": null,
 "cert": "628/26",
 "lat": 28.402945,
-"lng": 77.075795,
+"lng": 77.075731,
 "map_sqm": 285.9,
 "set": "tune",
-"group": "emerald|628/26"
+"group": "emerald|628/26",
+"olat": 28.402945,
+"olng": 77.075795
 },
 {
 "area": "emerald",
@@ -2938,10 +3286,12 @@
 "cert_sqm": null,
 "cert": "628/26",
 "lat": 28.402757,
-"lng": 77.075793,
+"lng": 77.075728,
 "map_sqm": 285.4,
 "set": "tune",
-"group": "emerald|628/26"
+"group": "emerald|628/26",
+"olat": 28.402757,
+"olng": 77.075793
 },
 {
 "area": "emerald",
@@ -2953,11 +3303,13 @@
 "page": 28,
 "cert_sqm": null,
 "cert": "628/28",
-"lat": 28.405638,
-"lng": 77.074578,
+"lat": 28.405518,
+"lng": 77.074548,
 "map_sqm": 294.4,
 "set": "test",
-"group": "emerald|628/28"
+"group": "emerald|628/28",
+"olat": 28.405638,
+"olng": 77.074578
 },
 {
 "area": "emerald",
@@ -2969,11 +3321,13 @@
 "page": 28,
 "cert_sqm": null,
 "cert": "628/28",
-"lat": 28.405638,
-"lng": 77.074795,
+"lat": 28.405518,
+"lng": 77.074766,
 "map_sqm": 293.6,
 "set": "test",
-"group": "emerald|628/28"
+"group": "emerald|628/28",
+"olat": 28.405638,
+"olng": 77.074795
 },
 {
 "area": "emerald",
@@ -2986,10 +3340,12 @@
 "cert_sqm": null,
 "cert": "628/28",
 "lat": 28.402664,
-"lng": 77.07579,
+"lng": 77.075726,
 "map_sqm": 282.3,
 "set": "test",
-"group": "emerald|628/28"
+"group": "emerald|628/28",
+"olat": 28.402664,
+"olng": 77.07579
 },
 {
 "area": "emerald",
@@ -3002,10 +3358,12 @@
 "cert_sqm": null,
 "cert": "628/28",
 "lat": 28.402851,
-"lng": 77.075794,
+"lng": 77.07573,
 "map_sqm": 282.8,
 "set": "test",
-"group": "emerald|628/28"
+"group": "emerald|628/28",
+"olat": 28.402851,
+"olng": 77.075794
 },
 {
 "area": "emerald",
@@ -3018,10 +3376,12 @@
 "cert_sqm": null,
 "cert": "628/28",
 "lat": 28.403038,
-"lng": 77.075797,
+"lng": 77.075733,
 "map_sqm": 282.8,
 "set": "test",
-"group": "emerald|628/28"
+"group": "emerald|628/28",
+"olat": 28.403038,
+"olng": 77.075797
 },
 {
 "area": "emerald",
@@ -3033,11 +3393,13 @@
 "page": 28,
 "cert_sqm": null,
 "cert": "628/28",
-"lat": 28.403213,
-"lng": 77.075462,
+"lat": 28.403239,
+"lng": 77.075331,
 "map_sqm": 293.5,
 "set": "test",
-"group": "emerald|628/28"
+"group": "emerald|628/28",
+"olat": 28.403213,
+"olng": 77.075462
 },
 {
 "area": "emerald",
@@ -3049,11 +3411,13 @@
 "page": 28,
 "cert_sqm": null,
 "cert": "628/28",
-"lat": 28.40302,
-"lng": 77.075463,
+"lat": 28.403047,
+"lng": 77.075332,
 "map_sqm": 293.5,
 "set": "test",
-"group": "emerald|628/28"
+"group": "emerald|628/28",
+"olat": 28.40302,
+"olng": 77.075463
 },
 {
 "area": "emerald",
@@ -3065,11 +3429,13 @@
 "page": 30,
 "cert_sqm": null,
 "cert": "628/30",
-"lat": 28.405637,
-"lng": 77.074468,
+"lat": 28.405517,
+"lng": 77.074438,
 "map_sqm": 292.4,
 "set": "test",
-"group": "emerald|628/30"
+"group": "emerald|628/30",
+"olat": 28.405637,
+"olng": 77.074468
 },
 {
 "area": "emerald",
@@ -3082,10 +3448,12 @@
 "cert_sqm": null,
 "cert": "628/30",
 "lat": 28.402569,
-"lng": 77.075789,
+"lng": 77.075725,
 "map_sqm": 283.0,
 "set": "test",
-"group": "emerald|628/30"
+"group": "emerald|628/30",
+"olat": 28.402569,
+"olng": 77.075789
 },
 {
 "area": "emerald",
@@ -3097,11 +3465,13 @@
 "page": 32,
 "cert_sqm": null,
 "cert": "628/32",
-"lat": 28.405638,
-"lng": 77.075013,
+"lat": 28.405518,
+"lng": 77.074984,
 "map_sqm": 293.0,
 "set": "tune",
-"group": "emerald|628/32"
+"group": "emerald|628/32",
+"olat": 28.405638,
+"olng": 77.075013
 },
 {
 "area": "emerald",
@@ -3113,11 +3483,13 @@
 "page": 32,
 "cert_sqm": null,
 "cert": "628/32",
-"lat": 28.402828,
-"lng": 77.075463,
+"lat": 28.402853,
+"lng": 77.075332,
 "map_sqm": 293.5,
 "set": "tune",
-"group": "emerald|628/32"
+"group": "emerald|628/32",
+"olat": 28.402828,
+"olng": 77.075463
 },
 {
 "area": "emerald",
@@ -3133,7 +3505,9 @@
 "lng": 77.074235,
 "map_sqm": 293.7,
 "set": "tune",
-"group": "emerald|628/32"
+"group": "emerald|628/32",
+"olat": 28.403178,
+"olng": 77.074235
 },
 {
 "area": "anantraj",
@@ -3149,7 +3523,9 @@
 "lng": 77.099748,
 "map_sqm": 343.5,
 "set": "test",
-"group": "anantraj|1552/1"
+"group": "anantraj|1552/1",
+"olat": 28.397784,
+"olng": 77.099748
 },
 {
 "area": "anantraj",
@@ -3165,7 +3541,9 @@
 "lng": 77.099719,
 "map_sqm": 327.2,
 "set": "test",
-"group": "anantraj|1552/4"
+"group": "anantraj|1552/4",
+"olat": 28.397295,
+"olng": 77.099719
 },
 {
 "area": "anantraj",
@@ -3181,7 +3559,9 @@
 "lng": 77.099459,
 "map_sqm": 327.1,
 "set": "tune",
-"group": "anantraj|1552/6"
+"group": "anantraj|1552/6",
+"olat": 28.39746,
+"olng": 77.099459
 },
 {
 "area": "anantraj",
@@ -3197,7 +3577,9 @@
 "lng": 77.099461,
 "map_sqm": 343.3,
 "set": "test",
-"group": "anantraj|1552/7"
+"group": "anantraj|1552/7",
+"olat": 28.397569,
+"olng": 77.099461
 },
 {
 "area": "anantraj",
@@ -3213,7 +3595,9 @@
 "lng": 77.099463,
 "map_sqm": 327.1,
 "set": "test",
-"group": "anantraj|1552/8"
+"group": "anantraj|1552/8",
+"olat": 28.397678,
+"olng": 77.099463
 },
 {
 "area": "anantraj",
@@ -3229,7 +3613,9 @@
 "lng": 77.099465,
 "map_sqm": 343.3,
 "set": "tune",
-"group": "anantraj|1552/10"
+"group": "anantraj|1552/10",
+"olat": 28.397787,
+"olng": 77.099465
 },
 {
 "area": "anantraj",
@@ -3245,7 +3631,9 @@
 "lng": 77.099094,
 "map_sqm": 212.8,
 "set": "tune",
-"group": "anantraj|1552/12"
+"group": "anantraj|1552/12",
+"olat": 28.397438,
+"olng": 77.099094
 },
 {
 "area": "anantraj",
@@ -3261,7 +3649,9 @@
 "lng": 77.099096,
 "map_sqm": 223.7,
 "set": "test",
-"group": "anantraj|1552/14"
+"group": "anantraj|1552/14",
+"olat": 28.397531,
+"olng": 77.099096
 },
 {
 "area": "anantraj",
@@ -3277,7 +3667,9 @@
 "lng": 77.099098,
 "map_sqm": 223.7,
 "set": "tune",
-"group": "anantraj|1552/16"
+"group": "anantraj|1552/16",
+"olat": 28.397626,
+"olng": 77.099098
 },
 {
 "area": "anantraj",
@@ -3293,7 +3685,9 @@
 "lng": 77.0991,
 "map_sqm": 223.5,
 "set": "tune",
-"group": "anantraj|1552/18"
+"group": "anantraj|1552/18",
+"olat": 28.397721,
+"olng": 77.0991
 },
 {
 "area": "anantraj",
@@ -3309,7 +3703,9 @@
 "lng": 77.099102,
 "map_sqm": 223.5,
 "set": "test",
-"group": "anantraj|1552/20"
+"group": "anantraj|1552/20",
+"olat": 28.397816,
+"olng": 77.099102
 },
 {
 "area": "anantraj",
@@ -3325,7 +3721,9 @@
 "lng": 77.099105,
 "map_sqm": 223.5,
 "set": "tune",
-"group": "anantraj|1552/23"
+"group": "anantraj|1552/23",
+"olat": 28.398007,
+"olng": 77.099105
 },
 {
 "area": "anantraj",
@@ -3341,7 +3739,9 @@
 "lng": 77.099109,
 "map_sqm": 223.6,
 "set": "tune",
-"group": "anantraj|1552/23"
+"group": "anantraj|1552/23",
+"olat": 28.398197,
+"olng": 77.099109
 },
 {
 "area": "anantraj",
@@ -3357,7 +3757,9 @@
 "lng": 77.099116,
 "map_sqm": 223.7,
 "set": "tune",
-"group": "anantraj|1552/23"
+"group": "anantraj|1552/23",
+"olat": 28.398577,
+"olng": 77.099116
 },
 {
 "area": "anantraj",
@@ -3373,7 +3775,9 @@
 "lng": 77.09912,
 "map_sqm": 223.6,
 "set": "tune",
-"group": "anantraj|1552/23"
+"group": "anantraj|1552/23",
+"olat": 28.398768,
+"olng": 77.09912
 },
 {
 "area": "anantraj",
@@ -3389,7 +3793,9 @@
 "lng": 77.099107,
 "map_sqm": 223.6,
 "set": "test",
-"group": "anantraj|1552/25"
+"group": "anantraj|1552/25",
+"olat": 28.398102,
+"olng": 77.099107
 },
 {
 "area": "anantraj",
@@ -3405,7 +3811,9 @@
 "lng": 77.099114,
 "map_sqm": 223.6,
 "set": "test",
-"group": "anantraj|1552/25"
+"group": "anantraj|1552/25",
+"olat": 28.398482,
+"olng": 77.099114
 },
 {
 "area": "anantraj",
@@ -3421,7 +3829,9 @@
 "lng": 77.099118,
 "map_sqm": 223.6,
 "set": "test",
-"group": "anantraj|1552/25"
+"group": "anantraj|1552/25",
+"olat": 28.398672,
+"olng": 77.099118
 },
 {
 "area": "anantraj",
@@ -3437,7 +3847,9 @@
 "lng": 77.099111,
 "map_sqm": 223.6,
 "set": "test",
-"group": "anantraj|1552/27"
+"group": "anantraj|1552/27",
+"olat": 28.398292,
+"olng": 77.099111
 },
 {
 "area": "anantraj",
@@ -3453,7 +3865,9 @@
 "lng": 77.099113,
 "map_sqm": 223.7,
 "set": "tune",
-"group": "anantraj|1552/29"
+"group": "anantraj|1552/29",
+"olat": 28.398387,
+"olng": 77.099113
 },
 {
 "area": "anantraj",
@@ -3469,7 +3883,9 @@
 "lng": 77.098901,
 "map_sqm": 223.7,
 "set": "tune",
-"group": "anantraj|1552/31"
+"group": "anantraj|1552/31",
+"olat": 28.398675,
+"olng": 77.098901
 },
 {
 "area": "anantraj",
@@ -3485,7 +3901,9 @@
 "lng": 77.098898,
 "map_sqm": 223.6,
 "set": "tune",
-"group": "anantraj|1552/31"
+"group": "anantraj|1552/31",
+"olat": 28.398485,
+"olng": 77.098898
 },
 {
 "area": "anantraj",
@@ -3501,7 +3919,9 @@
 "lng": 77.098894,
 "map_sqm": 223.6,
 "set": "tune",
-"group": "anantraj|1552/31"
+"group": "anantraj|1552/31",
+"olat": 28.398295,
+"olng": 77.098894
 },
 {
 "area": "anantraj",
@@ -3517,7 +3937,9 @@
 "lng": 77.098891,
 "map_sqm": 223.6,
 "set": "tune",
-"group": "anantraj|1552/31"
+"group": "anantraj|1552/31",
+"olat": 28.398105,
+"olng": 77.098891
 },
 {
 "area": "anantraj",
@@ -3533,7 +3955,9 @@
 "lng": 77.098887,
 "map_sqm": 223.7,
 "set": "tune",
-"group": "anantraj|1552/31"
+"group": "anantraj|1552/31",
+"olat": 28.397914,
+"olng": 77.098887
 },
 {
 "area": "anantraj",
@@ -3549,7 +3973,9 @@
 "lng": 77.098878,
 "map_sqm": 212.9,
 "set": "tune",
-"group": "anantraj|1552/34"
+"group": "anantraj|1552/34",
+"olat": 28.397441,
+"olng": 77.098878
 },
 {
 "area": "anantraj",
@@ -3565,7 +3991,9 @@
 "lng": 77.098508,
 "map_sqm": 335.3,
 "set": "test",
-"group": "anantraj|1552/37"
+"group": "anantraj|1552/37",
+"olat": 28.398064,
+"olng": 77.098508
 },
 {
 "area": "anantraj",
@@ -3581,7 +4009,9 @@
 "lng": 77.098903,
 "map_sqm": 223.6,
 "set": "test",
-"group": "anantraj|1552/43"
+"group": "anantraj|1552/43",
+"olat": 28.39877,
+"olng": 77.098903
 },
 {
 "area": "anantraj",
@@ -3597,7 +4027,9 @@
 "lng": 77.0989,
 "map_sqm": 223.6,
 "set": "test",
-"group": "anantraj|1552/43"
+"group": "anantraj|1552/43",
+"olat": 28.39858,
+"olng": 77.0989
 },
 {
 "area": "anantraj",
@@ -3613,7 +4045,9 @@
 "lng": 77.098896,
 "map_sqm": 223.7,
 "set": "test",
-"group": "anantraj|1552/43"
+"group": "anantraj|1552/43",
+"olat": 28.39839,
+"olng": 77.098896
 },
 {
 "area": "anantraj",
@@ -3629,7 +4063,9 @@
 "lng": 77.098893,
 "map_sqm": 223.7,
 "set": "test",
-"group": "anantraj|1552/43"
+"group": "anantraj|1552/43",
+"olat": 28.3982,
+"olng": 77.098893
 },
 {
 "area": "anantraj",
@@ -3645,7 +4081,9 @@
 "lng": 77.098889,
 "map_sqm": 223.6,
 "set": "test",
-"group": "anantraj|1552/43"
+"group": "anantraj|1552/43",
+"olat": 28.398009,
+"olng": 77.098889
 },
 {
 "area": "anantraj",
@@ -3661,7 +4099,9 @@
 "lng": 77.098511,
 "map_sqm": 335.7,
 "set": "tune",
-"group": "anantraj|1552/39"
+"group": "anantraj|1552/39",
+"olat": 28.398178,
+"olng": 77.098511
 },
 {
 "area": "alameda",
@@ -3677,7 +4117,9 @@
 "lng": 77.015872,
 "map_sqm": 254.6,
 "set": "tune",
-"group": "alameda|D8"
+"group": "alameda|D8",
+"olat": 28.41022,
+"olng": 77.015872
 },
 {
 "area": "alameda",
@@ -3693,7 +4135,9 @@
 "lng": 77.017249,
 "map_sqm": 513.1,
 "set": "tune",
-"group": "alameda|C2"
+"group": "alameda|C2",
+"olat": 28.407912,
+"olng": 77.017249
 },
 {
 "area": "alameda",
@@ -3709,7 +4153,9 @@
 "lng": 77.017404,
 "map_sqm": 513.2,
 "set": "tune",
-"group": "alameda|C2"
+"group": "alameda|C2",
+"olat": 28.408322,
+"olng": 77.017404
 },
 {
 "area": "alameda",
@@ -3725,7 +4171,9 @@
 "lng": 77.012131,
 "map_sqm": 453.4,
 "set": "test",
-"group": "alameda|A5"
+"group": "alameda|A5",
+"olat": 28.404466,
+"olng": 77.012131
 },
 {
 "area": "alameda",
@@ -3741,7 +4189,9 @@
 "lng": 77.016258,
 "map_sqm": 514.4,
 "set": "test",
-"group": "alameda|C1"
+"group": "alameda|C1",
+"olat": 28.407448,
+"olng": 77.016258
 },
 {
 "area": "alameda",
@@ -3757,7 +4207,9 @@
 "lng": 77.013297,
 "map_sqm": 469.2,
 "set": "test",
-"group": "alameda|West Avenue"
+"group": "alameda|West Avenue",
+"olat": 28.407848,
+"olng": 77.013297
 },
 {
 "area": "alameda",
@@ -3773,7 +4225,9 @@
 "lng": 77.014527,
 "map_sqm": 455.9,
 "set": "test",
-"group": "alameda|West Avenue"
+"group": "alameda|West Avenue",
+"olat": 28.410593,
+"olng": 77.014527
 },
 {
 "area": "alameda",
@@ -3789,7 +4243,9 @@
 "lng": 77.014582,
 "map_sqm": 456.0,
 "set": "test",
-"group": "alameda|West Avenue"
+"group": "alameda|West Avenue",
+"olat": 28.410719,
+"olng": 77.014582
 },
 {
 "area": "alameda",
@@ -3805,7 +4261,9 @@
 "lng": 77.014701,
 "map_sqm": 451.5,
 "set": "tune",
-"group": "alameda|D1"
+"group": "alameda|D1",
+"olat": 28.410241,
+"olng": 77.014701
 },
 {
 "area": "alameda",
@@ -3821,7 +4279,9 @@
 "lng": 77.014758,
 "map_sqm": 451.6,
 "set": "tune",
-"group": "alameda|D1"
+"group": "alameda|D1",
+"olat": 28.410365,
+"olng": 77.014758
 },
 {
 "area": "alameda",
@@ -3837,7 +4297,9 @@
 "lng": 77.014815,
 "map_sqm": 451.5,
 "set": "tune",
-"group": "alameda|D1"
+"group": "alameda|D1",
+"olat": 28.410491,
+"olng": 77.014815
 },
 {
 "area": "alameda",
@@ -3853,7 +4315,9 @@
 "lng": 77.014872,
 "map_sqm": 451.3,
 "set": "tune",
-"group": "alameda|D1"
+"group": "alameda|D1",
+"olat": 28.410616,
+"olng": 77.014872
 },
 {
 "area": "alameda",
@@ -3869,7 +4333,9 @@
 "lng": 77.015312,
 "map_sqm": 451.0,
 "set": "test",
-"group": "alameda|D6"
+"group": "alameda|D6",
+"olat": 28.410066,
+"olng": 77.015312
 },
 {
 "area": "alameda",
@@ -3885,7 +4351,9 @@
 "lng": 77.015166,
 "map_sqm": 450.7,
 "set": "test",
-"group": "alameda|D6"
+"group": "alameda|D6",
+"olat": 28.410109,
+"olng": 77.015166
 },
 {
 "area": "alameda",
@@ -3901,7 +4369,9 @@
 "lng": 77.015537,
 "map_sqm": 451.4,
 "set": "test",
-"group": "alameda|D7"
+"group": "alameda|D7",
+"olat": 28.410588,
+"olng": 77.015537
 },
 {
 "area": "alameda",
@@ -3917,7 +4387,9 @@
 "lng": 77.015384,
 "map_sqm": 451.4,
 "set": "test",
-"group": "alameda|D7"
+"group": "alameda|D7",
+"olat": 28.410589,
+"olng": 77.015384
 },
 {
 "area": "alameda",
@@ -3933,7 +4405,9 @@
 "lng": 77.01523,
 "map_sqm": 451.6,
 "set": "test",
-"group": "alameda|D7"
+"group": "alameda|D7",
+"olat": 28.41059,
+"olng": 77.01523
 },
 {
 "area": "alameda",
@@ -3949,7 +4423,9 @@
 "lng": 77.015025,
 "map_sqm": 372.9,
 "set": "test",
-"group": "alameda|D6"
+"group": "alameda|D6",
+"olat": 28.41015,
+"olng": 77.015025
 },
 {
 "area": "alameda",
@@ -3965,7 +4441,9 @@
 "lng": 77.015871,
 "map_sqm": 254.7,
 "set": "tune",
-"group": "alameda|D8"
+"group": "alameda|D8",
+"olat": 28.410484,
+"olng": 77.015871
 },
 {
 "area": "alameda",
@@ -3981,7 +4459,9 @@
 "lng": 77.015871,
 "map_sqm": 254.6,
 "set": "tune",
-"group": "alameda|D8"
+"group": "alameda|D8",
+"olat": 28.410571,
+"olng": 77.015871
 },
 {
 "area": "alameda",
@@ -3997,7 +4477,9 @@
 "lng": 77.018188,
 "map_sqm": 188.4,
 "set": "tune",
-"group": "alameda|C8A"
+"group": "alameda|C8A",
+"olat": 28.408692,
+"olng": 77.018188
 },
 {
 "area": "alameda",
@@ -4013,7 +4495,9 @@
 "lng": 77.01862,
 "map_sqm": 211.7,
 "set": "tune",
-"group": "alameda|C8A"
+"group": "alameda|C8A",
+"olat": 28.409881,
+"olng": 77.01862
 },
 {
 "area": "alameda",
@@ -4029,7 +4513,9 @@
 "lng": 77.017664,
 "map_sqm": 514.6,
 "set": "tune",
-"group": "alameda|C3"
+"group": "alameda|C3",
+"olat": 28.408089,
+"olng": 77.017664
 },
 {
 "area": "dlf4",
@@ -4045,7 +4531,9 @@
 "lng": 77.081527,
 "map_sqm": 298.6,
 "set": "tune",
-"group": "dlf4|48"
+"group": "dlf4|48",
+"olat": 28.464951,
+"olng": 77.081527
 },
 {
 "area": "dlf4",
@@ -4061,7 +4549,9 @@
 "lng": 77.081579,
 "map_sqm": 301.4,
 "set": "tune",
-"group": "dlf4|48"
+"group": "dlf4|48",
+"olat": 28.465039,
+"olng": 77.081579
 },
 {
 "area": "dlf4",
@@ -4077,7 +4567,9 @@
 "lng": 77.080407,
 "map_sqm": 277.4,
 "set": "test",
-"group": "dlf4|36"
+"group": "dlf4|36",
+"olat": 28.471162,
+"olng": 77.080407
 },
 {
 "area": "dlf4",
@@ -4093,7 +4585,9 @@
 "lng": 77.080559,
 "map_sqm": 278.3,
 "set": "test",
-"group": "dlf4|36"
+"group": "dlf4|36",
+"olat": 28.471303,
+"olng": 77.080559
 },
 {
 "area": "dlf4",
@@ -4109,7 +4603,9 @@
 "lng": 77.086402,
 "map_sqm": 362.5,
 "set": "test",
-"group": "dlf4|10"
+"group": "dlf4|10",
+"olat": 28.469691,
+"olng": 77.086402
 },
 {
 "area": "dlf4",
@@ -4125,7 +4621,9 @@
 "lng": 77.081929,
 "map_sqm": 307.4,
 "set": "tune",
-"group": "dlf4|48"
+"group": "dlf4|48",
+"olat": 28.464906,
+"olng": 77.081929
 },
 {
 "area": "gardencity",
@@ -4141,7 +4639,9 @@
 "lng": 76.91303,
 "map_sqm": 428.5,
 "set": "tune",
-"group": "gardencity|A9"
+"group": "gardencity|A9",
+"olat": 28.39929,
+"olng": 76.91303
 },
 {
 "area": "gardencity",
@@ -4157,7 +4657,9 @@
 "lng": 76.912911,
 "map_sqm": 428.4,
 "set": "tune",
-"group": "gardencity|A9"
+"group": "gardencity|A9",
+"olat": 28.39922,
+"olng": 76.912911
 },
 {
 "area": "gardencity",
@@ -4173,7 +4675,9 @@
 "lng": 76.913384,
 "map_sqm": 428.4,
 "set": "tune",
-"group": "gardencity|A9"
+"group": "gardencity|A9",
+"olat": 28.399502,
+"olng": 76.913384
 },
 {
 "area": "gardencity",
@@ -4189,7 +4693,9 @@
 "lng": 76.913266,
 "map_sqm": 428.5,
 "set": "tune",
-"group": "gardencity|A9"
+"group": "gardencity|A9",
+"olat": 28.399431,
+"olng": 76.913266
 },
 {
 "area": "gardencity",
@@ -4205,7 +4711,9 @@
 "lng": 76.914576,
 "map_sqm": 248.4,
 "set": "tune",
-"group": "gardencity|A10"
+"group": "gardencity|A10",
+"olat": 28.401278,
+"olng": 76.914576
 },
 {
 "area": "gardencity",
@@ -4221,7 +4729,9 @@
 "lng": 76.914476,
 "map_sqm": 248.4,
 "set": "tune",
-"group": "gardencity|A10"
+"group": "gardencity|A10",
+"olat": 28.401279,
+"olng": 76.914476
 },
 {
 "area": "gardencity",
@@ -4237,7 +4747,9 @@
 "lng": 76.914376,
 "map_sqm": 248.4,
 "set": "tune",
-"group": "gardencity|A10"
+"group": "gardencity|A10",
+"olat": 28.40128,
+"olng": 76.914376
 },
 {
 "area": "gardencity",
@@ -4253,7 +4765,9 @@
 "lng": 76.914275,
 "map_sqm": 248.3,
 "set": "tune",
-"group": "gardencity|A10"
+"group": "gardencity|A10",
+"olat": 28.401282,
+"olng": 76.914275
 },
 {
 "area": "gardencity",
@@ -4269,7 +4783,9 @@
 "lng": 76.907037,
 "map_sqm": 230.0,
 "set": "test",
-"group": "gardencity|G7C"
+"group": "gardencity|G7C",
+"olat": 28.40488,
+"olng": 76.907037
 },
 {
 "area": "gardencity",
@@ -4285,7 +4801,9 @@
 "lng": 76.907135,
 "map_sqm": 230.1,
 "set": "test",
-"group": "gardencity|G7C"
+"group": "gardencity|G7C",
+"olat": 28.404879,
+"olng": 76.907135
 },
 {
 "area": "gardencity",
@@ -4301,7 +4819,9 @@
 "lng": 76.907234,
 "map_sqm": 230.2,
 "set": "test",
-"group": "gardencity|G7C"
+"group": "gardencity|G7C",
+"olat": 28.404879,
+"olng": 76.907234
 },
 {
 "area": "gardencity",
@@ -4317,7 +4837,9 @@
 "lng": 76.907332,
 "map_sqm": 230.0,
 "set": "test",
-"group": "gardencity|G7C"
+"group": "gardencity|G7C",
+"olat": 28.404878,
+"olng": 76.907332
 },
 {
 "area": "gardencity",
@@ -4333,7 +4855,9 @@
 "lng": 76.90743,
 "map_sqm": 230.0,
 "set": "test",
-"group": "gardencity|G7C"
+"group": "gardencity|G7C",
+"olat": 28.404878,
+"olng": 76.90743
 },
 {
 "area": "gardencity",
@@ -4349,7 +4873,9 @@
 "lng": 76.907529,
 "map_sqm": 230.1,
 "set": "test",
-"group": "gardencity|G7C"
+"group": "gardencity|G7C",
+"olat": 28.404877,
+"olng": 76.907529
 },
 {
 "area": "gardencity",
@@ -4365,7 +4891,9 @@
 "lng": 76.910052,
 "map_sqm": 245.2,
 "set": "test",
-"group": "gardencity|G1"
+"group": "gardencity|G1",
+"olat": 28.404745,
+"olng": 76.910052
 },
 {
 "area": "gardencity",
@@ -4381,7 +4909,9 @@
 "lng": 76.909978,
 "map_sqm": 245.2,
 "set": "test",
-"group": "gardencity|G1"
+"group": "gardencity|G1",
+"olat": 28.404676,
+"olng": 76.909978
 },
 {
 "area": "gardencity",
@@ -4397,7 +4927,9 @@
 "lng": 76.909905,
 "map_sqm": 244.9,
 "set": "test",
-"group": "gardencity|G1"
+"group": "gardencity|G1",
+"olat": 28.404607,
+"olng": 76.909905
 },
 {
 "area": "gardencity",
@@ -4413,7 +4945,9 @@
 "lng": 76.909831,
 "map_sqm": 245.1,
 "set": "test",
-"group": "gardencity|G1"
+"group": "gardencity|G1",
+"olat": 28.404538,
+"olng": 76.909831
 },
 {
 "area": "gardencity",
@@ -4429,7 +4963,9 @@
 "lng": 76.909758,
 "map_sqm": 245.1,
 "set": "test",
-"group": "gardencity|G1"
+"group": "gardencity|G1",
+"olat": 28.404469,
+"olng": 76.909758
 },
 {
 "area": "gardencity",
@@ -4445,7 +4981,9 @@
 "lng": 76.909684,
 "map_sqm": 245.1,
 "set": "test",
-"group": "gardencity|G1"
+"group": "gardencity|G1",
+"olat": 28.404401,
+"olng": 76.909684
 },
 {
 "area": "gardencity",
@@ -4461,7 +4999,9 @@
 "lng": 76.909812,
 "map_sqm": 225.9,
 "set": "tune",
-"group": "gardencity|G16"
+"group": "gardencity|G16",
+"olat": 28.407541,
+"olng": 76.909812
 },
 {
 "area": "gardencity",
@@ -4477,7 +5017,9 @@
 "lng": 76.909714,
 "map_sqm": 225.8,
 "set": "tune",
-"group": "gardencity|G16"
+"group": "gardencity|G16",
+"olat": 28.407542,
+"olng": 76.909714
 },
 {
 "area": "gardencity",
@@ -4493,7 +5035,9 @@
 "lng": 76.909617,
 "map_sqm": 226.0,
 "set": "tune",
-"group": "gardencity|G16"
+"group": "gardencity|G16",
+"olat": 28.407543,
+"olng": 76.909617
 },
 {
 "area": "gardencity",
@@ -4509,7 +5053,9 @@
 "lng": 76.909854,
 "map_sqm": 250.1,
 "set": "tune",
-"group": "gardencity|North Avenue"
+"group": "gardencity|North Avenue",
+"olat": 28.404258,
+"olng": 76.909854
 },
 {
 "area": "gardencity",
@@ -4525,7 +5071,9 @@
 "lng": 76.909929,
 "map_sqm": 250.1,
 "set": "tune",
-"group": "gardencity|North Avenue"
+"group": "gardencity|North Avenue",
+"olat": 28.404325,
+"olng": 76.909929
 },
 {
 "area": "gardencity",
@@ -4541,7 +5089,9 @@
 "lng": 76.910276,
 "map_sqm": 341.9,
 "set": "test",
-"group": "gardencity|G21"
+"group": "gardencity|G21",
+"olat": 28.407572,
+"olng": 76.910276
 },
 {
 "area": "gardencity",
@@ -4557,7 +5107,9 @@
 "lng": 76.910325,
 "map_sqm": 341.8,
 "set": "test",
-"group": "gardencity|G21"
+"group": "gardencity|G21",
+"olat": 28.407469,
+"olng": 76.910325
 },
 {
 "area": "gardencity",
@@ -4573,7 +5125,9 @@
 "lng": 76.910781,
 "map_sqm": 345.1,
 "set": "tune",
-"group": "gardencity|North Central Avenue"
+"group": "gardencity|North Central Avenue",
+"olat": 28.407151,
+"olng": 76.910781
 },
 {
 "area": "gardencity",
@@ -4589,7 +5143,9 @@
 "lng": 76.910425,
 "map_sqm": 341.8,
 "set": "test",
-"group": "gardencity|G21"
+"group": "gardencity|G21",
+"olat": 28.407262,
+"olng": 76.910425
 },
 {
 "area": "gardencity",
@@ -4605,7 +5161,9 @@
 "lng": 76.910731,
 "map_sqm": 345.4,
 "set": "tune",
-"group": "gardencity|North Central Avenue"
+"group": "gardencity|North Central Avenue",
+"olat": 28.407255,
+"olng": 76.910731
 },
 {
 "area": "gardencity",
@@ -4621,7 +5179,9 @@
 "lng": 76.915198,
 "map_sqm": 423.0,
 "set": "test",
-"group": "gardencity|South Avenue"
+"group": "gardencity|South Avenue",
+"olat": 28.398277,
+"olng": 76.915198
 },
 {
 "area": "gardencity",
@@ -4637,7 +5197,9 @@
 "lng": 76.910069,
 "map_sqm": 301.7,
 "set": "test",
-"group": "gardencity|G17"
+"group": "gardencity|G17",
+"olat": 28.40732,
+"olng": 76.910069
 },
 {
 "area": "gardencity",
@@ -4653,7 +5215,9 @@
 "lng": 76.910106,
 "map_sqm": 335.8,
 "set": "test",
-"group": "gardencity|G19"
+"group": "gardencity|G19",
+"olat": 28.406851,
+"olng": 76.910106
 },
 {
 "area": "gardencity",
@@ -4669,7 +5233,9 @@
 "lng": 76.910106,
 "map_sqm": 335.9,
 "set": "test",
-"group": "gardencity|G19"
+"group": "gardencity|G19",
+"olat": 28.406739,
+"olng": 76.910106
 },
 {
 "area": "gardencity",
@@ -4685,7 +5251,9 @@
 "lng": 76.910832,
 "map_sqm": 345.1,
 "set": "tune",
-"group": "gardencity|North Central Avenue"
+"group": "gardencity|North Central Avenue",
+"olat": 28.407047,
+"olng": 76.910832
 },
 {
 "area": "gardencity",
@@ -4701,7 +5269,9 @@
 "lng": 76.919244,
 "map_sqm": 248.8,
 "set": "test",
-"group": "gardencity|E7"
+"group": "gardencity|E7",
+"olat": 28.405751,
+"olng": 76.919244
 },
 {
 "area": "gardencity",
@@ -4717,7 +5287,9 @@
 "lng": 76.919901,
 "map_sqm": 251.4,
 "set": "test",
-"group": "gardencity|E7"
+"group": "gardencity|E7",
+"olat": 28.405997,
+"olng": 76.919901
 },
 {
 "area": "gardencity",
@@ -4733,7 +5305,9 @@
 "lng": 76.907463,
 "map_sqm": 224.7,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.403316,
+"olng": 76.907463
 },
 {
 "area": "gardencity",
@@ -4749,7 +5323,9 @@
 "lng": 76.90752,
 "map_sqm": 224.7,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.403385,
+"olng": 76.90752
 },
 {
 "area": "gardencity",
@@ -4765,7 +5341,9 @@
 "lng": 76.907577,
 "map_sqm": 224.8,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.403455,
+"olng": 76.907577
 },
 {
 "area": "gardencity",
@@ -4781,7 +5359,9 @@
 "lng": 76.907634,
 "map_sqm": 224.8,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.403525,
+"olng": 76.907634
 },
 {
 "area": "gardencity",
@@ -4797,7 +5377,9 @@
 "lng": 76.907804,
 "map_sqm": 224.7,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.403734,
+"olng": 76.907804
 },
 {
 "area": "gardencity",
@@ -4813,7 +5395,9 @@
 "lng": 76.908025,
 "map_sqm": 209.3,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.404539,
+"olng": 76.908025
 },
 {
 "area": "gardencity",
@@ -4829,7 +5413,9 @@
 "lng": 76.907968,
 "map_sqm": 209.3,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.40447,
+"olng": 76.907968
 },
 {
 "area": "gardencity",
@@ -4845,7 +5431,9 @@
 "lng": 76.907798,
 "map_sqm": 209.4,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.404262,
+"olng": 76.907798
 },
 {
 "area": "gardencity",
@@ -4861,7 +5449,9 @@
 "lng": 76.907741,
 "map_sqm": 209.4,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.404193,
+"olng": 76.907741
 },
 {
 "area": "gardencity",
@@ -4877,7 +5467,9 @@
 "lng": 76.907685,
 "map_sqm": 209.2,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.404124,
+"olng": 76.907685
 },
 {
 "area": "gardencity",
@@ -4893,7 +5485,9 @@
 "lng": 76.907571,
 "map_sqm": 209.4,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.403986,
+"olng": 76.907571
 },
 {
 "area": "gardencity",
@@ -4909,7 +5503,9 @@
 "lng": 76.907515,
 "map_sqm": 209.3,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.403917,
+"olng": 76.907515
 },
 {
 "area": "gardencity",
@@ -4925,7 +5521,9 @@
 "lng": 76.907458,
 "map_sqm": 209.3,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.403848,
+"olng": 76.907458
 },
 {
 "area": "gardencity",
@@ -4941,7 +5539,9 @@
 "lng": 76.907401,
 "map_sqm": 209.4,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.403778,
+"olng": 76.907401
 },
 {
 "area": "gardencity",
@@ -4957,7 +5557,9 @@
 "lng": 76.907345,
 "map_sqm": 209.2,
 "set": "tune",
-"group": "gardencity|G6"
+"group": "gardencity|G6",
+"olat": 28.403709,
+"olng": 76.907345
 },
 {
 "area": "gardencity",
@@ -4973,7 +5575,9 @@
 "lng": 76.908102,
 "map_sqm": 209.6,
 "set": "tune",
-"group": "gardencity|G7"
+"group": "gardencity|G7",
+"olat": 28.404982,
+"olng": 76.908102
 },
 {
 "area": "gardencity",
@@ -4989,7 +5593,9 @@
 "lng": 76.915624,
 "map_sqm": 211.0,
 "set": "test",
-"group": "gardencity|E15"
+"group": "gardencity|E15",
+"olat": 28.406456,
+"olng": 76.915624
 },
 {
 "area": "gardencity",
@@ -5005,7 +5611,9 @@
 "lng": 76.915623,
 "map_sqm": 210.9,
 "set": "test",
-"group": "gardencity|E15"
+"group": "gardencity|E15",
+"olat": 28.406371,
+"olng": 76.915623
 },
 {
 "area": "gardencity",
@@ -5021,7 +5629,9 @@
 "lng": 76.915622,
 "map_sqm": 210.9,
 "set": "test",
-"group": "gardencity|E15"
+"group": "gardencity|E15",
+"olat": 28.406285,
+"olng": 76.915622
 },
 {
 "area": "gardencity",
@@ -5037,7 +5647,9 @@
 "lng": 76.915621,
 "map_sqm": 211.1,
 "set": "test",
-"group": "gardencity|E15"
+"group": "gardencity|E15",
+"olat": 28.4062,
+"olng": 76.915621
 },
 {
 "area": "gardencity",
@@ -5053,7 +5665,9 @@
 "lng": 76.91562,
 "map_sqm": 210.9,
 "set": "test",
-"group": "gardencity|E15"
+"group": "gardencity|E15",
+"olat": 28.406115,
+"olng": 76.91562
 },
 {
 "area": "gardencity",
@@ -5069,7 +5683,9 @@
 "lng": 76.915619,
 "map_sqm": 211.1,
 "set": "test",
-"group": "gardencity|E15"
+"group": "gardencity|E15",
+"olat": 28.406029,
+"olng": 76.915619
 },
 {
 "area": "gardencity",
@@ -5085,7 +5701,9 @@
 "lng": 76.915618,
 "map_sqm": 211.0,
 "set": "test",
-"group": "gardencity|E15"
+"group": "gardencity|E15",
+"olat": 28.405944,
+"olng": 76.915618
 },
 {
 "area": "gardencity",
@@ -5101,7 +5719,9 @@
 "lng": 76.915851,
 "map_sqm": 209.9,
 "set": "test",
-"group": "gardencity|E16"
+"group": "gardencity|E16",
+"olat": 28.406454,
+"olng": 76.915851
 },
 {
 "area": "gardencity",
@@ -5117,7 +5737,9 @@
 "lng": 76.91585,
 "map_sqm": 209.9,
 "set": "test",
-"group": "gardencity|E16"
+"group": "gardencity|E16",
+"olat": 28.406369,
+"olng": 76.91585
 },
 {
 "area": "gardencity",
@@ -5133,7 +5755,9 @@
 "lng": 76.915848,
 "map_sqm": 210.0,
 "set": "test",
-"group": "gardencity|E16"
+"group": "gardencity|E16",
+"olat": 28.406283,
+"olng": 76.915848
 },
 {
 "area": "gardencity",
@@ -5149,7 +5773,9 @@
 "lng": 76.915847,
 "map_sqm": 209.9,
 "set": "test",
-"group": "gardencity|E16"
+"group": "gardencity|E16",
+"olat": 28.406198,
+"olng": 76.915847
 },
 {
 "area": "gardencity",
@@ -5165,6 +5791,8 @@
 "lng": 76.916666,
 "map_sqm": 208.4,
 "set": "tune",
-"group": "gardencity|E17"
+"group": "gardencity|E17",
+"olat": 28.405675,
+"olng": 76.916666
 }
 ]

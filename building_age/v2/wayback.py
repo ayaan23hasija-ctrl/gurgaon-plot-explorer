@@ -38,7 +38,7 @@ def mosaic(r,b,z=19):
         try:
             k=S.get(t.format(level=z,row=q[1],col=q[0]),timeout=60);return q,Image.open(io.BytesIO(k.content)).convert('RGB') if k.ok else None
         except Exception:return q,None
-    with cf.ThreadPoolExecutor(8) as e:
+    with cf.ThreadPoolExecutor(16) as e:
         for (x,y),i in e.map(g,[(x,y) for x in X for y in Y]):
             if i:im.paste(i,((x-X[0])*256,(y-Y[0])*256))
     return im.crop(tuple(round(v*256) for v in(x0-X[0],y0-Y[0],x1-X[0],y1-Y[0])))
