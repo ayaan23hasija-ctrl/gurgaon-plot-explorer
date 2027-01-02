@@ -104,6 +104,53 @@
     "Sector 56",
     "Sector 57"
    ]
+  ],
+  [
+   "DLF phases, MG Road and central sectors",
+   [
+    "Sector 24",
+    "Sector 25",
+    "Sector 25A",
+    "Sector 26",
+    "Sector 26A",
+    "Sector 27",
+    "Sector 28",
+    "Sector 30",
+    "Sector 31",
+    "Sector 33",
+    "Sector 38",
+    "Sector 39",
+    "Sector 40",
+    "Sector 41",
+    "Sector 45",
+    "Sector 46"
+   ]
+  ],
+  [
+   "Old Gurgaon and Palam Vihar",
+   [
+    "Sector 1",
+    "Sector 2",
+    "Sector 3",
+    "Sector 4",
+    "Sector 5",
+    "Sector 7",
+    "Sector 7 Extension",
+    "Sector 9",
+    "Sector 9A",
+    "Sector 10",
+    "Sector 10A",
+    "Sector 12A",
+    "Sector 13",
+    "Sector 14",
+    "Sector 15 Part I",
+    "Sector 15 Part II",
+    "Sector 17",
+    "Sector 21",
+    "Sector 22",
+    "Sector 23",
+    "Sector 23A"
+   ]
   ]
  ],
  "Sector 58": {
@@ -1716,6 +1763,686 @@
    "{may}: the completion certificate was refused in February 2018.",
    "{fpl}: the licence date passed on 21 Jul 2024.",
    "Tigra village is not a licensed colony."
+  ]
+ },
+ "Sector 24": {
+  "first": [
+   "cai",
+   "lag",
+   "d3p",
+   "ptn",
+   "gde"
+  ],
+  "nop": [],
+  "intro": "Cyber City’s neighbour on the north side of MG Road. DLF Phase 3 makes up the plots and builder floors, and Ambience has two gated societies, {cai} and {lag}, near Ambience Mall. Nathupur village sits in the middle.",
+  "good": [
+   "Five Rapid Metro stations serve this side, from Phase 3 to Cyber City.",
+   "{d3p}: HRERA lists completion papers for all four sets of new DLF floors.",
+   "Narayana Hospital, The Shri Ram School at Moulsari and Ambience Mall are inside the sector."
+  ],
+  "check": [
+   "{ptn} homes are often sold floor by floor. Check whether the price is for one floor or the whole house.",
+   "{cai} and {lag} are older than HRERA. Ask for the occupation certificate, society no-objection letter and dues.",
+   "U Block and S Block plots are small, at about 60 sq yd. Check floor approvals on each.",
+   "{rgh}: a DLF licence covers this land, but no project was found on HRERA."
+  ]
+ },
+ "Sector 25": {
+  "first": [
+   "d2p",
+   "her",
+   "bv2",
+   "oak",
+   "vil"
+  ],
+  "intro": "DLF Phase 2 and its apartment blocks, between IFFCO Chowk and Sikanderpur. More than half the sector is plots and builder floors. {her}, {bv2} and {oak} are the family flats, and {vil} is the high-end one.",
+  "good": [
+   "Metro on MG Road and Rapid Metro at DLF Phase 2 are both close.",
+   "Ready flats at mid-range prices for this area: {oak} asks {oak:price}.",
+   "Metropolitan Mall and other MG Road shops are inside the sector."
+  ],
+  "check": [
+   "{her}: the licence end dates passed in 2005.",
+   "{vil}: the licence end date on record is 30 Aug 2025. Ask for the renewal.",
+   "All the flats are older than HRERA. Ask for the occupation certificate, society no-objection letter and dues.",
+   "{d2p}: check title and floor approvals plot by plot."
+  ]
+ },
+ "Sector 25A": {
+  "first": [
+   "bt",
+   "bp",
+   "nmc"
+  ],
+  "intro": "Mostly offices. DLF Cyber City fills the sector, and nearly all of it is for rent. The homes are a few older societies, {bt}, {bp} and {nmc}, right next to the offices.",
+  "good": [
+   "Rapid Metro stations at Cyber City and Belvedere Towers are inside or beside the sector.",
+   "Two DLF societies offer 3 and 4 BHK flats next to the offices.",
+   "DLF Downtown Phase 2 and the Mall of India are coming up here."
+  ],
+  "check": [
+   "{bp}: asking rates vary a lot with the condition of the flat.",
+   "{nmc}: the only price found is from October 2024, and it is run by a housing society.",
+   "The flats are older than HRERA. Ask for the occupation certificate and dues."
+  ]
+ },
+ "Sector 26": {
+  "first": [
+   "d1p",
+   "sil"
+  ],
+  "intro": "DLF Phase 1, blocks G and H, with {sil} as the one flats society. It sits south of MG Road at Sikanderpur and runs up to the Aravalli forest and the Delhi border.",
+  "good": [
+   "Sikanderpur station, where the Metro meets the Rapid Metro, is at the edge of the sector.",
+   "{sil} gives a lower entry price than the plots: it asks {sil:price}.",
+   "Office buildings and hotels stand on MG Road."
+  ],
+  "check": [
+   "{d1p}: plot prices are for DLF Phase 1 as a whole. Compare recent sales in blocks G and H.",
+   "{sil}: portal prices differ. Confirm with a recent sale.",
+   "Near the forest edge, check forest and Aravalli rules before buying land.",
+   "Sikanderpur village houses are not part of the DLF colony."
+  ]
+ },
+ "Sector 26A": {
+  "first": [
+   "d1p"
+  ],
+  "intro": "The main part of DLF Phase 1, blocks A to F, just east of Golf Course Road. Almost everything here is a plot or a builder floor, and our map shows 2,129 plots.",
+  "good": [
+   "Golf Course Road and the DLF Phase 1 Rapid Metro station are right beside it.",
+   "Qutub Plaza, The Shopping Mall and DLF Plaza Tower are inside the sector.",
+   "HRERA lists DLF’s own new floors in this colony as completed."
+  ],
+  "check": [
+   "{d1p}: check the title, floor approvals and occupation certificate of the exact floor.",
+   "Plot prices are for DLF Phase 1 as a whole, so corner, park and road-facing plots will differ.",
+   "There are no flats societies here. Builder floors come from many small builders, so papers differ from plot to plot."
+  ]
+ },
+ "Sector 27": {
+  "first": [
+   "ham",
+   "win",
+   "rid",
+   "reg",
+   "slk",
+   "d4p"
+  ],
+  "intro": "Between Golf Course Road and the Millennium City Centre metro side. It has four well-known DLF societies, {ham}, {win}, {reg} and {rid}, and plots in Sushant Lok I and DLF Phase 4. Galleria market is inside the sector.",
+  "good": [
+   "Galleria, Sushant Arcade, Super Mart I and Max Hospital are all inside the sector.",
+   "{rid} is the large, lower-priced society, with 924 homes at {rid:price}.",
+   "{d4p}: HRERA lists DLF’s new floors here as completed."
+  ],
+  "check": [
+   "{slk}: the licence dates on record have passed. Check the renewal, title and floor approvals.",
+   "{ham}: the 4 BHK price was not confirmed.",
+   "All four DLF societies are older than HRERA. Ask for the occupation certificate and dues.",
+   "{d1p}: some houses run as hotels. Check the permitted use."
+  ]
+ },
+ "Sector 28": {
+  "first": [
+   "ess",
+   "pla",
+   "lab",
+   "hig",
+   "ana",
+   "d1p"
+  ],
+  "intro": "Between MG Road and Golf Course Road, with a mix of old and new. {ess}, {pla} and {lab} are lived in, {hig} and {ana} are under construction, and plots lie in Sushant Lok I and DLF Phases 1 and 4.",
+  "good": [
+   "Metro stations at IFFCO Chowk, MG Road and Sikanderpur are all near the sector.",
+   "{ess} is large, with 1,135 homes and sizes from 2 to 5 BHK.",
+   "HRERA lists {pla} as completed."
+  ],
+  "check": [
+   "{vir}: portals expect a launch between January and March 2027. The price seen is not official.",
+   "{hig}: portals still show older possession dates. HRERA is valid to 11 Feb 2030.",
+   "{sgr}: the licence date passed in 2003. Ask a lawyer to check the title and any court orders.",
+   "{ana}: sizes are super area. Carpet area is about 1,691 sq ft.",
+   "Chakkarpur and Saraswati Vihar have no colony licence that we could find."
+  ]
+ },
+ "Sector 30": {
+  "first": [
+   "uni",
+   "wsw",
+   "jvv",
+   "sci",
+   "div",
+   "vvh"
+  ],
+  "intro": "Beside NH-48 at Signature Towers. Unitech built the two main societies, {uni} and {wsw}, and {sci} has plots and floors. {jvv} is the forces society. Vijay Vihar has small, low-priced flats without a colony licence.",
+  "good": [
+   "World Tech Park and Signature Towers are inside the sector.",
+   "{jvv} has 2 and 3 BHK low-rise flats at {jvv:price}.",
+   "{div} was registered with HRERA on 17 Sep 2026."
+  ],
+  "check": [
+   "{uni} and {wsw}: a government-appointed board runs Unitech now. Ask about dues and transfer papers.",
+   "{vvh}: no colony licence was found. Check title, building plan and bank loan for each building.",
+   "{lux}: HRERA has shown it as lapsed since 26 Mar 2021.",
+   "{jvv} was built for navy and air force families. Check the transfer rules.",
+   "{div}: no price is published yet."
+  ]
+ },
+ "Sector 31": {
+  "first": [
+   "ari",
+   "atl",
+   "hbc",
+   "nar",
+   "pea",
+   "hew"
+  ],
+  "intro": "A central sector by NH-48 at Jharsa Chowk. {ari} is the large new launch, with 512 homes. {atl} is the best-known ready society, and several small societies and a Housing Board colony stand around the main market.",
+  "good": [
+   "Two markets are inside the sector, one in the middle and one at Jharsa Chowk.",
+   "Small ready flats exist at lower prices: {nar} asks {nar:price}.",
+   "{ari} is registered with HRERA in two phases, to 2031 and 2033."
+  ],
+  "check": [
+   "{ari}: sellers quote super area. Compare on carpet area, and match the unit to its phase.",
+   "{atl}: Raheja Developers faces insolvency cases over other projects, and the licence date has passed.",
+   "{hbc}: many homes were changed after allotment. Ask for the building approval.",
+   "Several prices here come from one undated listing. Check a live one.",
+   "{sha}: its one listing is well above nearby societies."
+  ]
+ },
+ "Sector 33": {
+  "first": [
+   "uwr",
+   "res",
+   "jmd",
+   "cav"
+  ],
+  "intro": "The homes here are near Subhash Chowk: {uwr}, {res}, {jmd} and {cav}. The rest is industry, defence land and the new metro depot. Do not confuse it with Sohna Sector 33, where Central Park and Ashiana Anmol are.",
+  "good": [
+   "A metro depot of about 47.5 acres is planned on the Hero Honda Chowk to Subhash Chowk road.",
+   "{jmd} is ready, with 3 and 4 BHK flats at {jmd:price}.",
+   "Infocity 2 and Hero MotoCorp are inside the sector."
+  ],
+  "check": [
+   "{res}: Blocks A to D are lived in. Blocks E to H are not finished.",
+   "{uwr}: the Supreme Court let Unitech sell unsold stock again on 9 Dec 2026. Check title, dues and completion papers for each plot.",
+   "{cav}: the first completion date passed and HRERA extended it. The licence date has also passed.",
+   "Hans Enclave, Naharpur Rupa and part of Islampur have no licence that we could find."
+  ]
+ },
+ "Sector 38": {
+  "first": [
+   "hsv"
+  ],
+  "intro": "Medanta and the Tau Devi Lal Sports Complex take up the north. The homes are {hsv} and builder floors in the east and south. Islampur village and its colonies stand along Sohna Road.",
+  "good": [
+   "Medanta is inside the sector.",
+   "The plots are government plots, and most are built on.",
+   "Sohna Road and Netaji Subhash Marg both touch the sector."
+  ],
+  "check": [
+   "Many houses near Medanta run as guest houses. Check the permitted use before buying.",
+   "Pockets beside Islampur can be village land. Check that the title is HSVP.",
+   "No licence was found for Islampur and its colonies.",
+   "Two open sites are marked for group housing, but nothing is on HRERA."
+  ]
+ },
+ "Sector 39": {
+  "first": [
+   "ali",
+   "hsv",
+   "roy",
+   "cit",
+   "urb",
+   "mil"
+  ],
+  "intro": "Around Jharsa village and close to Medanta. {hsv} and builder floors stand around the village, with nine small societies. {ali} is the one new launch, a single tower of 132 homes.",
+  "good": [
+   "Medanta is in the next sector.",
+   "Ready society flats start at {mil:price} in {mil}.",
+   "{ali} is registered with HRERA until 30 Apr 2032."
+  ],
+  "check": [
+   "{ali}: the photo shows open ground. Ask for the current stage and visit the site, which is beside the village.",
+   "Many plot pockets touch Jharsa village. Check that the title is HSVP.",
+   "{cit}: portals show two prices for the same size.",
+   "Jharsa village is not a licensed colony."
+  ]
+ },
+ "Sector 40": {
+  "first": [
+   "hsv",
+   "sci"
+  ],
+  "intro": "A plots and builder floors sector with no flats societies. {hsv} cover the west and south, and {sci} covers the east. HUDA Market in the middle has the banks and restaurants.",
+  "good": [
+   "HUDA Market is in the middle of the sector.",
+   "Good stock to choose from: 1,258 HSVP plots and 802 South City I plots are on our map.",
+   "Netaji Subhash Marg, 60 m wide, runs along one side."
+  ],
+  "check": [
+   "{sci}: the last licence date on record passed in June 2015. Check the renewal, title and floor approvals.",
+   "Small plots cost more per sq yd than big ones, so compare the same size.",
+   "Mohyal Colony and one small unnamed colony have no licence that we could find."
+  ]
+ },
+ "Sector 41": {
+  "first": [
+   "sci",
+   "pal",
+   "ret",
+   "wse",
+   "unw"
+  ],
+  "intro": "The heart of South City I, close to Millennium City Centre metro. {sci} covers nearly half of the sector with plots and floors. Unitech’s {pal} and {ret} are the flats.",
+  "good": [
+   "Unitech Business Park stands opposite the metro station.",
+   "{pal} is the lower-priced way in, at {pal:price}.",
+   "Our map shows 1,123 South City I plots in this sector."
+  ],
+  "check": [
+   "{sci}: the last licence date on record passed in June 2015.",
+   "Some society names are not confirmed yet, so ask at the gate: {wsn} and {unw}.",
+   "Moti Vihar and the old village area have no licence that we could find.",
+   "A government-appointed board runs Unitech now. Ask the society for dues clearance."
+  ]
+ },
+ "Sector 45": {
+  "first": [
+   "hsv",
+   "gre",
+   "aya",
+   "gan",
+   "jas",
+   "ant"
+  ],
+  "intro": "Mostly {hsv}, with {gre} on the Netaji Subhash Marg side. Ten apartment societies stand in two groups, near Delhi Public School and near Kanhai village.",
+  "good": [
+   "Ready 3 and 4 BHK society flats at moderate prices: {gan} asks {gan:price}.",
+   "Our map shows 2,479 HSVP plots here.",
+   "Millennium City Centre metro is the nearest station."
+  ],
+  "check": [
+   "{gre}: the licence shows as expired in September 2020.",
+   "The smallest plots sit beside Kanhai village. Check that the title is HSVP.",
+   "{san}: the price is from June 2025.",
+   "{jas}: portals quote very different sizes. Ask for the size in the share papers."
+  ]
+ },
+ "Sector 46": {
+  "first": [
+   "hsv",
+   "gre",
+   "vis",
+   "dua"
+  ],
+  "intro": "A large plotted sector, with 2,931 HSVP plots on our map. {gre} is the private colony, and {vis} is a small villa pocket inside it. {dua} is the only new flats launch.",
+  "good": [
+   "Wide choice of plot sizes: {hsv} ask {hsv:price}.",
+   "{dua} is registered with HRERA until 31 Dec 2031.",
+   "Netaji Subhash Marg and Vikas Marg both touch the sector."
+  ],
+  "check": [
+   "{dua}: the price is a base price. Add taxes, floor and view charges, and compare on carpet area.",
+   "{vis}: one portal asks ₹10.6 Cr and another ₹17.23 Cr for the same villa size.",
+   "{gre}: the licence date on record passed in September 2020.",
+   "Powergrid Township and Metro Vihar are staff homes, not for sale."
+  ]
+ },
+ "Sector 1": {
+  "intro": "The northern part of Palam Vihar, blocks G to K, with Chauma village beside it. Homes here are plots, houses and builder floors, and there is no flats society on our map.",
+  "good": [
+   "Park Hospital and DPSG school are inside the sector.",
+   "Ansal Plaza and Global Foyer have shops on the main road.",
+   "Our map shows 1,851 plots."
+  ],
+  "check": [
+   "{hsv}: our plot lines are a draft. Match the plot number with the sale papers.",
+   "A few pockets belong to HSVP, so ask which rules apply.",
+   "Chauma village land is separate from Palam Vihar. Check the title.",
+   "Several school sites and fields are still open."
+  ]
+ },
+ "Sector 2": {
+  "first": [
+   "hsv",
+   "cel",
+   "cos"
+  ],
+  "intro": "The southern part of Palam Vihar, blocks A to F, and the larger of the two halves. It is mostly plots and builder floors, with two older flats projects, {cel} and {cos}.",
+  "good": [
+   "Maurya and Presidium schools are inside the sector.",
+   "Palam Vyapar Kendra and Spanish Court have shops.",
+   "Our map shows 2,654 plots."
+  ],
+  "check": [
+   "{hsv}: our plot lines are a draft. Match the plot number with the sale papers.",
+   "{cos}: the price is a rough figure with no size given.",
+   "The exact line between {cel} and {cos} is not confirmed.",
+   "A few pockets belong to HSVP, so ask which rules apply."
+  ]
+ },
+ "Sector 3": {
+  "first": [
+   "gho",
+   "asp",
+   "par",
+   "pvc"
+  ],
+  "intro": "Flats and plots between the railway line and Bajghera Road. {gho}, {asp} and {par} are the societies, and {pvc} is the western part of the Palam Vihar colony. Ashok Vihar Phases 1 and 2 are old colonies.",
+  "good": [
+   "HRERA lists {asp} as completed.",
+   "2 and 3 BHK flats at moderate prices: {par} asks {par:price}.",
+   "Ansal Corporate Plaza is inside the sector."
+  ],
+  "check": [
+   "{gho}: some portals call it ready. HRERA shows it as not completed, with the date extended to 20 Aug 2029.",
+   "{par} is at the edge of the 900 m restricted zone around the Air Force ammunition depot, by our measurement. Building is barred there, and registration is reported as blocked.",
+   "{hsp3} and {hsb}: these plot lines are not checked plot by plot. Ask HSVP for the allotment.",
+   "Ashok Vihar and Apna Enclave are old colonies. Check papers house by house."
+  ]
+ },
+ "Sector 4": {
+  "first": [
+   "hsv",
+   "cgp"
+  ],
+  "intro": "An old, settled HSVP sector, with 2,190 plots on our map. Most homes are houses and builder floors. {cgp} has the flats, and Sector 4 Market is the local shopping area.",
+  "good": [
+   "Gymkhana Club, the Community Centre and Bal Bhawan are inside the sector.",
+   "Four schools are on our map here.",
+   "Most plots are already built on."
+  ],
+  "check": [
+   "Many adverts for Sector 4 are really in Sector 4 of Sohna or Pataudi. Check the address first.",
+   "{cgp}: ask for the building approval and occupation certificate.",
+   "Cancon Enclave and Shree Ram Colony are separate from the HSVP plots. Check their papers."
+  ]
+ },
+ "Sector 5": {
+  "first": [
+   "hsv",
+   "whi"
+  ],
+  "intro": "A small HSVP sector near Sheetla Mata Road, with 902 plots on our map. Homes are houses and builder floors, and {whi} is the one gated block of flats.",
+  "good": [
+   "Sector 5 Market, HUDA Ground and Shri Ram Park are inside the sector.",
+   "Several schools are close by.",
+   "Most plots are already built on."
+  ],
+  "check": [
+   "{whi} stands on land the town plan marks as commercial. Ask for the permitted use and occupation certificate.",
+   "Check the allotment, transfer permission and dues for HSVP plots.",
+   "Some Sector 5 adverts are for plots across the green belt, so check the exact location."
+  ]
+ },
+ "Sector 7": {
+  "intro": "Old Gurgaon proper. The HSVP plots are in the north, and New Colony, Krishna Colony and Shivpuri are in the south. Old Railway Road has the market, with Dreamz Mall close by.",
+  "good": [
+   "Old Railway Road Market and Dreamz Mall are inside the sector.",
+   "St Michael’s School is on our map here.",
+   "Most of the 693 HSVP plots are built on."
+  ],
+  "check": [
+   "The plot price comes from one advert. Check a few recent sales.",
+   "New Colony, Krishna Colony and Shivpuri are older colonies, not HSVP plots. Check papers house by house.",
+   "Roads inside are narrow, at about 8 to 18 m built, so check parking."
+  ]
+ },
+ "Sector 7 Extension": {
+  "intro": "A compact pocket of about 57 acres, mostly small HSVP houses. Our map shows 856 plots here, next to Acharya Puri.",
+  "good": [
+   "Sector 7 Extension Market is inside the pocket.",
+   "GAV International School and KNK Public School are here.",
+   "Two houses were on offer at {hsv:price}."
+  ],
+  "check": [
+   "The prices come from two house adverts. Check a few recent sales.",
+   "No price for an empty plot was found.",
+   "Acharya Puri is separate from the HSVP plots. Check its papers."
+  ]
+ },
+ "Sector 9": {
+  "first": [
+   "hsv",
+   "win",
+   "abh",
+   "crp"
+  ],
+  "intro": "HSVP plots and a few older employee societies, near the government college and Basai Road. {win}, {abh} and {crp} are the flats. Devilal Colony, Bhawani Enclave and Feroz Gandhi Colony are old colonies.",
+  "good": [
+   "The government college, sports ground and parks are inside the sector.",
+   "{win} is among the lower-priced flats in this part of the city.",
+   "Our map shows 1,416 HSVP plots."
+  ],
+  "check": [
+   "Employee societies have their own transfer rules. Ask for the no-dues letter and transfer fee.",
+   "The shopping site on Sector 9 Road is only partly built.",
+   "Devilal Colony, Bhawani Enclave and Feroz Gandhi Colony need their own title check."
+  ]
+ },
+ "Sector 9A": {
+  "first": [
+   "hsv",
+   "ori",
+   "khu",
+   "dro",
+   "rpf",
+   "kin"
+  ],
+  "intro": "HSVP plots and seven older societies near the railway line. {ori}, {khu} and {dro} give ready flats at lower prices than most of the city. {kin} is under construction.",
+  "good": [
+   "ESIC Hospital and several schools are inside the sector.",
+   "Ready flats start at about {dro:price}.",
+   "Sector 9A Market is inside the sector."
+  ],
+  "check": [
+   "A large sewage plant is across the railway line from some societies. Visit before you decide.",
+   "{kin}: no HRERA entry was matched to this name. Ask for the society papers and building approval.",
+   "Many plots at the west end are empty, and some low land there holds water.",
+   "Employee societies have their own transfer rules."
+  ]
+ },
+ "Sector 10": {
+  "intro": "An HSVP plots sector around the Civil Hospital, with 1,037 plots on our map. Krishna Nagar, Vikas Nagar and Kadipur village are beside them.",
+  "good": [
+   "Civil Hospital and three private schools are inside the sector.",
+   "The bus depot and HUDA Market are here too.",
+   "Most plots are already built on."
+  ],
+  "check": [
+   "Some portals mix Sector 10 with 10A and Krishna Nagar. Check the plot number.",
+   "The plot price comes from a starting rate for 350 sq yd. Check recent sales for other sizes.",
+   "Workshops stand on Basai Road, so see the street on a working day."
+  ]
+ },
+ "Sector 10A": {
+  "first": [
+   "hsv",
+   "max",
+   "kar",
+   "shi",
+   "lor",
+   "meg"
+  ],
+  "intro": "HSVP plots and thirteen older societies, near Hero Honda Chowk. It is one of the sectors where a ready 3 BHK flat can still be found below ₹2 Cr. {max} is the private project.",
+  "good": [
+   "Low prices for ready flats: {meg} asks {meg:price}.",
+   "GD Goenka, DAV and Lions schools are inside the sector.",
+   "Our map shows 2,092 plots."
+  ],
+  "check": [
+   "{max}: the HRERA register marks it as lapsed since 8 Oct 2021, and its portal prices look old.",
+   "Employee societies have their own transfer rules. Ask for the no-dues letter and transfer fee.",
+   "Small plots on the east side are housing board size, so prices there differ.",
+   "Many societies here show no recent price."
+  ]
+ },
+ "Sector 12A": {
+  "intro": "A small HSVP pocket near Fountain Chowk, with old colonies such as Mianwali Colony and Adarsh Nagar around it. The Gurugram bus stand is here.",
+  "good": [
+   "Gurugram Bus Stand is inside the sector.",
+   "Sector 12A SCO Market and the Fountain Chowk shops are close."
+  ],
+  "check": [
+   "By our measurement, part or the edge of this sector falls within 900 m of the Air Force ammunition depot. New building and rebuilding are barred there, and property registration is reported as blocked. Check the plot’s distance before any deal.",
+   "{sta}: the registration has lapsed and nothing is built.",
+   "The plot price comes from one 119 sq yd advert.",
+   "Old colonies here need their own title check."
+  ]
+ },
+ "Sector 13": {
+  "first": [
+   "vas",
+   "hsv"
+  ],
+  "intro": "Old colonies such as Rajiv Nagar and Shiv Vihar fill most of this sector. {vas} is the older flats society on Old Delhi Road, and there are only a few HSVP plots.",
+  "good": [
+   "{vas} is a lived-in, lower-priced society.",
+   "Lieutenant Atul Kataria School and AVR Public School are inside the sector.",
+   "Showrooms and shops stand near Atul Kataria Chowk."
+  ],
+  "check": [
+   "By our measurement, part or the edge of this sector falls within 900 m of the Air Force ammunition depot. New building and rebuilding are barred there, and property registration is reported as blocked. Check the plot’s distance before any deal.",
+   "{vas}: the guide prices look low for this area. Check recent sales.",
+   "{hsv}: these plot lines are not checked plot by plot.",
+   "Rajiv Nagar, West Rajiv Nagar, Shiv Vihar and Sanjay Gram are old colonies. Check papers house by house."
+  ]
+ },
+ "Sector 14": {
+  "first": [
+   "hsv",
+   "dlf"
+  ],
+  "intro": "One of the older central HSVP sectors, with {dlf} beside it. Homes are houses and builder floors on plots. The Sector 14 Market is a main shopping stop for this side of the city.",
+  "good": [
+   "Sector 14 Market, the SCO strip and HUDA Garden are inside the sector.",
+   "Kendriya Vidyalaya and DAV School are here.",
+   "The HUDA offices are in the sector."
+  ],
+  "check": [
+   "By our measurement, part or the edge of this sector falls within 900 m of the Air Force ammunition depot. New building and rebuilding are barred there, and property registration is reported as blocked. Check the plot’s distance before any deal.",
+   "{dlf}: an old colony, so title papers can be long. No licence was found in the government list.",
+   "Check the allotment, transfer permission, dues and floor approvals for HSVP plots."
+  ]
+ },
+ "Sector 15 Part I": {
+  "intro": "An HSVP sector near Rajiv Chowk, with the Civil Lines bungalows on one side. Our map shows 625 plots, and most sales are builder floors.",
+  "good": [
+   "Rajiv Chowk and NH-48 are close by.",
+   "Builder floors are on offer at {hsv:price}.",
+   "The sector shopping centre is inside."
+  ],
+  "check": [
+   "Check the floor approvals and the share in the land for each builder floor.",
+   "Kirti Nagar and Friends Colony are separate from the HSVP plots.",
+   "No clear price for a full plot was found."
+  ]
+ },
+ "Sector 15 Part II": {
+  "first": [
+   "hsv",
+   "sk1",
+   "sap",
+   "rvh",
+   "pre",
+   "vrv"
+  ],
+  "intro": "The busier half of Sector 15, by NH-48 and 32nd Avenue. {sk1} and {sap} are the new launches. {rvh}, {vrv}, {pre} and others are ready, and HSVP plots fill the rest.",
+  "good": [
+   "32nd Avenue, Milestone Centre and Galaxy are inside the sector for shops and offices.",
+   "Ready 2 and 3 BHK society flats: {rvh} asks {rvh:price}.",
+   "Salwan Public School and the Government College for Girls are here."
+  ],
+  "check": [
+   "{sk1}: the licence date was 8 Feb 2023. Ask for the renewal letter.",
+   "{sap}: no building shows on the satellite photo yet.",
+   "{vrv} was built for army families. Check the transfer rules.",
+   "Some plots near Galaxy Road are in Chander Nagar, where ownership can be private.",
+   "{kun}: the builder and approvals are not confirmed."
+  ]
+ },
+ "Sector 17": {
+  "intro": "Large HSVP plots in Sectors 17A, 17B and 17C, near IFFCO Chowk. Our map shows 1,532 plots. MDI and IFFCO have campuses here, and Sukhrali is the old village.",
+  "good": [
+   "IFFCO Chowk metro is close.",
+   "Most plots are built on.",
+   "MDI and a large wooded campus take up part of the sector."
+  ],
+  "check": [
+   "By our measurement, part or the edge of this sector falls within 900 m of the Air Force ammunition depot. New building and rebuilding are barred there, and property registration is reported as blocked. Check the plot’s distance before any deal.",
+   "Sukhrali village and Sukhrali Enclave are separate from the HSVP plots.",
+   "Workshops stand on Katyal Marg, so see the street on a working day.",
+   "The price shown is for 500 sq yd plots. Smaller ones differ."
+  ]
+ },
+ "Sector 21": {
+  "first": [
+   "hsv",
+   "sur"
+  ],
+  "intro": "An HSVP sector at the Delhi border, still only partly built. {sur} is the large older society, with 656 homes. Candor TechSpace is the main office park.",
+  "good": [
+   "Candor TechSpace and Suncity Trade Tower are inside the sector.",
+   "{sur} offers flats and row houses at {sur:price}.",
+   "The Delhi border is next door."
+  ],
+  "check": [
+   "Ground in the middle of the sector is not built yet. Visit the plot and ask HSVP for the possession papers.",
+   "{sur}: the licence date on record is 23 Jan 2027, and prices differ a lot between portals.",
+   "Some plots near Dundahera have older buildings on them."
+  ]
+ },
+ "Sector 22": {
+  "first": [
+   "amb",
+   "g1",
+   "hsv"
+  ],
+  "intro": "Two large private societies and HSVP plots near Old Delhi Gurgaon Road. {amb} has 1,012 homes and {g1} has 240. The plots are in Sectors 22, 22A and 22B.",
+  "good": [
+   "Two markets are inside, in Sector 22 and in 22B.",
+   "{amb} has sizes from 2 to 5 BHK.",
+   "HSVP plots here ask {hsv:price}."
+  ],
+  "check": [
+   "{g1}: it is at the edge of the 900 m restricted zone around the Air Force ammunition depot, by our measurement. Building is barred there, and registration is reported as blocked.",
+   "{amb}: HRERA lists it as lapsed since 29 Sep 2023. Ask to see the occupation certificate for the exact tower.",
+   "{rok}: a licence was given in August 2025, but no HRERA registration was found.",
+   "The plot rate comes from two listings."
+  ]
+ },
+ "Sector 23": {
+  "intro": "One of the biggest HSVP plot sectors, with 3,726 plots on our map. It sits beside Palam Vihar, up to the Delhi border. Homes are houses and builder floors, and there is no flats society.",
+  "good": [
+   "HUDA Market on Market Road is inside the sector.",
+   "Plenty of plots and builder floors to compare.",
+   "Carterpuri Road, about 30 m built, gives a wide main road."
+  ],
+  "check": [
+   "Part of the north and east side still looks like open fields. Visit the plot and ask HSVP for the possession papers.",
+   "The price shown is for large plots only.",
+   "Check the allotment, transfer permission and dues."
+  ]
+ },
+ "Sector 23A": {
+  "first": [
+   "hsv",
+   "mds",
+   "pvp"
+  ],
+  "intro": "HSVP plots around Carterpuri village, beside Palam Vihar. Our map shows 1,105 plots. {mds} is the one new flats project, with 57 homes.",
+  "good": [
+   "Manipal Hospital and The NorthCap University are inside the sector.",
+   "Tau Devi Lal Park and the Sector 23 and 23A Market are here.",
+   "{mds} is registered with HRERA until 4 Jul 2029."
+  ],
+  "check": [
+   "The sector touches Palam Vihar Extension, which is almost all inside the 900 m restricted zone of the Air Force ammunition depot. Measure the distance first.",
+   "{mds}: carpet areas are 1,250 and 1,294 sq ft. Ask for the carpet area in writing.",
+   "The plot rate comes from one listing.",
+   "{pvp}: the layout is marked likely. Confirm the plot number on the sale papers."
   ]
  }
 }

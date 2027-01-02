@@ -73,18 +73,19 @@ def acres(p):
     m=re.search(r'([\d.,]+) acre',row(p,'Land'));return float(m.group(1).replace(',','').rstrip('.')) if m else 0
 NOSALE=re.compile(r'licensed land|licence ended|licence refused|licensed, not|not launched|new licence|no launch|future phase|licensed, no|building plan approved|^planned|empty land',re.I)
 STOP=re.compile(r'^not complete|^stopped|^blocked|^replaced|^not built, hrera|^unfinished|in insolvency|^(?!part).*stalled|cancel|demolish|unsafe|suspended|do not sell|^on hold',re.I)
-NOREG=re.compile(r'^not confirmed|not registered|^announced|not on hrera$',re.I)
+NOREG=re.compile(r'^not confirmed|^coming soon|not registered|^announced|not on hrera$',re.I)
 def parts(k,p):
     """one card can price plots, floors and villas apart: split them so each goes to its own row"""
     o=[]
     for q in re.split(r', (?=[A-Za-z]*\s*(?:from )?(?:about )?₹)',price(p),flags=re.I):
         r=rng(q);l=q.lower()
-        if r:o.append(('floor' if 'floor' in l else 'villa' if re.search('villa|house',l) else 'plot' if 'plot' in l else k,r))
+        if r:o.append(('floor' if 'floor' in l else 'villa' if re.search('villa|house',l) else 'plot' if 'plot' in l else 'flat' if 'flat' in l and k!='aff' else k,r))
     return o
 def homes(s):
     o=[]
     for p in P[s]:
         k=kind(s,p)
+        if re.match('staff housing|in use',p['st'],re.I) or not row(p,'Type') or re.search(r'not confirmed|college|sports courts|^building',row(p,'Type'),re.I):continue
         if k in('com','vill') or p['id'] in N.get(s,{}).get('skip',[]):continue
         if p.get('c')!='res' and not S.get(p['name']) and not price(p):continue
         o.append((k,p))
