@@ -579,7 +579,7 @@ async function autoShow(){if(autoBusy||SOLO)return;autoBusy=true;try{const z=map
   if(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth())continue;cand.push([Math.hypot((b[0]+b[2])/2-c.lng,(b[1]+b[3])/2-c.lat),nm])}
  cand.sort((x,y)=>x[0]-y[0]);
  for(const [,nm] of cand.slice(0,3)){if($('area').value&&$('area').value!=='__all')break;try{await ensure(nm)}catch(e){continue}if($('area').value&&$('area').value!=='__all')break;await new Promise(r=>setTimeout(r,0));layerFor(nm).addTo(map);AUTO.add(nm)}try{applyKind()}catch(e){}
- for(const nm of [...AUTO]){const b=bbOf(nm);if(b&&(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth())&&!shown.includes(nm)){layers[nm]&&map.removeLayer(layers[nm]);AUTO.delete(nm)}}}finally{autoBusy=false}}
+ for(const nm of [...AUTO]){const b=bbOf(nm);if(b&&(b[2]<v.getWest()||b[0]>v.getEast()||b[3]<v.getSouth()||b[1]>v.getNorth())&&!shown.includes(nm)){layers[nm]&&map.removeLayer(layers[nm]);AUTO.delete(nm);window.plotKeep&&plotKeep(nm)}}}finally{autoBusy=false}}
 map.on('moveend',autoShow);map.on('zoomend',()=>{if($('area').value==='__all'&&KIND==='all')refresh()});
 
 // ---------- Residential / Commercial filter ----------
@@ -738,6 +738,7 @@ try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=
  const rawOf=u=>{let r=RAWS.get(u);if(r)RAWS.delete(u);else r=fetch(u).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(g=>Array.isArray(g)?g:g.features);RAWS.set(u,r);r.catch(()=>RAWS.delete(u));while(RAWS.size>TAPMAX)RAWS.delete(RAWS.keys().next().value);return r};
  /* keep only the last few colonies that were loaded by a tap */
  const keep=(n,was)=>{const k=TAPPED.indexOf(n);if(k>=0)TAPPED.splice(k,1);else if(was)return;TAPPED.push(n);for(let i=0;TAPPED.length>TAPMAX&&i<TAPPED.length-1;){const o=TAPPED[i],A=AREAS[o];if(shown.includes(o)||layers[o]&&map.hasLayer(layers[o])){i++;continue}TAPPED.splice(i,1);delete layers[o];A.feats=[];A.loaded=A.xloaded=false;A._rd=null}};
+ window.plotKeep=n=>{const A=AREAS[n];if(A&&A.file&&A.loaded)keep(n)};
  const fits=(f,p,h,ll)=>f&&(holds(f,ll)||h.n&&String(p.n).trim()===h.n||!h.ins);
  /* the full record of a drawn plot, from its colony file */
  async function fullPlot(h,ll){if(h.p)return h;const n=nameOf(h.a),A=AREAS[n];
@@ -755,7 +756,8 @@ try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=
   const put=(html,o)=>{const q=L.popup(o).setLatLng(ll).setContent(html);pop=null;q.openOn(map);pop=q},wait=()=>{if(my===mbHit.n&&!pop)put('<div style="padding:8px 12px;font-weight:600">Loading…</div>',{autoPan:false,closeButton:false,minWidth:60})};
   const t0=setTimeout(wait,120);let h=null;try{h=await findPlot(ll)}catch(err){console.warn('plot click',err)}clearTimeout(t0);if(my!==mbHit.n)return;
   const other=go&&!(far&&z>=17);
-  if(!h||h.hp&&other){if(pop)map.closePopup(pop);if(other)go();return}
+  if(!h||h.hp&&other||e.soft&&h.ins===false){if(pop)map.closePopup(pop);if(other)go();return}
+  if('soft' in e&&SOLO&&!h.l)SocCard.close();
   if(h.l){if(pop)map.closePopup(pop);h.l.openPopup(ll);return}
   if(h.p)return put(cardOf(h));
   wait();const full=fullPlot(h,ll).catch(err=>{console.warn('plot file',err);return null});
@@ -764,6 +766,9 @@ try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=
   if(k!==0){if(pop.isOpen())put(cardOf(k||tilePlot(h)));return}
   if(!pop.isOpen())return;put(cardOf(tilePlot(h)));k=await full;if(k&&my===mbHit.n&&pop.isOpen())put(cardOf(k))};
  map.on('click',e=>{if(map.getZoom()>=16)mbHit(e)});
+ /* 2 Jan 2027 user: a drawn plot under the finger wins over everything lying on top of it (colony price list, land and project cards). Every map tap looks for a plot first; only when there is none does the tap go on to what was there before */
+ {const F=map._fireDOMEvent;map._fireDOMEvent=function(e,type,on){const t=e.target;if(type!=='click'||e.type!=='click'||e._pl||map.getZoom()<16||map._draggableMoved(map)||t&&t.closest&&t.closest('.leaflet-popup,.leaflet-marker-icon,.leaflet-tooltip,.leaflet-control'))return F.call(this,e,type,on);
+  mbHit({latlng:map.mouseEventToLatLng(e),soft:!!(on&&on.length)},()=>{e._pl=1;F.call(map,e,type,on)})}}
  /* the full house page: plot under a point, and houses of a like size close by in the colonies already loaded */
  window.HousePage&&HousePage.init(map,{projects:async()=>{await projs('');return SPJ},at:async ll=>{const k=await plotAt(ll);if(!k)return null;if(k.l)return{ring:k.l.getLatLngs()[0]};return{ring:ringOf(k.p),p:k.p,n:k.n}},
   near:async(ll,yd)=>{const k=await plotAt(ll);if(!k||!k.n)return[];const o=[];for(const f of(AREAS[k.n]&&AREAS[k.n].feats)||[]){const p=f.p;if(p.L!=='plots'||p===k.p||!p.a||!String(p.n||'').trim())continue;const y=p.a*1.19599;if(Math.abs(y/yd-1)>.12)continue;const r=ringOf({_g:p._g||f.g});if(!r)continue;const s=r.slice(0,-1),c={lat:s.reduce((a,q)=>a+q[0],0)/s.length,lng:s.reduce((a,q)=>a+q[1],0)/s.length},d=Math.hypot((c.lat-ll.lat)*110850,(c.lng-ll.lng)*97799);if(d<9)continue;o.push({...c,d,yd:y,area:k.n,n:addrOf(p,k.n).split(', ')[0]})}return o.sort((a,b)=>a.d-b.d).slice(0,14)},
