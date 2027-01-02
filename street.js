@@ -3,6 +3,7 @@
    1. no colour fills at all, so nothing washes over the photo
    2. one thin white line per plot; sector, block, zone and project outlines that double up or cross plots are hidden or thinned
    3. from zoom 18 the house number sits on each plot that has one
+   5. road names in bold white with a dark edge (the road-name layer at full strength, not faded)
    4. under it, a small dark label with the site's own estimate for that house, where there is one and it fits
    Further out nothing changes: teal plotted colonies and blue projects stay separate colours.
    How: the shapes are not touched. Only the moment of drawing is changed, so taps, cards, estimates, plot shapes and memory stay as they were,
@@ -14,6 +15,7 @@ window.Street = (() => { try {
   const HIDE = {fill: false, stroke: false}, LINE = {fill: false, weight: 1, opacity: .95, dashArray: null, _dashArray: null};
   /* what to draw instead, or null to draw as usual */
   function rule(l) { const o = l.options;
+    if (/^#101828$/i.test(o.color || '') && !o.fill) return null;                            /* the dark edge under a chosen project's yellow line */
     if (gold(o.color)) return o.fill && o.fillOpacity ? {fill: false} : null;            /* the chosen house or project: keep its highlight, clear inside */
     if (l._p && l._p.L === 'plots') return null;                                          /* house plots: already one thin white line */
     if (l._p) return o.opacity === 0 || o.stroke === false ? null : {fill: false, color: '#ffffff', weight: Math.min(o.weight || 1, 1)};   /* flats, shops and sites in an area's own file */
@@ -77,7 +79,7 @@ window.Street = (() => { try {
   document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#bsw,#roadsref')) setTimeout(sync, 60); });
   /* the one visible line that says what the dark labels are */
   try { const C = L.control({position: 'topright'}); C.onAdd = () => { cap = L.DomUtil.create('div', 'stcap'); cap.textContent = 'Prices on houses are estimates'; cap.hidden = true; return cap; }; C.addTo(map);
-    document.head.appendChild(Object.assign(document.createElement('style'), {textContent: '.stcap{padding:5px 10px;border-radius:14px;background:rgba(14,24,40,.88);color:#fff;font:600 12px/1.3 system-ui,-apple-system,sans-serif;pointer-events:none}.stcap[hidden]{display:none}@media(max-width:700px){.leaflet-container:has(.leaflet-popup) .stcap{display:none}}'}));
+    document.head.appendChild(Object.assign(document.createElement('style'), {textContent: '.stcap{padding:5px 10px;border-radius:14px;background:rgba(14,24,40,.88);color:#fff;font:600 12px/1.3 system-ui,-apple-system,sans-serif;pointer-events:none}.stcap[hidden]{display:none}/* 5. road names: the road-name layer at full strength on the clear photo, white letters with their dark edge */.street .roadsref{opacity:1!important;filter:contrast(1.25) brightness(1.08)!important}@media(max-width:700px){.leaflet-container:has(.leaflet-popup) .stcap{display:none}}'}));
     map.on('zoomend', () => { if (cap && map.getZoom() < ZN) cap.hidden = true; }); } catch (e) {}
   sync();
   return {on, sync};
