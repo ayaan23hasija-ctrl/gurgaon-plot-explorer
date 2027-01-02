@@ -51,3 +51,10 @@ Walked the live site as four people on an iPhone-size screen (Chromium with iPho
 - Desktop fixed: the first-visit line pushed the search box down and the panel off the screen. Search now stays on top, the line is compact under it, and the second Homes for sale button is gone there.
 - Still open, for the search chat: "3 crore plot" offers "Find house 3 crore plot"; "flat in sector 57" says "No house flat in found in Sector 57" although Sector 57 opens; suggestions still list sheds, trees, site yards and worker rooms.
 - Still open, mine: desktop house card is a small map bubble rather than a side card like the project card; to look at next.
+
+## Round at 6:35 pm, live site (ux.js v6, street.js v4, house-price.js v8)
+- Street level re-checked at A-1082 Sushant Lok 1, F-12/3 DLF Phase 1, Sector 23 and South City 2, phone and desktop: clear photo, thin white lines, numbers, price labels, yellow highlight. No page errors.
+- Desktop house card at 1366 and 1920 wide: fits the screen and points at the plot. Left as a bubble; turning it into a side card would change the layout idea and touch plot taps.
+- For the search chat (house-find.js): on desktop, "F-12/3 DLF Phase 1" opens the right card but the map stays at zoom 15, so the house itself cannot be seen. "1204 Sector 45" zooms to 19 as it should. Same with Enter and with a tapped suggestion.
+- For the phone chat: price labels need an area's own plot file in memory; the all-areas tile view shows numbers only. Not loading files just for labels.
+- Nothing serious left in layout, wording or look. Rounds stopped here.
