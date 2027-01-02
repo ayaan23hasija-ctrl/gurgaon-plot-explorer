@@ -21,7 +21,7 @@
   const x = Object.assign(document.createElement('button'), {type: 'button', className: 'qx', textContent: '\u00d7'}); x.setAttribute('aria-label', 'Clear search'); bar.appendChild(x);
   const safe = f => { try { f(); } catch (e) { console.warn('phone bar', e); } };
   x.onclick = () => { q.value = ''; q.focus(); q.dispatchEvent(new Event('input', {bubbles: true})); };
-  q.addEventListener('focus', () => setTimeout(() => { if (document.activeElement === q) q.select(); }, 30));
+  q.addEventListener('focus', () => { const v = q.value; if (v) setTimeout(() => { if (document.activeElement === q && q.value === v) q.select(); }, 30); });
   const panel = document.getElementById('panel'), min = document.getElementById('min');
   const fold = () => { if (innerWidth <= 700 && panel && !panel.classList.contains('min')) min.click(); };
   const shut = () => { safe(() => window.map && map.closePopup()); safe(() => window.SocCard && SocCard.close()); safe(() => window.Lst && Lst.close()); safe(() => { document.getElementById('scard').style.display = 'none'; }); fold(); };

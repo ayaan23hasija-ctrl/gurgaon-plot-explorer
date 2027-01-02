@@ -138,13 +138,14 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 <script src="house-page.js?v=2"></script>
 <script src="for-sale.js?v=1"></script>
 <script src="saved.js?v=2"></script>
-<script src="phone.js?v=1"></script>
+<script src="phone.js?v=2"></script>
 <script src="search.js?v=5"></script>
 <script src="house-find.js?v=3"></script>
 <script src="portals.js?v=0102q1"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
+/* if the house card or price file did not load, a plot still opens a plain card */{const none=()=>new Proxy({},{get:()=>()=>''});if(!window.HP)window.HP=none();if(!window.HC){window.HC=new Proxy({card:o=>'<div class="hc"><h3 style="margin:0 20px 4px 0">'+esc(o.title)+'</h3><div>'+esc(o.sub||'')+'</div>'+(o.sqm?'<p><b>'+fmt(o.sqm*1.19599)+' sq yd</b></p>':'')+'<div class="hb"></div><div>'+esc(o.note||'')+'</div></div>'},{get:(t,k)=>t[k]||(()=>'')})}}
 /* unitFix: Safari may bring the page back with this box empty; never let that stop the page */const unitFix=()=>{const u=$('unit');if(!['sqyd','m2','sqft'].includes(u.value))u.value='sqyd'};unitFix();addEventListener('pageshow',unitFix);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});

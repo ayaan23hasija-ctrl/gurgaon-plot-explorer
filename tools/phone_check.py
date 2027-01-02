@@ -59,7 +59,7 @@ def main():
     a = sys.argv[1:]; url = next((x for x in a if x.startswith('http')), LIVE if '--live' in a else None)
     if not url:
         s = http.server.ThreadingHTTPServer(('127.0.0.1', 0), H); threading.Thread(target=s.serve_forever, daemon=True).start(); url = f'http://127.0.0.1:{s.server_port}/index.html'
-    runs = [None] + (['sector_projects.json', 'sector_plans.json', 'boundaries.json', 'apartments.json', 'society_details.json', 'sector_cards.json', 'hide_plots.json', 'brochure_photos.json', 'developers.json', 'streets.json', 'home_ads.json', 'index.json', 'light.js', 'phone.js', 'ux.js', 'area-picker.js', 'search.js', 'house-find.js', 'society-cards.js', 'house-card.js', 'house-price.js', 'share.js', 'house-page.js', 'for-sale.js', 'saved.js', 'portals.js', 'protomaps', '.pmtiles'] if '--break' in a else [])
+    ONLY = [x[7:] for x in a if x.startswith('--only=')]; runs = ONLY or [None] + (['sector_projects.json', 'sector_plans.json', 'boundaries.json', 'apartments.json', 'society_details.json', 'sector_cards.json', 'hide_plots.json', 'brochure_photos.json', 'developers.json', 'streets.json', 'home_ads.json', 'index.json', 'light.js', 'phone.js', 'ux.js', 'area-picker.js', 'search.js', 'house-find.js', 'society-cards.js', 'house-card.js', 'house-price.js', 'share.js', 'house-page.js', 'for-sale.js', 'saved.js', 'portals.js', 'protomaps', '.pmtiles'] if '--break' in a else [])
     fail = 0
     with sync_playwright() as pw:
         for b in runs:
