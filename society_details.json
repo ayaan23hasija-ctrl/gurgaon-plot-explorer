@@ -790,7 +790,7 @@
     "floors"
    ]
   ],
-  "note": "Occupation certificates 8 Apr 2022, 30 Jan 2024, 8 Aug 2024, 1 Dec 2025, 29 May 2026 and 29 Sep 2026. A certificate covers only some towers, so check the tower before a deal. Phase 5’s registration ends on 31 Dec 2026.",
+  "note": "Occupation certificates 8 Apr 2022, 30 Jan 2024, 8 Aug 2024, 1 Dec 2025, 29 May 2026 and 29 Sep 2026. A certificate covers only some towers, so check the tower before a deal. Phase 5’s HRERA date passed on 31 Dec 2026, so ask for the extension or its certificate.",
   "links": [
    [
     "Site plan, phase 6",
@@ -9869,7 +9869,7 @@
  },
  "BPTP Astaire Gardens": {
   "place": "Sector 70A, Gurugram",
-  "status": "Part lived in",
+  "status": "Part lived in, HRERA lapsed",
   "developer": "BPTP",
   "dev": "bptp",
   "price": "₹1.82 – 10.40 Cr",
@@ -24734,7 +24734,7 @@
  },
  "Sohna Greens": {
   "place": "Sohna Sector 4, Gurugram",
-  "status": "HRERA date passed",
+  "status": "HRERA lapsed",
   "developer": "Avani Ventures (earlier V K Developers)",
   "dev": "avani",
   "price": "₹93 lakh – 2.35 Cr",
