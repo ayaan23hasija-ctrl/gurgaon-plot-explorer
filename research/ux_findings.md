@@ -35,4 +35,5 @@ Walked the live site as four people on an iPhone-size screen (Chromium with iPho
 - tools/phone_check.py is not in the repository, so the memory check could not be run with it. Checked by hand: no new layers, markers or listeners per plot.
 - Seen while testing, not mine: on the plain Map view at zoom 18 and 19 the background says "Map data not yet available" (that map has no pictures that close).
 - The Ivy (Sector 28): its project outline cuts across drawn plots next to A-1082. Shape data, for the plot chats.
-- Still to do: 3 house numbers on roofs, 4 price labels, 5 road names everywhere (DLF Phase 1 already has them), 6 highlight check on projects.
+- Step 3 live: house number on each plot from zoom 18, white with a dark edge, painted into the map picture itself (no page objects, so memory stays flat). Only where the number fits inside its plot; turned along narrow plots; nothing where there is no number. Shows the bare number (1082, not A-1082) because the map tiles carry only that.
+- Still to do: 4 price labels, 5 road names everywhere (DLF Phase 1 already has them), 6 highlight check on projects.
