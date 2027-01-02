@@ -721,14 +721,15 @@ try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=
  /* every drawn shape under the finger, or within a finger's width of it */
  async function tileHits(ll){const Z=Math.round(map.getZoom()),LS=[],out=[];map.eachLayer(l=>{if(l.views&&l.queryTileFeaturesDebug)LS.push(l)});
   const wx=(ll.lng+180)/360,s=Math.sin(ll.lat*Math.PI/180),wy=.5-Math.log((1+s)/(1-s))/(4*Math.PI),tol=phone?12:5;
-  await Promise.all(LS.flatMap(l=>[...l.views.values()]).map(async v=>{const z=Z<16?v.maxDataLevel:Math.min(Z-v.levelDiff,v.maxDataLevel),n=2**z,x=Math.floor(wx*n),y=Math.floor(wy*n),T=v.tileCache.tileSize,get=()=>late(v.tileCache.get({z,x,y}),6000);
+  const jobs=Promise.all(LS.flatMap(l=>[...l.views.values()]).map(async v=>{const z=Z<16?v.maxDataLevel:Math.min(Z-v.levelDiff,v.maxDataLevel),n=2**z,x=Math.floor(wx*n),y=Math.floor(wy*n),T=v.tileCache.tileSize,get=()=>late(v.tileCache.get({z,x,y}),6000);
    let d;try{d=await get()}catch(_){try{d=await get()}catch(_){return}}
    const px=(wx*n-x)*T,py=(wy*n-y)*T,per=256*2**(map.getZoom()-z)/T;
    for(const f of d.get('plots')||[]){const a=f.props.a;if(!a||window.HIDSL&&HIDSL.has(a)||window.SOLSL&&!SOLSL.has(a))continue;const b=f.bbox,m=tol/per;if(b&&(px<b.minX-m||px>b.maxX+m||py<b.minY-m||py>b.maxY+m))continue;
     let ins=false,dist=1e9,area=0,big=null,bA=-1;for(const r of f.geom){let A=0;for(let i=0,j=r.length-1;i<r.length;j=i++){const p=r[i],q=r[j];if((p.y>py)!==(q.y>py)&&px<(q.x-p.x)*(py-p.y)/(q.y-p.y)+p.x)ins=!ins;A+=q.x*p.y-p.x*q.y;const dx=q.x-p.x,dy=q.y-p.y,t=Math.max(0,Math.min(1,((px-p.x)*dx+(py-p.y)*dy)/(dx*dx+dy*dy||1)));dist=Math.min(dist,Math.hypot(p.x+t*dx-px,p.y+t*dy-py))}A=Math.abs(A);if(A>bA){bA=A;big=r}area=Math.max(area,A)}
     if(!ins&&dist*per>=tol)continue;
     out.push({a,i:f.props.i,n:String(f.props.n??'').trim(),c:f.props.c,hp:hidIdx(a).has(f.props.i),ins,d:dist*per,area:area*per*per,ring:()=>{const r=big.map(p=>{const Y=Math.PI*(1-2*(y+p.y/T)/n);return[(x+p.x/T)/n*360-180,Math.atan(Math.sinh(Y))*180/Math.PI]});r.push(r[0]);return r}})}}));
-  return out}
+  /* one slow file never holds up a plot that is already found */
+  let iv;await Promise.race([jobs,new Promise(r=>{iv=setInterval(()=>{if(out.some(h=>h.ins&&!h.hp)||shapeHit(ll).some(h=>h.ins)){clearInterval(iv);setTimeout(r,200)}},80)})]);clearInterval(iv);return out.slice()}
  /* plots drawn as shapes of an opened colony */
  function shapeHit(ll){const P=map.latLngToLayerPoint(ll),out=[],tol=phone?12:5;for(const n in layers){if(!map.hasLayer(layers[n]))continue;layers[n].eachLayer(l=>{if(!l._p||l._p.L!=='plots'||!l.getLatLngs||!l.getBounds().pad(.6).contains(ll))return;let r=l.getLatLngs();while(Array.isArray(r[0]))r=r[0];if(inRing(ll,r)){out.push({p:l._p,n,ins:true,d:0});return}let d=1e9;for(let i=0,j=r.length-1;i<r.length;j=i++)d=Math.min(d,L.LineUtil.pointToSegmentDistance(P,map.latLngToLayerPoint(r[j]),map.latLngToLayerPoint(r[i])));if(d<tol)out.push({p:l._p,n,ins:false,d})})}return out}
  /* inside a plot wins (the smaller one where two overlap, a numbered one if they are about the same size); else the nearest plot edge within a few pixels */
