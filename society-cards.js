@@ -55,7 +55,7 @@ window.SocCard = (() => {
 #soccard button.pj{cursor:pointer}#soccard button.pj:hover b{color:#235ed8}#soccard .pj b{display:block;font-size:13px}#soccard .pj small{color:#5b6b86;font-size:11.5px}#soccard .pj>span:last-child{white-space:nowrap;font-weight:650;font-size:12.5px;text-align:right}
 body.soc-hover .leaflet-tooltip{display:none}
 @media(prefers-reduced-motion:reduce){#soccard{transition:none}}
-@media(max-width:700px){#soccard{left:10px!important;right:10px;top:10px!important;width:auto;max-height:calc(100dvh - 20px)}}`;
+@media(max-width:700px){#soccard{left:10px!important;right:10px;top:10px!important;width:auto;max-height:calc(100dvh - 20px)}#soccard.half{top:auto!important;bottom:10px;max-height:54dvh}#soccard.half::before{content:'';position:sticky;display:block;top:6px;width:40px;height:5px;margin:0 auto -5px;border-radius:3px;background:rgba(255,255,255,.9);box-shadow:0 0 3px rgba(0,0,0,.5);z-index:5}}`;
   document.head.appendChild(Object.assign(document.createElement('style'), {textContent: css}));
   const el = document.body.appendChild(Object.assign(document.createElement('div'), {id: 'soccard'}));
   el.setAttribute('role', 'dialog');
@@ -125,7 +125,9 @@ ${nt.rest || d.source || more.length ? `<details class="md"><summary>More detail
     if (!el.classList.contains('on')) place(x, y);
     el.classList.add('on');
   }
-  function close() { clearTimeout(timer); if (cur && cur[0] === '@' && api.devLeave) api.devLeave(); pinned = false; cur = null; el.classList.remove('on', 'pin'); document.body.classList.remove('soc-pin'); const w = was; was = null; if (w && api.onClose) api.onClose(w); }
+  function close() { clearTimeout(timer); if (cur && cur[0] === '@' && api.devLeave) api.devLeave(); pinned = false; cur = null; el.classList.remove('on', 'pin'); document.body.classList.remove('soc-pin'); if (api.onShut) api.onShut(); const w = was; was = null; if (w && api.onClose) api.onClose(w); }
+  /* phones: half height first so the land shows above it; scrolling the card opens it fully */
+  el.addEventListener('scroll', () => { if (el.scrollTop > 30) el.classList.remove('half'); }, {passive: true});
   function leave() { clearTimeout(timer); if (!pinned) timer = setTimeout(close, 280); }   // time to reach the card
   el.addEventListener('mouseenter', () => clearTimeout(timer));
   el.addEventListener('mouseleave', leave);
@@ -134,7 +136,7 @@ ${nt.rest || d.source || more.length ? `<details class="md"><summary>More detail
   function open(name) {   // keep the card open on the right, out of the way of the side panel
     if (!data[name]) return false;
     if (cur && cur !== name) close();
-    show(name, innerWidth, 12); pinned = true; openedAt = Date.now(); el.classList.add('pin'); document.body.classList.add('soc-pin'); was = name; if (api.onOpen) api.onOpen(name);
+    show(name, innerWidth, 12); pinned = true; openedAt = Date.now(); el.classList.add('pin'); document.body.classList.add('soc-pin'); was = name; el.classList.toggle('half', /^pj\|/.test(name)); if (api.onOpen) api.onOpen(name);
     el.style.left = Math.max(10, innerWidth - el.offsetWidth - 16) + 'px'; el.style.top = '12px';
     return true;
   }
@@ -148,7 +150,7 @@ ${nt.rest || d.source || more.length ? `<details class="md"><summary>More detail
 <div class="bd">${d.rows.map(r => `<div class="rw"><span>${h(r[0])}</span><span>${h(r[1])}</span></div>`).join('')}${d.web ? `<div class="bt"><a href="${h(d.web)}" target="_blank" rel="noopener">Company website</a></div>` : ''}
 ${d.groups.map(g => `<h5>${h(g[0])}</h5>${g[1].map(p => row(p, d.all.indexOf(p))).join('')}`).join('')}
 <div class="sf" style="margin-top:10px">${h(d.source)}</div></div>`;
-    el.setAttribute('aria-label', d.name); el.scrollTop = 0; el.classList.add('on', 'pin'); document.body.classList.add('soc-pin');
+    el.setAttribute('aria-label', d.name); el.classList.remove('half'); el.scrollTop = 0; el.classList.add('on', 'pin'); document.body.classList.add('soc-pin');
     el.style.left = Math.max(10, innerWidth - el.offsetWidth - 16) + 'px'; el.style.top = '12px';
     el.querySelector('.x').onclick = close;
     const bk = el.querySelector('.bk'); if (bk) bk.onclick = () => { if (api.devLeave) api.devLeave(); open(from); };
