@@ -76,6 +76,34 @@
     "Sector 95",
     "Sector 95A"
    ]
+  ],
+  [
+   "Southern Peripheral Road",
+   [
+    "Sector 68",
+    "Sector 69",
+    "Sector 70",
+    "Sector 70A",
+    "Sector 71",
+    "Sector 72",
+    "Sector 73",
+    "Sector 74"
+   ]
+  ],
+  [
+   "Sohna Road and the sectors near Golf Course Road",
+   [
+    "Sector 47",
+    "Sector 48",
+    "Sector 49",
+    "Sector 50",
+    "Sector 51",
+    "Sector 52",
+    "Sector 52A",
+    "Sector 55",
+    "Sector 56",
+    "Sector 57"
+   ]
   ]
  ],
  "Sector 58": {
@@ -1300,6 +1328,394 @@
    "{prime}: prices differ a lot between portals. Take a live quote.",
    "Small plots under the Deen Dayal scheme have their own resale and floor rules.",
    "The 75 m road on the Sector 89A side is only planned."
+  ]
+ },
+ "Sector 68": {
+  "first": [
+   "m3",
+   "iko",
+   "sie",
+   "flo",
+   "mic",
+   "han"
+  ],
+  "intro": "A large sector of about 1,064 acres, where the finished homes come from two builders. M3M has {m3}, {sie}, {iko} and {flo} on one licence, and Pareena has {mic}. Several other projects here are stuck, so the name of the project matters a lot.",
+  "good": [
+   "The M3M site has a completion certificate for the whole site, dated 30 Sep 2025.",
+   "{mic} has occupation certificates from 2023 to 2025.",
+   "Airia Mall, Ocus 24K and 68 Avenue are on the Sohna Road side."
+  ],
+  "check": [
+   "{ori}: the licence and the HRERA registration have both ended, and no occupation certificate was found.",
+   "For {m3}, {sie} and {iko}, ask for the occupation certificate with the tower number. It was not found on the Town Planning list.",
+   "{mic}: one licence date passed on 26 Dec 2026.",
+   "The lower price on {han} is the first allotment price, so a resale will cost more.",
+   "Parts of the 60 m roads on the Sector 69 and 70A sides are not built."
+  ]
+ },
+ "Sector 69": {
+  "first": [
+   "vio",
+   "whi",
+   "yel",
+   "sky",
+   "trp",
+   "lem"
+  ],
+  "intro": "A Tulip stronghold next to Badshahpur. {vio}, {whi}, {yel} and {lem} are on the west side, along with the new {sky} and {trp} towers. Most of the east side is Badshahpur houses and floors without a licence.",
+  "good": [
+   "{whi} and {lem} have both occupation and completion certificates.",
+   "{vio} has occupation certificates from 2017 to 2019, and its licence runs to 14 Oct 2030.",
+   "The sector is at the corner of the Southern Peripheral Road and Sohna Road."
+  ],
+  "check": [
+   "{glf}: only about a tenth of the work was done after eight years, buyers said in August 2026. Take no bookings.",
+   "{sun}: work restarted in 2024 under a government-appointed board. Ask Unitech about the exact flat.",
+   "Many builder floors near Badshahpur have no licence. Ask for a licence number and check the title.",
+   "{yel}: the licence ends on 8 Feb 2027.",
+   "{trp}: Trump is a licensed brand name. Smartworld and Tribeca are building and selling."
+  ]
+ },
+ "Sector 70": {
+  "first": [
+   "vic",
+   "gpl",
+   "crm",
+   "mel",
+   "amb",
+   "ivo"
+  ],
+  "intro": "Tulip, Shree Vardhman and Pyramid hold the west side, and Unitech holds much of the middle. {vic}, {gpl} and {org} are ready and moderately priced, while {crm}, {mel} and {amb} are large new homes. The Unitech projects need separate care.",
+  "good": [
+   "{gpl} has both its occupation and completion certificates.",
+   "{alt} and {inf} are affordable societies with occupation certificates, the latest from 2026.",
+   "A wide spread of budgets: {org} asks {org:price} and {ivo} asks {ivo:price}."
+  ],
+  "check": [
+   "{sol}: the licence and the HRERA date both end on 6 Jan 2027.",
+   "{ven}: the licence and the HRERA registration have both ended.",
+   "{vis} and {sp} are old Unitech projects where work has restarted. Portals call some of them ready, so ask Unitech about the exact flat.",
+   "{nc}: most plots were still empty on the satellite photo.",
+   "{vls}: HRERA lapsed on 31 Aug 2026, and the villa rows look unfinished or empty."
+  ]
+ },
+ "Sector 70A": {
+  "kind": {
+   "bp": "mix"
+  },
+  "first": [
+   "bp",
+   "irn",
+   "pea",
+   "zen",
+   "esc",
+   "r36"
+  ],
+  "intro": "A small, mostly ready sector by Palra village. {bp} covers most of it with plots, floors and villas. AIPL, Paras and M3M have mid-size flats societies side by side in the south-west.",
+  "good": [
+   "{zen} and {esc} have occupation certificates for all their towers.",
+   "The five flats societies share a licence that runs to 29 Jul 2028.",
+   "{fus} is ready affordable housing, with its certificate dated 14 Aug 2024."
+  ],
+  "check": [
+   "{bp}: HRERA lapsed on 31 Aug 2026 and no completion certificate was found. Ask for the certificate of the exact home.",
+   "{r36}: only Tower CR2 has a certificate, and the HRERA date passed on 30 Dec 2026.",
+   "{irn} is lived in, but its certificate was not found on the Town Planning list.",
+   "{seg} is licensed as retirement housing. Ask who may buy and live there.",
+   "{uh}: only an in-principle approval was found."
+  ]
+ },
+ "Sector 71": {
+  "first": [
+   "tit",
+   "clo",
+   "lam",
+   "bir",
+   "alb",
+   "av71"
+  ],
+  "intro": "A busy new-launch sector on the Southern Peripheral Road. Signature Global has three tower projects here, {tit}, {clo} and {lam}. {bir} and {alb} are beside them. The Unitech colony in the middle is only partly lived in.",
+  "good": [
+   "Five new flats projects are registered with HRERA, with dates from 2030 to 2033.",
+   "{av71} is ready, with its occupation certificate from April 2017.",
+   "{andr} is ready affordable housing that HRERA lists as complete."
+  ],
+  "check": [
+   "{nc} and {exq}: Unitech’s own list of January 2025 shows work not restarted, because the environment clearance was pending.",
+   "{ge}: the HRERA date lapsed on 31 Dec 2025, and no completion certificate was found.",
+   "{lam}: the developer says phase 1 is sold out. Check what is really available.",
+   "{tan}: a launch may follow, but there is no HRERA number yet.",
+   "The north parts of both 60 m side roads are not finished."
+  ]
+ },
+ "Sector 72": {
+  "first": [
+   "pri",
+   "prv"
+  ],
+  "intro": "Only a small part of this sector is meant for homes. Two societies stand in the south-east, {pri} and {prv}, and both are lived in. Most of the rest is planned as open space, with the sewage treatment plant, forest land and Fazilpur Jharsa village.",
+  "good": [
+   "{pri} has occupation certificates from 2016 to 2020 for its towers, floors and villas.",
+   "{prv} got its occupation certificate on 12 Sep 2018.",
+   "The plan keeps most of the sector as open space."
+  ],
+  "check": [
+   "The Behrampur sewage plant is here and a new unit is approved. Check the smell on a visit.",
+   "The licence of {pri} ended on 7 Dec 2026, and that of {prv} in 2019. Ask for the renewals.",
+   "{nc2}: this part is mostly open land and older houses."
+  ]
+ },
+ "Sector 73": {
+  "first": [
+   "al",
+   "alf",
+   "val"
+  ],
+  "intro": "{al} is the reason to look at this sector. It covers most of the south and middle with plots and builder floors. The tower projects in the north are unfinished, and none of them should be sold as ready.",
+  "good": [
+   "{al} has three part completion certificates, the latest dated 10 Mar 2025.",
+   "HRERA lists {alf} as complete.",
+   "Nearly all 713 DLF Alameda plots are on our map with street and plot numbers."
+  ],
+  "check": [
+   "{val}: portals call it ready, but HRERA marks it as lapsed since 14 Jul 2026.",
+   "Plots of 59 sq yd in {al} are for EWS buyers and follow separate rules.",
+   "{ale}: this new block has no HRERA registration yet.",
+   "The north parts of the 60 m roads on both sides are not finished."
+  ]
+ },
+ "Sector 74": {
+  "intro": "An industrial sector with one place to live: {sky}, two towers of flats above shops. Factories and warehouses stand in the north, and IT park licences line the 60 m road. Begampur Khatola is the old village.",
+  "good": [
+   "{sky} has its occupation certificate (4 Oct 2022) and completion certificate (28 Oct 2024).",
+   "Shops are in the same complex, below the flats.",
+   "The sector faces the Southern Peripheral Road, planned 90 m wide."
+  ],
+  "check": [
+   "The licence of {sky} ended on 13 Jun 2025, after both certificates were given. Ask for the renewal paper.",
+   "The surroundings are factories and warehouses, so visit on a working day.",
+   "Houses around Begampur Khatola are outside the licensed projects. Check the title first."
+  ]
+ },
+ "Sector 47": {
+  "first": [
+   "mal",
+   "spa",
+   "imp",
+   "ug1",
+   "ug2",
+   "hsv"
+  ],
+  "intro": "A lived-in sector between Sohna Road and Subhash Chowk. {mal} is the largest colony, with HSVP plots and {may} next to it. For flats, buyers choose between {ug1}, {ug2}, {spa} and sixteen society blocks.",
+  "good": [
+   "Everything on this page is already built, so you can see the real home first.",
+   "Flats start low: {ug2} asks {ug2:price}.",
+   "Offices and malls on Sohna Road are close, and the mall with the IKEA store is coming up here."
+  ],
+  "check": [
+   "{may}: the town planning office refused its completion certificate in February 2018.",
+   "{irw} was built for railway families. Check the transfer rules.",
+   "Society flats need a share certificate, dues clearance and a check of transfer rules.",
+   "{imp}: it is not confirmed which tower is Imperia. Ask for the tower number."
+  ]
+ },
+ "Sector 48": {
+  "first": [
+   "cpr",
+   "tri",
+   "vig",
+   "grv",
+   "pvc",
+   "tat"
+  ],
+  "intro": "The villa sector of Sohna Road, as well as a flats one. {tat}, {epm} and {vis} are gated villa pockets. {cpr} is the largest society, with 1,446 homes. {tri} is the one new launch.",
+  "good": [
+   "Three gated villa pockets give a real choice: {tat} asks {tat:price}, and {vis} asks {vis:price}.",
+   "{tri} is registered with HRERA until 31 Dec 2032.",
+   "Big office parks are inside the sector, such as Candor TechSpace and JMD Megapolis."
+  ],
+  "check": [
+   "{cpr}: the HRERA date for the Bella Vista part passed on 28 Feb 2026. Ask for its certificate.",
+   "{vip}: two portals give very different plot rates. Check recent sales.",
+   "In the villas, check the plot size in the title papers and any extra floors built.",
+   "Syscrux, Central Park and Unitech hold licensed land here, but none of it is on HRERA yet."
+  ]
+ },
+ "Sector 49": {
+  "first": [
+   "orc",
+   "vci",
+   "ups",
+   "god",
+   "ela",
+   "ros"
+  ],
+  "intro": "Three plotted colonies, {ups}, {sc2} and {ros}, share this sector with ready flats such as {orc} and {vci}. Two new launches, {god} and {ela}, are the new flats.",
+  "good": [
+   "Large ready societies: {orc} has 1,350 homes and {awh} has 1,128.",
+   "Both new launches are registered with HRERA, to December 2030 and September 2033.",
+   "Spaze i-Tech Park, Universal Trade Tower and several malls are inside the sector."
+  ],
+  "check": [
+   "{god}: Godrej’s own site starts at ₹6.13 Cr while resale sites go lower. Ask for the current price sheet.",
+   "{ela}: the land was still open lawn on our satellite photo, so visit first.",
+   "{awh} was built for army families. Check the transfer rules.",
+   "{ups}: small and large plots have very different rates. Compare the same size.",
+   "{ros}: its rate comes from one 1,000 sq yd plot."
+  ]
+ },
+ "Sector 50": {
+  "first": [
+   "nir",
+   "cls",
+   "cln",
+   "fre",
+   "har",
+   "hib"
+  ],
+  "intro": "Nirvana Country and its neighbours. {nir} is the biggest colony, and Unitech also built most of the flats: {cls}, {cln}, {fre}, {har} and {esc}. SS Group has {hib}, and {wem} is the lower-priced option.",
+  "good": [
+   "Ready flats with many sizes, from 2 BHK in {fre} to villas and penthouses in {hib}.",
+   "Good Earth City Centre, Baani Square and Nirvana Courtyard are inside the sector.",
+   "The Southern Peripheral Road runs along one side."
+  ],
+  "check": [
+   "{nir}: its licences ended by 2017. Check the plot title, dues and floor approvals.",
+   "{may}: its completion certificate was refused in February 2018.",
+   "{adv} is senior living. Check who may buy and live there.",
+   "Unitech is run by a government-appointed board now. Ask for dues clearance and papers from the society."
+  ]
+ },
+ "Sector 51": {
+  "first": [
+   "iv1",
+   "iv2",
+   "may",
+   "hs",
+   "blg",
+   "cit"
+  ],
+  "intro": "Close to Artemis Hospital, with plots, builder floors and eight small cooperative societies. {iv1} and {iv2} are the new independent floors, built on {may} plots. Samaspur is the old village in the middle.",
+  "good": [
+   "Artemis Hospital and CK Birla Hospital are inside the sector.",
+   "The cooperative societies are ready, and six of them show an asking price.",
+   "M2K Corporate Park, Mall Fifty One and Ocus Quantum are here for offices and shops."
+  ],
+  "check": [
+   "{iv1} and {iv2}: the HRERA date passed on 31 Dec 2026 for both.",
+   "{may}: the completion certificate was refused in February 2018, and the licence dates passed by 2014.",
+   "{blg}: asking prices differ a lot. Compare recent deals.",
+   "Samaspur is not a licensed colony. Check title papers."
+  ]
+ },
+ "Sector 52": {
+  "first": [
+   "ard",
+   "hs",
+   "sue",
+   "pgh",
+   "res",
+   "gre"
+  ],
+  "intro": "{ard} sits in the middle, with HSVP plots on three sides. There are about twenty small cooperative societies, most of them facing Tau Devi Lal park. {sue}, {pgh} and {res} are the larger flats projects. Nothing new is registered on HRERA here.",
+  "good": [
+   "Plenty of ready flats, from {sue} at {sue:price} to {var} at {var:price}.",
+   "Most of the societies face Tau Devi Lal park.",
+   "A flyover at Ambedkar Chowk was approved in 2026."
+  ],
+  "check": [
+   "{ard}: the licence dates passed in 2024 and 2025.",
+   "The {hs} prices are HSVP auction starting prices from March 2026. The final bid can be higher.",
+   "Many societies show no clear recent price. Check the share certificate, dues and transfer rules.",
+   "Wazirabad village is not a licensed colony."
+  ]
+ },
+ "Sector 52A": {
+  "first": [
+   "sl1"
+  ],
+  "intro": "Mostly public land, with parks and government sites. The only homes to buy are plots and floors in {sl1}. Tau Devi Lal Biodiversity Park and the Butterfly Park take up much of the sector.",
+  "good": [
+   "Two large parks are inside the sector.",
+   "HSVP plans a hospital and sports facilities here.",
+   "Shalom Hills International School is inside the sector."
+  ],
+  "check": [
+   "{sar}: ownership has been in court since 2004. On the ground there are huts, sheds and open land. Take no money for a plot here.",
+   "{sl1}: the price is from the main part of Sushant Lok I. Check recent sales on this side.",
+   "A large power substation stands beside August Kranti Marg."
+  ],
+  "nop": [
+   "sar"
+  ],
+  "skip": []
+ },
+ "Sector 55": {
+  "first": [
+   "sl2f",
+   "hsv",
+   "vaa",
+   "paa",
+   "pro",
+   "cit"
+  ],
+  "intro": "Right at the Sector 55-56 Rapid Metro station, where Golf Course Road meets the Extension Road. It is mostly plotted, with {sl2f} and {hsv}, plus fourteen small cooperative societies.",
+  "good": [
+   "The Rapid Metro station is at the edge of the sector.",
+   "3 BHK society flats are priced well below the big towers on Golf Course Road: {sur} asks {sur:price}.",
+   "Sushant University is on the north-east side."
+  ],
+  "check": [
+   "{sl2f}: the licence dates ended long ago, and no completion certificate was found.",
+   "{vaa}: two portals show very different prices. Confirm with an owner.",
+   "Four empty housing sites are under trees on the satellite photo. Check forest rules before any deal there.",
+   "For society flats, check the share certificate, dues and transfer rules."
+  ]
+ },
+ "Sector 56": {
+  "first": [
+   "tre",
+   "ana",
+   "ken",
+   "jal",
+   "dev",
+   "hsv"
+  ],
+  "intro": "The society sector of Gurgaon, with more than 40 small cooperative societies and larger ones such as {ken}, {jal} and {dev}. {tre} and {ana} are the two new launches. The Sector 55-56 Rapid Metro station is at the edge.",
+  "good": [
+   "Many ready 3 BHK flats with asking prices between about ₹2 and 3.3 Cr.",
+   "HUDA Market and Metro World Mall are inside the sector.",
+   "Both new launches are registered with HRERA until 2030.",
+   "A Max Healthcare site is being built next to {hew}."
+  ],
+  "check": [
+   "{dev} and {rai} were built for army and railway families. Check the transfer rules.",
+   "{ana}: HRERA carpet areas are smaller than the size on portals.",
+   "Many societies show no recent price. Ask an owner or the society office.",
+   "{sl2e}: no completion certificate was found."
+  ]
+ },
+ "Sector 57": {
+  "first": [
+   "hsv",
+   "sl3",
+   "leg",
+   "fpl",
+   "aez",
+   "m2k"
+  ],
+  "intro": "A large plotted sector of about 864 acres. {sl3} and the {hsv} lead, and our map shows 2,846 HSVP plots here. {leg}, {fpl} and {aez} are the main flats, and {m2k} and {har} have low-rise floors.",
+  "good": [
+   "Wide choice of plot sizes and builder floors in one sector.",
+   "Gated low-rise floors are available too: {har} asks {har:price}.",
+   "Hong Kong Bazaar, Sapphire 57 and two M3M markets are inside the sector."
+  ],
+  "check": [
+   "{sl3}: the licence dates ended long ago, and no completion certificate was found.",
+   "{sl2}: portals often list these plots as Sushant Lok 3 Extension. Check the block and title.",
+   "{may}: the completion certificate was refused in February 2018.",
+   "{fpl}: the licence date passed on 21 Jul 2024.",
+   "Tigra village is not a licensed colony."
   ]
  }
 }

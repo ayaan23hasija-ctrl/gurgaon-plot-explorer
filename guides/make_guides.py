@@ -41,7 +41,8 @@ def kind(s,p):
             if re.search(r'sq yd|plot',pr+' '+rt):return 'plot'
             return 'mix'
         return 'plot'
-    if re.search(r'apartment|flat|bhk',t) and not re.match(r'villa',t):return 'flat'
+    if re.search(r'villa',t) and not re.search(r'apartment|flat',t):return 'villa'
+    if re.search(r'apartment|flat|bhk',t):return 'flat'
     if re.search(r'villa|house',t):return 'villa'
     return 'flat' if p.get('c')=='res' else 'com'
 def rng(t):
@@ -71,7 +72,7 @@ def when(p):
 def acres(p):
     m=re.search(r'([\d.,]+) acre',row(p,'Land'));return float(m.group(1).replace(',','').rstrip('.')) if m else 0
 NOSALE=re.compile(r'licensed land|licence ended|licence refused|licensed, not|not launched|new licence|no launch|future phase|licensed, no|building plan approved|^planned|empty land',re.I)
-STOP=re.compile(r'^not complete|^stopped|^blocked|^replaced|^not built, hrera|^unfinished|in insolvency|stalled|cancel|demolish|unsafe|suspended|do not sell|^on hold',re.I)
+STOP=re.compile(r'^not complete|^stopped|^blocked|^replaced|^not built, hrera|^unfinished|in insolvency|^(?!part).*stalled|cancel|demolish|unsafe|suspended|do not sell|^on hold',re.I)
 NOREG=re.compile(r'^not confirmed|not registered|^announced|not on hrera$',re.I)
 def parts(k,p):
     """one card can price plots, floors and villas apart: split them so each goes to its own row"""
@@ -211,7 +212,7 @@ def build(s,prev,nxt):
     ck=[]
     fl=[p for k,p in sell if flagged(p)]
     fx=''.join('<li><a href="'+link(s,p)+'">'+e(p['name'])+'</a>: '+e(p['st'])+(', HRERA date '+e(row(p,'HRERA valid till')) if row(p,'HRERA valid till') else '')+(', HRERA no. '+e(row(p,'HRERA no.')) if re.search('lapsed|passed|suspend',row(p,'HRERA no.'),re.I) else '')+'. '+e(note(p))+'</li>' for p in fl)
-    lic=[p for k,p in sell if p not in fl and re.search(r'\bended\b',row(p,'Licence')) and not re.search(r'completion certificate',re.sub(r'part completion','',row(p,'Progress'),flags=re.I),re.I)]
+    lic=[p for k,p in sell if p not in fl and (re.search(r'\bended\b',row(p,'Licence')) or (dates(row(p,'Licence')) and max(dates(row(p,'Licence')))<TODAY)) and not re.search(r'completion certificate',re.sub(r'part completion','',row(p,'Progress'),flags=re.I),re.I)]
     if lic:ck.append('Licence dates on the card have passed, fully or in part, for '+names(s,lic)+'. Ask for the renewal or the completion certificate.')
     if land:ck.append('Licensed land or expired licences with no live sale: '+names(s,land)+'. Do not pay a booking amount until an HRERA number is shown.')
     if any(k=='aff' for k,p in sell):ck.append('Affordable housing flats have resale rules. Check them before any deal.')
