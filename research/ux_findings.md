@@ -69,3 +69,10 @@ Walked the live site as four people on an iPhone-size screen (Chromium with iPho
 - Found: a "Size being checked" plot still showed "Length and width 17.0 × 40.0 m" under More details and on the full page (A-1050 Sushant Lok 1). Now blank as well.
 - House full page on phone, 1366 and 1920 wide: reads well, estimate as a range, nothing overlapping. Saved list shows A-1050 with no price. No page errors.
 - Not checked yet: compare screen with two ticked houses, Homes for sale with no match, an area with no plots.
+
+## Round at 7:15 pm, live site (release 98ca3f9), iPhone size, 360px Android, desktop
+- A-1050 Sushant Lok 1: no size, no length and width, no price on the card. Confirmed live.
+- Compare screen with A-1082 and A-1050 ticked: reads well on all three sizes; A-1050 shows "Size being checked" and "Not known" for price.
+- Homes for sale: a budget that matches nothing says "No homes match. Try a wider price range or any type."; an empty part of the map says "None in this view, 606 elsewhere" and lists them.
+- Slow connection (50 KB per second): search bar and the first-visit line are up by 8 seconds; the map picture takes 15 to 25 seconds and the area is plain grey until then, with no "Loading map" note on it. Minor; for the phone chat, which owns speed.
+- No page errors. Nothing serious left in layout, wording or look. Rounds stopped here.
