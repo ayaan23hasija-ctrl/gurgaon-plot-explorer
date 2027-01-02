@@ -254,7 +254,7 @@ function popup(p,area){const u=$('unit').value;const fc=facingOf(p,area);
   return HC.card({title:hasNo?(/^\d/.test(ad[0])?'Plot ':'')+ad[0]:(p.t&&!/commerc|industr|shop|office|instit/i.test(p.t)?'House plot':'Plot')+', number not known',sub:(hasNo?(/^[A-Z]$/.test(blk)&&!p.sb&&!p.str?['Block '+blk]:[]).concat(ad.slice(1)):ad).join(', '),sqm:p.a>=12?p.a:0,rate:window.Lst?Lst.rate(area)||askOf(area):'',est:p._c?HP.box({lat:p._c.lat,lng:p._c.lng,yd:(p.a||HP.area(p._g))*1.19599,m:p.a?0:1,area,type:p.t,r:HP.rateOf(area),corner:p.c?1:0,park:p.pk?1:0,fr:p.f?1:0,fc:fc?({N:'North',S:'South',E:'East',W:'West',NE:'North-East',NW:'North-West',SE:'South-East',SW:'South-West'}[String(fc).toUpperCase().replace(/\W/g,'')]||fc):''}):'',front:frontOf(p,area,fc),
    chips:[fc&&({N:'North',S:'South',E:'East',W:'West',NE:'North-East',NW:'North-West',SE:'South-East',SW:'South-West'}[String(fc).toUpperCase().replace(/\W/g,'')]||fc)+' facing',p.c&&'Corner plot',p.pk&&'Faces a park',rd&&rd.split(' · ')[0]+' road',p.mt&&'Metro '+(p.mt<950?Math.round(p.mt/50)*50+' m':(p.mt/1000).toFixed(1)+' km')].filter(Boolean),
    more:[['Block',R('Block')],['Plot type',p.t],['Length and width',p.a>=12||!p.a?p.dims:''],['Road',rd.split(' · ')[1]],['Nearest metro',p.mt?p.st:''],...(sob?[['Project','<button type="button" class="lk" onclick="goSob()">Sobha International City</button>',1],['Developer','<button type="button" class="lk" onclick="map.closePopup();openDev(\'sobha\')">Sobha</button>',1]]:[])],
-   warn:p.ov?'Overlaps another colony\'s plot. Being checked.':p.dr?'Position not checked yet. It may be off.':'',note:(p.em?'No house here yet to check the position against. ':'')+'Boundaries are approximate.'})}
+   warn:p.ov?'Overlaps another colony\'s plot. Being checked.':p.dr?'Position not checked yet. It may be off.':'',note:(p.ns?'The house number is worked out from its neighbours on the layout plan. ':'')+(p.em?'No house here yet to check the position against. ':'')+'Boundaries are approximate.'})}
 /* which side is the front: the known facing, else the open side next to the street */
 /* areas missing from the rate table: the asking rate the estimate on the same card uses. Rates worked out from government rates are left out */
 const askOf=a=>{const r=HP.rateOf(a),t=x=>x.toFixed(2).replace(/\.?0+$/,'');return r&&!r.off?r.lo===r.hi?'About ₹'+t(r.lo):'₹'+t(r.lo)+' to '+t(r.hi):''};
@@ -494,7 +494,7 @@ async function sectorCard(sel){try{const el=$('scard');el.style.display='none';d
   bndLayer=L.geoJSON({type:'Feature',geometry:g,properties:{}},AREAS[sel]&&(AREAS[sel].empty||FIN.has(sel))?{style:()=>({color:'#ffffff',weight:3,opacity:1,fill:true,fillColor:'#ffffff',fillOpacity:.05}),interactive:false,attribution:'Sector plan: DTCP Haryana'}:{style:()=>({color:'#2f7bff',weight:3,fill:false}),interactive:false}).addTo(map)}catch(e){}}
 function plotSearch(){const v=$('q').value.trim().toLowerCase();if(!v)return;const k=v.replace(/[^a-z0-9]/g,'');let hit=null;
   for(const nm of shown){layers[nm].eachLayer(l=>{if(hit)return;const n=String(l._p.n).toLowerCase();if(n===v||n.replace(/[^a-z0-9]/g,'')===k)hit=l})}
-  if(!hit){busy('No plot '+v+' in this area');setTimeout(()=>busy(''),1800);return}
+  if(!hit){if(window.HF)return HF.say('We could not find '+v.toUpperCase()+' in this area.',v);busy('No plot '+v+' in this area');setTimeout(()=>busy(''),1800);return}
   map.fitBounds(hit.getBounds(),{maxZoom:19});hit.setStyle({color:'#ffd400',weight:3});hit.openPopup()}
 
 // ---------- apartments (from the old ChatGPT site data: 2,143 societies, 272 boundaries, 111 OSM candidates) ----------
@@ -576,7 +576,7 @@ async function search0(){const v=$('q').value.trim();if(!v)return;const k=nrm(v)
   let a=aptIdx.find(x=>x.k===k)||aptIdx.find(x=>x.k.startsWith(k))||(k.length>=3&&aptIdx.find(x=>x.k.includes(k)));
   if(a){HL.clearLayers();hlNames=[];const hl=drawApt(a);$('leg').style.display='block';$('aptn').textContent='';const b=hl.getBounds?hl.getBounds():null;if(b)map.fitBounds(b,{maxZoom:17});else map.setView(hl.getLatLng(),17);setTimeout(()=>hl.openPopup(),300);return}
   const ar2=WIN[Object.keys(WIN).find(n=>k.length>=3&&nrm(n).includes(k))];if(ar2){$('area').value=ar2;await show(ar2);return}
-  if($('area').value==='__all'||/[a-z]{3}/i.test(v)){const r=window.Sug&&Sug.first?await Sug.first(v):null;if(r&&r.k==='p'){await goProj(r.v,r.id);return}if(r&&r.k==='a'){$('area').value=r.v;await show(r.v);return}busy('Nothing found for "'+v+'". Try a sector, a project or a house number');setTimeout(()=>busy(''),4000);return}
+  if($('area').value==='__all'||/[a-z]{3}/i.test(v)){const r=window.Sug&&Sug.first?await Sug.first(v):null;if(r&&r.k==='p'){await goProj(r.v,r.id);return}if(r&&r.k==='a'){$('area').value=r.v;await show(r.v);return}if(window.HF)return HF.say('Nothing found for "'+v+'" on our map. Try a sector, a project, or a house number with its colony, like 2541 Sector 46.',v);busy('Nothing found for "'+v+'". Try a sector, a project or a house number');setTimeout(()=>busy(''),4000);return}
   plotSearch()}
 
 const AUTO=new Set();
