@@ -123,7 +123,7 @@ def inside(q,r):
 def rings(s,m={}):
     """the planned outline, only when it really holds this sector's own projects (some numbers share one outline in the file)"""
     if s not in m:
-        r=rings0(s);q=[mid(p) for k,p in homes(s) if p['shape']] or [mid(p) for p in P[s] if p['shape']]
+        r=rings0(s);q=[mid(p) for p in P[s] if p['shape']]
         m[s]=r if r and q and sum(any(inside(x,a) for a in r) for x in q)>=.75*len(q) else []
     return m[s]
 def centre(s):
@@ -172,13 +172,15 @@ CSS='''*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;
 .top{position:sticky;top:0;z-index:5;display:flex;gap:10px;justify-content:space-between;align-items:center;padding:10px max(16px,calc(50vw - 560px));background:#fff;border-bottom:1px solid #e1e8f1}.top a{display:grid;place-items:center;min-height:42px;padding:0 15px;border:1px solid #c6d3ea;border-radius:10px;color:#18283b;font-weight:650;font-size:14px;text-decoration:none}
 main{max-width:1152px;margin:0 auto;padding:22px 16px 56px}h1{margin:0;font-size:30px;line-height:1.15;letter-spacing:-.5px}h2{margin:30px 0 8px;font-size:19px;letter-spacing:-.2px}p{margin:8px 0}.sub{color:#5b6b86;margin:3px 0 0}.draft{display:inline-block;margin:0 0 10px;padding:3px 10px;border-radius:8px;background:#fff3d1;color:#7a5200;font-size:12.5px;font-weight:650}
 .two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 32px}.two>*{min-width:0}.sat{position:relative;margin:18px 0 0;border-radius:14px;overflow:hidden;background:#dfe6dc}.sat img,.sat svg{display:block;width:100%;height:auto;aspect-ratio:2}.sat svg{position:absolute;inset:0}.sat path{fill:rgba(35,94,216,.3);stroke:#9dbcff;stroke-width:2.5;stroke-linejoin:round}.sat .o{fill:none;stroke:#fff;stroke-width:4}.sat figcaption{position:absolute;right:8px;bottom:8px;padding:2px 8px;border-radius:7px;background:rgba(9,18,32,.72);color:#fff;font-size:11.5px}
-.r{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #e8edf4}.r>*{min-width:0}.r>span:first-child{color:#5b6b86}.r>span:last-child{text-align:right;font-weight:600}.r small,.n{color:#5b6b86;font-size:13.5px;font-weight:400}.n{margin:8px 0 0}
+.r{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #e8edf4}.r>*{min-width:0}.r>span:first-child{color:#5b6b86}.r>span:last-child{text-align:right;font-weight:600}.pt .r>span:last-child{flex:none}.r small,.n{color:#5b6b86;font-size:13.5px;font-weight:400}.n{margin:8px 0 0}
 .pt .r>span:first-child{color:#18283b;font-weight:650}.pt .r small{display:block}.pl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pl a{display:flex;flex-direction:column;height:100%;padding:12px 14px;border:1px solid #d9e0ea;border-radius:12px;color:inherit;text-decoration:none}.pl a:hover{background:#f5f7fb;border-color:#9db7ea}.pl b{font-size:16px;line-height:1.3}.pl .d{color:#5b6b86;font-size:13.5px}.pl .m{display:flex;flex-wrap:wrap;gap:4px 10px;justify-content:space-between;align-items:baseline;margin-top:auto;padding-top:7px}.pl .m strong{font-size:16px;letter-spacing:-.2px}.pl .m .np{font-size:13.5px;color:#5b6b86;font-weight:600;letter-spacing:0}.pl i{font-style:normal;font-size:12px;font-weight:650;padding:2px 9px;border-radius:8px;background:#eaf1ff;color:#1c4bb0}.pl i.w{background:#fff3d1;color:#7a5200}.pl small{color:#5b6b86;font-size:12.5px}.pl .now{color:#1c4bb0;font-weight:650}
 ul.g{margin:0;padding:0;list-style:none}ul.g li{padding:9px 0 9px 24px;border-bottom:1px solid #e8edf4;position:relative}ul.g li:before{content:"";position:absolute;left:3px;top:16px;width:9px;height:9px;border-radius:50%;background:#2f8f5b}ul.g.c li:before{background:#d99a1c}
+.ch{display:flex;flex-wrap:wrap;gap:8px;margin:0}.ch a{display:grid;place-items:center;min-height:44px;padding:0 14px;border:1px solid #d9e0ea;border-radius:10px;color:#18283b;font-weight:650;font-size:14.5px;text-decoration:none}.ch a:hover{background:#f5f7fb;border-color:#9db7ea}[hidden]{display:none!important}.fi{display:block;margin:16px 0 0;color:#5b6b86;font-size:13.5px}.fi input{display:block;width:100%;max-width:420px;height:46px;margin-top:4px;padding:0 14px;border:1px solid #c6d3ea;border-radius:10px;font:16px system-ui,-apple-system,sans-serif;color:#18283b}
 details{margin-top:10px}summary{cursor:pointer;color:#235ed8;font-weight:650;min-height:40px;display:flex;align-items:center}summary::before{content:"+";width:20px}details[open]>summary::before{content:"\\2212"}
 .src{margin-top:34px;padding:14px 16px;border-radius:12px;background:#f2f6fe;color:#40516a;font-size:13.5px}.src p{margin:0 0 6px}.src p:last-child{margin:0}.nx{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-weight:650}
 @media(max-width:800px){.two{display:block}h1{font-size:25px}main{padding-top:18px}.pl{grid-template-columns:minmax(0,1fr)}}'''
-JS='''/* the map card's headline follows this week's ads, so show the same figure here: same file, same 7-day rule as the map */
+JS='''(()=>{const q=document.getElementById('q');if(!q)return;const f=()=>{const w=q.value.toLowerCase().trim();let n=0;document.querySelectorAll('section').forEach(s=>{let k=0;s.querySelectorAll('a[data-f]').forEach(a=>{const h=/^\\d+[a-z]?$/.test(w)?new RegExp('sector m?'+w+'(?![0-9])').test(a.dataset.f.split(',')[0]):a.dataset.f.includes(w);a.hidden=!h;k+=h});s.hidden=!k;n+=k});document.getElementById('no').hidden=!!n};q.oninput=f;f()})();
+/* the map card's headline follows this week's ads, so show the same figure here: same file, same 7-day rule as the map */
 (async()=>{const A=[...document.querySelectorAll('a[data-k]')];if(!A.length)return;let H;try{const r=await fetch('../home_ads.json?d='+new Date().toISOString().slice(0,10));if(!r.ok)return;H=await r.json()}catch(e){return}
 const age=d=>Math.floor((Date.now()-Date.parse(d+'T00:00:00+05:30'))/864e5);
 for(const a of A){const L=(H[a.dataset.k]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7&&/^https:/.test(x[3]));if(!L.length||!L.every(x=>/Cr$/.test(x[2])))continue;
@@ -250,6 +252,7 @@ def rep(n,s):
         return e(price(p)) if m.group(2) else names(s,[p])
     g=lambda t:re.sub(r'\{([\w-]+)(:price)?\}',f,t)
     n['intro']=g(n['intro']);n['good']=[g(x) for x in n['good']];n['check']=[g(x) for x in n['check']]
+dead0=lambda p:bool(NOSALE.search(p['st']))
 BELTS=N.pop('_belts')
 def main():
     open(os.path.join(G,'guide.css'),'w').write(CSS)
@@ -260,7 +263,7 @@ def main():
         r=build(s,order[i-1] if i else None,order[i+1] if i+1<len(order) else None);print(s,r)
     for name,l in BELTS:
         l=[s for s in l if s in N]
-        if l:L+='<section><h2>'+e(name)+'</h2><ul class="pl">'+''.join('<li><a href="'+slug(s)+'.html"><b>'+e(disp(s))+'</b><span class="d">'+e(C[s]['place'])+'</span></a></li>' for s in l)+'</ul></section>'
-    b='<span class="draft">Draft for review</span><h1>Gurgaon sector guides</h1><p class="sub">'+str(len(order))+' sectors so far. Homes, asking prices, projects and what to check, one page each.</p>'+L+'<div class="src"><p>Built from the project cards on the map, read '+DAY+'. Prices are asking prices.</p></div>'
+        if l:L+='<section><h2>'+e(name)+'</h2><p class="ch">'+''.join('<a href="'+slug(s)+'.html" data-f="'+e((s+' '+' '.join(p['name'] for k,p in homes(s) if not dead0(p))).lower())+'">'+e(s.replace('Sector ','',1) if s.startswith('Sector M') else s)+'</a>' for s in l)+'</p></section>'
+    b='<span class="draft">Draft for review</span><h1>Gurgaon sector guides</h1><p class="sub">'+str(len(order))+' sectors so far. Homes, asking prices, projects and what to check, one page each.</p><label class="fi">Find a sector or project<input id="q" type="search" placeholder="65, Sohna or Trump Towers" autocomplete="off"></label><p class="n" id="no" role="status" hidden>No guide matches. Try a shorter word.</p>'+L+'<div class="src"><p>Built from the project cards on the map, read '+DAY+'. Prices are asking prices.</p></div>'
     open(os.path.join(G,'index.html'),'w',encoding='utf-8').write(page('Gurgaon sector guides','Short guides to Gurgaon sectors',b,'<span><b>Sector guides</b></span><a href="../">Open the map</a>'))
 if __name__=='__main__':main()
