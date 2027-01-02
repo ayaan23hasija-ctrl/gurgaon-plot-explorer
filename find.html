@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Find a home in Gurgaon</title>
+<!-- 2 Jan 2027: "Find a home". Homes are read fresh from home_ads.json and the EX rows in portals.js, photos from brochure_photos.json.
+     find-projects.json and find-projects-more.json are small copies of sector_projects.json (id, status, rate, outline) so the page opens fast on a phone;
+     when a project is missing from them, or they are over 3 days old, the page reads sector_projects.json itself. Nothing typed here is sent anywhere. -->
+<link rel="preconnect" href="https://server.arcgisonline.com">
+<style>
+:root{--ink:#18283b;--mute:#5b6b86;--line:#dde4ee;--blue:#235ed8;--bg:#f3f6fa}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+button,select{font:inherit;color:inherit}a{color:var(--blue)}
+:focus-visible{outline:3px solid #9dbcff;outline-offset:2px}
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.top div{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1360px;margin:0 auto;padding:12px 24px}
+h1{margin:0;font-size:22px;letter-spacing:-.4px;line-height:1.2}
+.top a{display:inline-flex;align-items:center;min-height:42px;font-weight:650;font-size:14px;text-decoration:none}
+.wrap{display:grid;grid-template-columns:292px minmax(0,1fr);gap:26px;max-width:1360px;margin:0 auto;padding:22px 24px 50px;align-items:start}
+.flt{position:sticky;top:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.fld{border:0;margin:0 0 18px;padding:0;min-width:0}.fld>legend,.fld>label{display:block;padding:0;margin:0 0 7px;font-weight:650;font-size:14px}
+select{width:100%;height:44px;padding:0 30px 0 11px;border:1px solid #c6d0de;border-radius:10px;font-size:15px;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235b6b86' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 11px center;text-overflow:ellipsis}
+.hint{margin:5px 0 0;color:var(--mute);font-size:13px}
+.two{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;color:var(--mute);font-size:14px}.two select{color:var(--ink)}
+.chips{display:flex;gap:7px}.chips button{flex:1;min-width:0;height:44px;padding:0 4px;border:1px solid #c6d0de;border-radius:10px;background:#fff;font-size:14.5px;cursor:pointer}
+.chips button:hover{background:#f3f6fb}.chips button[aria-pressed=true]{border-color:var(--blue);background:#e9f0fe;color:#1b4bb0;font-weight:650}.chips button:disabled{background:#f3f5f8;color:#8d99ab;cursor:default}
+.fa{display:flex;gap:8px}.fa button,.more,.sug button{min-height:44px;padding:0 14px;border:1px solid #c6d0de;border-radius:10px;background:#fff;font-weight:650;font-size:14px;cursor:pointer}.fa button{flex:1}.fa button:hover,.more:hover,.sug button:hover{background:#f3f6fb}
+.bar{display:flex;align-items:center;gap:12px;margin-bottom:14px;min-height:44px}.bar h2{flex:1;margin:0;font-size:20px;letter-spacing:-.3px;line-height:1.25}.bar select{width:212px;flex:none}
+#toF{display:none}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;margin:0;padding:0;list-style:none}
+.hm{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ph{display:block;position:relative;aspect-ratio:36/20;overflow:hidden;background:#dfe5ec;color:var(--mute)}.ph>img{width:100%;height:100%;object-fit:cover;display:block}
+.sat img{position:absolute;max-width:none}.sat svg{position:absolute;inset:0;width:100%;height:100%}
+.ph small{position:absolute;left:9px;bottom:9px;padding:2px 8px;border-radius:7px;background:rgba(9,18,32,.74);color:#fff;font-size:12px}
+.ph.no{display:grid;place-items:center;font-size:14px}
+.in{display:flex;flex-direction:column;flex:1;padding:13px 15px 14px}
+.pr{display:flex;align-items:baseline;justify-content:space-between;gap:10px}.pr b{font-size:22px;letter-spacing:-.4px;line-height:1.2;white-space:nowrap}.pr span{color:var(--mute);font-size:13.5px;text-align:right}
+.wh{margin:3px 0 9px}
+.pj{align-self:flex-start;color:var(--ink);font-weight:650;font-size:16px;line-height:1.3;text-decoration:underline;text-decoration-color:#a9b9d3;text-underline-offset:3px}.pj:hover{color:var(--blue)}
+.pl{color:var(--mute);font-size:14px;margin-top:2px}
+.wn{margin:10px 0 0;padding:8px 11px;border-radius:10px;background:#fff3d6;color:#5f4300;font-size:13.5px;line-height:1.4}.wn b{display:block}
+.go{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:var(--blue);color:#fff;font-weight:650;text-decoration:none}.go:hover{background:#1b4db6}
+.ft{margin-top:auto;padding-top:13px}.sr{margin-top:7px;color:var(--mute);font-size:12.5px}
+.more{display:block;margin:22px auto 0;min-width:220px}
+.sug{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}.sug p{margin:0 0 14px}.sug div{display:flex;flex-wrap:wrap;gap:9px}.sug button{border-color:var(--blue);color:var(--blue)}
+.end{margin:24px 0 0;color:var(--mute);font-size:13px;max-width:70ch}
+[hidden]{display:none!important}
+@media(max-width:800px){
+.top div{padding:8px 16px}h1{font-size:20px}
+.wrap{display:block;padding:0 0 40px}.flt{position:static;border-width:0 0 1px;border-radius:0;padding:14px 16px 16px}.fld{margin-bottom:13px}.fld>legend,.fld>label{margin-bottom:5px}
+select{font-size:16px}
+.bar{position:sticky;top:0;z-index:5;margin:0;padding:8px 16px;background:var(--bg);border-bottom:1px solid var(--line)}.bar h2{font-size:17px}.bar h2 span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.bar select{width:164px;font-size:16px}
+.stuck #toF{display:block;flex:none;height:44px;padding:0 12px;border:1px solid #c6d0de;border-radius:10px;background:#fff;font-weight:650;font-size:14px}
+.list{grid-template-columns:minmax(0,1fr);gap:14px;padding:14px 16px 0}.more{width:calc(100% - 32px)}.sug{margin:14px 16px 0}.end{margin:22px 16px 0}}
+</style></head><body>
+<header class="top"><div><h1>Find a home in Gurgaon</h1><a href="./">Map</a></div></header>
+<div class="wrap">
+<form class="flt" id="flt" aria-label="Filters" onsubmit="return false">
+<div class="fld"><label for="area">Area</label><select id="area"><option value="">All of Gurgaon</option></select><p class="hint" id="hint" hidden></p></div>
+<fieldset class="fld"><legend>Budget</legend><div class="two"><select id="min" aria-label="Lowest price"></select><span>to</span><select id="max" aria-label="Highest price"></select></div></fieldset>
+<fieldset class="fld"><legend>Type</legend><div class="chips" id="type"></div></fieldset>
+<fieldset class="fld"><legend>Bedrooms</legend><div class="chips" id="beds"></div></fieldset>
+<div class="fa"><button type="button" id="clear">Clear</button><button type="button" id="share">Share search</button></div>
+</form>
+<main><div class="bar" id="bar"><h2 id="n" role="status">Loading homes</h2><button type="button" id="toF">Filters</button><select id="sort" aria-label="Sort"></select></div>
+<div id="sug" class="sug" hidden></div><ul class="list" id="list"></ul><button type="button" class="more" id="more" hidden>Show more homes</button>
+<p class="end">Asking prices from ads checked in the last 7 days. Call to confirm a home is still available. Pictures show the project, not the home itself. Satellite pictures: Esri and imagery providers.</p></main>
+</div>
+<script>
+(()=>{'use strict';
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+/* the same rules as for-sale.js; the one difference: a penthouse counts as a flat (for-sale.js finds "house" inside "penthouse") */
+const lakh=s=>{const m=String(s).replace(/,/g,'').match(/([\d.]+)\s*(cr|l)/i);return m?+m[1]*(m[2][0].toLowerCase()==='c'?100:1):0};
+const cr=x=>x>=100?'₹'+(+(x/100).toFixed(2))+' Cr':'₹'+Math.round(x)+' lakh',inr=x=>x.toLocaleString('en-IN');
+const age=d=>Math.floor((Date.now()-Date.parse(d+'T00:00:00+05:30'))/864e5);
+const kind=s=>/plot/i.test(s)?'plot':/floor/i.test(s)?'floor':/villa|\bhouse|kothi/i.test(s)?'house':'flat';
+const beds=s=>{const m=/([\d.]+)\+?\s*bhk/i.exec(s);return m?+m[1]:/\brk\b/i.test(s)?1:0};
+const live=x=>x.l&&age(x.d)>=0&&age(x.d)<7&&/^https:\/\//.test(x.u);
+/* well-known belts and the sectors people mean by them */
+const R=(a,b,...x)=>[...Array(b-a+1).keys()].map(i=>''+(a+i)).concat(x);
+const BELT={'golf-course-road':['Golf Course Road','Sectors 26 to 28, 42, 43, 53 to 56',['26','26A','27','28','42','43','53','54','55','56'],['DLF Phase 1','DLF Phase 5']],
+'golf-course-extension-road':['Golf Course Extension Road','Sectors 58 to 67',R(58,67,'63A','67A')],
+'southern-peripheral-road':['Southern Peripheral Road','Sectors 68 to 75',R(68,75,'70A','72A','74A','75A')],
+'sohna-road':['Sohna Road','Sectors 33, 47 to 50',['33','47','48','49','50'],['South City 2','Malibu Town']],
+'dwarka-expressway':['Dwarka Expressway','Sectors 36A, 37C, 37D, 88A, 88B, 99 to 115',R(99,115,'36A','37C','37D','88A','88B','99A','102A','110A')],
+'new-gurgaon':['New Gurgaon','Sectors 76 to 95',R(76,95,'79B','81A','82A','89A','89B','95A','95B')]};
+const TYPE={flat:'Flat',floor:'Floor',house:'House',plot:'Plot'},PL={flat:['flat','flats'],floor:['builder floor','builder floors'],house:['house','houses'],plot:['plot','plots'],'':['home','homes']};
+const SORT={low:'Lowest price',high:'Highest price',big:'Biggest first',small:'Smallest first',rate:'Lowest rate',ratehigh:'Highest rate'};
+const PR=[50,75,100,125,150,200,250,300,400,500,700,1000,1500,2000,3000,5000];
+const F={area:'',min:0,max:0,type:'',beds:[],sort:'low'};let ADS={},EX={},PH={},IDX={P:{},A:{}},ALL=[],shown=24,ready=false;
+
+/* ---- data ---- */
+const get=(u,o)=>fetch(u,o||{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(u+' '+r.status);return r.json()});
+const script=u=>new Promise(ok=>{const s=document.createElement('script');s.src=u;s.onload=s.onerror=ok;document.head.appendChild(s)});
+const day=new Date().toISOString().slice(0,10);
+const sizeOf=z=>{const m=/([\d,.]+)\s*sq\s*(ft|yd)/i.exec(z);if(!m)return{};const n=+m[1].replace(/,/g,'');return/yd/i.test(m[2])?{yd:n}:{ft:n}};
+function home(w,z,p,u,site,d,o){const x={w,z,p,u,site,d,l:lakh(p),k:kind(w),b:beds(w),...o},s=sizeOf(z);
+ if(s.ft){x.ft=s.ft;x.psf=x.l*1e5/s.ft}else if(s.yd&&x.k==='plot'){x.ft=s.yd*9;x.psf=x.l*1e5/x.ft;x.psy=x.l/s.yd}else if(s.yd)x.onPlot=s.yd;return x}
+const med=a=>{a=a.slice().sort((x,y)=>x-y);const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2};
+function build(){const out=[];let miss=0;
+ for(const k in ADS){const i=k.lastIndexOf('|'),n=k.slice(0,i),s=k.slice(i+1),p=IDX.P[k],h=ADS[k].map(x=>home(x[0],x[1],x[2],x[3],x[4],x[5],{n,s,c:''})).filter(live).slice(0,8);if(!h.length)continue;if(!p){miss++;continue}
+  const r=h.filter(x=>x.psf&&x.k!=='plot').map(x=>x.psf),nums=(p[2].split('per sq ft')[0].match(/\d[\d,]{3,}/g)||[]).map(x=>+x.replace(/,/g,'')),base=/carpet/i.test(p[2])||!nums.length?0:Math.min(...nums),
+  /* the project's usual rate: the rate on its card, or the middle of its own ads when there are three or more; the lower of the two, so an old rate does not raise false alarms */
+  refs=[base,r.length>2?med(r):0].filter(Boolean),ref=refs.length?Math.min(...refs):0;
+  for(const x of h){Object.assign(x,{id:p[0],st:p[1],rg:p[4],aff:p[3],to:'./?p='+encodeURIComponent(s+'|'+p[0])});if(ref&&x.psf&&x.psf<ref*.75)x.low='Homes here usually ask about ₹'+inr(Math.round(ref/100)*100)+' per\u00a0sq\u00a0ft.';x.noref=!ref;out.push(x)}}
+ for(const a in EX)for(const e of EX[a]){const x=home(e[1],e[2],e[3],e[4],e[0],e[5],{n:a,s:'',c:a,st:'',rg:IDX.A[a]||[],to:'./#'+encodeURIComponent(a)});if(live(x))out.push(x)}
+ /* no usual rate known for the project: compare with the other homes of its sector */
+ const by={};for(const x of out)if(x.psf&&x.s&&!x.aff)(by[x.s]=by[x.s]||[]).push(x.psf);
+ for(const x of out)if(x.noref&&!x.aff&&x.psf&&by[x.s].length>7&&x.psf<med(by[x.s])*.6)x.low='Homes in '+x.s+' usually ask about ₹'+inr(Math.round(med(by[x.s])/100)*100)+' per\u00a0sq\u00a0ft.';
+ ALL=out;return miss}
+/* the big project file, made small; used only when the small copies do not have a project or are old */
+async function full(){const J=await get('sector_projects.json?d='+day,{}),P={};const big=R=>{const A=R.filter(r=>r.length>3),ar=r=>{let t=0;for(let i=0,j=r.length-1;i<r.length;j=i++)t+=r[j][1]*r[i][0]-r[i][1]*r[j][0];return Math.abs(t)},m=Math.max(0,...A.map(ar));return A.filter(r=>ar(r)>=m*.05).slice(0,8)};
+ for(const k in ADS){const i=k.lastIndexOf('|'),n=k.slice(0,i),s=k.slice(i+1),L=J[s]||[],c=L.filter(p=>p.name===n),p=c.find(p=>p.shape&&p.shape.length)||c[0];if(!p)continue;const g=q=>(p.rows.find(r=>r[0]===q)||[])[1]||'',ids=(p.within||p.maybe||'').split(','),sh=p.shape.length?p.shape:L.filter(x=>ids.includes(x.id)).flatMap(x=>x.shape),rt=g('Rate');P[k]=[p.id,p.st,/sq ft/.test(rt)?rt:'',/afford/i.test(g('Type'))?1:0,big(sh.map(q=>q[0]))]}
+ Object.assign(IDX.P,P);try{localStorage.setItem('find_projects_v1',JSON.stringify({built:day,P}))}catch(e){}}
+async function load(){const [h,i,b]=await Promise.all([get('home_ads.json'),get('find-projects.json'),get('brochure_photos.json').catch(()=>({})),script('portals.js?d='+day)]);ADS=h;PH=b;IDX=i;
+ try{const c=JSON.parse(localStorage.getItem('find_projects_v1')||'null');if(c&&c.built>i.built){Object.assign(IDX.P,c.P);IDX.built=c.built}}catch(e){}
+ if(window.Lst&&Lst.ads)EX=Lst.ads();
+ const m=build();ready=true;areas();draw();
+ if(m){try{const q=await get('find-projects-more.json');IDX.P={...q.P,...IDX.P}}catch(e){}if(build()<m){areas();draw()}}
+ if(build()||age(IDX.built)>3){await full();build();areas();draw()}}
+
+/* ---- pictures ---- */
+function sat(R){const W=360,H=200,X=o=>(o+180)/360,Y=a=>{const s=Math.sin(a*Math.PI/180);return .5-Math.log((1+s)/(1-s))/(4*Math.PI)};
+ const dot=typeof R[0][0]==='number',P=dot?[[[X(R[0][1]),Y(R[0][0])]]]:R.map(r=>r.map(c=>[X(c[1]),Y(c[0])])),A=P.flat(),x=A.map(p=>p[0]),y=A.map(p=>p[1]),x0=Math.min(...x),x1=Math.max(...x),y0=Math.min(...y),y1=Math.max(...y);
+ const f=dot?15.6:Math.min(18.6,Math.log2(Math.min(W*.8/Math.max(x1-x0,1e-9),H*.76/Math.max(y1-y0,1e-9))/256)),z=Math.min(19,Math.round(f+.2)),sc=256*2**f,t=256*2**(f-z),ox=(x0+x1)/2*sc-W/2,oy=(y0+y1)/2*sc-H/2;let s='';
+ for(let i=Math.floor(ox/t);i*t<ox+W;i++)for(let k=Math.floor(oy/t);k*t<oy+H;k++)s+='<img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/'+z+'/'+k+'/'+i+'" style="left:'+((i*t-ox)/W*100).toFixed(2)+'%;top:'+((k*t-oy)/H*100).toFixed(2)+'%;width:'+((t+.6)/W*100).toFixed(2)+'%;height:'+((t+.6)/H*100).toFixed(2)+'%">';
+ return s+(dot?'':'<svg viewBox="0 0 '+W+' '+H+'" aria-hidden="true">'+P.map(r=>'<polygon points="'+r.map(p=>(p[0]*sc-ox).toFixed(1)+','+(p[1]*sc-oy).toFixed(1)).join(' ')+'" fill="rgba(255,255,255,.08)" stroke="#fff" stroke-width="2"/>').join('')+'</svg>')}
+const io='IntersectionObserver'in window?new IntersectionObserver(E=>{for(const e of E)if(e.isIntersecting){io.unobserve(e.target);e.target._f()}},{rootMargin:'350px'}):null;
+function pic(x){const b=x.id&&PH[x.s+'|'+x.id],p=b&&b.photos&&b.photos[0],L='aria-label="'+esc(x.n)+' on the map" tabindex="-1"';
+ if(p)return'<a class="ph" href="'+esc(x.to)+'" '+L+'><img src="'+esc(p[0])+'" alt="'+esc(p[1]+', '+x.n)+'" loading="lazy" decoding="async"><small>'+esc(/^artist/i.test(b.note||'')?"Artist's impression":(b.note||'Project photo').split(',')[0].replace(/^From .*/,'Brochure picture').replace(/^Actual photos$/,'Actual photo'))+'</small></a>';
+ return x.rg&&x.rg.length?'<a class="ph sat" href="'+esc(x.to)+'" '+L+'><small>Satellite photo</small></a>':'<a class="ph no" href="'+esc(x.to)+'" '+L+'>No picture yet</a>'}
+
+/* ---- filters ---- */
+const inArea=(x,a)=>{if(!a)return true;const b=BELT[a];if(b)return x.c?(b[3]||[]).includes(x.c):b[2].includes(x.s.replace(/^Sector /,''));return x.s===a||x.c===a};
+const T={area:(x,f)=>inArea(x,f.area),budget:(x,f)=>(!f.min||x.l>=f.min)&&(!f.max||x.l<=f.max),type:(x,f)=>!f.type||x.k===f.type,beds:(x,f)=>!f.beds.length||f.type==='plot'||f.beds.some(b=>b===5?x.b>=5:Math.floor(x.b)===b)};
+const match=f=>ALL.filter(x=>T.area(x,f)&&T.budget(x,f)&&T.type(x,f)&&T.beds(x,f));
+const areaName=a=>BELT[a]?BELT[a][0]:a,num=s=>{const m=/(\d+)([A-Z]?)/.exec(s);return m?+m[1]*100+(m[2]?m[2].charCodeAt(0):0):1e6};
+const opt=(v,t)=>'<option value="'+esc(v)+'">'+esc(t)+'</option>';
+function areas(){const S=new Set(ALL.filter(x=>x.s).map(x=>x.s)),C=new Set(ALL.filter(x=>x.c).map(x=>x.c));if(F.area&&!BELT[F.area]&&!S.has(F.area)&&!C.has(F.area))(/^(Sohna |Pataudi )?Sector/.test(F.area)?S:C).add(F.area);
+ $('area').innerHTML=opt('','All of Gurgaon')+'<optgroup label="Main roads and belts">'+Object.keys(BELT).map(k=>opt(k,BELT[k][0])).join('')+'</optgroup><optgroup label="Sectors with homes now">'+[...S].sort((a,b)=>num(a)-num(b)||a.localeCompare(b)).map(s=>opt(s,s)).join('')+'</optgroup>'+(C.size?'<optgroup label="Colonies">'+[...C].sort().map(s=>opt(s,s)).join('')+'</optgroup>':'');$('area').value=F.area}
+function read(){const q=new URLSearchParams(location.search),n=k=>{const v=Math.round(+q.get(k));return v>0&&v<1e5?v:0},a=(q.get('area')||'').trim().slice(0,60);F.area=Object.keys(BELT).find(k=>k===a.toLowerCase())||(/^\d+[a-z]?$/i.test(a)?'Sector '+a.toUpperCase():/^[\w ,.&()-]+$/.test(a)?a:'');F.min=n('min');F.max=n('max');if(F.min&&F.max&&F.min>F.max)[F.min,F.max]=[F.max,F.min];F.type=TYPE[q.get('type')]?q.get('type'):'';F.beds=F.type==='plot'?[]:[...new Set((q.get('beds')||'').split(',').map(Number).filter(b=>b>0&&b<6&&b%1===0))].sort();F.sort=SORT[q.get('sort')]?q.get('sort'):'low'}
+function write(){const q=[];if(F.area)q.push('area='+encodeURIComponent(F.area));if(F.min)q.push('min='+F.min);if(F.max)q.push('max='+F.max);if(F.type)q.push('type='+F.type);if(F.beds.length)q.push('beds='+F.beds.join(','));if(F.sort!=='low')q.push('sort='+F.sort);try{history.replaceState(null,'',location.pathname+(q.length?'?'+q.join('&'):''))}catch(e){}}
+function sync(){for(const k of['min','max']){const s=$(k),v=F[k];s.innerHTML=opt(0,k==='min'?'No min':'No max')+[...new Set(PR.concat(v||[]))].sort((a,b)=>a-b).map(p=>opt(p,cr(p))).join('');s.value=v}
+ $('area').value=F.area;$('hint').hidden=!BELT[F.area];$('hint').textContent=BELT[F.area]?BELT[F.area][1]:'';$('sort').value=F.sort;for(const b of $('type').children)b.setAttribute('aria-pressed',b.dataset.v===F.type);for(const b of $('beds').children){b.setAttribute('aria-pressed',F.beds.includes(+b.dataset.v));b.disabled=F.type==='plot'}
+ $('clear').disabled=!(F.area||F.min||F.max||F.type||F.beds.length)}
+function set(o){Object.assign(F,o);if(F.type==='plot')F.beds=[];shown=24;sync();write();draw();const t=matchMedia('(max-width:800px)').matches?$('flt').offsetTop+$('flt').offsetHeight:0;if(scrollY>t)scrollTo(0,t)}
+
+/* ---- list ---- */
+const by={low:(a,b)=>a.l-b.l,high:(a,b)=>b.l-a.l,big:(a,b)=>(b.ft||0)-(a.ft||0),small:(a,b)=>(a.ft||1e9)-(b.ft||1e9),rate:(a,b)=>(a.psf||1e9)-(b.psf||1e9),ratehigh:(a,b)=>(b.psf||0)-(a.psf||0)};
+const what=x=>{let w=x.w;if(x.k==='flat'&&!/penthouse|studio|flat|apartment/i.test(w))w+=' flat';const i=w.indexOf(', '),z=x.onPlot?'on a '+x.z.replace(/ plot$/,'')+' plot':x.z;return i>0?w.slice(0,i)+', '+z+w.slice(i):w+(x.onPlot?' ':', ')+z};
+const when=d=>{const a=age(d);return a<1?'today':a===1?'yesterday':a+' days ago'};
+const rate=x=>x.psy?'₹'+x.psy.toFixed(2)+' lakh per sq yd':x.psf?'₹'+inr(Math.round(x.psf))+' per sq ft':'';
+const card=x=>'<li class="hm">'+pic(x)+'<div class="in"><div class="pr"><b>'+esc(x.p)+'</b><span>'+rate(x)+'</span></div><div class="wh">'+esc(what(x))+'</div><a class="pj" href="'+esc(x.to)+'">'+esc(x.n)+'</a><div class="pl">'+esc([x.s||'Gurgaon',x.st].filter(Boolean).join('. '))+'</div>'+(x.low?'<p class="wn"><b>Price looks unusually low, check it</b>'+esc(x.low)+'</p>':'')+'<div class="ft"><a class="go" href="'+esc(x.u)+'" target="_blank" rel="noopener noreferrer" aria-label="View home, '+esc(x.w+' in '+x.n+' at '+x.p)+'">View home</a><div class="sr">Ad on '+esc(x.site)+', checked '+when(x.d)+'</div></div></div></li>';
+const say=(n,t)=>n+' '+PL[t][n===1?0:1];
+/* nothing matches: say which filter to loosen, and how many homes that brings */
+function suggest(){const o=[],try_=(t,c)=>{const n=match({...F,...c}).length;if(n)o.push([n,t,c])};
+ if(F.min||F.max){const near=match({...F,min:0,max:0}).map(x=>x.l),up=F.max?PR.find(p=>p>F.max&&near.some(l=>l<=p&&l>=F.min)):0;if(up)try_('Raise budget to '+cr(up),{max:up});else try_('Any budget',{min:0,max:0})}
+ if(F.beds.length)try_('Any bedrooms',{beds:[]});if(F.type)try_('Any type',{type:''});if(F.area)try_('All of Gurgaon',{area:''});
+ if(!o.length){const a=[['budget','Any budget',{min:0,max:0},F.min||F.max],['beds','any bedrooms',{beds:[]},F.beds.length],['type','any type',{type:''},F.type]].filter(x=>x[3]);if(a.length)try_('Any '+a.map(x=>({budget:'budget',beds:'bedrooms',type:'type'})[x[0]]).join(', '),Object.assign({},...a.map(x=>x[2])))}
+ if(!o.length)try_('Clear all filters',{area:'',min:0,max:0,type:'',beds:[]});
+ const s=$('sug');s.innerHTML='<p>'+(o.length?'No home fits all your filters today. Loosen one of these:':'No homes are listed right now. Please look again later.')+'</p><div>'+o.map((x,i)=>'<button type="button" data-i="'+i+'">'+esc(x[1])+' ('+say(x[0],'')+')</button>').join('')+'</div>';s.querySelectorAll('button').forEach(b=>b.onclick=()=>set(o[b.dataset.i][2]))}
+function draw(){if(!ready)return;const M=match(F).sort((a,b)=>by[F.sort](a,b)||a.l-b.l);$('n').innerHTML=M.length?say(M.length,F.type)+(F.area?'<span> '+(/-(road|expressway)$/.test(F.area)?'on':'in')+' '+esc(areaName(F.area))+'</span>':''):'No homes match';
+ $('sug').hidden=!!M.length;if(!M.length)suggest();const S=M.slice(0,shown);$('list').innerHTML=S.map(card).join('');[...$('list').querySelectorAll('.ph')].forEach((e,i)=>{if(!e.classList.contains('sat'))return;e._f=()=>e.insertAdjacentHTML('afterbegin',sat(S[i].rg));io?io.observe(e):e._f()});
+ $('more').hidden=M.length<=shown;$('more').textContent='Show more homes ('+(M.length-shown)+' left)'}
+
+/* ---- start ---- */
+$('type').innerHTML=Object.keys(TYPE).map(k=>'<button type="button" data-v="'+k+'">'+TYPE[k]+'</button>').join('');$('beds').innerHTML=[1,2,3,4,5].map(b=>'<button type="button" data-v="'+b+'" aria-label="'+b+(b===5?' or more':'')+' bedrooms">'+b+(b===5?'+':'')+'</button>').join('');
+$('sort').innerHTML=Object.keys(SORT).map(k=>opt(k,SORT[k])).join('');
+read();areas();sync();
+$('area').onchange=e=>set({area:e.target.value});$('sort').onchange=e=>set({sort:e.target.value});
+$('min').onchange=e=>{const v=+e.target.value;set({min:v,max:F.max&&v>F.max?0:F.max})};$('max').onchange=e=>{const v=+e.target.value;set({max:v,min:v&&F.min>v?0:F.min})};
+$('type').onclick=e=>{const b=e.target.closest('button');if(b)set({type:F.type===b.dataset.v?'':b.dataset.v})};
+$('beds').onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v;set({beds:F.beds.includes(v)?F.beds.filter(x=>x!==v):F.beds.concat(v).sort()})};
+$('clear').onclick=()=>set({area:'',min:0,max:0,type:'',beds:[]});
+$('more').onclick=()=>{const k=shown;shown+=24;draw();const a=$('list').children[k];a&&a.querySelector('.pj').focus({preventScroll:true})};
+$('share').onclick=async()=>{const b=$('share'),t=b.textContent,done=m=>{b.textContent=m;setTimeout(()=>b.textContent='Share search',1800)};if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({title:document.title,url:location.href})}catch(e){}return}try{await navigator.clipboard.writeText(location.href);done('Link copied')}catch(e){done('Copy the address')}};
+$('toF').onclick=()=>{scrollTo(0,0);$('area').focus({preventScroll:true})};
+if('IntersectionObserver'in window)new IntersectionObserver(E=>$('bar').classList.toggle('stuck',!E[0].isIntersecting),{rootMargin:'-4px 0px 0px'}).observe($('flt'));
+addEventListener('popstate',()=>{read();areas();sync();draw()});
+window.Find={all:()=>ALL,match:()=>match(F)};
+const go=()=>load().catch(()=>{if(ready)return;$('n').textContent='Homes did not load';$('sug').hidden=false;$('sug').innerHTML='<p>Check your connection, then try again.</p><div><button type="button">Try again</button></div>';$('sug').querySelector('button').onclick=()=>{$('sug').hidden=true;$('n').textContent='Loading homes';go()}});go()})();
+</script></body></html>
