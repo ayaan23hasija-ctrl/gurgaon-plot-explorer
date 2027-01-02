@@ -188,5 +188,111 @@
   "kind": {
    "ara": "floor"
   }
+ },
+ "Sector 42": {
+  "first": [
+   "cam",
+   "mag",
+   "ara",
+   "one",
+   "cp1",
+   "hsv"
+  ],
+  "intro": "Home of the costliest flats on this map. {cam}, {mag} and {ara} stand around the DLF golf course, which takes up more than half of the sector. The north side is different: {cp1} and HSVP plots with builder floors.",
+  "good": [
+   "The Sector 42-43 Rapid Metro station is close by.",
+   "Two very different budgets: {cp1} asks {cp1:price}, while {cam} asks {cam:price}.",
+   "The three DLF golf projects are lived in, and their licence is renewed to 2029 and 2030.",
+   "Offices such as Godrej GCR and DLF Centre Court are inside the sector."
+  ],
+  "check": [
+   "DLF has sold out {cam}, {mag} and {ara}, so every deal there is a resale. Ask for the occupation certificate and dues clearance.",
+   "{one}: HRERA moved the finish date from December 2032 to December 2034. Ask if the revised fire and environment clearances are in.",
+   "Very small units of about 280 to 325 sq ft also show under the name {mag}. They are not the main flats.",
+   "Many {hsv} are still empty. Check the allotment papers and dues."
+  ]
+ },
+ "Sector 43": {
+  "first": [
+   "slk",
+   "mir",
+   "icon",
+   "pin",
+   "d4p",
+   "hsv",
+   "ric",
+   "gal"
+  ],
+  "intro": "A full, lived-in sector with something at many price levels. Plots in Sushant Lok I, HSVP and DLF Phase 4 cover more than half of it. Near Golf Course Road and August Kranti Marg there are DLF towers and about 25 societies. {mir} is the new launch.",
+  "good": [
+   "Wide price spread for ready flats, from {map} at {map:price} to {pin} at {pin:price}.",
+   "Paras Hospital, Gold Souk, Vyapar Kendra and the Horizon Center offices are inside the sector.",
+   "Large stock of plots: 3,295 in the {slk} and 1,373 among the {hsv}."
+  ],
+  "check": [
+   "The licence dates on record for {slk} have all passed. Check the renewal and the floor approval.",
+   "Many flats here belong to housing societies. Check the share certificate, society dues and transfer rules.",
+   "{suj} is Army housing and {jk} was built for police staff. Check the transfer rules before you quote.",
+   "{lot}: no licence was found for this name. Check who holds the title.",
+   "Sizes quoted for {mir} are carpet area, so do not compare its rate with older flats sold on super area."
+  ]
+ },
+ "Sector 53": {
+  "first": [
+   "tul",
+   "sam",
+   "sor",
+   "dal",
+   "exo",
+   "pri",
+   "belm",
+   "tri"
+  ],
+  "intro": "The launch sector of Golf Course Road, next to older DLF 5 towers. {tul}, {sam}, {sor} and {dal} are all being built. Princeton, Carlton and Wellington are the lower-priced DLF choices. A large part of the land is {sar}, which is stuck in court.",
+  "good": [
+   "DLF 5 address at different prices: {pri} asks {pri:price} and {wes} asks {wes:price}.",
+   "The DLF 5 licences are renewed up to 2030.",
+   "South Point Mall, Central Plaza Mall and Shalby Hospital are inside the sector.",
+   "All four flats projects under construction have their own HRERA numbers."
+  ],
+  "check": [
+   "{sar}: ownership has been in court since 2004, and more people were given plots than there is space for. Take no money before a lawyer checks it.",
+   "{exp} has been quoted by brokers since May 2026, but no HRERA registration was found on 30 Dec 2026.",
+   "{tul} was earlier Vipul Aarohan, which lapsed. Quote only the new HRERA number.",
+   "{exo}: the licence is in Puri Construction’s name and its date has passed. Check the title papers.",
+   "Some portals show bigger sizes for the same homes in {sor}."
+  ],
+  "nop": [
+   "sar"
+  ]
+ },
+ "Sector 54": {
+  "first": [
+   "dah",
+   "cre",
+   "par",
+   "bel",
+   "ast",
+   "pal",
+   "sun",
+   "orc"
+  ],
+  "intro": "The east side of Golf Course Road, split between DLF 5 and Suncity. DLF has {cre}, {par}, {bel} and {sum}, with {dah} being built. Suncity has plots, floors and family societies. Aravali forest lies between the two.",
+  "good": [
+   "Ready DLF towers from {par} at {par:price} up to {cre} at {cre:price}.",
+   "{sun} has its completion certificate, dated January 2018, and most plots are built on.",
+   "Two Rapid Metro stations serve this side: Sector 54 Chowk and Sector 53-54.",
+   "Suncity School is inside the sector."
+  ],
+  "check": [
+   "{z10}: digging has started, but no HRERA registration was found on 2 Jan 2027. Take no bookings, even if a site advertises a second phase of The Dahlias.",
+   "Portals quote very different rates for {dah}. Ask DLF for the current price list.",
+   "{sar}: ownership is in court. Ask a lawyer before any deal.",
+   "The forest between DLF 5 and Suncity cannot be sold.",
+   "About a dozen small cooperative societies here have no clear recent price. Check the share certificate, dues and transfer rules."
+  ],
+  "nop": [
+   "sar"
+  ]
  }
 }

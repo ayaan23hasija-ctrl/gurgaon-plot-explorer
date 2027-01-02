@@ -62,7 +62,7 @@ def when(p):
     d=re.search(r'(?:\d{1,2} )?(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* 20\d\d|late 2026',t)
     ys=sorted(set(re.findall(r'\b20(?:2[4-7])\b',t)))
     w=d.group(0) if d and len(ys)<2 else (ys[0] if len(ys)==1 else (ys[0]+' to '+ys[-1] if ys else ''))
-    return ', '.join(x for x in[' and '.join(sites[:2]) if sites else ('Broker sites' if 'broker' in t.lower() else ''),w or 'date not given'] if x)
+    return ', '.join([' and '.join(sites[:2]) if sites else ('Broker sites' if 'broker' in t.lower() else 'Price seen'),w or 'date not given'])
 def acres(p):
     m=re.search(r'([\d.,]+) acre',row(p,'Land'));return float(m.group(1).replace(',','').rstrip('.')) if m else 0
 NOSALE=re.compile(r'licensed land|licence ended|licence refused|licensed, not|not launched|new licence|no launch|future phase|licensed, no|building plan approved|^planned|empty land',re.I)
@@ -167,12 +167,12 @@ def card(s,k,p):
     return '<li><a href="'+link(s,p)+'"><b>'+e(p['name'])+'</b><span class="d">'+e(row(p,'Developer'))+'. '+e(ty)+'</span><span class="m">'+('<strong>'+e(pr)+'</strong>' if pr else '<span class="np">No clear price</span>')+'<i'+(' class="w"' if w else '')+'>'+e(p['st'])+'</i></span>'+('<small>'+e(when(p))+'</small>' if when(p) else '')+'</a></li>'
 def build(s,prev,nxt):
     c=C[s];n=N[s];H=homes(s);dead=lambda k,p:k=='land' or NOSALE.search(p['st']);sell=[(k,p) for k,p in H if not dead(k,p)];land=[p for k,p in H if dead(k,p)]
-    top=sorted([x for x in sell if not x[1].get('within') or price(x[1])],key=lambda x:(x[1]['id'] in n.get('first',[]) and -1 or 0,not price(x[1]),bool(x[1].get('within')),-acres(x[1])))
+    top=sorted([x for x in sell if not x[1].get('within') or price(x[1])],key=lambda x:((n.get('first',[])+[x[1]['id']]).index(x[1]['id']) if x[1]['id'] in n.get('first',[]) else 99,not price(x[1]),bool(x[1].get('within')),-acres(x[1])))
     main,more=top[:6],top[6:]
     # price table
     T='';log=[]
     for key,lab in KINDS:
-        l=[(p,rng(price(p))) for k,p in sell if k==key];q=[(p,r) for p,r in l if r]
+        l=[(p,rng(price(p))) for k,p in sell if k==key and p['id'] not in n.get('nop',[])];q=[(p,r) for p,r in l if r]
         if not l:continue
         if q:
             lo=min(r[0] for p,r in q);hi=max(r[1] for p,r in q);op=all(r[2] and r[0]==r[1] for p,r in q)
@@ -197,7 +197,7 @@ def build(s,prev,nxt):
     uc=[p for k,p in sell if re.search(r'under construction|new launch',p['st'],re.I) and 'transfer permission' in p['note']]
     if uc:ck.append('Resale before possession needs the developer’s transfer permission: '+names(s,uc)+'.')
     nr=near(s);ac=c['acres']
-    srcs=sorted(set(x for k,p in sell for x in re.split(' and ',when(p).split(',')[0]) if when(p) and 'not given' not in x and not re.match(r'20|\d|(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|late|Broker)',x)))
+    srcs=sorted(set(x for k,p in sell for x in re.split(' and ',when(p).split(',')[0]) if when(p) and 'not given' not in x and not re.match(r'20|Price seen|\d|(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|late|Broker)',x)))
     W={}
     for a,w,*_ in c['roads']:W.setdefault(w,[]).append(a)
     roads=''.join('<div class="r"><span>'+e(w)+'</span><span>'+e(', '.join(re.sub(' side$','',x) if i<len(l)-1 and l[-1].endswith(' side') else x for i,x in enumerate(l)))+'</span></div>' for w,l in W.items())
