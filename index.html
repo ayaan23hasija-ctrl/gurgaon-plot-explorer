@@ -289,7 +289,7 @@ function pjCard(s,p){const b=SocCard.raw(p.name)||{},g=n=>(p.rows.find(r=>r[0]==
   return{title:p.name,place:s+(/^Sohna Sector 1[23]$/.test(s)?', Nuh':', Gurugram'),status:p.st.split(',')[0],price,rate:rt,developer:(b.developer||g('Developer')).replace(/ \(.*\)$/,''),developerLogo:b.developerLogo,dev:devOf&&DEV&&devOf(p.dev)?p.dev:b.dev,units,facts,note,photo:b.brochure?b.photo:'',photos:(BPH[s+'|'+p.id]||{}).photos,photoNote:(BPH[s+'|'+p.id]||{}).note||(b.brochure?b.photoNote:''),rings,brochure:b.brochure||(BPH[s+'|'+p.id]||{}).brochure,links:lk.filter(l=>!((BPH[s+'|'+p.id]||{}).brochure&&/brochure/i.test(l[0]))),
    source:[L_.n||'',b.units?b.source:price&&!/NC Realty/.test(L_.n||'')?'Prices are what sellers and brokers were asking, checked 27 Dec 2026.':'',!b.units&&units.length?(p.hun||'').replace(/ \d+ less common.*?shown\./,'').replace(/ HRERA lists.*/,''):''].filter(Boolean).join(' ')}}
 /* 2 Jan 2027 user: photos from the brochures. brochure_photos.json: 'Sector|project id' -> {note, photos:[[file, what it shows]]} */
-let BPH={};const bphReady=fetch('brochure_photos.json?v=2fa6bcda').then(r=>r.ok?r.json():{}).then(d=>{BPH=d}).catch(()=>{});
+let BPH={};const bphReady=fetch('brochure_photos.json?v=35db29f2').then(r=>r.ok?r.json():{}).then(d=>{BPH=d}).catch(()=>{});
 const pjKey=(s,p)=>{const k='pj|'+s+'|'+p.id;if(!pjKey[k]){pjKey[k]=1;SocCard.add(k,()=>pjCard(s,p))}return k};
 function hiProj(){if(planLayer)planLayer.eachLayer(l=>{if(l._pid)l.setStyle((curProj||[]).includes(l._pid)?{weight:4,fillOpacity:l._est?.25:l._bg?.5:.6}:l._est?{weight:2,fillOpacity:.12}:{weight:2.4,fillOpacity:.42})})}
 /* 27 Dec: developer profiles; every project carries dev:<id> from developers.json */
