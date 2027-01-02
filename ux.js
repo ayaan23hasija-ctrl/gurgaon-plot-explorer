@@ -25,6 +25,9 @@ button,a,summary,select,input,label{touch-action:manipulation;-webkit-tap-highli
 @media(max-width:700px){html #lst{left:10px;right:10px;bottom:10px;width:auto;border-radius:16px;padding-bottom:16px;max-height:58dvh}
 html #lst .lx,html #rcard .rx{width:40px;height:40px;border:0;border-radius:50%;background:#eef2f8;color:#18283b;font-size:20px;line-height:1}
 html.ph .leaflet-container a.leaflet-popup-close-button{top:7px;right:7px;width:40px;height:40px;line-height:38px;border-radius:50%;background:#eef2f8;color:#18283b;font-size:20px;text-align:center;padding:0}}
+/* project card: what a buyer asks first comes first: price, size of the project, what to check. Then the homes for sale. Links out to other sites are quiet outline buttons, not adverts */
+#soccard .bd{display:flex;flex-direction:column}#soccard .bd>*{order:5;flex:none}#soccard .bd>.pr,#soccard .bd>.rt{order:1}#soccard .bd>.fx{order:2;margin-top:10px}#soccard .bd>.wn{order:3;margin:10px 0 12px}
+#soccard .hl a em.own{background:#fff;color:#235ed8;border:1px solid #a9bfe8}
 /* easy to read: nothing smaller than 12px */
 html #scard .tg,html #scard .mu,html #scard .pr i,html #scard .sf,html #soccard .pr i,html #soccard figcaption,html #soccard .gal>small,html #soccard .fx span,html #lst small,html #lst .pwn,html .pw small,html #szlbl,html .brand small,html .pp .n{font-size:12.5px}
 html #soccard figcaption,html #soccard div[style*="11.5px"]{font-size:12.5px!important}

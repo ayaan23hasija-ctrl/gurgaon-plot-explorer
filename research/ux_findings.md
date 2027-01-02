@@ -41,3 +41,7 @@ Walked the live site as four people on an iPhone-size screen (Chromium with iPho
 - tools/phone_check.py: passes on the local copy, run in Chromium because WebKit is not installed in this workspace.
 - Step 5 live, in part: at street level the road-name layer is shown at full strength (it was faded to 45%), so names read as white letters with a dark edge along the road. Limit: the names come from the map provider's picture tiles, so lanes it has no name for stay blank (inside Sushant Lok 1, for instance). Naming every lane needs a road-name data file: not made up here.
 - Step 6 checked: a chosen house keeps its yellow box; a chosen project keeps its yellow line with a dark edge, photo clear inside.
+
+## Cards (6 pm queue)
+- House card: the estimate now reads as a range first ("₹1.6 Cr to ₹2.7 Cr"), then "Most likely ₹2.17 Cr". Same figures as before; saved houses and the full page still read them.
+- Project card: price, then project size (acres, towers, floors, open area), then "Check before you buy", then developer, then homes for sale. "View home" links that open another site are quiet outline buttons; the source line stays small and grey.
