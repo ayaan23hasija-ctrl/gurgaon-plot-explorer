@@ -703,7 +703,7 @@ try{if(window.protomapsL){map.createPane('pmt');map.getPane('pmt').style.zIndex=
  /* phones: a tile with nothing drawn on it gives its picture memory back (most tiles of the four plot files are empty) */let drawn=0;const plotTiles=o=>{const l=PS.leafletLayer({...o,keepBuffer:PH?1:2}),rt=l.renderTile;if(PH)l.renderTile=function(c,el,k,done){return rt.call(this,c,el,k,()=>{if(!drawn)el.width=el.height=0;drawn=0;done&&done()})};return l};
  const PM=plotTiles({url:'gurgaon.pmtiles',pane:'pmt',minZoom:14,maxDataZoom:16,labelRules:[],paintRules:[
   {dataLayer:'site',minzoom:15,filter:()=>KIND==='all',symbolizer:poly('#ffffff',0,'#ffffff',.6)},
-  {dataLayer:'apt',minzoom:14,filter:()=>chip('apt'),symbolizer:poly('#2f7bff',.12,'#2f7bff',1.2)},
+  {dataLayer:'apt',minzoom:14,filter:()=>chip('apt'),symbolizer:poly('#2f7bff',z=>window.Street&&Street.on()?0:.12,'#2f7bff',1.2)},
   {dataLayer:'plots',minzoom:15,filter:(z,f)=>chip('plot')&&(!window.SOLSL||SOLSL.has(f.props.a))&&!ON.has(f.props.a)&&!(window.HIDSL&&HIDSL.has(f.props.a)),symbolizer:poly('#ffffff',0,'#ffffff',.7)},
   /* 1 Jan 2027: a picked sector shows its plot lines from zoom 16 (the line above paints them see-through) */
   {dataLayer:'plots',minzoom:16,filter:(z,f)=>chip('plot')&&!window.SOLSL&&!ON.has(f.props.a)&&!(window.HIDSL&&HIDSL.has(f.props.a)),symbolizer:poly('rgba(255,255,255,0)',1,'#ffffff',.8)},
@@ -806,5 +806,6 @@ document.getElementById('ddpvil').onchange=e=>{if(e.target.checked&&!o2){o2=1;ld
 let o=0;document.getElementById('osmsoc').onchange=e=>{if(e.target.checked&&!o){o=1;ld()}e.target.checked?SOC.addTo(map):map.removeLayer(SOC)}}catch(e){console.warn('osm soc',e)}})();
 </script>
 <script src="google-map.js?v=c65670c7"></script>
+<script src="street.js?v=1"></script>
 <script src="ux.js?v=4"></script>
 </body></html>

@@ -29,3 +29,10 @@ Walked the live site as four people on an iPhone-size screen (Chromium with iPho
 - The Filters panel keeps its name and close button in view while it scrolls.
 - One look for every card on phones: the area price sheet floats like the other cards, and every card has the same round grey close button.
 - Web design guidelines pass on index.html, society-cards.js, area-picker.js, phone.js: taps answer without the double-tap delay, a card's scroll no longer drags the map page, browser bar colour set, map servers connected early. Images have alt text, focus rings are in place, no blocked zoom. Left alone: no h1 on the page (brand is an h2), placeholder has no example.
+
+## Street-level look (4:25 pm: "the map should look like this at all costs")
+- Steps 1 and 2 live in street.js: from zoom 17 on satellite, no colour fills; one thin white line per plot; sector, block, zone, road-strip and plotted-colony outlines hidden; flats and shops keep one thin white outline; the chosen house keeps its yellow outline. Nothing is restyled or created: the change happens at the moment of drawing, so memory does not rise and zooming out brings the colours back.
+- tools/phone_check.py is not in the repository, so the memory check could not be run with it. Checked by hand: no new layers, markers or listeners per plot.
+- Seen while testing, not mine: on the plain Map view at zoom 18 and 19 the background says "Map data not yet available" (that map has no pictures that close).
+- The Ivy (Sector 28): its project outline cuts across drawn plots next to A-1082. Shape data, for the plot chats.
+- Still to do: 3 house numbers on roofs, 4 price labels, 5 road names everywhere (DLF Phase 1 already has them), 6 highlight check on projects.
