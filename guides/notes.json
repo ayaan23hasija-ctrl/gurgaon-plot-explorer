@@ -24,6 +24,30 @@
     "Sector 53",
     "Sector 54"
    ]
+  ],
+  [
+   "Dwarka Expressway",
+   [
+    "Sector 99",
+    "Sector 99A",
+    "Sector 102",
+    "Sector 102A",
+    "Sector 103",
+    "Sector 104",
+    "Sector 105",
+    "Sector 106",
+    "Sector 107",
+    "Sector 108",
+    "Sector 109",
+    "Sector 110",
+    "Sector 110A",
+    "Sector 111",
+    "Sector 112",
+    "Sector 113",
+    "Sector 36A",
+    "Sector 37C",
+    "Sector 37D"
+   ]
   ]
  ],
  "Sector 58": {
@@ -46,7 +70,6 @@
    "Different budgets in one sector: affordable 2 BHK flats in {mid}, floors in {flo}, and large flats in {bun}."
   ],
   "check": [
-   "HRERA has suspended the registration of {cza}. Take no booking until it shows as active again.",
    "{bun} only starts work in January 2027, with completion planned for 30 May 2034.",
    "In {lum}, ask which certificate covers Tower B."
   ]
@@ -119,7 +142,6 @@
    "Roads are laid in {anr}, and many houses are built."
   ],
   "check": [
-   "HRERA cancelled {mah} in March 2024. Do not sell or book there.",
    "{gol}: HRERA has decided buyer complaints about late possession, and no occupation certificate was found.",
    "In {nav} and {sgc}, every pocket has its own HRERA number and date. Match the exact floor.",
    "{sob} has only Phase 1 registered so far.",
@@ -257,7 +279,6 @@
   ],
   "check": [
    "{sar}: ownership has been in court since 2004, and more people were given plots than there is space for. Take no money before a lawyer checks it.",
-   "{exp} has been quoted by brokers since May 2026, but no HRERA registration was found on 30 Dec 2026.",
    "{tul} was earlier Vipul Aarohan, which lapsed. Quote only the new HRERA number.",
    "{exo}: the licence is in Puri Construction’s name and its date has passed. Check the title papers.",
    "Some portals show bigger sizes for the same homes in {sor}."
@@ -293,6 +314,411 @@
   ],
   "nop": [
    "sar"
+  ]
+ },
+ "Sector 106": {
+  "first": [
+   "dews",
+   "merid",
+   "presid",
+   "emper",
+   "altus",
+   "golfav"
+  ],
+  "intro": "A high-rise sector right on the expressway. {dews} is ready and {merid} is partly ready. Elan and Sobha are building the larger homes at {presid}, {emper} and {altus}. MRG and Vanmaya offer floors on small plots.",
+  "good": [
+   "{dews} has occupation certificates for its towers, the latest dated 17 Sep 2024.",
+   "{merid} got two certificates in 2026, in March and July.",
+   "Builder floors give a lower entry price: {crown6} asks {crown6:price}.",
+   "A belt of about 77 acres along the expressway is planned for shops and offices."
+  ],
+  "check": [
+   "Portals call {golfav} ready to move, but no occupation certificate is on the government list, and HRERA has many buyer complaints.",
+   "{skyline}: the HRERA registration lapsed on 29 Jun 2026 and the main licence ended on 27 Dec 2026.",
+   "{plazap}: the HRERA registration and the licence have both ended.",
+   "{sobic6} is mostly empty plots. The lived-in villas are on the Sector 109 side."
+  ],
+  "kind": {
+   "sobic6": "plot"
+  }
+ },
+ "Sector 99": {
+  "first": [
+   "sov",
+   "g99",
+   "blith",
+   "cosm",
+   "elise"
+  ],
+  "intro": "On Dwarka Expressway, with one shared campus at its heart: {cosm}, {exph} and {elise} stand on the same licence. {g99} is the plotted colony, {sov} has the larger flats and {blith} has just been completed. The western third is farmland kept as open space.",
+  "good": [
+   "{blith} got its occupation certificate on 3 Nov 2026.",
+   "{cosm}, {exph} and {elise} all have occupation certificates, dated 2022 to 2025.",
+   "In {g99}, many houses are built and lived in, and the licence runs to 26 Sep 2028.",
+   "An 8 acre hospital site is marked on the plan."
+  ],
+  "check": [
+   "{ridd} is sold as ready to move, but no occupation certificate was found and its HRERA number has lapsed.",
+   "HRERA marks phase 1 of {sov} as lapsed. Ask which towers the October 2025 certificate covers.",
+   "The open space in the west is not meant for homes."
+  ]
+ },
+ "Sector 99A": {
+  "first": [
+   "coban",
+   "ats",
+   "vancity",
+   "merano",
+   "spitg",
+   "habp"
+  ],
+  "intro": "Behind Sector 99, this is mostly farmland with small plot schemes and affordable flats. It has more small-plot colonies than flats societies: {spith}, {spitg}, {bst}, {vienna}, {merano} and {tatva}. {coban} is the ready private society.",
+  "good": [
+   "Completion certificates are issued for {spith} (Aug 2026), {spitg} (Aug 2025) and {bst} (Nov 2025).",
+   "Low entry prices: {hab} asks {hab:price} and {habp} asks {habp:price}.",
+   "{coban} has occupation certificates from December 2022, including Towers A, C, D and F."
+  ],
+  "check": [
+   "All four tower registrations of {vanya} have lapsed, and both its licences have ended.",
+   "Some portals call phase 1 of {ats} ready to move. No towers show on the satellite photo, so visit first.",
+   "{vancity}: the HRERA date lapsed on 31 Oct 2025, and no completion certificate was found.",
+   "HRERA papers of 2023 record a land dispute at {yash}. Ask whether it is settled.",
+   "Small plots under the Deen Dayal scheme have their own resale and floor rules."
+  ]
+ },
+ "Sector 102": {
+  "first": [
+   "joy",
+   "ggr",
+   "impg",
+   "herit",
+   "amst",
+   "verti"
+  ],
+  "intro": "One of the more settled sectors on Dwarka Expressway, with many finished societies next to each other. Emaar, Adani M2K, Shapoorji and Conscient have ready flats. {amst} is the BPTP plot and floor colony, and the new towers are {verti}, {gaia} and {twin}.",
+  "good": [
+   "Certificates are in place for {joy}, {impg} and {herit}, which all have completion certificates.",
+   "Four affordable societies are ready, from {rof1} to {hab}.",
+   "The 75 m Dhankot road gives a second way in, apart from the expressway.",
+   "The government medical college is being built next door in Sector 102A."
+  ],
+  "check": [
+   "{oyg}: HRERA marks tower G as lapsed. Ask for its own occupation certificate.",
+   "{eden2} has lapsed on HRERA, while {eden3} is live. Do not mix the two.",
+   "The HRERA date for {amst} has passed. Ask which part has the completion certificate.",
+   "Farm plots and ponds between the projects have no housing licence that we could find."
+  ]
+ },
+ "Sector 102A": {
+  "intro": "A small sector with two housing names, both from Adani M2K: the 102A side of {oyga}, which is ready, and {marq}, launched with about 440 homes. The Sheetla Mata government medical college and hospital is being built here.",
+  "good": [
+   "{oyga} is ready and lived in. Its larger part is across the road in Sector 102.",
+   "A government medical college and hospital is under construction inside the sector.",
+   "{marq} is registered with HRERA until 31 Dec 2031."
+  ],
+  "check": [
+   "Adani Oyster Greens, a small plot project here, shows as HRERA lapsed.",
+   "HRERA marks tower G of {oyga} as lapsed.",
+   "About 112 acres beside the expressway is planned as open space and green belt, not for homes.",
+   "Farm plots between the projects have no housing licence that we could find."
+  ]
+ },
+ "Sector 103": {
+  "first": [
+   "vriks",
+   "westin",
+   "rivi",
+   "centr",
+   "highl",
+   "hermi"
+  ],
+  "intro": "The largest sector on this belt by area, at about 1,040 acres, and about half of it is still farm land. New towers from Whiteland, Godrej and AIPL are rising, while {centr}, {hermi} and {highl} are the older flats. Daultabad village is inside the sector.",
+  "good": [
+   "{centr} and {hermi} have occupation certificates from 2016 to 2019.",
+   "{g4a} has its completion certificate, dated 15 Oct 2026.",
+   "Several new projects are live on HRERA: {westin}, {vriks}, {rivi}, {aqua} and {skyv}.",
+   "Delhi Public School is inside the sector."
+  ],
+  "check": [
+   "Portals call {estel} ready to move, but the government list shows no occupation certificate.",
+   "{hcbsa}: both the HRERA date and the licence date have passed, yet portals call it ready.",
+   "{highl}: the March 2026 certificate does not cover every tower.",
+   "In {landr}, only Tower A is covered by a certificate.",
+   "Many houses near Daultabad stand on land with no housing licence that we could find."
+  ]
+ },
+ "Sector 104": {
+  "first": [
+   "summit",
+   "hero",
+   "triumph",
+   "embay",
+   "delph",
+   "palat"
+  ],
+  "intro": "A large sector between the expressway and the railway line, with a good number of ready flats. {summit}, {triumph} and {embay} are lived in, and {hero} is partly ready. Dhanwapur village, Surat Nagar and a big sewage treatment plant are also inside it.",
+  "good": [
+   "{summit} has four occupation certificates, the latest dated 27 Aug 2026.",
+   "Ready choices at different prices: {summit} asks {summit:price} and {triumph} asks {triumph:price}.",
+   "{m2kog} offers both small plots and low-rise floors.",
+   "HSV International School is inside the sector."
+  ],
+  "check": [
+   "{heights} (One Indiabulls) is not built, though some portals call it ready. The pit was full of water on the satellite photo.",
+   "{yash}: its HRERA date ends on 6 Jan 2027, and its licence date has passed.",
+   "{zara4}: the phase 3 HRERA date passed on 31 Dec 2026. Ask which phase a flat is in.",
+   "{palat}: no HRERA number was found for Tower C.",
+   "{hero}: check which towers the certificates cover."
+  ]
+ },
+ "Sector 105": {
+  "intro": "Mostly Rajendra Park and other built-up colonies, which fill most of the sector. There is only one branded project, {sanc}, with 734 homes in 11 towers under construction. The railway line runs along one side.",
+  "good": [
+   "{sanc} is registered with HRERA in two phases.",
+   "The sector touches Dwarka Expressway, and Daulatabad Road is planned 60 m wide.",
+   "All of the planned housing roads inside are 24 m wide."
+  ],
+  "check": [
+   "Portals show earlier possession dates for {sanc}. The dates filed with HRERA are June 2031 and December 2031.",
+   "Rajendra Park, Vishnu Garden, Anand Garden, Ashok Garden and Laxman Garden are not licensed projects. Check the title and regularisation papers of each plot.",
+   "{ath105} is not on the HRERA list, so it cannot be sold yet.",
+   "Houses already stand on most of the planned college site."
+  ]
+ },
+ "Sector 107": {
+  "first": [
+   "wood",
+   "solera"
+  ],
+  "intro": "Only two projects here are ready and safe to look at: {wood}, a lived-in M3M society, and {solera}, which is affordable housing. Most of the sector is a public utility zone, and a large part is under water on the satellite photo.",
+  "good": [
+   "{wood} has its completion certificate, dated 27 Jan 2025, for 984 homes.",
+   "{solera} has its occupation certificate, with 1,448 homes in two phases."
+  ],
+  "check": [
+   "Flood risk is high. Much of the sector is water or wet land, so visit in the monsoon or ask residents.",
+   "{bee8}: portals call it ready to move, but HRERA has ordered refunds to buyers.",
+   "{elac}: buyers told HRERA that work stopped in November 2015.",
+   "The licence of {wood} is in the name of Cogent Realtors. Search that name on the government list."
+  ],
+  "skip": [
+   "l23"
+  ]
+ },
+ "Sector 108": {
+  "first": [
+   "scity",
+   "westl",
+   "hsong",
+   "vedaa",
+   "rofal"
+  ],
+  "intro": "Close to the Delhi border, with two large names. {scity} is a society of about 2,124 homes, and {westl} is a colony of plots and villas. {hsong} is the finished Experion flats project. Dharampur village is inside the sector.",
+  "good": [
+   "{hsong} has its completion certificate, dated 23 Feb 2023.",
+   "{scity} has received certificates in stages from 2022 to 2026.",
+   "{westl} has completion certificates, and its plots are drawn on our map from the official plan.",
+   "The Shikshiyan School is inside the sector."
+  ],
+  "check": [
+   "{scity}: the phase 5 HRERA date passed on 31 Dec 2026. Ask for the extension or its certificate.",
+   "{vedaa}: flats are being sold, but the government list shows no occupation certificate. Raheja also faces insolvency cases.",
+   "Both licences of {westl} show 2026 end dates. Ask for the renewals.",
+   "{kavy}: do not book without papers. HRERA has ordered interest to be paid to buyers for the delay.",
+   "Some land is wet or under ponds near the Delhi border."
+  ]
+ },
+ "Sector 109": {
+  "kind": {
+   "sobic": "villa"
+  },
+  "first": [
+   "sobic",
+   "tour",
+   "koc",
+   "ser",
+   "ath",
+   "lum"
+  ],
+  "intro": "A ready sector for the most part, led by the villas of {sobic}. {tour}, {ser} and {ath} are lived-in flats. This is also where {par} stands, which was declared unsafe and is being demolished. New Palam Vihar covers most of the east half.",
+  "good": [
+   "{sobic} has completion certificates from 2023 and 2025 for parts of the colony, and its plots can be clicked on our map.",
+   "{tour} has its occupation certificate, dated 9 Aug 2019.",
+   "{lum} and {cal} are smaller ready societies at lower prices.",
+   "Gyaananda School is inside the sector."
+  ],
+  "check": [
+   "{par}: part of tower D collapsed in 2022. The Supreme Court has allowed the rebuild.",
+   "{koc} is lived in, but the government list shows no occupation certificate for its licence.",
+   "{shi}: HRERA marks it as lapsed, and its buyers took Raheja Developers to the insolvency tribunal.",
+   "New Palam Vihar lanes are not a licensed project. Check the title and regularisation papers."
+  ]
+ },
+ "Sector 110": {
+  "intro": "One private society and many colony houses. {enigma} has 472 large homes, all 4 and 5 BHK. The rest of the sector is mostly New Palam Vihar Phase 1 and small colonies such as Nihal Colony and Bhim Colony, along with Sarai Alawardi village.",
+  "good": [
+   "{enigma} has three occupation certificates, dated 2018 to 2021.",
+   "The sector sits between Bajghera Road and Dwarka Expressway.",
+   "Royal Oak International School is inside the sector."
+  ],
+  "check": [
+   "{enigma}: HRERA marks its registrations 346 and 354 as lapsed. Ask for the certificate of the exact tower.",
+   "Portals call {dgl} ready, but no occupation certificate is listed, and the licence date has passed.",
+   "New Palam Vihar and the small colonies are not licensed projects. Check the title and regularisation papers of each plot."
+  ]
+ },
+ "Sector 110A": {
+  "intro": "A small sector of about 119 acres with two finished societies, {aura} and the 110A side of {pdg2}. The rest is mostly houses in New Palam Vihar and Chauma village.",
+  "good": [
+   "{aura} has both its occupation certificate (2016) and completion certificate (2018), with 799 homes.",
+   "{pdg2} got its occupation certificate on 29 Aug 2016.",
+   "Both societies are older and finished, so you can see the real home before paying."
+  ],
+  "check": [
+   "Small one-room units of 225 sq ft also sell in {aura}, at about ₹29 to 32 lakh. Do not read them as the price of a flat.",
+   "{pdg2} is on both sides of the 30 m road, and the other part is under Sector 111.",
+   "Two Puri commercial sites are licensed but not launched.",
+   "Houses in New Palam Vihar and Chauma need their own title check."
+  ]
+ },
+ "Sector 111": {
+  "first": [
+   "pdg",
+   "crown",
+   "pdr",
+   "cg",
+   "manor",
+   "elie"
+  ],
+  "intro": "M3M, Puri and two long-delayed projects share this sector. {pdg} is ready. {crown} and {pdr} are being built. {cg} and {manor} are only partly ready. M3M also plans its large Smart City Delhi Airport township here.",
+  "good": [
+   "{pdg} got its occupation certificate in August 2016.",
+   "{lotus} is ready affordable housing, with its certificate dated 1 Jun 2021.",
+   "{manor} got a certificate in November 2025 for five towers."
+  ],
+  "check": [
+   "{jac}: announced in November 2026, but it was not on the HRERA list on 27 Dec 2026.",
+   "{cg}: the certificate covers Towers A to G only, and not the back towers.",
+   "{manor}: for any tower other than A, B1, B2, C1 and C2, or for a villa, ask for its own certificate. We show no price, because the one we have needs a fresh check.",
+   "The M3M Smart City boundary is not published. Only 15.99 acres is licensed here."
+  ]
+ },
+ "Sector 112": {
+  "first": [
+   "wind",
+   "gate",
+   "asc",
+   "nova",
+   "e88",
+   "zara"
+  ],
+  "intro": "Near the Delhi border, off Bajghera Road. {wind} and {gate} are the ready societies. Emaar is building {asc} and {e88}, and {nova} is a single new tower. {luxe} has small plots.",
+  "good": [
+   "{wind} has four occupation certificates, dated 2017 to 2022.",
+   "{gate} has certificates from 2019 and 2023.",
+   "{zara} and {om} are ready affordable societies, and both have certificates.",
+   "All 128 plots of {luxe} are drawn on our map."
+  ],
+  "check": [
+   "{eka}, {mar} and {zeal} appear on portals, but no land or HRERA record was found for them here.",
+   "{copia}: the towers are half built under a new developer, and it was not on the HRERA list on 27 Dec 2026.",
+   "{om}: HRERA still marks the registration as lapsed, though the occupation certificate is dated 26 May 2025.",
+   "{luxe}: for plots 82 to 84, the filed drawing and the filed table show different depths. Measure before a deal."
+  ]
+ },
+ "Sector 113": {
+  "first": [
+   "cap",
+   "dxp",
+   "man",
+   "lv",
+   "sta"
+  ],
+  "intro": "An M3M and Smartworld sector at the Delhi end of the expressway. {cap} got its occupation certificates in August 2026. {dxp}, {man} and {sta} are under construction. {lv} has one phase lived in and one being built.",
+  "good": [
+   "{cap} is large, with 2,672 units in 14 towers, and has certificates filed for all three phases.",
+   "Phase 1 of {lv} is occupied.",
+   "The plan keeps 53 acres along Bajghera Road for shops and offices.",
+   "Every flats project here has an HRERA number."
+  ],
+  "check": [
+   "{cap}: a certificate can cover only some towers, so check yours.",
+   "{lv}: phase 1 is ready and phase 2 is planned for 31 Aug 2027. Ask which phase a flat is in.",
+   "{sta} is registered as M3M Mansion phase 2. Match the HRERA number with the name.",
+   "Scrap yards and warehouses still stand on the village lane, so see the surroundings in person."
+  ]
+ },
+ "Sector 36A": {
+  "first": [
+   "wfr",
+   "m360",
+   "m361",
+   "wsr",
+   "fr1",
+   "avl"
+  ],
+  "intro": "Between Dwarka Expressway and NH-48. Krisumi City and the two Max Estates projects are at the expressway end, and {avl} is the affordable society. Most of the middle is still fields, and the NH-48 side is full of older houses and sheds.",
+  "good": [
+   "{wfr} is ready, with 433 homes, and HRERA lists it as complete.",
+   "{avl} has both its occupation certificate (2019) and completion certificate (2022).",
+   "Krisumi is building in numbered phases, and each one has its own HRERA date.",
+   "A range of sizes, from 1 BHK suites to 4 BHK flats."
+  ],
+  "check": [
+   "Portals list {fr1} and {fr2} together. Check the tower and the HRERA number.",
+   "{m360}: the main licence date on HRERA has passed. Ask Max for the renewal.",
+   "{ws1} and {ws2} are 1 BHK suites, so do not compare them with family flats.",
+   "No licence was found for the farm land in the middle of the sector.",
+   "Inside roads and the Sector 36 side road are only planned."
+  ]
+ },
+ "Sector 37C": {
+  "first": [
+   "cor",
+   "tak",
+   "esf",
+   "gre",
+   "gra",
+   "pre"
+  ],
+  "intro": "A sector of lower-priced flats between Pataudi Road and Sector 10A. {cor} and {tak} are the large ready societies, and ILD and Imperia have several towers. The east half is dense colonies and the Kadipur Industrial Area.",
+  "good": [
+   "{cor} has a completion certificate for the whole colony, dated 27 Apr 2026.",
+   "Ready 2 and 3 BHK flats start low: {gra} asks {gra:price}.",
+   "{gra} has an occupation certificate for all three towers, A, B and C.",
+   "The Esplanade Mall is open."
+  ],
+  "check": [
+   "{esf}: for Towers D, E and J, ask for the final occupation certificate.",
+   "{gre}: certificates were seen only for Towers 2 and 5.",
+   "{pre} is the old ILD Grand Centra tower. Book only on the Emperium HRERA number.",
+   "{as1} and {as2} have lapsed on HRERA. Take no booking until they are renewed.",
+   "Colonies in the east half are not licensed societies. Check papers plot by plot."
+  ]
+ },
+ "Sector 37D": {
+  "first": [
+   "edg",
+   "gen",
+   "ser",
+   "spa",
+   "sgc",
+   "dxp"
+  ],
+  "intro": "A very large sector of about 983 acres, held mostly by Ramprastha, BPTP and Signature Global. BPTP has the ready family flats, Ramprastha has The Edge, The View and Skyz, and Signature Global has floors, affordable flats and new towers.",
+  "good": [
+   "Much ready stock at moderate prices: {gen} asks {gen:price} and {spa} asks {spa:price}.",
+   "{gen} has occupation certificates for all six towers, T14 to T19.",
+   "{atr} has a certificate for all six of its blocks.",
+   "Three Millennia affordable societies are marked complete on HRERA."
+  ],
+  "check": [
+   "{nbc}: IIT found the towers unsafe, and residents were told to leave in 2022.",
+   "{sky} and {ris} are built, but their HRERA numbers lapsed on 31 Dec 2023 and no occupation certificate was found.",
+   "{rcp} are offered in the market with no HRERA number and an expired licence.",
+   "{mi4}: the HRERA date passed on 30 Dec 2026.",
+   "In {sgc} and {sg2}, each part has its own HRERA number, and the licences ended in 2026.",
+   "Two blocks have fresh earth roads with no licence found."
   ]
  }
 }
