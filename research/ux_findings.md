@@ -58,3 +58,9 @@ Walked the live site as four people on an iPhone-size screen (Chromium with iPho
 - For the search chat (house-find.js): on desktop, "F-12/3 DLF Phase 1" opens the right card but the map stays at zoom 15, so the house itself cannot be seen. "1204 Sector 45" zooms to 19 as it should. Same with Enter and with a tapped suggestion.
 - For the phone chat: price labels need an area's own plot file in memory; the all-areas tile view shows numbers only. Not loading files just for labels.
 - Nothing serious left in layout, wording or look. Rounds stopped here.
+
+## Size being checked (6:45 pm accuracy fix)
+- Rule: stored size and drawn plot area differ by more than 25% either way. Such a plot shows "Size being checked": no size, no dimensions, no estimate on the card, no price label on the map, and it is left out of "similar houses". Same rule for plots from project layout plans. No stored size, shape or estimate method changed.
+- Count: 3,203 of 365,825 plots with a size, in 108 layer files (some colonies have two versions of the same plots, so the site-visible count is lower). Biggest: DLF Phase 1 367 of 3,662, DLF Phase 3 342, Malibu Town 267, Sushant Lok I 192 (193 by the file's own area_sqm_polygon field), DLF Phase 2 186, Vatika India Next 156, Sector 57 124, Sector 17 121.
+- Full list per colony with plot, block, stored and drawn size: research/size_mismatch.json, for the price estimate chat.
+- Tested: A-1050 Sushant Lok 1 (hidden), A-1082 (unchanged, ₹10.5 Cr), 890 Sector 57 and 3891 Sector 23 (hidden), Sector 17, Sector 22, Sector 45 and DLF Phase 1 plots with matching sizes (unchanged).

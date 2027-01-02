@@ -43,6 +43,7 @@ window.Street = (() => { try {
   const Q = []; let busy = 0, cap = null; const RS = new Set();
   const again = () => RS.forEach(r => { try { if (r._map && r._redraw) { r._redrawBounds = null; r._redraw(); } } catch (e) {} });
   async function work() { if (busy) return; busy = 1; let n = 0; try { while (Q.length) { const l = Q.shift(), p = l._p; let t = '';
+      if (p._sz) { p._pl = ''; continue; }   /* size being checked: no price */
       try { const fc = facingOf(p, l._ar), d = {lat: p._c.lat, lng: p._c.lng, yd: (p.a || HP.area(p._g)) * 1.19599, m: p.a ? 0 : 1, area: l._ar, type: p.t, r: HP.rateOf(l._ar), corner: p.c ? 1 : 0, park: p.pk ? 1 : 0, fr: p.f ? 1 : 0, fc: fc ? (FC[String(fc).toUpperCase().replace(/\W/g, '')] || fc) : ''};
         if (HP.box(d)) { const h = await HP.facts(d.lat, d.lng); if (h) { h.fc = HP.face(d, h.b); const c = HP.calc({...d, ...h, pos: HP.place(d, h).sum}); if (c && c.tot > 0) t = short(c.tot); } } } catch (e) {}
       p._pl = t; if (++n % 30 === 0) await new Promise(r => setTimeout(r, 0)); } } finally { busy = 0; again(); } }
