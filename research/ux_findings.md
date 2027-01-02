@@ -23,3 +23,7 @@ Walked the live site as four people on an iPhone-size screen (Chromium with iPho
 - Phone Back button closes the open card or the filters instead of leaving the site.
 - Stale "No match" box under the search bar goes away after Enter.
 - Buttons a thumb must hit are 44px; no text under 12px.
+- Phones: "Homes for sale" (price labels on the map, budget and type filters) was hidden inside Filters. It now has its own button under Satellite and in the first-visit line, plus "Budget and type" once it is on. It is still off until tapped.
+- A search that finds nothing now leaves a note that stays, with four searches that work.
+- After Residential, Commercial or Land is picked while zoomed out, the folded phone panel says "Zoom in to see projects and plots".
+- The Filters panel keeps its name and close button in view while it scrolls.

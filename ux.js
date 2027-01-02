@@ -12,6 +12,13 @@
 #uxw .uxt button{flex:none;min-height:40px;padding:0 13px;border:1px solid #b9cdf3;border-radius:20px;background:#f3f7ff;color:#1d4fb8;font:650 13.5px system-ui,-apple-system,sans-serif;cursor:pointer}#uxw .uxt button:active{background:#dfeaff}
 @media(max-width:700px){.panel:not(.min) #uxw{display:none}.panel.min #uxw{margin:0 0 10px}}
 @media(min-width:701px){#uxw .uxt{flex-wrap:wrap;overflow:visible;margin-right:0;padding-right:0}#uxw .uxt button{min-height:34px}}
+#uxw .uxt button.go{border-color:#c8372d;background:#c8372d;color:#fff}#uxw .uxt button.go:active{background:#9f261e}
+.bsw[aria-pressed=true]{background:#c8372d;color:#fff}#uxb[hidden]{display:none}.leaflet-top.leaflet-left .bsw{display:block;clear:both}
+#uxn{margin:0;padding:11px 12px 12px;border-top:1px solid #e1e7ef;font-size:14px;line-height:1.45;color:#18283b}#uxn[hidden]{display:none}#uxn b{display:block;margin-bottom:3px}#uxn span{color:#45556f}
+#uxn div{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}#uxn button{min-height:40px;padding:0 13px;border:1px solid #b9cdf3;border-radius:20px;background:#f3f7ff;color:#1d4fb8;font:650 13.5px system-ui,-apple-system,sans-serif;cursor:pointer}
+@media(min-width:701px){#uxn{margin:-4px 0 10px;border:1px solid #d5deec;border-radius:12px}#uxn button{min-height:34px}}
+@media(max-width:700px){html .panel:not(.min) .hd{position:sticky;top:-12px;z-index:5;background:#fff;margin:-12px -12px 4px;padding:12px 12px 8px}}
+html.ph .panel.min .body>#cnt.uxz{display:block!important;margin:9px 0 0;font-size:13px;color:#45556f}
 /* easy to read: nothing smaller than 12px */
 html #scard .tg,html #scard .mu,html #scard .pr i,html #scard .sf,html #soccard .pr i,html #soccard figcaption,html #soccard .gal>small,html #soccard .fx span,html #lst small,html #lst .pwn,html .pw small,html #szlbl,html .brand small,html .pp .n{font-size:12.5px}
 html #soccard figcaption,html #soccard div[style*="11.5px"]{font-size:12.5px!important}
@@ -29,9 +36,9 @@ html #soccard .md>summary,html .hc details>summary{padding-top:13px;padding-bott
   const bye = () => { if (w) { w.hidden = true; w = null; } };
   if (!deep) {
     w = document.createElement('div'); w.id = 'uxw';
-    w.innerHTML = '<p><b>Find any home, plot or project in Gurgaon.</b> <span>Search a name or a house number, or zoom in and tap the map.</span></p><div class="uxt"><i>Try</i>' + TRY.map(t => '<button type="button">' + t + '</button>').join('') + '</div>';
+    w.innerHTML = '<p><b>Find any home, plot or project in Gurgaon.</b> <span>Search a name or a house number, or zoom in and tap the map.</span></p><div class="uxt"><button type="button" class="go" data-sale="1">Homes for sale</button><i>or try</i>' + TRY.map(t => '<button type="button">' + t + '</button>').join('') + '</div>';
     const hd = panel.querySelector('.hd'); if (hd) hd.after(w); else panel.prepend(w);
-    w.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const t = b.textContent; bye(); q.value = t; q.dispatchEvent(new KeyboardEvent('keydown', {key: 'Enter', bubbles: true})); });
+    w.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const t = b.textContent; bye(); if (b.dataset.sale) { const f = document.querySelector('.fsb'); if (f && f.getAttribute('aria-pressed') !== 'true') f.click(); return; } q.value = t; q.dispatchEvent(new KeyboardEvent('keydown', {key: 'Enter', bubbles: true})); });
     q.addEventListener('input', bye);
     document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#seg,#rchips,#min,#sgx')) bye(); }, true);
     const wire = () => { if (typeof map === 'undefined' || !map.on) return setTimeout(wire, 300); map.on('click', bye); map.on('zoomend', () => { if (map.getZoom() >= 14) bye(); }); }; wire();
@@ -41,6 +48,31 @@ html #soccard .md>summary,html .hc details>summary{padding-top:13px;padding-bott
   const stale = () => { const b = $('sgx'); if (b && !b.hidden && !b.querySelector('button')) b.hidden = true; };
   q.addEventListener('blur', () => setTimeout(stale, 200));
   document.addEventListener('keydown', e => { if (e.target === q && e.key === 'Enter') setTimeout(stale, 0); });
+
+  /* 2b. a search that finds nothing: the note stays until the next try, with places that do exist (the page's own note goes after 4 seconds) */
+  const ld = $('load');
+  if (ld) { const n = document.createElement('div'); n.id = 'uxn'; n.hidden = true; n.setAttribute('role', 'status'); q.parentElement.appendChild(n);
+    const off = () => { n.hidden = true; };
+    new MutationObserver(() => { const t = ld.textContent.trim(); if (!/^(Nothing found|No house|No plot)/.test(t)) return;
+      const m = /^Nothing found for "(.*?)"/.exec(t), e = x => x.replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+      n.innerHTML = '<b>' + e(m ? 'Nothing found for "' + m[1] + '"' : t) + '</b><span>Check the spelling, or search one of these ways:</span><div>' + ['Sector 57', 'DLF Phase 1', 'M3M Golf Estate', '1204 Sector 45'].map(x => '<button type="button">' + x + '</button>').join('') + '</div>';
+      n.hidden = false; ld.style.display = 'none'; }).observe(ld, {childList: true, characterData: true, subtree: true});
+    n.addEventListener('pointerdown', e => e.preventDefault());
+    n.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; off(); q.value = b.textContent; q.dispatchEvent(new KeyboardEvent('keydown', {key: 'Enter', bubbles: true})); });
+    q.addEventListener('input', off); document.addEventListener('keydown', e => { if (e.target === q && e.key === 'Enter') off(); }, true);
+    const w2 = () => { if (typeof map === 'undefined' || !map.on) return setTimeout(w2, 300); map.on('click movestart', off); }; w2(); }
+
+  /* 2c. phones: the folded panel says why the map looks empty after a filter is picked */
+  const cnt = $('cnt'); if (cnt) { const z = () => cnt.classList.toggle('uxz', /^Zoom in/.test(cnt.textContent) && !!document.querySelector('#seg button.on:not([data-k=all])')); new MutationObserver(z).observe(cnt, {childList: true, characterData: true, subtree: true}); document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#seg,#rchips')) setTimeout(z, 50); }); }
+
+  /* 2d. phones: Homes for sale (prices on the map) is one tap from the first screen, under the Satellite button */
+  const sale = () => { if (innerWidth > 700) return; const f = document.querySelector('.fsb'); if (typeof map === 'undefined' || !window.L || !f) return setTimeout(sale, 300);
+    const mk = (id, t, fn) => { const C = L.control({position: 'topleft'}); C.onAdd = () => { const b = L.DomUtil.create('button', 'bsw'); b.type = 'button'; b.id = id; b.textContent = t; L.DomEvent.disableClickPropagation(b); b.onclick = fn; return b; }; C.addTo(map); return $(id); };
+    const s = mk('uxs', 'Homes for sale', () => { bye(); f.click(); });
+    const b = mk('uxb', 'Budget and type', () => { if (panel.classList.contains('min')) $('min').click(); setTimeout(() => { panel.scrollTop = 0; }, 80); });
+    const sync = () => { const on = f.getAttribute('aria-pressed') === 'true'; s.setAttribute('aria-pressed', on); s.textContent = (on ? '\u2713 ' : '') + 'Homes for sale'; b.hidden = !on; };
+    new MutationObserver(sync).observe(f, {attributes: true, attributeFilter: ['aria-pressed']}); sync(); };
+  sale();
 
   /* 3. Back closes the topmost open card. One extra history step is kept while anything is open */
   const on = s => !!document.querySelector(s), B = document.body.classList;
