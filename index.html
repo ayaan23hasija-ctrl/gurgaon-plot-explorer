@@ -99,13 +99,13 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
   <div class="hd panel-header"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2V5Zm6-2v16m6-14v16"/></svg></span><div><h2 style="font-size:15px;margin:0;font-weight:700">Gurgaon Plot Explorer</h2><small>Gurugram, Manesar and Sohna</small></div></div><button id="min" aria-label="Collapse panel">−</button></div>
   <div class="body panel-body">
     <input type="text" id="q" placeholder="Search area, project or house no." aria-label="Search"><datalist id="sugg"></datalist>
-    <div class="seg cat" id="seg" role="group" aria-label="What to show"><button data-k="all" class="on">All</button><button data-k="plot"><i style="background:#00b3a4"></i>Plots</button><button data-k="res"><i style="background:#1f6bff"></i>Homes</button><button data-k="com"><i style="background:#8b3dff"></i>Commercial</button><button data-k="land"><i style="background:#c9a227"></i>Land</button></div>
+    <div class="seg cat" id="seg" role="group" aria-label="What to show"><button data-k="all" class="on">All</button><button data-k="plot"><i style="background:#00b3a4"></i>Plots</button><button data-k="res"><i style="background:#1f6bff"></i>Apartments</button><button data-k="com"><i style="background:#8b3dff"></i>Commercial</button><button data-k="land"><i style="background:#c9a227"></i>Land</button></div>
     <div class="chips2" id="rchips" style="display:none"></div>
-    <div class="arow"><label for="area">Area</label><button type="button" id="devs">Browse by developer &rsaquo;</button></div><select id="area" class="area-filter" aria-label="Area"></select>
+    <div class="arow"><label for="area">Area</label><button type="button" id="devs">Browse by developer &rsaquo;</button></div><select id="area" autocomplete="off" class="area-filter" aria-label="Area"></select>
     <div class="leg" id="leg"><span id="aptn"></span></div>
     <select id="ptype" aria-label="Plot type" style="display:none"><option value="">All plot types</option></select>
     <div class="sz">
-      <div class="szh"><b>Plot size</b><select id="unit" aria-label="Unit"><option value="sqyd">sq yd</option><option value="m2">sq m</option><option value="sqft">sq ft</option></select></div>
+      <div class="szh"><b>Plot size</b><select id="unit" autocomplete="off" aria-label="Unit"><option value="sqyd">sq yd</option><option value="m2">sq m</option><option value="sqft">sq ft</option></select></div>
       <div class="chips2 szc" id="szc"></div>
       <div class="arin" id="szin" hidden><input type="hidden" id="rmin"><input type="hidden" id="rmax"><div class="sl2"><i></i><b></b><input type="range" id="slo" aria-label="Smallest plot size"><input type="range" id="shi" aria-label="Largest plot size"></div><div class="slv"><span id="slov"></span><span id="shiv"></span></div></div>
       <div class="szf"><div id="szlbl" class="lbl">All sizes</div><button id="rst" hidden>Clear</button></div>
@@ -126,6 +126,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/protomaps-leaflet@5.1.0/dist/protomaps-leaflet.js"></script>
+<script defer src="area-picker.js?v=277365"></script>
 <script src="society-cards.js?v=s0102h1374"></script>
 <script src="house-card.js?v=0102h"></script>
 <script src="house-price.js?v=7"></script>
@@ -138,6 +139,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 <script>
 {
 const $=id=>document.getElementById(id);
+/* unitFix: Safari may bring the page back with this box empty; never let that stop the page */const unitFix=()=>{const u=$('unit');if(!['sqyd','m2','sqft'].includes(u.value))u.value='sqyd'};unitFix();addEventListener('pageshow',unitFix);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});
 const rend=L.canvas({padding:.4,tolerance:2});
