@@ -87,16 +87,20 @@ body.soc-hover .leaflet-tooltip{display:none}
     // 2 Jan 2027 user: don't promote the portals. Plain button in the site's own blue; the source is one small line under the list
     const ad = x => `<a href="${h(x[3])}" target="_blank" rel="noopener noreferrer" aria-label="View this ${h(x[0])} at ${h(x[2])}, opens ${h(x[4])}"><span class="ha1"><b>${h(x[2])}</b><small>${h(x[0])}<br>${h(x[1])}</small></span><em class="own">View home</em></a>`;
     // the headline price follows the homes actually listed
-    const crs = live.map(x => parseFloat(x[2].replace(/[^\d.]/g, ''))).filter(v => v > 0), lo = Math.min(...crs), hi = Math.max(...crs);
-    if (crs.length && live.every(x => /Cr$/.test(x[2]))) d = {...d, price: '₹' + lo.toFixed(2) + (hi > lo ? ' – ' + hi.toFixed(2) : '') + ' Cr'};
+    const now = live.length ? Lst.price(n, d.place) : ''; let oldGuide = false;
+    if (now) d = {...d, price: now};
     // 2 Jan 2027: and so does the rate under it; an earlier rate that is far off stays beside it, so the buyer can ask why
-    if (crs.length && live.every(x => /Cr$/.test(x[2]))) {
-      const yd = live.every(x => /^[\d,.]+ sq yd/.test(x[1])), rs = yd || live.every(x => /^[\d,.]+ sq ft/.test(x[1])) ? live.map(x => parseFloat(x[2].replace(/[^\d.]/g, '')) * (yd ? 100 : 1e7) / parseFloat(x[1].replace(/,/g, ''))) : [];
+    if (now) {
+      // a floor or villa priced over its whole plot is not a land rate, so only plots get one
+      const yd = live.every(x => /^[\d,.]+ sq yd/.test(x[1]) && /plot/i.test(x[0])), rs = yd || live.every(x => /^[\d,.]+ sq ft/.test(x[1])) ? live.map(x => Lst.rs(x[2]) / (yd ? 1e5 : 1) / parseFloat(x[1].replace(/,/g, ''))) : [];
       if (rs.length && rs.every(v => v > 0 && isFinite(v))) {
         const r2 = v => yd ? v.toFixed(2) : (Math.round(v / 100) * 100).toLocaleString('en-IN'), a = r2(Math.min(...rs)), b = r2(Math.max(...rs)), old = String(d.rate || ''), on = (old.match(/\d[\d,]*\.?\d*/g) || []).map(x => parseFloat(x.replace(/,/g, ''))).slice(0, 2), same = on.length && /lakh/.test(old) === yd && (yd ? /sq yd/ : /sq ft/).test(old), far = same && (Math.min(...on) > Math.max(...rs) * 1.15 || Math.min(...rs) > Math.max(...on) * 1.15);
-        d = {...d, rate: '₹' + a + (b !== a ? ' to ' + b : '') + (yd ? ' lakh per sq yd' : ' per sq ft') + (live.length > 1 ? ' in the homes listed now' : ' in the home listed now') + (far ? '. Earlier rate: ' + old : '')};
+        oldGuide = far;
+        d = {...d, rate: '₹' + a + (b !== a ? ' to ' + b : '') + (yd ? ' lakh per sq yd' : ' per sq ft') + (live.length > 1 ? ' in the homes listed now' : ' in the home listed now') + (far ? (/carpet/i.test(old) ? '. Guide rate on carpet area: ' + old.replace(/^about /i, '').replace(/ (of )?carpet( area)?/i, '') : '. Earlier rate: ' + old) : '')};
       }
     }
+    // homes listed here are floors or villas: say that a per sq yd rate is for plots
+    if (live.length && /^(about )?₹[^.;]*sq yd/i.test(d.rate || '') && !/listed now/.test(d.rate) && !live.some(x => /^plot/i.test(x[0]))) d = {...d, rate: 'Plots ' + d.rate[0].toLowerCase() + d.rate.slice(1)};
     const pics = d.photos || [];
     const unit = u => `<div><span>${h(u[0])}</span><b>${h(u[2])}</b><small>${h(u[1])}${u[3] ? '' : ' sq ft'}</small></div>`;
     const note = d.photoNote || (!d.photo && d.rings && d.rings.length ? 'Satellite photo' : '');
@@ -107,7 +111,7 @@ ${live.length ? `<h5 class="uh">Homes for sale now</h5><div class="hl">${live.sl
 ${d.facts && d.facts.length ? `<div class="fx">${d.facts.map(f => `<div><b>${h(f[0])}</b><span>${h(f[1])}</span></div>`).join('')}</div>` : ''}
 ${nt.risk ? `<div class="wn"><b>Check before you buy</b>${h(nt.risk)}</div>` : ''}
 <div class="bt">${fv ? `<a href="${h(HC.svLink(fv))}" target="_blank" rel="noopener">See street view</a>` : ''}${d.brochure ? `<a href="${h(d.brochure)}" target="_blank" rel="noopener">View brochure</a>` : ''}${(d.links || []).map(l => `<a href="${h(l[1])}" target="_blank" rel="noopener">${h(l[0])}</a>`).join('')}</div>
-${nt.rest || d.source || more.length ? `<details class="md"><summary>More details</summary>${more.length ? `<h5 class="uh">${live.length ? 'Guide prices, not single homes' : 'More guide prices'}</h5><div class="un flat">${more.map(unit).join('')}</div>` : ''}${nt.rest ? `<div class="nt">${h(nt.rest)}</div>` : ''}<div class="sf">${h(d.source)}</div></details>` : ''}</div>`;
+${nt.rest || d.source || more.length ? `<details class="md"><summary>More details</summary>${more.length ? `<h5 class="uh">${live.length ? (oldGuide ? 'Earlier guide prices, not single homes' : 'Guide prices, not single homes') : 'More guide prices'}</h5><div class="un flat">${more.map(unit).join('')}</div>` : ''}${nt.rest ? `<div class="nt">${h(nt.rest)}</div>` : ''}<div class="sf">${h(d.source)}</div></details>` : ''}</div>`;
   }
   function place(x, y) {
     const w = el.offsetWidth, t = el.offsetHeight;

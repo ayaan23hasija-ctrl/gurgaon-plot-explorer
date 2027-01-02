@@ -29,9 +29,8 @@ const EX={'DLF Phase 1':[['Square Yards','Plot','400 sq yd','₹13.51 Cr','https
 'DLF Phase 4':[['Housing.com','Plot','514 sq yd','₹15.42 Cr','https://housing.com/in/buy/resale/page/18580215-residential-plot-in-dlf-phase-4-for-rs-154200000-v2','2026-12-31']],
 'Palam Vihar':[['Square Yards','Plot','270 sq yd','₹6 Cr','https://www.squareyards.com/resale-270-sq-yd-plot-in-palam-vihar-residents-association/10890898','2026-12-31'],['Housing.com','3 BHK floor, C1 Block','1,950 sq ft','₹2.79 Cr','https://housing.com/in/buy/resale/page/21138716-3-bhk-independent-floor-in-palam-vihar-for-rs-27900000','2026-12-31']],
 'Sushant Lok I':[['Square Yards','Plot','222 sq yd','₹7.95 Cr','https://www.squareyards.com/resale-222-sq-yd-plot-in-sushant-lok-i/10898010','2026-12-31'],['Housing.com','3 BHK floor, C Block','1,930 sq ft','₹2.45 Cr','https://housing.com/in/buy/resale/page/21505487-3-bhk-independent-floor-in-sushant-lok-i-for-rs-24500000','2026-12-31']]};
-const LG={'Square Yards':['SY','#1c1c1c'],'Housing.com':['H','#5b21c9'],'99acres':['99','#1a56b0'],'MagicBricks':['M','#c8232c'],'PropTiger':['P','#0d5c8c']};
 const age=d=>Math.floor((Date.now()-Date.parse(d+'T00:00:00+05:30'))/864e5);
-const exact=name=>{const l=(EX[name]||EX[C.name(name)]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7);return l.length?'<div class="pwb"><h4>Listings for sale</h4><div class="pw px">'+l.map(x=>'<a href="'+esc(x[4])+'" target="_blank" rel="noopener noreferrer"><i class="lg" style="background:'+LG[x[0]][1]+'" aria-hidden="true">'+LG[x[0]][0]+'</i><span><b>'+esc(x[2])+'</b><small>'+esc(x[1])+'</small><small>'+esc(x[0])+', checked '+(age(x[5])?age(x[5])+(age(x[5])>1?' days':' day')+' ago':'today')+'</small></span><strong>'+esc(x[3])+'</strong><em>View home</em></a>').join('')+'</div></div>':''};
+const exact=name=>{const l=(EX[name]||EX[C.name(name)]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7);return l.length?'<div class="pwb"><h4>Listings for sale</h4><div class="pw px">'+l.map(x=>'<a href="'+esc(x[4])+'" target="_blank" rel="noopener noreferrer"><span><b>'+esc(x[2])+'</b><small>'+esc(x[1])+'</small><small>'+esc(x[0])+', checked '+(age(x[5])?age(x[5])+(age(x[5])>1?' days':' day')+' ago':'today')+'</small></span><strong>'+esc(x[3])+'</strong><em>View home</em></a>').join('')+'</div></div>':''};
 /* 2 Jan 2027 user: no general 'see homes on 5 sites' button. Only links that open one exact home at its exact price */
 const block=name=>exact(name);
 /* asking rate of an area, in lakh per sq yd */
@@ -48,7 +47,7 @@ const css=document.createElement('style');css.textContent=`
 .pwb{margin-bottom:12px}#lst .pwb{margin-bottom:0}
 @media(max-width:700px){#lst{left:0;right:0;top:auto;bottom:0;width:100%;max-width:none;max-height:58%;border-radius:16px 16px 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}body.lst-on .panel{display:none}}`;
 document.head.appendChild(css);
-const el=document.createElement('aside');el.id='lst';el.setAttribute('aria-label','Property sites');document.body.appendChild(el);
+const el=document.createElement('aside');el.id='lst';el.setAttribute('aria-label','About this area');document.body.appendChild(el);
 const inR=(x,y,r)=>{let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++)if((r[i][1]>y)!==(r[j][1]>y)&&x<(r[j][0]-r[i][0])*(y-r[i][1])/(r[j][1]-r[i][1])+r[i][0])c=!c;return c};
 const inG=(p,g)=>(g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[]).some(q=>inR(p.lng,p.lat,q[0])&&!q.slice(1).some(h=>inR(p.lng,p.lat,h)));
 const num=s=>(String(s).match(/^Sectors? (\d+[A-Z]?)\b/)||[])[1]||'';
@@ -66,8 +65,11 @@ function close(){cur=null;el.classList.remove('on');document.body.classList.remo
 async function onMap(e){const B=await C.shapes();for(const a in COL)if(B[a]&&inG(e.latlng,B[a]))return open(a,e)}
 function put(box,before,name,sec){if(!box||box.querySelector('.pwb'))return;const d=document.createElement('div');d.innerHTML=block(name,num(sec));if(!d.innerHTML)return;const x=before&&box.querySelector(before);x&&x.parentNode===box?box.insertBefore(d,x):box.appendChild(d)}
 /* 2 Jan 2027 user: the size buttons on a project card open the exact home at the exact price. home_ads.json: 'Project|Sector' -> [what, size, price, page, site, date checked]. An ad drops off after 7 days unless it is checked again */
-let HA={};fetch('home_ads.json?d='+new Date().toISOString().slice(0,10)).then(r=>r.ok?r.json():{}).then(d=>{HA=d}).catch(()=>{});
+let HA={};const haReady=fetch('home_ads.json?d='+new Date().toISOString().slice(0,10)).then(r=>r.ok?r.json():{}).then(d=>{HA=d}).catch(()=>{});
 const homes=(n,place)=>(HA[n+'|'+String(place||'').split(',')[0]]||[]).filter(x=>age(x[5])>=0&&age(x[5])<7).slice(0,8);
-window.Lst={ads:()=>EX,rateNum,nameOf,homes,open,close,rate,inCard(name,sec){close();setTimeout(()=>put(document.querySelector('#soccard .bd'),'.fx,.wn,.bt',name,sec),0)},inSector(sec){close();put(document.getElementById('scard'),'h4',sec,sec)},
+/* the price of the homes listed now, in rupees and as the one line every list, card and search result shows */
+const rs=t=>{const s=String(t).replace(/,/g,''),m=/([\d.]+)\s*(cr|lakh|l)\b/i.exec(s);return m?+m[1]*(/^c/i.test(m[2])?1e7:1e5):0};
+const price=(n,place)=>{const v=homes(n,place).map(x=>rs(x[2]));if(!v.length||!v.every(x=>x>0))return'';const a=Math.min(...v),b=Math.max(...v),c=x=>x>=1e7,t=x=>c(x)?(x/1e7).toFixed(2):String(+(x/1e5).toFixed(1)),u=x=>c(x)?' Cr':' lakh';return'₹'+t(a)+(b>a?(c(a)===c(b)?'':u(a))+' – '+t(b):'')+u(b)};
+window.Lst={ready:haReady,rs,price,ads:()=>EX,rateNum,nameOf,homes,open,close,rate,inCard(name,sec){close();setTimeout(()=>put(document.querySelector('#soccard .bd'),'.fx,.wn,.bt',name,sec),0)},inSector(sec){close();put(document.getElementById('scard'),'h4',sec,sec)},
  area(sel,card){sel==='__all'||card?close():open(sel)},init(c){C=c;C.map.on('click',onMap)}};
 })();
