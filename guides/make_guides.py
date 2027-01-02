@@ -32,7 +32,7 @@ def kind(s,p):
     if p.get('c')not in('res',None) and not re.search(r'apartment|bhk|residential|builder floor|houses|villa',t):return 'com'
     if re.search(r'shop|office|sco\b|industrial|warehouse|factor|commercial|hotel|studio|serviced|mall|farm|school|hospital|land$|depot|temple|park$',t) and not re.search(r'bhk|houses|residential plot|builder floor',t):return 'com'
     if 'many owners' in row(p,'Developer').lower() or re.search(r'rental|plots with (village )?houses',t):return 'vill'
-    if re.search(r'licence\b',t) and p.get('c')=='res':return 'land'
+    if re.search(r'licence\b',t) and p.get('c')=='res' and not re.search(r'new launch|under construction|ready|under development|lived in|built',p['st'],re.I):return 'land'
     if 'affordable' in t and 'plot' not in t:return 'aff'
     if 'floor' in t and 'plot' not in t and not re.search(r'apartment|flat',t):return 'floor'
     if 'plot' in t:
@@ -43,7 +43,7 @@ def kind(s,p):
         return 'plot'
     if re.search(r'apartment|flat|bhk',t) and not re.match(r'villa',t):return 'flat'
     if re.search(r'villa|house',t):return 'villa'
-    return 'flat' if p.get('c')=='res' and 'licence' not in t else 'com'
+    return 'flat' if p.get('c')=='res' else 'com'
 def rng(t):
     """lowest and highest figure in lakh; None when it is a rate, a rent or not a price"""
     if not t or re.search(r'month|per sq|request|not publ',t,re.I):return None
@@ -71,7 +71,7 @@ def when(p):
 def acres(p):
     m=re.search(r'([\d.,]+) acre',row(p,'Land'));return float(m.group(1).replace(',','').rstrip('.')) if m else 0
 NOSALE=re.compile(r'licensed land|licence ended|licence refused|licensed, not|not launched|new licence|no launch|future phase|licensed, no|building plan approved|^planned|empty land',re.I)
-STOP=re.compile(r'^not complete|stalled|cancel|demolish|unsafe|suspended|do not sell|on hold',re.I)
+STOP=re.compile(r'^not complete|^stopped|^blocked|^replaced|^not built, hrera|^unfinished|in insolvency|stalled|cancel|demolish|unsafe|suspended|do not sell|^on hold',re.I)
 NOREG=re.compile(r'^not confirmed|not registered|^announced|not on hrera$',re.I)
 def parts(k,p):
     """one card can price plots, floors and villas apart: split them so each goes to its own row"""
@@ -137,7 +137,7 @@ def mid(p):
     r=p['shape'][0][0];return sum(q[0] for q in r)/len(r),sum(q[1] for q in r)/len(r)
 dist=lambda a,b:math.hypot((a[0]-b[0])*110850,(a[1]-b[1])*97799)
 far=lambda m:('%d m'%(round(m/50)*50 or 50)) if m<950 else '%.1f km'%(m/1000)
-NOT=re.compile(r'^(ground|trees|houses|sheds|small|old|open|land|planned|large|fields?|green|farm|scrub|empty|shops|building|worker|car park|yards|primary school site|nursery school|site|school|unfinished|group|wazirabad|hospital site|college site|esic hospital site)\b|cyber|corporate|business|industrial|tech|it park|\b(beside|behind|near|opposite|south of|north of|site|side)\b',re.I)
+NOT=re.compile(r'^(front land|ground|trees|houses|sheds|small|old|open|land|planned|large|fields?|green|farm|scrub|empty|shops|building|worker|car park|yards|primary school site|nursery school|site|school|unfinished|group|wazirabad|hospital site|college site|esic hospital site)\b|cyber|corporate|business|industrial|tech|it park|\b(beside|behind|near|opposite|south of|north of|site|side)\b',re.I)
 PL=[]
 for s in P:
     for p in P[s]:
@@ -187,7 +187,7 @@ def card(s,k,p):
     ty=row(p,'Type')
     return '<li><a href="'+link(s,p)+'" data-k="'+e(p['name']+'|'+s)+'"><b>'+e(p['name'])+'</b><span class="d">'+e(row(p,'Developer'))+'. '+e(ty)+'</span><span class="m">'+('<strong>'+e(pr)+'</strong>' if pr else '<span class="np">No clear price</span>')+'<i'+(' class="w"' if w else '')+'>'+e(p['st'])+'</i></span>'+('<small>'+e(when(p))+'</small>' if when(p) else '')+'</a></li>'
 def build(s,prev,nxt):
-    c=C[s];n=N[s];H=homes(s);dead=lambda k,p:k=='land' or NOSALE.search(p['st']);ok=lambda p:not STOP.search(p['st']) and not NOREG.search(p['st']);sell=[(k,p) for k,p in H if not dead(k,p) and ok(p)];land=[p for k,p in H if dead(k,p) and ok(p)];stop=[p for k,p in H if STOP.search(p['st'])];noreg=[p for k,p in H if NOREG.search(p['st']) and p not in stop]
+    c=C[s];n=N[s];H=homes(s);dead=lambda k,p:k=='land' or NOSALE.search(p['st']);ok=lambda p:not STOP.search(p['st']) and not NOREG.search(p['st']);sell=[(k,p) for k,p in H if not dead(k,p) and ok(p)];land=[p for k,p in H if dead(k,p) and not STOP.search(p['st'])];stop=[p for k,p in H if STOP.search(p['st'])];noreg=[p for k,p in H if NOREG.search(p['st']) and p not in stop and not dead(k,p)]
     top=sorted([x for x in sell if not x[1].get('within') or price(x[1])],key=lambda x:((n.get('first',[])+[x[1]['id']]).index(x[1]['id']) if x[1]['id'] in n.get('first',[]) else 99,not price(x[1]),bool(x[1].get('within')),-acres(x[1])))
     main,more=top[:6],top[6:]
     # price table
@@ -217,8 +217,8 @@ def build(s,prev,nxt):
     if any(k=='aff' for k,p in sell):ck.append('Affordable housing flats have resale rules. Check them before any deal.')
     vill=[p for p in P[s] if kind(s,p)=='vill' and re.search('not found',row(p,'Licence'),re.I) and acres(p)>=3 and re.search(r'\b(village|vihar|kunj|nagar|dhani|colony|enclave|houses|basti|abadi)\b',p['name'],re.I) and not re.search(r'warehouse|workshop|yard|worker|shed',p['name'],re.I)]
     if vill:ck.append('No housing licence was found for '+names(s,vill,4)+'. Check the title and registry papers carefully.')
-    rd=[r for r in c['roads'] if 'green belt' not in r[1] and re.search('planned|part|not built|single',r[1],re.I)]
-    if rd:ck.append('Roads not fully built yet: '+', '.join(e(r[0][0].lower()+r[0][1:] if not re.match(r'(Sector|Golf|Sohna|Dwarka|Southern|NH|Pataudi|Bajghera|Northern)',r[0]) else r[0])+' '+e(r[1]) for r in rd)+'.')
+    rd=[r for r in c['roads'] if 'green belt' not in r[1] and 'planned width' not in r[1] and re.search('planned|part|not built|single',r[1],re.I)]
+    if rd:ck.append('Roads not fully built yet: '+', '.join(e(r[0][0].lower()+r[0][1:] if re.match(r'(Inside|North|South|East|West|Railway|Old|Main|Two|Road|One|The)\b',r[0]) else r[0])+' '+e(r[1]) for r in rd)+'.')
     uc=[p for k,p in sell if re.search(r'under construction|new launch',p['st'],re.I) and 'transfer permission' in p['note']]
     if uc:ck.append('Resale before possession needs the developer’s transfer permission: '+names(s,uc)+'.')
     nr=near(s);ac=c['acres']

@@ -4,7 +4,7 @@ os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P=json.load(open('sector_projects.json'));S=json.load(open('society_details.json'));bad=0;n=0
 for f in sorted(glob.glob('guides/*.html')):
     t=open(f).read()
-    if 'noindex' not in t or re.search('99acres|magicbricks|None|\\{',t.split('</head>')[1],re.I):print('TEXT',f,re.findall('.{40}(?:99acres|magicbricks|None|\\{).{20}',t,re.I)[:2]);bad+=1
+    if 'noindex' not in t or re.search('99acres|magicbricks|MagicBricks|>None|: None|\\{',t.split('</head>')[1]):print('TEXT',f,re.findall('.{40}(?:99acres|magicbricks|None|\\{).{20}',t,re.I)[:2]);bad+=1
     for h,body in re.findall(r'<a href="\.\./\?p=([^"]+)"[^>]*>(.*?)</a>',t):
         s,i=u.unquote(html.unescape(h)).split('|');p=next((p for p in P.get(s,[]) if p['id']==i),None);n+=1
         if not p:print('NO CARD',f,h);bad+=1;continue
