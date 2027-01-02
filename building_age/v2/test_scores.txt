@@ -1,0 +1,44 @@
+every house
+   160
+   ('old', 'answers', 65, 'exact', 42, 'within1', 54, 'y3', 38, 'y5', 49)
+   ('new', 'answers', 94, 'exact', 88, 'within1', 94, 'y3', 68, 'y5', 88)
+each paper once
+   160
+   ('old', 'answers', 55, 'exact', 24, 'within1', 34, 'y3', 36, 'y5', 43)
+   ('new', 'answers', 97, 'exact', 87, 'within1', 97, 'y3', 85, 'y5', 93)
+only houses the old method answered
+   104
+   ('old', 'answers', 100, 'exact', 64, 'within1', 84, 'y3', 59, 'y5', 75)
+   ('new', 'answers', 98, 'exact', 91, 'within1', 98, 'y3', 67, 'y5', 90)
+3-floor houses
+   114
+   ('old', 'answers', 68, 'exact', 54, 'within1', 68, 'y3', 39, 'y5', 50)
+   ('new', 'answers', 92, 'exact', 87, 'within1', 92, 'y3', 55, 'y5', 83)
+4-floor houses
+   46
+   ('old', 'answers', 59, 'exact', 11, 'within1', 22, 'y3', 37, 'y5', 46)
+   ('new', 'answers', 100, 'exact', 89, 'within1', 100, 'y3', 100, 'y5', 100)
+alameda
+   11
+   ('old', 'answers', 100, 'exact', 18, 'within1', 45, 'y3', 27, 'y5', 55)
+   ('new', 'answers', 100, 'exact', 91, 'within1', 100, 'y3', 100, 'y5', 100)
+anantraj
+   16
+   ('old', 'answers', 0, 'exact', 0, 'within1', 0, 'y3', 0, 'y5', 0)
+   ('new', 'answers', 94, 'exact', 88, 'within1', 94, 'y3', 38, 'y5', 88)
+dlf4
+   3
+   ('old', 'answers', 100, 'exact', 67, 'within1', 100, 'y3', 67, 'y5', 67)
+   ('new', 'answers', 100, 'exact', 33, 'within1', 100, 'y3', 100, 'y5', 100)
+emerald
+   93
+   ('old', 'answers', 83, 'exact', 67, 'within1', 83, 'y3', 47, 'y5', 61)
+   ('new', 'answers', 91, 'exact', 87, 'within1', 91, 'y3', 56, 'y5', 82)
+gardencity
+   32
+   ('old', 'answers', 41, 'exact', 3, 'within1', 6, 'y3', 38, 'y5', 41)
+   ('new', 'answers', 100, 'exact', 94, 'within1', 100, 'y3', 100, 'y5', 100)
+westerlies
+   5
+   ('old', 'answers', 0, 'exact', 0, 'within1', 0, 'y3', 0, 'y5', 0)
+   ('new', 'answers', 100, 'exact', 80, 'within1', 100, 'y3', 100, 'y5', 100)
