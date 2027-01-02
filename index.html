@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Gurgaon · Plot explorer</title>
 <script>/* 27 Dec: when a newer site version is out, load it by itself (on opening the page and on coming back to the tab) */
 (()=>{const chk=async()=>{try{const r=await fetch(location.pathname+'?n='+Date.now(),{method:'HEAD',cache:'no-store'});const t=Date.parse(r.headers.get('last-modified'))/1000|0,q=new URLSearchParams(location.search);
@@ -135,6 +135,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visi
 <script src="house-page.js?v=2"></script>
 <script src="for-sale.js?v=1"></script>
 <script src="saved.js?v=2"></script>
+<script src="phone.js?v=1"></script>
 <script src="search.js?v=3"></script>
 <script src="portals.js?v=0102q1"></script>
 <script>
@@ -284,7 +285,7 @@ let BND=null,bndLayer=null;
 // sector plan (land use zones + road widths from the official DTCP sector plan) and sector information card
 const SCN={};let SPL=null,SCD=null,planLayer=null,planLbl=null;const PCOL={com:'#b07cff',inst:'#ffc94d',hosp:'#35d6c0',drain:'#4aa8ff',util:'#ff8f6b',pu:'#ff7a1a',res:'#ffe066',green:'#3ecf6b',abadi:'#d9d2c5'};
 let SPJ=null,curProj=null;async function projs(sel){if(!SPJ){const J_=await JF('sector_projects.json?v=2718zzzzzybabcdefggggizhizjhv0102qqp');/* 2 Jan 2027: plots drawn from official plans, kept in a small file of their own: 'Sector|project id' -> plot file */const X_=await fetch('extra_plots.json?d='+new Date().toISOString().slice(0,10)).then(r=>r.ok?r.json():{}).catch(()=>({}));for(const k in X_){const [a,b]=k.split('|'),p=(J_[a]||[]).find(x=>x.id===b);if(p&&!p.plotf)p.plotf=X_[k]}if(!SPJ)SPJ=J_};const L_=SPJ[sel]||[];await Promise.all(L_.filter(p=>p.plotf&&!p.plots).map(async p=>{const a=await fetch(p.plotf+'?v=2718zzzzzybabcdefggggizhizj').then(r=>r.ok?r.json():null).catch(()=>null);if(a)p.plots=a}));return L_}
-async function openProj(sel,id){const all=await projs(sel),p=all.find(x=>x.id===id);if(!p)return;await devs();devHi();const ref=p.within||p.maybe;curProj=ref?ref.split(','):[id];const shp=ref?all.filter(x=>curProj.includes(x.id)).flatMap(x=>x.shape):p.shape.concat((p.also||[]).flatMap(([s,i])=>((SPJ[s]||[]).find(x=>x.id===i)||{shape:[]}).shape));const el=$('scard');const c0=window._fitT=(window._fitT||0)+1;const fit=r=>{if(!shp.length||window._fitT!==c0||$('area').value!==sel)return;if(map._animatingZoom){map.once('zoomend',()=>setTimeout(()=>fit(r),30));return}if(!fit.n){fit.n=1;setTimeout(()=>fit(r),650)}map.fitBounds(L.latLngBounds(shp.flatMap(r=>r[0])),{paddingTopLeft:[innerWidth>700?380:60,innerWidth>700?20:30],paddingBottomRight:[r,innerWidth>700?20:innerHeight*.56],maxZoom:18})};
+async function openProj(sel,id){const all=await projs(sel),p=all.find(x=>x.id===id);if(!p)return;await devs();devHi();const ref=p.within||p.maybe;curProj=ref?ref.split(','):[id];const shp=ref?all.filter(x=>curProj.includes(x.id)).flatMap(x=>x.shape):p.shape.concat((p.also||[]).flatMap(([s,i])=>((SPJ[s]||[]).find(x=>x.id===i)||{shape:[]}).shape));const el=$('scard');const c0=window._fitT=(window._fitT||0)+1;const fit=r=>{if(!shp.length||window._fitT!==c0||$('area').value!==sel)return;if(map._animatingZoom){map.once('zoomend',()=>setTimeout(()=>fit(r),30));return}if(!fit.n){fit.n=1;setTimeout(()=>fit(r),650)}const fb=L.latLngBounds(shp.flatMap(r=>r[0])),f1=[innerWidth>700?380:60,innerWidth>700?20:document.documentElement.classList.contains('ph')?66:30],f2=[r,innerWidth>700?20:innerHeight*.56];if(map.getBoundsZoom(fb,false,L.point(f1).add(f2))<14)map.setView(map.unproject(map.project(fb.getCenter(),14).add([(f2[0]-f1[0])/2,(f2[1]-f1[1])/2]),14),14);else map.fitBounds(fb,{paddingTopLeft:f1,paddingBottomRight:f2,maxZoom:18})};
   /* 28 Dec user: every blue and purple block opens a full card on the right; nothing about it on the left */
   await SocCard.ready;await bphReady;const key=pjKey(sel,p),cp=curProj;if($('area').value===sel){await sectorCard(sel);if($('area').value!==sel)return}curProj=cp;hiProj();SocCard.close();SocCard.open(key);selLand(shp);fit(innerWidth>700?365:20)}
 /* 2 Jan 2027 user: searching an apartment must outline its land */
