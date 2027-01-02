@@ -64,3 +64,8 @@ Walked the live site as four people on an iPhone-size screen (Chromium with iPho
 - Count: 3,203 of 365,825 plots with a size, in 108 layer files (some colonies have two versions of the same plots, so the site-visible count is lower). Biggest: DLF Phase 1 367 of 3,662, DLF Phase 3 342, Malibu Town 267, Sushant Lok I 192 (193 by the file's own area_sqm_polygon field), DLF Phase 2 186, Vatika India Next 156, Sector 57 124, Sector 17 121.
 - Full list per colony with plot, block, stored and drawn size: research/size_mismatch.json, for the price estimate chat.
 - Tested: A-1050 Sushant Lok 1 (hidden), A-1082 (unchanged, ₹10.5 Cr), 890 Sector 57 and 3891 Sector 23 (hidden), Sector 17, Sector 22, Sector 45 and DLF Phase 1 plots with matching sizes (unchanged).
+
+## Round at 7:00 pm, live site
+- Found: a "Size being checked" plot still showed "Length and width 17.0 × 40.0 m" under More details and on the full page (A-1050 Sushant Lok 1). Now blank as well.
+- House full page on phone, 1366 and 1920 wide: reads well, estimate as a range, nothing overlapping. Saved list shows A-1050 with no price. No page errors.
+- Not checked yet: compare screen with two ticked houses, Homes for sale with no match, an area with no plots.
