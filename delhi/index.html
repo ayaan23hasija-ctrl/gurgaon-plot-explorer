@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Delhi · Plot explorer (Draft)</title>
+<script>if(Math.min(screen.width,screen.height)<700&&devicePixelRatio>2)try{Object.defineProperty(window,'devicePixelRatio',{get:()=>2,configurable:true})}catch(e){}</script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css?v=1">
+</head><body>
+<div id="map"></div>
+<div id="rcard" aria-live="polite"></div>
+<div class="panel" id="panel">
+  <div class="hd"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2V5Zm6-2v16m6-14v16"/></svg></span><div><h2>Delhi Plot Explorer <span class="draft">Draft</span></h2><small>Colonies, sectors and metro</small></div></div><button id="min" type="button" aria-label="Collapse panel">−</button></div>
+  <div class="body">
+    <div class="sbox"><input type="text" id="q" placeholder="Search colony, sector or metro" aria-label="Search" role="combobox" aria-expanded="false" aria-controls="sg" autocomplete="off"><div id="sg" role="listbox" hidden></div></div>
+    <div class="cat" id="cat" role="group" aria-label="What to show"></div>
+    <div class="arow"><label for="dist">District</label></div>
+    <select id="dist"><option value="">All Delhi</option></select>
+    <div class="arow"><label for="area">Area</label></div>
+    <select id="area"><option value="">All areas</option></select>
+    <div class="cnt" id="cnt">Loading…</div>
+    <details><summary>Map settings</summary>
+      <label><input type="checkbox" id="sMetro" checked> Metro stations</label>
+      <label><input type="checkbox" id="sNames" checked> Area names on satellite</label>
+      <label><input type="checkbox" id="sDist" checked> District lines</label>
+      <label><input type="checkbox" id="sSoc"> Small blocks and societies</label>
+      <div class="note">Outlines come from OpenStreetMap and are approximate. They are not proof that a colony is approved.</div>
+    </details>
+  </div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js?v=1"></script>
+</body></html>
